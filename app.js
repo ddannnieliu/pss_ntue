@@ -92,9 +92,7 @@ async function initApp() {
   let isSessionValid = (savedId && lastTime && (Date.now() - parseInt(lastTime) < SESSION_TIMEOUT));
   
   try {
-    // 🚀 步驟1：先抓取輕量級設定檔 (fetchCourse: false)
-    const payload = { email: isSessionValid ? savedId : "", fetchCourse: false };
-    const res = await apiCall('appStart', payload);
+    const res = await apiCall('appStart', { email: isSessionValid ? savedId : "" });
     if (res.error) throw new Error(res.error);
 
     setupData = res.setupData || {};
