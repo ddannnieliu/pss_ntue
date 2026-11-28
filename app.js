@@ -74,7 +74,7 @@ async function initApp() {
 
     const semList = res.semesterList || [];
     let select = document.getElementById("globalSemester");
-    semList.forEach(s => select.add(new Option(s, s)));
+    semList.forEach(s => select.add(new Option(formatSemesterTitle(s), s)));
     currentSemesterVal = res.defaultSemester;
     select.value = currentSemesterVal;
     updateScheduleTitle(currentSemesterVal, isSessionValid ? savedId : "");
@@ -296,11 +296,13 @@ function filterCourses() {
       let isRequired = String(row[COL.TYPE]).includes("必");
       let typeBadge = isRequired ? '<span class="badge bg-primary me-1">必</span>' : '<span class="badge bg-secondary me-1">選</span>';
       let roomIcon = row[COL.ROOM] ? `<span class="ms-2"><i class="bi bi-geo-alt"></i> ${row[COL.ROOM]}</span>` : '';
-      html += `<div class="list-group-item course-list-item d-flex justify-content-between align-items-center p-2"><div style="flex-grow: 1;"><div class="fw-bold text-dark mb-1">${typeBadge} ${row[COL.NAME]}</div><div class="text-muted" style="font-size: 0.8rem;"><span class="badge bg-light text-dark border me-1">${displayId}</span><span>${row[COL.CLASS]}</span> | <span>${row[COL.TEACHER]}</span><div class="mt-1"><i class="bi bi-clock"></i> ${row[COL.TIME]} ${roomIcon}</div></div></div><button class="btn btn-sm btn-light border ms-2 shadow-sm text-primary fw-bold" onclick="addToSchedule('${idSafe}')"><i class="bi bi-plus-lg"></i></button></div>`;
+      html += `<div class="list-group-item course-list-item d-flex justify-content-between align-items-center p-2"><div style="flex-grow: 1;"><div class="fw-bold text-dark mb-1">${typeBadge} ${row[COL.NAME]}</div><div class="text-muted" style="font-size: 0.8rem;"><span class="badge bg-light text-dark border me-1">${displayId}</span><span>${row[COL.CLASS]}</span> | <span>${row[COL.TEACHER]}</span><div class="mt-1"><i class="bi bi-clock"></i> ${row[COL.TIME]} ${roomIcon}</div></div></div><button class="btn btn-sm ms-2" title="加入課表" aria-label="加入 ${row[COL.NAME]}" onclick="addToSchedule('${idSafe}')"><i class="bi bi-plus-lg"></i></button></div>`;
       count++;
     }
   }
-  if (count === 0) listDiv.innerHTML = '<div class="p-4 text-center text-muted">查無符合課程</div>';
+  const countEl = document.getElementById("resultCount");
+  if (countEl) countEl.innerText = count >= 50 ? "前 50 筆" : `${count} 筆`;
+  if (count === 0) listDiv.innerHTML = '<div class="empty-state"><i class="bi bi-search"></i>查無符合課程<br><span class="small">試試其他關鍵字或清除篩選條件</span></div>';
   else listDiv.innerHTML = html + '</div>';
 }
 
@@ -350,12 +352,12 @@ function refreshTimetableUI() {
           let badgeHtml = `<span class="type-badge">${typeChar}</span>`;
           let weekBadge = "";
           if (item.type === "ODD") weekBadge = `<span class="week-badge">單週</span>`;
-          if (item.type === "EVEN") weekBadge = `<span class="week-badge" style="background-color:#e83e8c">雙週</span>`;
+          if (item.type === "EVEN") weekBadge = `<span class="week-badge even">雙週</span>`;
 
           cell.innerHTML += `<div class="course-cell ${colorClass}" onclick="showCourseDetails('${idSafe}')"><div class="btn-delete" onclick="event.stopPropagation(); removeCourse('${idSafe}')"><i class="bi bi-trash3-fill"></i></div><div class="cell-class text-truncate">${row[COL.CLASS]}</div><div class="cell-title text-truncate">${weekBadge}${badgeHtml}${row[COL.NAME]}</div><div class="cell-teacher text-truncate"><i class="bi bi-person-fill" style="font-size:0.7rem;"></i> ${row[COL.TEACHER]}</div><div class="cell-room text-truncate"><i class="bi bi-geo-alt-fill" style="font-size:0.6rem;"></i> ${row[COL.ROOM] || "未定"}</div></div>`;
       });
   }
-  document.getElementById("conflictAlert").style.display = hasConflictAlert ? "block" : "none";
+  document.getElementById("conflictAlert").style.display = hasConflictAlert ? "flex" : "none";
 }
 
 function addToSchedule(idStr) {
@@ -396,7 +398,7 @@ function openListModal() {
           total += credit;
           let idSafe = String(c.id);
           tbody.innerHTML += `<tr>
-              <td><span class="badge bg-secondary">${String(r[COL.ID]).padStart(4,'0')}</span></td>
+              <td><span class="badge code-badge">${String(r[COL.ID]).padStart(4,'0')}</span></td>
               <td>
                   <div class="fw-bold text-dark">${r[COL.NAME]}</div>
                   <input type="text" class="form-control form-control-sm mt-1 note-input" style="min-width: 140px; font-size: 0.8rem;" placeholder="輸入個人備註 (如: 志願1)" value="${c.personalNote || ''}" onchange="updateNote('${idSafe}', this.value)">
@@ -404,7 +406,7 @@ function openListModal() {
               <td>${r[COL.TEACHER]}</td>
               <td class="small text-muted">${r[COL.TIME]}</td>
               <td><span class="fw-bold text-primary">${credit}</span></td>
-              <td><button class="btn btn-outline-danger btn-sm" onclick="listRemove('${idSafe}')"><i class="bi bi-trash3"></i></button></td>
+              <td><button class="btn btn-soft danger btn-sm btn-icon" title="移除" aria-label="移除 ${r[COL.NAME]}" onclick="listRemove('${idSafe}')"><i class="bi bi-trash3"></i></button></td>
           </tr>`;
       });
   }
@@ -503,13 +505,12 @@ function updateScheduleTitle(sem, userEmail) {
     document.getElementById("scheduleTitle").setAttribute("data-user", userEmail || "未登入");
 }
 
-function formatSemesterTitle(sem) { 
-    if (sem && sem.includes("-")) { 
-        let parts = sem.split("-"); 
-        let termChi = parts[1] == "1" ? "第一" : (parts[1] == "2" ? "第二" : parts[1]); 
-        return `${parts[0]}學年度${termChi}學期`; 
-    } 
-    return sem; 
+function formatSemesterTitle(sem) {
+    // 支援 "1141" 與 "114-1" 兩種格式 → "114學年度第一學期"
+    const m = String(sem || "").trim().match(/^(\d{2,3})-?(\d)$/);
+    if (!m) return sem || "";
+    const termMap = { "1": "第一學期", "2": "第二學期", "3": "暑期" };
+    return `${m[1]}學年度${termMap[m[2]] || `第${m[2]}學期`}`;
 }
 
 function updateFilterOptions() {
@@ -527,9 +528,13 @@ function clearFilters() {
 function renderTimetableGrid() {
   const tbody = document.getElementById("timetableBody");
   let html = "";
+  const today = ((new Date().getDay() + 6) % 7) + 1; // 1=週一 ... 7=週日
+  document.querySelectorAll(".timetable thead th").forEach((th, i) => th.classList.toggle("is-today", i === today));
   PERIODS.forEach(p => {
-    html += `<tr><td class="period-col"><div class="mt-1">${p}</div><div style="font-size:0.7em;font-weight:normal;">${PERIOD_MAP[p].split('-')[0]}</div><div style="font-size:0.7em;font-weight:normal;">${PERIOD_MAP[p].split('-')[1]}</div></td>`;
-    for (let d = 1; d <= 7; d++) html += `<td id="cell-${d}-${p}"></td>`;
+    const [start, end] = PERIOD_MAP[p].split('-');
+    const isBreak = p.startsWith("O");
+    html += `<tr class="${isBreak ? 'break-row' : ''}"><td class="period-col"><div class="period-no">${p}</div><div class="period-time">${start}<br>${end}</div></td>`;
+    for (let d = 1; d <= 7; d++) html += `<td id="cell-${d}-${p}"${d === today ? ' class="is-today"' : ''}></td>`;
     html += `</tr>`;
   });
   tbody.innerHTML = html;
@@ -576,7 +581,7 @@ function openInfoModal() {
   
   const filterGroup = document.getElementById('scheduleFilterGroup');
   
-  if (sem.endsWith('-1') && currentSchedulesForModal.length > 0) {
+  if (/1$/.test(sem) && currentSchedulesForModal.length > 0) {
       filterGroup.style.setProperty('display', 'flex', 'important');
       document.getElementById('schedOld').checked = true; 
       renderScheduleCards('舊生');
