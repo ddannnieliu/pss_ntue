@@ -347,3 +347,45 @@ body {
 
 /* 清單代碼徽章 */
 .code-badge { background: var(--surface-2); color: var(--text-muted); border: 1px solid var(--border-color); font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-weight: 500; }
+
+/* ===== 扁平化：減少容器層次 (v4.1) ===== */
+body { background: var(--card-bg); }
+.main-content { padding: 0; }
+.app-topbar { background: var(--card-bg); }
+.user-chip { border-color: transparent; background: transparent; }
+
+/* 左側欄：不再是卡片，只用一條分隔線 */
+.sidebar { border-right: 1px solid var(--border-color); background: var(--card-bg); }
+.filter-card { border: none; border-radius: 0; box-shadow: none; background: transparent; }
+.filter-card .card-header { border-bottom: none; border-radius: 0 !important; padding: 16px 16px 10px; }
+
+/* 課程列表：拿掉每一筆的外框，改用分隔線 */
+#courseList { margin: 10px -16px 0; padding: 0; border-top: 1px solid var(--border-color); }
+#courseList .list-group { gap: 0; }
+#courseList .list-group-item.course-list-item {
+  border: none !important; border-bottom: 1px solid var(--border-color) !important; border-radius: 0 !important;
+  padding: 10px 16px !important;
+}
+#courseList .course-list-item:hover { background: var(--surface-2); box-shadow: none; }
+
+/* 課表區：直接放在頁面上，不再包卡片 */
+.timetable-wrapper { border: none; border-radius: 0; box-shadow: none; padding: 16px 20px 24px; background: transparent; }
+
+/* 次要按鈕改為無框的文字按鈕 */
+.btn-soft { border-color: transparent; background: transparent; color: var(--text-muted); }
+.btn-soft:hover { background: var(--surface-2); border-color: transparent; color: var(--text-main); }
+.toolbar .divider { display: none; }
+
+/* 公告與衝堂提示：改為細條，不另成方塊 */
+.announcement { margin: 0; border-radius: 0; border: none; border-bottom: 1px solid #d6e1f8; padding: 8px 20px; }
+#conflictAlert { background: transparent; border: none; padding: 0; margin: -4px 0 10px; }
+
+@media (max-width: 767.98px) {
+  .sidebar { border-right: none; border-bottom: 1px solid var(--border-color); }
+  .timetable-wrapper { padding: 14px 12px 20px; }
+  .announcement { padding: 8px 12px; }
+}
+@media (max-width: 575.98px) {
+  .brand-text { display: none; }
+  .semester-select { min-width: 0; max-width: 170px; font-size: 0.8rem; }
+}

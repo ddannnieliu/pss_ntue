@@ -74,7 +74,7 @@ async function initApp() {
 
     const semList = res.semesterList || [];
     let select = document.getElementById("globalSemester");
-    semList.forEach(s => select.add(new Option(s, s)));
+    semList.forEach(s => select.add(new Option(formatSemesterTitle(s), s)));
     currentSemesterVal = res.defaultSemester;
     select.value = currentSemesterVal;
     updateScheduleTitle(currentSemesterVal, isSessionValid ? savedId : "");
@@ -505,13 +505,12 @@ function updateScheduleTitle(sem, userEmail) {
     document.getElementById("scheduleTitle").setAttribute("data-user", userEmail || "未登入");
 }
 
-function formatSemesterTitle(sem) { 
-    if (sem && sem.includes("-")) { 
-        let parts = sem.split("-"); 
-        let termChi = parts[1] == "1" ? "第一" : (parts[1] == "2" ? "第二" : parts[1]); 
-        return `${parts[0]}學年度${termChi}學期`; 
-    } 
-    return sem; 
+function formatSemesterTitle(sem) {
+    // 支援 "1141" 與 "114-1" 兩種格式 → "114學年度第一學期"
+    const m = String(sem || "").trim().match(/^(\d{2,3})-?(\d)$/);
+    if (!m) return sem || "";
+    const termMap = { "1": "第一學期", "2": "第二學期", "3": "暑期" };
+    return `${m[1]}學年度${termMap[m[2]] || `第${m[2]}學期`}`;
 }
 
 function updateFilterOptions() {
@@ -582,7 +581,7 @@ function openInfoModal() {
   
   const filterGroup = document.getElementById('scheduleFilterGroup');
   
-  if (sem.endsWith('-1') && currentSchedulesForModal.length > 0) {
+  if (/1$/.test(sem) && currentSchedulesForModal.length > 0) {
       filterGroup.style.setProperty('display', 'flex', 'important');
       document.getElementById('schedOld').checked = true; 
       renderScheduleCards('舊生');
