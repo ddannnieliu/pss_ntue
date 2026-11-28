@@ -52,7 +52,41 @@ window.onload = function() {
   initApp();
 };
 
+// ⚡ 課程資料快取：存在 localStorage，並以「資料更新日期」當版本號，後台資料更新時自動失效
+const COURSE_CACHE_PREFIX = "course_cache_";
+const LAST_SEM_KEY = "schedule_last_sem";
+let prefetch = null; // { sem, promise }：與 appStart 並行預先下載的課程資料
+
+function readCourseCache(sem, ver) {
+  try {
+    const raw = localStorage.getItem(COURSE_CACHE_PREFIX + sem);
+    if (!raw) return null;
+    const obj = JSON.parse(raw);
+    return (obj && obj.ver === ver && Array.isArray(obj.data)) ? obj.data : null;
+  } catch (e) { return null; }
+}
+function writeCourseCache(sem, ver, data) {
+  try { localStorage.setItem(COURSE_CACHE_PREFIX + sem, JSON.stringify({ ver, data })); }
+  catch (e) {
+    // 空間不足時清掉其他學期的快取再試一次
+    try {
+      Object.keys(localStorage).filter(k => k.startsWith(COURSE_CACHE_PREFIX)).forEach(k => localStorage.removeItem(k));
+      localStorage.setItem(COURSE_CACHE_PREFIX + sem, JSON.stringify({ ver, data }));
+    } catch (e2) {}
+  }
+}
+function hasAnyCourseCache(sem) {
+  try { return !!localStorage.getItem(COURSE_CACHE_PREFIX + sem); } catch (e) { return false; }
+}
+
 async function initApp() {
+  // ⚡ 回訪者：若上次的學期沒有快取，與 appStart 同時開始下載課程資料，省下一次往返
+  let lastSem = null;
+  try { lastSem = localStorage.getItem(LAST_SEM_KEY); } catch (e) {}
+  if (lastSem && !hasAnyCourseCache(lastSem)) {
+    prefetch = { sem: lastSem, promise: apiCall('getCourseData', { semester: lastSem }).catch(() => null) };
+  }
+
   const savedId = localStorage.getItem("schedule_uid");
   const lastTime = localStorage.getItem("schedule_last_active");
   let isSessionValid = (savedId && lastTime && (Date.now() - parseInt(lastTime) < SESSION_TIMEOUT));
@@ -76,6 +110,7 @@ async function initApp() {
     let select = document.getElementById("globalSemester");
     semList.forEach(s => select.add(new Option(formatSemesterTitle(s), s)));
     currentSemesterVal = res.defaultSemester;
+    try { localStorage.setItem(LAST_SEM_KEY, currentSemesterVal); } catch (e) {}
     select.value = currentSemesterVal;
     updateScheduleTitle(currentSemesterVal, isSessionValid ? savedId : "");
 
@@ -159,9 +194,10 @@ async function changeSemester(sem) {
   updateScheduleTitle(sem, currentUserId);
   document.querySelectorAll("td[id^='cell-']").forEach(td => td.innerHTML = "");
   
-  const cachedData = sessionStorage.getItem(`course_data_${sem}`);
+  const dataVer = String(setupData['DataUpdateDate'] || "");
+  const cachedData = readCourseCache(sem, dataVer);
   if(cachedData) {
-      currentSemData = JSON.parse(cachedData);
+      currentSemData = cachedData;
       updateFilterOptions(); filterCourses(); 
       mySchedule = userSchedules[sem] || []; 
       refreshTimetableUI(); 
@@ -172,10 +208,12 @@ async function changeSemester(sem) {
   
   document.getElementById("loadingOverlay").style.display = 'flex';
   try {
-    const res = await apiCall('getCourseData', { semester: sem });
+    let res = null;
+    if (prefetch && prefetch.sem === sem) { res = await prefetch.promise; prefetch = null; }
+    if (!res || res.error) res = await apiCall('getCourseData', { semester: sem });
     if(res.error) throw new Error(res.error);
     currentSemData = res.data; 
-    try { sessionStorage.setItem(`course_data_${sem}`, JSON.stringify(currentSemData)); } catch(e) {}
+    writeCourseCache(sem, dataVer, currentSemData);
     updateFilterOptions(); filterCourses(); 
     mySchedule = userSchedules[sem] || []; 
     refreshTimetableUI(); 
