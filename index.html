@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>課表預排工具</title>
+  <link rel="icon" href="favicon.svg?v=1" type="image/svg+xml">
+  <meta name="theme-color" content="#2b59c3">
   <link rel="preconnect" href="https://script.google.com">
   <link rel="preconnect" href="https://script.googleusercontent.com">
   <link rel="preconnect" href="https://cdn.jsdelivr.net">
@@ -13,7 +15,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css?v=4.2">
+  <link rel="stylesheet" href="style.css?v=4.3">
 </head>
 <body>
 
@@ -31,7 +33,6 @@
   </div>
 </div>
 
-<div class="modal fade" id="creditModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 class="modal-title"><i class="bi bi-calculator"></i> 學分試算</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body text-center p-4"><div class="mb-3"><label class="form-label fw-bold text-secondary">請選擇您的年級</label><select class="form-select w-75 mx-auto" id="creditGradeSelect" onchange="checkCredits()"><option value="1">大一</option><option value="2">大二</option><option value="3">大三</option><option value="4">大四 (含延修生)</option></select></div><div class="credit-number my-3" id="currentCreditDisplay">0</div><p class="text-muted small" id="creditRuleText">學分下限: 15 / 上限: 27</p><div id="creditAlert" class="alert d-none mt-3 text-start border-0" style="font-size: 0.88rem; background-color: var(--bad-bg); color: var(--bad-fg);"><i class="bi bi-exclamation-triangle-fill me-1"></i> 學分未在規範內，選課前請務必確認，以免違反選課辦法。</div></div><div class="modal-footer justify-content-center"><button type="button" class="btn btn-soft px-4" data-bs-dismiss="modal">關閉</button></div></div></div></div>
 <div class="modal fade" id="successModal" tabindex="-1"><div class="modal-dialog modal-sm modal-dialog-centered"><div class="modal-content"><div class="modal-body text-center py-4"><div class="modal-icon success"><i class="bi bi-check-lg"></i></div><h5 class="fw-bold mt-3" id="successMsgTitle">儲存成功</h5><p class="text-muted small mb-3">資料已同步至雲端</p><button type="button" class="btn btn-primary w-100" data-bs-dismiss="modal">確定</button></div></div></div></div>
 <div class="modal fade" id="existModal" tabindex="-1"><div class="modal-dialog modal-sm modal-dialog-centered"><div class="modal-content"><div class="modal-body text-center py-4"><div class="modal-icon danger"><i class="bi bi-exclamation-lg"></i></div><h5 class="fw-bold mt-3">這堂課已加入</h5><p class="text-muted small mb-3">不需要重複加入，可在「清單」中查看</p><button type="button" class="btn btn-soft w-100" data-bs-dismiss="modal">關閉</button></div></div></div></div>
 <div class="modal fade" id="clearModal" tabindex="-1"><div class="modal-dialog modal-sm modal-dialog-centered"><div class="modal-content"><div class="modal-body text-center py-4"><div class="modal-icon danger"><i class="bi bi-trash3"></i></div><h5 class="fw-bold mt-3">確定清空課表？</h5><p class="text-muted small mb-3">此動作將更新資料庫且無法復原</p><div class="d-flex gap-2"><button type="button" class="btn btn-soft w-50" data-bs-dismiss="modal">取消</button><button type="button" class="btn btn-danger w-50 fw-bold" onclick="confirmClear()">確定清空</button></div></div></div></div></div>
@@ -186,8 +187,9 @@
 </div>
 
 <main class="main-content">
-  <div class="row desktop-h-100 g-0">
-    <div class="col-md-4 col-lg-3 desktop-h-100 no-print sidebar">
+  <div class="row g-0 main-row">
+    <div class="col-md-4 col-lg-3 no-print sidebar">
+      <div class="sidebar-track">
       <div class="card filter-card">
         <div class="card-header"><i class="bi bi-search text-primary"></i> 課程搜尋<span class="result-count" id="resultCount">0 筆</span></div>
         <div class="card-body px-3 pb-0 pt-0 card-body-flex">
@@ -209,20 +211,41 @@
           <div id="courseList"></div>
         </div>
       </div>
+      </div>
     </div>
-    <div class="col-md-8 col-lg-9 desktop-h-100">
+    <div class="col-md-8 col-lg-9 schedule-col">
       <div class="timetable-wrapper">
         <div class="schedule-head">
           <h1 id="scheduleTitle" class="section-title m-0" data-user="">我的課表</h1>
           <div class="toolbar no-print">
             <button class="btn btn-sm btn-soft" onclick="openListModal()" title="已選清單"><i class="bi bi-list-check"></i><span class="btn-label ms-1">清單</span></button>
-            <button class="btn btn-sm btn-soft" onclick="openCreditModal()" title="學分試算"><i class="bi bi-calculator"></i><span class="btn-label ms-1">試算</span></button>
             <button class="btn btn-sm btn-soft btn-icon" onclick="printSchedule()" title="列印課表" aria-label="列印課表"><i class="bi bi-printer"></i></button>
             <button class="btn btn-sm btn-soft btn-icon danger" onclick="openClearModal()" title="清空課表" aria-label="清空課表"><i class="bi bi-trash3"></i></button>
             <span class="divider"></span>
             <button class="btn btn-sm btn-primary px-3" onclick="saveSchedule()"><i class="bi bi-cloud-arrow-up"></i> 儲存</button>
           </div>
         </div>
+        <section class="credit-panel no-print" id="creditPanel" aria-label="學分試算">
+          <div class="credit-main">
+            <div class="credit-label"><i class="bi bi-calculator"></i> 學分試算</div>
+            <div class="credit-figure"><span class="credit-num" id="creditTotal">0</span><span class="credit-unit">學分 · <span id="creditCount">0</span> 門</span></div>
+          </div>
+          <div class="credit-meter">
+            <div class="meter-track" id="creditTrack">
+              <div class="meter-fill" id="creditFill"></div>
+              <div class="meter-mark" id="creditMinMark" title="下限"></div>
+              <div class="meter-mark" id="creditMaxMark" title="上限"></div>
+            </div>
+            <div class="meter-caption"><span id="creditRuleText">下限 15 · 上限 27</span><span class="credit-status" id="creditStatus"></span></div>
+          </div>
+          <div class="segmented" id="gradeSeg" role="radiogroup" aria-label="年級">
+            <span class="seg-indicator" aria-hidden="true"></span>
+            <button type="button" role="radio" data-grade="1" onclick="setGrade('1')">大一</button>
+            <button type="button" role="radio" data-grade="2" onclick="setGrade('2')">大二</button>
+            <button type="button" role="radio" data-grade="3" onclick="setGrade('3')">大三</button>
+            <button type="button" role="radio" data-grade="4" onclick="setGrade('4')" title="大四 (含延修生)">大四</button>
+          </div>
+        </section>
         <div class="legend no-print">
           <span><i class="lg-req"></i>必修</span>
           <span><i class="lg-ele"></i>選修</span>
@@ -245,7 +268,7 @@
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer></script>
-<script src="app.js?v=4.2" defer></script>
+<script src="app.js?v=4.3" defer></script>
 
 </body>
 </html>

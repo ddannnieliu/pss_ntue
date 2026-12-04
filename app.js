@@ -16,7 +16,7 @@ async function apiCall(action, params = {}) {
 let allData = [], currentSemData = [], userSchedules = {}, mySchedule = [], setupData = {}, schedules = [];
 let currentSchedulesForModal = []; 
 let currentUserId = "";
-let loginModal, successModal, existModal, clearModal, removeModal, infoModal, courseModal, creditModal, listModal, unsavedModal, noTimeModal;
+let loginModal, successModal, existModal, clearModal, removeModal, infoModal, courseModal, listModal, unsavedModal, noTimeModal;
 let courseToRemoveId = null;
 let currentSemesterVal = ""; 
 let isDirty = false, pendingSemester = null, toastEl;
@@ -42,11 +42,12 @@ window.onload = function() {
   removeModal = new bootstrap.Modal(document.getElementById('removeModal'));
   infoModal = new bootstrap.Modal(document.getElementById('infoModal'));
   courseModal = new bootstrap.Modal(document.getElementById('courseModal'));
-  creditModal = new bootstrap.Modal(document.getElementById('creditModal'));
   listModal = new bootstrap.Modal(document.getElementById('listModal'));
   unsavedModal = new bootstrap.Modal(document.getElementById('unsavedModal'));
   noTimeModal = new bootstrap.Modal(document.getElementById('noTimeModal'));
   toastEl = new bootstrap.Toast(document.getElementById('liveToast'), {delay: 2000});
+  initCreditPanel();
+  trackTopbarHeight();
   window.addEventListener('beforeunload', function (e) { if (isDirty) { e.preventDefault(); e.returnValue = ''; } });
   
   initApp();
@@ -334,7 +335,7 @@ function filterCourses() {
       let isRequired = String(row[COL.TYPE]).includes("必");
       let typeBadge = isRequired ? '<span class="badge bg-primary me-1">必</span>' : '<span class="badge bg-secondary me-1">選</span>';
       let roomIcon = row[COL.ROOM] ? `<span class="ms-2"><i class="bi bi-geo-alt"></i> ${row[COL.ROOM]}</span>` : '';
-      html += `<div class="list-group-item course-list-item d-flex justify-content-between align-items-center p-2"><div style="flex-grow: 1;"><div class="fw-bold text-dark mb-1">${typeBadge} ${row[COL.NAME]}</div><div class="text-muted" style="font-size: 0.8rem;"><span class="badge bg-light text-dark border me-1">${displayId}</span><span>${row[COL.CLASS]}</span> | <span>${row[COL.TEACHER]}</span><div class="mt-1"><i class="bi bi-clock"></i> ${row[COL.TIME]} ${roomIcon}</div></div></div><button class="btn btn-sm ms-2" title="加入課表" aria-label="加入 ${row[COL.NAME]}" onclick="addToSchedule('${idSafe}')"><i class="bi bi-plus-lg"></i></button></div>`;
+      html += `<div style="--i:${count}" class="list-group-item course-list-item d-flex justify-content-between align-items-center p-2"><div style="flex-grow: 1;"><div class="fw-bold text-dark mb-1">${typeBadge} ${row[COL.NAME]}</div><div class="text-muted" style="font-size: 0.8rem;"><span class="badge bg-light text-dark border me-1">${displayId}</span><span>${row[COL.CLASS]}</span> | <span>${row[COL.TEACHER]}</span><div class="mt-1"><i class="bi bi-clock"></i> ${row[COL.TIME]} ${roomIcon}</div></div></div><button class="btn btn-sm ms-2" title="加入課表" aria-label="加入 ${row[COL.NAME]}" onclick="addToSchedule('${idSafe}', this)"><i class="bi bi-plus-lg"></i></button></div>`;
       count++;
     }
   }
@@ -392,13 +393,18 @@ function refreshTimetableUI() {
           if (item.type === "ODD") weekBadge = `<span class="week-badge">單週</span>`;
           if (item.type === "EVEN") weekBadge = `<span class="week-badge even">雙週</span>`;
 
-          cell.innerHTML += `<div class="course-cell ${colorClass}" onclick="showCourseDetails('${idSafe}')"><div class="btn-delete" onclick="event.stopPropagation(); removeCourse('${idSafe}')"><i class="bi bi-trash3-fill"></i></div><div class="cell-class text-truncate">${row[COL.CLASS]}</div><div class="cell-title text-truncate">${weekBadge}${badgeHtml}${row[COL.NAME]}</div><div class="cell-teacher text-truncate"><i class="bi bi-person-fill" style="font-size:0.7rem;"></i> ${row[COL.TEACHER]}</div><div class="cell-room text-truncate"><i class="bi bi-geo-alt-fill" style="font-size:0.6rem;"></i> ${row[COL.ROOM] || "未定"}</div></div>`;
+          let enter = idSafe === lastAddedId ? " is-new" : "";
+          cell.innerHTML += `<div class="course-cell ${colorClass}${enter}" data-id="${idSafe}" onclick="showCourseDetails('${idSafe}')"><div class="btn-delete" onclick="event.stopPropagation(); removeCourse('${idSafe}')"><i class="bi bi-trash3-fill"></i></div><div class="cell-class text-truncate">${row[COL.CLASS]}</div><div class="cell-title text-truncate">${weekBadge}${badgeHtml}${row[COL.NAME]}</div><div class="cell-teacher text-truncate"><i class="bi bi-person-fill" style="font-size:0.7rem;"></i> ${row[COL.TEACHER]}</div><div class="cell-room text-truncate"><i class="bi bi-geo-alt-fill" style="font-size:0.6rem;"></i> ${row[COL.ROOM] || "未定"}</div></div>`;
       });
   }
   document.getElementById("conflictAlert").style.display = hasConflictAlert ? "flex" : "none";
+  lastAddedId = null;
+  updateCreditPanel();
 }
 
-function addToSchedule(idStr) {
+let lastAddedId = null;
+
+function addToSchedule(idStr, btn) {
   const id = String(idStr);
   let row = currentSemData.find(r => String(r[COL.ID]) === id);
   if(!row) { alert("系統錯誤：找不到該課程資料"); return; }
@@ -406,12 +412,19 @@ function addToSchedule(idStr) {
   let parsed = parseCourseTime(row[COL.TIME]);
   mySchedule.push({ id, name: row[COL.NAME], time: row[COL.TIME], parsed, fullData: row, personalNote: "" });
   isDirty = true;
+  lastAddedId = id;
+  if (btn) {
+    btn.classList.add('is-added');
+    btn.innerHTML = '<i class="bi bi-check-lg"></i>';
+    setTimeout(() => { btn.classList.remove('is-added'); btn.innerHTML = '<i class="bi bi-plus-lg"></i>'; }, 1100);
+  }
   
   let msg = document.getElementById("toastMsg");
   msg.innerHTML = `<i class="bi bi-check-circle-fill me-2"></i> 已加入 ${row[COL.NAME]}`;
   toastEl.show();
   
-  if (parsed.length > 0) { refreshTimetableUI(); } else { noTimeModal.show(); }
+  refreshTimetableUI();
+  if (parsed.length === 0) noTimeModal.show();
 }
 
 function updateNote(id, noteVal) {
@@ -456,11 +469,14 @@ function listRemove(id) { courseToRemoveId = id; removeModal.show(); }
 
 function confirmRemove() {
   if (courseToRemoveId) {
-    mySchedule = mySchedule.filter(c => String(c.id) !== String(courseToRemoveId));
-    refreshTimetableUI();
-    if (document.getElementById('listModal').classList.contains('show')) openListModal();
+    const id = String(courseToRemoveId);
+    mySchedule = mySchedule.filter(c => String(c.id) !== id);
     courseToRemoveId = null;
     isDirty = true;
+    if (document.getElementById('listModal').classList.contains('show')) openListModal();
+    const leaving = document.querySelectorAll(`.course-cell[data-id="${CSS.escape(id)}"]`);
+    leaving.forEach(el => el.classList.add('is-leaving'));
+    setTimeout(refreshTimetableUI, leaving.length && !prefersReducedMotion() ? 220 : 0);
   }
   removeModal.hide();
 }
@@ -597,19 +613,132 @@ function showCourseDetails(id) {
   courseModal.show();
 }
 
-function openCreditModal() {
-  let total = 0; mySchedule.forEach(c => { let r = c.fullData; if(r) { let credit = parseFloat(r[COL.CREDIT]); if(!isNaN(credit)) total += credit; }});
-  document.getElementById("currentCreditDisplay").innerText = total; checkCredits(total); creditModal.show();
+// ===== 學分試算（直接顯示在課表上方，隨課表即時更新） =====
+const GRADE_KEY = "credit_grade";
+const CREDIT_RULES = {
+  "1": { min: 15, max: 27, text: "下限 15 · 上限 27" },
+  "2": { min: 15, max: null, text: "下限 15 · 無上限" },
+  "3": { min: 15, max: null, text: "下限 15 · 無上限" },
+  "4": { min: null, max: null, text: "大四 (含延修生)：至少修習一門課程" }
+};
+let currentGrade = "1", shownCredit = 0, creditAnim = null;
+
+function prefersReducedMotion() { return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+
+function initCreditPanel() {
+  try { currentGrade = localStorage.getItem(GRADE_KEY) || "1"; } catch (e) {}
+  if (!CREDIT_RULES[currentGrade]) currentGrade = "1";
+  setGrade(currentGrade, true);
+  window.addEventListener('resize', () => moveSegIndicator(true));
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => moveSegIndicator(true));
 }
 
-function checkCredits(currentTotal) {
-  if(currentTotal === undefined) currentTotal = parseFloat(document.getElementById("currentCreditDisplay").innerText);
-  let grade = document.getElementById("creditGradeSelect").value; let ruleText = "", isValid = true;
-  if (grade == "1") { ruleText = "學分下限: 15 / 上限: 27"; if (currentTotal < 15 || currentTotal > 27) isValid = false; }
-  else if (grade == "2" || grade == "3") { ruleText = "學分下限: 15 (無上限)"; if (currentTotal < 15) isValid = false; }
-  else if (grade == "4") { ruleText = "至少修習一門課程"; if (mySchedule.length === 0) isValid = false; }
-  document.getElementById("creditRuleText").innerText = ruleText;
-  let alertBox = document.getElementById("creditAlert"); if (!isValid) alertBox.classList.remove("d-none"); else alertBox.classList.add("d-none");
+function setGrade(grade, instant = false) {
+  currentGrade = grade;
+  try { localStorage.setItem(GRADE_KEY, grade); } catch (e) {}
+  document.querySelectorAll('#gradeSeg button').forEach(b => {
+    const on = b.dataset.grade === grade;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-checked', on ? 'true' : 'false');
+  });
+  moveSegIndicator(instant);
+  updateCreditPanel();
+}
+
+function moveSegIndicator(instant) {
+  const seg = document.getElementById('gradeSeg');
+  const btn = seg && seg.querySelector('button.active');
+  if (!btn) return;
+  const ind = seg.querySelector('.seg-indicator');
+  if (instant) ind.style.transition = 'none';
+  ind.style.width = btn.offsetWidth + 'px';
+  ind.style.transform = `translateX(${btn.offsetLeft}px)`;
+  if (instant) { ind.offsetWidth; ind.style.transition = ''; }
+}
+
+function getTotalCredits() {
+  let total = 0;
+  mySchedule.forEach(c => { const r = c.fullData; if (r) { const v = parseFloat(r[COL.CREDIT]); if (!isNaN(v)) total += v; } });
+  return total;
+}
+
+function updateCreditPanel() {
+  const total = getTotalCredits();
+  const rule = CREDIT_RULES[currentGrade];
+  const count = mySchedule.length;
+
+  let state = "ok", label = "符合規範";
+  if (currentGrade === "4") { if (count === 0) { state = "bad"; label = "尚未選課"; } }
+  else if (rule.min !== null && total < rule.min) { state = "bad"; label = `還差 ${+(rule.min - total).toFixed(1)} 學分`; }
+  else if (rule.max !== null && total > rule.max) { state = "bad"; label = `超過上限 ${+(total - rule.max).toFixed(1)} 學分`; }
+
+  // 量表刻度：有上限時以上限為滿格，否則至少 30 學分
+  const scale = Math.max(rule.max || 30, total, 1);
+  const pct = v => Math.min(100, (v / scale) * 100) + '%';
+  document.getElementById('creditFill').style.width = pct(total);
+  const minMark = document.getElementById('creditMinMark'), maxMark = document.getElementById('creditMaxMark');
+  minMark.hidden = rule.min === null; if (rule.min !== null) minMark.style.left = pct(rule.min);
+  maxMark.hidden = rule.max === null; if (rule.max !== null) maxMark.style.left = pct(rule.max);
+
+  const panel = document.getElementById('creditPanel');
+  panel.classList.toggle('is-bad', state === 'bad');
+  const status = document.getElementById('creditStatus');
+  status.innerHTML = state === 'ok' ? `<i class="bi bi-check-circle-fill"></i> ${label}` : `<i class="bi bi-exclamation-triangle-fill"></i> ${label}`;
+  status.title = state === 'ok' ? '' : '學分未在規範內，選課前請務必確認，以免違反選課辦法。';
+  document.getElementById('creditRuleText').innerText = rule.text;
+  document.getElementById('creditCount').innerText = count;
+  animateCredit(total);
+}
+
+function animateCredit(to) {
+  const el = document.getElementById('creditTotal');
+  const from = shownCredit;
+  shownCredit = to;
+  if (creditAnim) cancelAnimationFrame(creditAnim);
+  const fmt = v => (Math.round(v * 10) / 10).toString();
+  if (from === to || prefersReducedMotion()) { el.innerText = fmt(to); return; }
+  el.classList.remove('bump'); el.offsetWidth; el.classList.add('bump');
+  const t0 = performance.now(), dur = 520;
+  const step = now => {
+    const t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 3);
+    el.innerText = fmt(from + (to - from) * e);
+    if (t < 1) creditAnim = requestAnimationFrame(step); else { el.innerText = fmt(to); creditAnim = null; }
+  };
+  creditAnim = requestAnimationFrame(step);
+}
+
+// 側欄黏在頂部導覽列下方：導覽列高度可能隨公告、換行改變
+function trackTopbarHeight() {
+  const bar = document.querySelector('.app-topbar');
+  if (!bar) return;
+  const set = () => document.documentElement.style.setProperty('--topbar-h', bar.offsetHeight + 'px');
+  set();
+  if (window.ResizeObserver) new ResizeObserver(set).observe(bar); else window.addEventListener('resize', set);
+  initSidebarFit();
+}
+
+// 課程搜尋欄與課表等高：上緣貼齊導覽列（或欄位頂端），下緣貼齊課表底邊或視窗底部，捲動、縮放、課表變高時都會重新計算
+function initSidebarFit() {
+  const card = document.querySelector('.filter-card');
+  const table = document.querySelector('.timetable');
+  const col = document.querySelector('.sidebar');
+  if (!card || !table || !col) return;
+  let queued = false;
+  const fit = () => {
+    queued = false;
+    if (window.innerWidth < 768) { card.style.height = ''; return; }
+    const bar = document.querySelector('.app-topbar');
+    const topH = bar ? bar.offsetHeight : 0;
+    const c = col.getBoundingClientRect(), t = table.getBoundingClientRect();
+    const top = Math.max(c.top, topH);
+    const bottom = Math.min(t.bottom, window.innerHeight);
+    card.style.height = Math.max(260, Math.round(bottom - top)) + 'px';
+  };
+  const schedule = () => { if (!queued) { queued = true; requestAnimationFrame(fit); } };
+  window.addEventListener('scroll', schedule, { passive: true });
+  window.addEventListener('resize', schedule);
+  if (window.ResizeObserver) { const ro = new ResizeObserver(schedule); ro.observe(table); ro.observe(col); }
+  fit();
 }
 
 function openInfoModal() {
