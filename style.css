@@ -239,7 +239,7 @@ body {
 .modal-icon.success { background: var(--ele-bg); color: var(--ele-bar); }
 .modal-icon.danger  { background: var(--bad-bg); color: var(--bad-bar); }
 .modal-icon.warning { background: var(--gen-bg); color: var(--gen-bar); }
-.modal-backdrop.show { opacity: 0.32; }
+
 #courseModal .table th { color: var(--text-muted); font-weight: 600; font-size: 0.85rem; padding-left: 20px; }
 #courseModal .table td { font-size: 0.9rem; }
 .table > :not(caption) > * > * { border-bottom-color: var(--border-color); }
@@ -508,10 +508,6 @@ body { background: var(--card-bg); }
 .time-grid-cell:active { transform: scale(0.9); }
 .time-grid-cell.selected { animation: pop .32s var(--ease-spring); }
 
-/* Modal：縮放 + 回彈進場 */
-.modal.fade .modal-dialog { transform: translateY(10px) scale(0.95); opacity: 0; transition: transform .4s var(--ease-spring), opacity .22s var(--ease-out); }
-.modal.show .modal-dialog { transform: none; opacity: 1; }
-.modal-backdrop.fade { transition: opacity .25s var(--ease-out); }
 .modal-icon { animation: pop .5s .08s var(--ease-spring) both; }
 
 /* Toast：由下往上彈入 */
@@ -533,6 +529,188 @@ body { background: var(--card-bg); }
 @keyframes nudge { 0%,100% { transform: none; } 25% { transform: translateX(-3px); } 50% { transform: translateX(3px); } 75% { transform: translateX(-1px); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .modal.fade .modal-dialog, .toast:not(.show) { transform: none; }
+  .modal.fade .modal-dialog, .toast:not(.show) { transform: none !important; }
   .seg-indicator, .meter-fill, .meter-mark { transition: none; }
 }
+
+
+/* ===================================================================
+   v4.4 UI 元件
+   =================================================================== */
+:root {
+  --ease-reveal: cubic-bezier(0.3, 1.3, 0.5, 1);
+  --ease-expand: cubic-bezier(0.6, 0, 0.2, 1);
+  --ease-pop: cubic-bezier(0.3, 1.5, 0.5, 1);
+  --ease-dialog: cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+
+/* ---------- 彈出視窗（Modal Dialog） ---------- */
+.modal-backdrop { background-color: #0f172a; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.modal-backdrop.fade { opacity: 0; transition: opacity .35s var(--ease-out); }
+.modal-backdrop.show { opacity: 0.35; }
+.modal.fade { transition: opacity .35s var(--ease-out); }
+/* 進場：從 90%、略低於中心的位置帶過衝浮到正中央 */
+.modal.fade .modal-dialog {
+  transform: translateY(10%) scale(0.9); opacity: 0;
+  transition: transform .45s var(--ease-dialog), opacity .3s var(--ease-out);
+}
+.modal.show .modal-dialog { transform: none; opacity: 1; }
+/* 離場：較快地淡出縮回，不回彈 */
+.modal.fade:not(.show) .modal-dialog { transition: transform .22s var(--ease-in-out), opacity .2s var(--ease-out); }
+.modal.modal-static .modal-dialog { transform: scale(1.02); }
+.modal-icon { animation: pop .5s .12s var(--ease-pop) both; }
+
+/* ---------- 登入：浮動標籤輸入框（Floating Label Input） ---------- */
+.float-field { position: relative; padding-top: 14px; margin-bottom: 6px; }
+.float-field input {
+  width: 100%; border: 0; border-bottom: 1px solid var(--border-strong); border-radius: 0;
+  background: transparent; padding: 10px 2px 9px; font-size: 1.05rem; color: var(--text-main);
+  caret-color: var(--primary-color); outline: none;
+}
+.float-field label {
+  position: absolute; left: 2px; top: 24px; font-size: 1.02rem; color: var(--text-faint);
+  pointer-events: none; transform-origin: left top;
+  transition: top .35s var(--ease-out), font-size .35s var(--ease-out), color .35s var(--ease-out), font-weight .35s;
+}
+.float-field:focus-within label,
+.float-field input:not(:placeholder-shown) + label {
+  top: 0; font-size: 0.76rem; font-weight: 600; color: var(--text-muted);
+}
+.float-field:focus-within label { color: var(--primary-color); }
+.float-line {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--primary-color);
+  transform: scaleX(0); transform-origin: center; transition: transform .38s var(--ease-out);
+}
+.float-field:focus-within .float-line { transform: scaleX(1); }
+.float-field input:-webkit-autofill { -webkit-box-shadow: 0 0 0 40px #fff inset; -webkit-text-fill-color: var(--text-main); }
+.float-field input:user-invalid:not(:focus) { border-bottom-color: var(--bad-bar); }
+
+/* ---------- 下拉選單（Dropdown Reveal） ---------- */
+.dd { position: relative; }
+.dd.open { z-index: 40; }
+.dd-btn {
+  width: 100%; display: flex; align-items: center; gap: 6px; text-align: left;
+  padding: 6px 10px; min-height: 34px; font-size: 0.85rem; font-weight: 600; color: var(--text-main);
+  background: var(--surface-2); border: 1px solid var(--border-strong); border-radius: var(--radius-sm);
+  transition: border-color .2s, box-shadow .25s var(--ease-out), background-color .2s, transform .28s var(--ease-spring);
+}
+.dd-btn:hover { border-color: #c5cad6; background: #fff; }
+.dd-btn:active { transform: scale(0.97); }
+.dd-btn:focus-visible, .dd.open .dd-btn { outline: none; border-color: var(--primary-color); box-shadow: 0 0 0 3px var(--primary-ring); background: #fff; }
+.dd.has-value .dd-btn { color: var(--primary-color); background: var(--primary-soft); border-color: #c7d4f2; }
+.dd-value { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dd-value.is-placeholder { color: var(--text-faint); font-weight: 500; }
+.dd-arrow { font-size: 0.75rem; color: var(--text-muted); transition: transform .35s var(--ease-reveal); }
+.dd.open .dd-arrow { transform: rotate(180deg); }
+
+.dd-panel {
+  position: absolute; top: calc(100% + 6px); left: 0; min-width: 100%; width: max-content; max-width: min(320px, 86vw);
+  background: #fff; border: 1px solid var(--border-color); border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px -8px rgba(16, 24, 40, .22), 0 2px 6px rgba(16, 24, 40, .06);
+  padding: 6px; transform-origin: top; transform: scaleY(0.6); opacity: 0; visibility: hidden;
+  transition: transform .32s var(--ease-reveal), opacity .2s var(--ease-out), visibility 0s linear .32s;
+}
+.dd-right .dd-panel { left: auto; right: 0; }
+.dd.open .dd-panel { transform: scaleY(1); opacity: 1; visibility: visible; transition: transform .38s var(--ease-reveal), opacity .22s var(--ease-out), visibility 0s; }
+.dd-search { position: relative; margin-bottom: 4px; }
+.dd-search .bi { position: absolute; left: 9px; top: 50%; transform: translateY(-50%); font-size: 0.75rem; color: var(--text-faint); }
+.dd-search input {
+  width: 100%; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: var(--surface-2);
+  padding: 6px 8px 6px 26px; font-size: 0.82rem; outline: none; transition: border-color .2s, box-shadow .2s, background-color .2s;
+}
+.dd-search input:focus { border-color: var(--primary-color); box-shadow: 0 0 0 3px var(--primary-ring); background: #fff; }
+.dd-options { max-height: 264px; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 1px; }
+.dd-opt {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%;
+  border: 0; background: transparent; text-align: left; border-radius: 6px; padding: 7px 10px;
+  font-size: 0.85rem; color: var(--text-main); white-space: nowrap;
+  opacity: 0; transform: translateY(-6px);
+  transition: opacity .18s var(--ease-out), transform .18s var(--ease-out), background-color .2s, color .2s;
+}
+.dd.open .dd-opt {
+  opacity: 1; transform: none;
+  transition: opacity .3s var(--ease-out) calc(var(--i, 0) * 0.05s), transform .38s var(--ease-reveal) calc(var(--i, 0) * 0.05s), background-color .2s, color .2s;
+}
+.dd-opt:hover, .dd-opt:focus-visible { background: var(--primary-soft); color: var(--primary-color); outline: none; }
+.dd-opt.is-all { color: var(--text-muted); }
+.dd-opt.selected { color: var(--primary-color); font-weight: 700; }
+.dd-check { opacity: 0; font-size: 0.85rem; transform: scale(.5); transition: opacity .2s, transform .3s var(--ease-pop); }
+.dd-opt.selected .dd-check { opacity: 1; transform: none; }
+.dd-empty { display: none; padding: 10px; text-align: center; font-size: 0.8rem; color: var(--text-faint); }
+.dd-options.is-empty .dd-empty { display: block; }
+
+/* 導覽列的學期選單 */
+.dd-semester .dd-btn { min-width: 172px; background: #fff; }
+.dd-semester .dd-panel { min-width: 200px; }
+@media (max-width: 575.98px) {
+  .dd-semester .dd-btn { min-width: 0; max-width: 176px; font-size: 0.8rem; }
+}
+
+/* ---------- 展開搜尋框（Expanding Search） ---------- */
+.search-head { position: relative; min-height: 64px; }
+.search-head-title { display: flex; align-items: center; gap: 8px; transition: opacity .25s var(--ease-out), transform .35s var(--ease-expand); }
+.xsearch {
+  position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
+  width: 38px; height: 38px; border-radius: 999px; overflow: hidden;
+  background: var(--primary-soft); border: 1px solid transparent;
+  transition: width .5s var(--ease-expand), background-color .3s, border-color .3s, box-shadow .3s;
+}
+.xsearch.open {
+  width: calc(100% - 32px); background: #fff; border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px var(--primary-ring);
+}
+.search-head:has(.xsearch.open) .search-head-title { opacity: 0; transform: translateX(-8px); }
+.xsearch input {
+  position: absolute; inset: 0 38px 0 0; width: calc(100% - 38px); border: 0; outline: none; background: transparent;
+  padding: 0 4px 0 16px; font-size: 0.9rem; color: var(--text-main); opacity: 0;
+  transition: opacity .15s var(--ease-out);
+}
+.xsearch input::-webkit-search-cancel-button { cursor: pointer; }
+.xsearch.open input { opacity: 1; transition: opacity .25s var(--ease-out) .25s; }
+.xsearch-btn {
+  position: absolute; right: 0; top: 0; width: 36px; height: 36px; border: 0; border-radius: 999px;
+  display: grid; place-items: center; background: transparent; color: var(--primary-color); font-size: 0.95rem;
+  transition: transform .5s var(--ease-expand), background-color .2s, color .2s;
+}
+.xsearch:not(.open) .xsearch-btn:hover { background: var(--primary-color); color: #fff; }
+.xsearch-btn:active { transform: scale(0.9); }
+.xsearch.open .xsearch-btn { transform: rotate(90deg); }
+.xsearch-btn:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; }
+.result-count { font-size: 0.75rem; font-weight: 600; color: var(--text-muted); background: var(--surface-2); padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+
+/* ---------- 複製成功回饋（Copy Feedback） ---------- */
+.code-chip { display: inline-flex; align-items: center; gap: 3px; vertical-align: middle; }
+.copy-btn {
+  position: relative; display: inline-grid; place-items: center; width: 22px; height: 22px; padding: 0;
+  border: 0; border-radius: 6px; background: transparent; color: var(--text-faint); font-size: 0.72rem;
+  transition: background-color .25s, color .25s, transform .25s var(--ease-spring);
+}
+.copy-btn:hover { background: var(--primary-soft); color: var(--primary-color); }
+.copy-btn:active { transform: scale(0.88); }
+.copy-btn:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 1px; }
+.copy-btn .bi { grid-area: 1 / 1; transition: transform .4s var(--ease-pop), opacity .25s var(--ease-out); }
+.copy-btn .ic-check { opacity: 0; transform: scale(0.3); font-size: 0.85rem; }
+.copy-btn.copied { background: var(--primary-color); color: #fff; }
+.copy-btn.copied .ic-copy { opacity: 0; transform: rotate(-90deg) scale(0.3); }
+.copy-btn.copied .ic-check { opacity: 1; transform: none; }
+.copy-tip {
+  position: absolute; left: 50%; bottom: calc(100% + 7px); z-index: 30;
+  padding: 3px 8px; border-radius: 6px; background: var(--text-main); color: #fff;
+  font-size: 0.7rem; font-weight: 600; white-space: nowrap; pointer-events: none;
+  opacity: 0; transform: translate(-50%, 4px) scale(0.85);
+  transition: opacity .2s var(--ease-out), transform .35s var(--ease-pop);
+}
+.copy-tip::after {
+  content: ""; position: absolute; left: 50%; top: 100%; margin-left: -4px;
+  border: 4px solid transparent; border-top-color: var(--text-main);
+}
+.copy-btn.tip-below .copy-tip { bottom: auto; top: calc(100% + 7px); transform: translate(-50%, -4px) scale(0.85); }
+.copy-btn.tip-below .copy-tip::after { top: auto; bottom: 100%; border-top-color: transparent; border-bottom-color: var(--text-main); }
+.copy-btn.copied .copy-tip { opacity: 1; transform: translate(-50%, 0) scale(1); }
+
+@media (prefers-reduced-motion: reduce) {
+  .dd-opt, .dd.open .dd-opt { transform: none !important; }
+}
+@media print { .copy-btn, .dd { display: none !important; } }
+.dd-semester.has-value .dd-btn { color: var(--text-main); background: #fff; border-color: var(--border-strong); }
+.dd-semester.open .dd-btn { border-color: var(--primary-color); }

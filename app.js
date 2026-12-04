@@ -47,6 +47,7 @@ window.onload = function() {
   noTimeModal = new bootstrap.Modal(document.getElementById('noTimeModal'));
   toastEl = new bootstrap.Toast(document.getElementById('liveToast'), {delay: 2000});
   initCreditPanel();
+  initFilterControls();
   trackTopbarHeight();
   window.addEventListener('beforeunload', function (e) { if (isDirty) { e.preventDefault(); e.returnValue = ''; } });
   
@@ -110,6 +111,7 @@ async function initApp() {
     const semList = res.semesterList || [];
     let select = document.getElementById("globalSemester");
     semList.forEach(s => select.add(new Option(formatSemesterTitle(s), s)));
+    if (semesterDD) semesterDD.syncFromSelect();
     currentSemesterVal = res.defaultSemester;
     try { localStorage.setItem(LAST_SEM_KEY, currentSemesterVal); } catch (e) {}
     select.value = currentSemesterVal;
@@ -335,7 +337,7 @@ function filterCourses() {
       let isRequired = String(row[COL.TYPE]).includes("必");
       let typeBadge = isRequired ? '<span class="badge bg-primary me-1">必</span>' : '<span class="badge bg-secondary me-1">選</span>';
       let roomIcon = row[COL.ROOM] ? `<span class="ms-2"><i class="bi bi-geo-alt"></i> ${row[COL.ROOM]}</span>` : '';
-      html += `<div style="--i:${count}" class="list-group-item course-list-item d-flex justify-content-between align-items-center p-2"><div style="flex-grow: 1;"><div class="fw-bold text-dark mb-1">${typeBadge} ${row[COL.NAME]}</div><div class="text-muted" style="font-size: 0.8rem;"><span class="badge bg-light text-dark border me-1">${displayId}</span><span>${row[COL.CLASS]}</span> | <span>${row[COL.TEACHER]}</span><div class="mt-1"><i class="bi bi-clock"></i> ${row[COL.TIME]} ${roomIcon}</div></div></div><button class="btn btn-sm ms-2" title="加入課表" aria-label="加入 ${row[COL.NAME]}" onclick="addToSchedule('${idSafe}', this)"><i class="bi bi-plus-lg"></i></button></div>`;
+      html += `<div style="--i:${count}" class="list-group-item course-list-item d-flex justify-content-between align-items-center p-2"><div style="flex-grow: 1;"><div class="fw-bold text-dark mb-1">${typeBadge} ${row[COL.NAME]}</div><div class="text-muted" style="font-size: 0.8rem;"><span class="code-chip me-1"><span class="badge bg-light text-dark border">${displayId}</span>${copyBtnHtml(displayId, '複製課程代碼 ' + displayId)}</span><span>${row[COL.CLASS]}</span> | <span>${row[COL.TEACHER]}</span><div class="mt-1"><i class="bi bi-clock"></i> ${row[COL.TIME]} ${roomIcon}</div></div></div><button class="btn btn-sm ms-2" title="加入課表" aria-label="加入 ${row[COL.NAME]}" onclick="addToSchedule('${idSafe}', this)"><i class="bi bi-plus-lg"></i></button></div>`;
       count++;
     }
   }
@@ -449,7 +451,7 @@ function openListModal() {
           total += credit;
           let idSafe = String(c.id);
           tbody.innerHTML += `<tr>
-              <td><span class="badge code-badge">${String(r[COL.ID]).padStart(4,'0')}</span></td>
+              <td><span class="code-chip"><span class="badge code-badge">${String(r[COL.ID]).padStart(4,'0')}</span>${copyBtnHtml(String(r[COL.ID]).padStart(4,'0'), '複製課程代碼')}</span></td>
               <td>
                   <div class="fw-bold text-dark">${r[COL.NAME]}</div>
                   <input type="text" class="form-control form-control-sm mt-1 note-input" style="min-width: 140px; font-size: 0.8rem;" placeholder="輸入個人備註 (如: 志願1)" value="${c.personalNote || ''}" onchange="updateNote('${idSafe}', this.value)">
@@ -568,14 +570,16 @@ function formatSemesterTitle(sem) {
 }
 
 function updateFilterOptions() {
-  let classes = [...new Set(currentSemData.map(r => r[COL.CLASS]))].sort(); document.getElementById("classOptions").innerHTML = classes.map(c => `<option value="${c}">`).join('');
-  let depts = [...new Set(currentSemData.map(r => r[COL.DEPT]))].sort(); document.getElementById("deptOptions").innerHTML = depts.map(d => `<option value="${d}">`).join('');
+  const uniq = col => [...new Set(currentSemData.map(r => r[col]).filter(v => v !== "" && v != null).map(String))].sort();
+  classDD.setOptions(uniq(COL.CLASS).map(v => ({ value: v, label: v })));
+  deptDD.setOptions(uniq(COL.DEPT).map(v => ({ value: v, label: v })));
 }
 
 function clearFilters() {
   document.getElementById("keyword").value = "";
-  document.getElementById("classInput").value = "";
-  document.getElementById("deptInput").value = "";
+  classDD.setValue("", true);
+  deptDD.setValue("", true);
+  collapseSearchIfEmpty();
   filterCourses();
 }
 
@@ -599,7 +603,7 @@ function showCourseDetails(id) {
   document.getElementById("modalCourseTitle").innerText = r[COL.NAME];
   
   let html = `<tr><th width="30%">學期</th><td>${r[COL.SEM]}</td></tr>
-              <tr><th>代碼</th><td>${String(r[COL.ID]).padStart(4,'0')}</td></tr>
+              <tr><th>代碼</th><td><span class="code-chip">${String(r[COL.ID]).padStart(4,'0')}${copyBtnHtml(String(r[COL.ID]).padStart(4,'0'), '複製課程代碼')}</span></td></tr>
               <tr><th>教師</th><td>${r[COL.TEACHER]}</td></tr>
               <tr><th>班級</th><td>${r[COL.CLASS]}</td></tr>
               <tr><th>選別</th><td>${r[COL.TYPE]}</td></tr>
@@ -822,4 +826,216 @@ function renderScheduleCards(filterTarget) {
   } else {
       container.innerHTML = html; 
   }
+}
+
+
+// ===================================================================
+// UI 元件（v4.4）：下拉選單、展開搜尋框、複製按鈕
+// ===================================================================
+
+const escapeHtml = v => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+/* ---------- 下拉選單（Dropdown Reveal） ----------
+   箭頭翻轉 180°、面板自上緣回彈展開、選項逐一滑入；可選擇在面板內加搜尋框 */
+const openDropdowns = new Set();
+class Dropdown {
+  constructor(root, { placeholder = "請選擇", allLabel = null, searchable = false, align = "left", onChange = null } = {}) {
+    this.root = root; this.placeholder = placeholder; this.allLabel = allLabel;
+    this.searchable = searchable; this.onChange = onChange; this.options = []; this.value = "";
+    root.classList.add('dd', align === 'right' ? 'dd-right' : 'dd-left');
+    const uid = 'dd-' + Math.random().toString(36).slice(2, 8);
+    root.innerHTML = `
+      <button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false" aria-controls="${uid}">
+        <span class="dd-value is-placeholder">${escapeHtml(placeholder)}</span><i class="bi bi-chevron-down dd-arrow" aria-hidden="true"></i>
+      </button>
+      <div class="dd-panel" id="${uid}" role="listbox" aria-label="${escapeHtml(placeholder)}">
+        ${searchable ? `<div class="dd-search"><i class="bi bi-search" aria-hidden="true"></i><input type="text" placeholder="搜尋${escapeHtml(placeholder)}…" aria-label="搜尋${escapeHtml(placeholder)}"></div>` : ''}
+        <div class="dd-options"></div>
+      </div>`;
+    this.btn = root.querySelector('.dd-btn');
+    this.label = root.querySelector('.dd-value');
+    this.panel = root.querySelector('.dd-panel');
+    this.list = root.querySelector('.dd-options');
+    this.search = root.querySelector('.dd-search input');
+
+    this.btn.addEventListener('click', () => this.toggle());
+    this.btn.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); this.open(); }
+    });
+    this.list.addEventListener('click', e => {
+      const opt = e.target.closest('.dd-opt'); if (!opt) return;
+      this.setValue(opt.dataset.value); this.close(true);
+    });
+    this.panel.addEventListener('keydown', e => this.onKey(e));
+    if (this.search) this.search.addEventListener('input', () => this.filter(this.search.value));
+  }
+  setOptions(options) {
+    this.options = options;
+    const items = (this.allLabel !== null ? [{ value: "", label: this.allLabel, isAll: true }] : []).concat(options);
+    this.list.innerHTML = items.map((o, i) =>
+      `<button type="button" role="option" class="dd-opt${o.isAll ? ' is-all' : ''}" style="--i:${Math.min(i, 10)}" data-value="${escapeHtml(o.value)}" tabindex="-1">${escapeHtml(o.label)}<i class="bi bi-check-lg dd-check" aria-hidden="true"></i></button>`
+    ).join('') + '<div class="dd-empty">沒有符合的選項</div>';
+    if (this.value && !options.some(o => o.value === this.value)) this.value = "";
+    this.render();
+  }
+  setValue(v, silent = false) {
+    const changed = String(v) !== this.value;
+    this.value = String(v);
+    this.render();
+    if (changed && !silent && this.onChange) this.onChange(this.value);
+  }
+  render() {
+    const o = this.options.find(x => x.value === this.value);
+    this.label.textContent = o ? o.label : this.placeholder;
+    this.label.classList.toggle('is-placeholder', !o);
+    this.root.classList.toggle('has-value', !!o && this.value !== "");
+    this.list.querySelectorAll('.dd-opt').forEach(b => {
+      const on = b.dataset.value === this.value;
+      b.classList.toggle('selected', on); b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+  }
+  filter(q) {
+    q = q.trim().toLowerCase(); let n = 0;
+    this.list.querySelectorAll('.dd-opt').forEach(b => {
+      const show = !q || b.classList.contains('is-all') || b.textContent.toLowerCase().includes(q);
+      b.hidden = !show;
+      if (show) b.style.setProperty('--i', Math.min(n++, 10));
+    });
+    this.list.classList.toggle('is-empty', n === 0 || (n === 1 && this.allLabel !== null && q !== ""));
+  }
+  get isOpen() { return this.root.classList.contains('open'); }
+  toggle() { this.isOpen ? this.close(true) : this.open(); }
+  open() {
+    openDropdowns.forEach(d => d !== this && d.close());
+    if (this.search) { this.search.value = ""; this.filter(""); }
+    this.root.classList.add('open'); this.btn.setAttribute('aria-expanded', 'true');
+    openDropdowns.add(this);
+    const sel = this.list.querySelector('.dd-opt.selected');
+    requestAnimationFrame(() => {
+      if (sel) sel.scrollIntoView({ block: 'nearest' });
+      (this.search || sel || this.list.querySelector('.dd-opt'))?.focus({ preventScroll: true });
+    });
+  }
+  close(focusBtn = false) {
+    if (!this.isOpen) return;
+    this.root.classList.remove('open'); this.btn.setAttribute('aria-expanded', 'false');
+    openDropdowns.delete(this);
+    if (focusBtn) this.btn.focus({ preventScroll: true });
+  }
+  onKey(e) {
+    const opts = [...this.list.querySelectorAll('.dd-opt:not([hidden])')];
+    const idx = opts.indexOf(document.activeElement);
+    if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); this.close(true); }
+    else if (e.key === 'ArrowDown') { e.preventDefault(); (opts[idx + 1] || opts[0])?.focus(); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); (idx <= 0 ? (this.search || opts[opts.length - 1]) : opts[idx - 1])?.focus(); }
+    else if (e.key === 'Enter' && document.activeElement === this.search) { e.preventDefault(); opts[this.allLabel !== null && opts.length > 1 ? 1 : 0]?.click(); }
+    else if (e.key === 'Tab') this.close();
+  }
+}
+document.addEventListener('pointerdown', e => openDropdowns.forEach(d => { if (!d.root.contains(e.target)) d.close(); }));
+
+let classDD, deptDD, semesterDD;
+
+// 把原生 <select> 換成 Dropdown 外觀，原本讀寫 select.value 的程式不用改
+function enhanceSelect(select, opts) {
+  const host = document.createElement('div');
+  select.insertAdjacentElement('afterend', host);
+  select.classList.add('visually-hidden'); select.tabIndex = -1; select.setAttribute('aria-hidden', 'true');
+  const dd = new Dropdown(host, Object.assign({}, opts, {
+    onChange: v => { setNative.call(select, v); select.dispatchEvent(new Event('change')); }
+  }));
+  const desc = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value');
+  const setNative = desc.set;
+  Object.defineProperty(select, 'value', {
+    configurable: true,
+    get() { return desc.get.call(this); },
+    set(v) { setNative.call(this, v); dd.setValue(desc.get.call(this), true); }
+  });
+  dd.syncFromSelect = () => {
+    dd.setOptions([...select.options].map(o => ({ value: o.value, label: o.text })));
+    dd.setValue(desc.get.call(select), true);
+  };
+  dd.syncFromSelect();
+  return dd;
+}
+
+function initFilterControls() {
+  classDD = new Dropdown(document.getElementById('classDD'), {
+    placeholder: '班級', allLabel: '全部班級', searchable: true,
+    onChange: v => { document.getElementById('classInput').value = v; filterCourses(); }
+  });
+  deptDD = new Dropdown(document.getElementById('deptDD'), {
+    placeholder: '系所', allLabel: '全部系所', searchable: true, align: 'right',
+    onChange: v => { document.getElementById('deptInput').value = v; filterCourses(); }
+  });
+  // clearFilters 會直接改隱藏欄位的值，讓它們保持同步
+  const origSet = classDD.setValue.bind(classDD);
+  classDD.setValue = (v, silent) => { document.getElementById('classInput').value = v; origSet(v, silent); };
+  const origSetD = deptDD.setValue.bind(deptDD);
+  deptDD.setValue = (v, silent) => { document.getElementById('deptInput').value = v; origSetD(v, silent); };
+
+  semesterDD = enhanceSelect(document.getElementById('globalSemester'), { placeholder: '選擇學期', align: 'right' });
+  semesterDD.root.classList.add('dd-semester');
+
+  initExpandingSearch();
+}
+
+/* ---------- 展開搜尋框（Expanding Search） ---------- */
+function initExpandingSearch() {
+  const box = document.getElementById('xsearch'), input = document.getElementById('keyword');
+  input.addEventListener('blur', () => setTimeout(collapseSearchIfEmpty, 120));
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { input.value = ''; filterCourses(); input.blur(); }
+  });
+  // 按「/」快速開啟搜尋
+  document.addEventListener('keydown', e => {
+    if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    const t = e.target;
+    if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+    if (document.querySelector('.modal.show')) return;
+    e.preventDefault(); openSearch();
+  });
+}
+function openSearch() {
+  const box = document.getElementById('xsearch'), input = document.getElementById('keyword');
+  if (box.classList.contains('open')) { input.focus(); return; }
+  box.classList.add('open');
+  document.getElementById('xsearchBtn').setAttribute('aria-expanded', 'true');
+  input.tabIndex = 0;
+  input.focus({ preventScroll: true });
+}
+function collapseSearchIfEmpty() {
+  const box = document.getElementById('xsearch'), input = document.getElementById('keyword');
+  if (!box || input.value.trim() !== '' || document.activeElement === input) return;
+  box.classList.remove('open');
+  document.getElementById('xsearchBtn').setAttribute('aria-expanded', 'false');
+  input.tabIndex = -1;
+}
+
+/* ---------- 複製按鈕（Copy Feedback） ---------- */
+function copyBtnHtml(text, label) {
+  const t = escapeHtml(text);
+  return `<button type="button" class="copy-btn" data-copy="${t}" aria-label="${escapeHtml(label || '複製')}" title="${escapeHtml(label || '複製')}" onclick="event.stopPropagation(); copyText(this)">` +
+    `<i class="bi bi-clipboard ic-copy" aria-hidden="true"></i><i class="bi bi-check-lg ic-check" aria-hidden="true"></i>` +
+    `<span class="copy-tip" role="status">已複製</span></button>`;
+}
+async function copyText(btn) {
+  const text = btn.dataset.copy || '';
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; }
+  catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand('copy'); } catch (e2) {}
+    ta.remove();
+  }
+  if (!ok) return;
+  // 太靠近捲動區頂端時，提示框改顯示在下方避免被裁掉
+  const scroller = btn.closest('#courseList, .modal-body');
+  const below = scroller && (btn.getBoundingClientRect().top - scroller.getBoundingClientRect().top < 40);
+  btn.classList.toggle('tip-below', !!below);
+  btn.classList.remove('copied'); void btn.offsetWidth; btn.classList.add('copied');
+  clearTimeout(btn._copyTimer);
+  btn._copyTimer = setTimeout(() => btn.classList.remove('copied'), 1500);
 }
