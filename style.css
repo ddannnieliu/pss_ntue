@@ -69,6 +69,8 @@ body {
   background: linear-gradient(135deg, #3a6ae0, #1f3f8f);
   box-shadow: 0 2px 6px rgba(43, 89, 195, 0.35);
 }
+.brand-mark.brand-logo { background: none; box-shadow: none; border-radius: 0; }
+.brand-mark.brand-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .brand-text { line-height: 1.15; min-width: 0; }
 .brand-title { font-weight: 700; font-size: 1.02rem; letter-spacing: -0.2px; white-space: nowrap; }
 .brand-sub { font-size: 0.72rem; color: var(--text-muted); white-space: nowrap; }
@@ -250,6 +252,8 @@ body {
 /* 登入 */
 .login-hero { text-align: center; padding-top: 28px; }
 .login-hero .brand-mark { width: 52px; height: 52px; font-size: 1.5rem; border-radius: 14px; margin: 0 auto 12px; }
+.login-hero .brand-mark.brand-logo { width: 72px; height: 66px; border-radius: 0; margin-bottom: 10px; }
+.login-school { font-size: 0.85rem; font-weight: 600; color: var(--text-muted); letter-spacing: 1px; margin-bottom: 2px; }
 .notice-box { background: var(--gen-bg); color: var(--gen-fg); border: 1px solid #f6e0b5; border-radius: var(--radius-md); padding: 12px 14px; font-size: 0.82rem; }
 .terms-box { background: var(--surface-2); border-radius: var(--radius-md); padding: 12px 14px; border: 1px solid var(--border-color); }
 
