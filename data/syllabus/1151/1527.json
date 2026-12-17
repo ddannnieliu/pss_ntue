@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1527",
+ "name": "量化研究",
+ "enName": "Quantitative Approach",
+ "teacher": "楊志強",
+ "className": "創評夜碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 認知領域：使學生能熟稔量化取向的研究方法與學術研究寫作的基本概念、觀念與理論。\n2. 技能領域：使學生具有正確的學術論文寫作能力；並能在相關教育研究領域應用量化研究方法與生成式AI工具。\n3. 情意領域：使學生能發現學術研究之美且恪遵倫理規範；並養成凡事求真求實的態度。\n\n具體目標：\n學生能完成學位論文計畫書的撰寫。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第01週\t教學計畫介紹與討論\n第02週\t研究問題發想與AI輔助構思\n第03週\t量化論文結構暨文獻閱讀導引\n第04週\tAPA格式與量化資料呈現\n第05週\t量化研究VS質性研究\n第06週\t量化研究方法基本概念\n第07週\t量化研究設計基本概念\n第08週\t學術倫理、研究倫理及AI倫理\n第09週\t實驗研究法\n第10週\t調查研究法\n第11週\t觀察研究法\n第12週\t問卷工具編製\n第13週 \t線上問卷編製實作與AI輔助應用\n第14週\t內容分析法\n第15週\t量化取向之學術論文評價\n第16週\t量化取向之研究計畫擬定\n第17週\t線上非同步課程：學術倫理教育前九單元（3小時）\n第18週\t線上非同步課程：學術倫理教育後九單元（3小時）\n\n*上課講義與學習單下載網址: https://sites.google.com/mail.ntue.edu.tw/cyang/"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 課堂講授與討論\n2. 電腦上機實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 上課參與及作業：40%\n2. 論文計畫摘要撰寫：40%\n3. 期末學習成效自我評估：20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "一、參考用書：\n1. Balnaves, M., & Caputi, P. (2001). Introduction to quantitative research methods: An investigative approach. SAGE Publications Ltd.\n2. Davies, C. (2022). A quick guide to quantitative research in the social sciences. Independently published.\n3. Harkiolakis, N. (2017). Quantitative research methods: From theory to publication. CreateSpace Independent Publishing Platform.\n\n二、常用網站：\n1. 台灣學術倫理教育資源中心\nhttps://ethics.nctu.edu.tw/\n2. 台灣博碩士論文知識加值系統\nhttp://ndltd.ncl.edu.tw/\n3. CEPS思博網\nhttp://www.ceps.com.tw/\n4. 遠距圖書服務系統\nhttp://readopac.ncl.edu.tw/\n5. 國科會\nhttps://www.nstc.gov.tw/\n6. 政府研究資訊系統GRB\nhttp://www.grb.gov.tw/\n7. PQDD (ProQuest Digital Dissertation)\nhttp://wwwlib.umi.com/dissertations/\n8. ABI/INFORM Global (ProQuest Direct)\nhttp://www.il.proquest.com/proquest/\n9. EBSCO Online\nhttp://search.epnet.com\n10. ChatGPT\nhttps://chatgpt.com/\n11. NotebookLM\nhttps://notebooklm.google.com/\n12. Gemini\nhttps://app.chatboxapp.ai/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "以創新與評鑑知能探究教育相關議題及發展教育方案",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

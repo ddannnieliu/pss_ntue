@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0572",
+ "name": "城鄉發展與教育",
+ "enName": "Urban-rural Development and Education",
+ "teacher": "林政逸,麥怡安",
+ "className": "社習假碩一二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程介紹城鄉發展之原理及其不均發展議題討論、包括城鄉環境破壞、地方創生、城市文化經濟、城鄉不均發展、少子化及教育資源問題。透過文獻閱讀及分組討論報告、校外參訪等教學策略，讓學生瞭解當前城鄉發展，所進一步探究之不均發展機制以及值得討論之議題。同時，將城鄉發展與學校之間視為一種有機且緊密關係，藉由引導學生思考城鄉發展課題，並思考如何從教育切入，回應當前永續發展議題，並轉化為課程設計，推廣其理念。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週  城鄉發展與教育之課程介紹（授課者：林政逸)\n第二週  城鄉發展原理及不均發展（授課者：林政逸)\n第三週  地方創生之文化策略（授課者：林政逸)\n第四週  城市文化經濟:文化導向都市再生（授課者：林政逸)\n第五週  創意城市與創意產業（授課者：林政逸)\n第六週  智慧城市與創新產業（授課者：林政逸)\n第七週  整合國土計畫於國小社會領域教學實作（授課者：林政逸)\n第八週  整合國土計畫於國小社會領域教學課程發表 （授課者：林政逸)\n第九週  都市更新與再生理論（授課者：麥怡安)\n第十週  都市更新空間治理之制度變遷（授課者：麥怡安)\n第十一週  租隙理論（授課者：麥怡安)\n第十二週  大型建設與都市再發展案例（授課者：麥怡安)\n第十三週  大眾運輸導向仕紳化（授課者：麥怡安)\n第十四週  綠色仕紳化（授課者：麥怡安)\n第十五週  整合都市再生概念於國小社會領域教學實作（授課者：麥怡安)\n第十六週  整合都市再生概念於國小社會領域教學課程發表（授課者：麥怡安)\n第十七週  期末報告撰寫（授課者：林政逸、麥怡安)\n第十八週  期末報告撰寫（授課者：林政逸、麥怡安)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.教師指定課堂文獻，再由學生導讀報告及分組研討。\n2.期末報告需要完成一項城鄉發展主題之教學設計或文獻閱讀報告。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂導讀報告40%\n期末報告40%\n出席及討論20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "陳坤宏(2013)，「城鄉關係理論與教育」，麗文文化。\n麥怡安、賴宗裕(2025)，臺灣都市更新空間治理之變遷與困境，「都市與計劃」， 第52期，第4卷， 第457-487頁。\n丁致成、麥怡安（2023），台灣都市更新產業發展概況，「台灣地區房地產年鑑 2023」，政大商學院信義不動產研究發展中心（編），臺北：行義文化，第405-438 頁。\nLin, Cheng-Yi (2026) Exploring the emergence of innovation districts as volumetric urban projects in Taipei City. International Journal of Urban Science.\nLin, Cheng-Yi (2025): The role of intermediary spaces in crafting the smart city industry and urban futures: a case study of Taipei City, Urban Geography, DOI: 10.1080/02723638.2025.2479968\nLin, Cheng-Yi(2016) Local planning practices and institutional innovation of creative city: the case of Taipei City. in Jun Wang, Tim Oakes and Yang Yang (eds.) Making Cultural Cities in Asia: Mobility, Assemblage and the Politics of Aspirational Urbanism, London.\nLin, Cheng-Yi and Woan-Chiau, Hsing (2009) ‘Culture-led urban regeneration and community mobilization: The case of the Taipei Bao-An Temple area, Taiwan.’ Urban Studies, 46 (7): 1317–1342."
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.具備人文、社會科學領域相關專業知識與理論。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

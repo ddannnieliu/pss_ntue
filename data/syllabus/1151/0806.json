@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0806",
+ "name": "跨文化溝通",
+ "enName": "Communication across Culture",
+ "teacher": "李媛如",
+ "className": "全校通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. Students will be able to notice, understand, and respect cultural differences in everyday life and local environments.\n2. Students will be able to use basic strategies to communicate across cultures and avoid misunderstandings in daily conversations.\n3. Students will be able to work effectively in teamwork and collaborate with people from different backgrounds or generations.\n4. Students will be able to handle small conflicts and express themselves clearly in a professional environment."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Required Textbook (指定教材)：Ke, Y.-C. (2018). Intercultural communication for English learners. Cosmos Culture Ltd.\nReferences (參考書目)：林洪澤（2023）。《解鎖Z世代職場即戰力：第一本專為對接多元世代、提升新世代職場必備軟實力的全方位工作指引》。商周出版。"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture and Demonstration\nClass Discussion and Class Activities\nGroup Discussion and Presentations\nGuest Speakers Sharing"
+  },
+  {
+   "title": "評量方式",
+   "text": "Participation: class discussion, attendance and performance 30%\nMidterm exam: Written Test  30%\nFinal exam: Group Presentation 30%\nReflection Paper 10%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

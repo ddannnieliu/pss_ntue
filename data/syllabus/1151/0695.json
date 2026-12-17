@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0695",
+ "name": "親職教育專題研究",
+ "enName": "Seminar in Parent Education",
+ "teacher": "郭葉珍",
+ "className": "幼碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t熟悉親職教育理論，了解其與親職與幼兒發展之關聯。\n2.\t培養學生運用親職教育訓練模式於實務工作中的能力。\n3.\t了解推動親職教育的挑戰與成功案例。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "單元1\t緒論\n單元2\t親師溝通理論與實務\n單元3\t親職教育訓練模式\n單元4\tChapter 9 Grandparents Raising Grandchildren\n單元5\tChapter 10 Parenting Emotionally Disturbed Children\n單元6\tChapter 11 Parenting Children with Learning Disabilities\n單元7\tChapter 14 Education Programs for Parents and Families of Children and Youth with Developmental Disabilities\n單元8\tChapter 14 Education Programs for Parents and Families of Children and Youth with Developmental Disabilities\n單元9\tChapter 15 Educating Parents to be Advocates for their Children\n單元10\tChapter 16 Managing Crisis Intervention Skills for Parents\n單元11\tChapter 4 Parenting and Ethnicity\n單元12\tChapter 3 Teaching About Sexual Diversity A New Frontier for Parenthood Educators\n單元13\t期末報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "團體報告\n討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "指定閱讀 30%\n每週省思 30%\n期末報告（口頭與書面）30%\n平時成績 10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "\t教師自編講義\n\tFine, M. J., & Lee, S. W. (Eds.). (2000). Handbook of diversity in parent education: The changing faces of parenting and parent education. Academic Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "探究、運用與轉化專業知識，以規劃與評估專業方案。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "進行獨立或合作性研究。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "剖析專業議題，主動參與改革，積極促進永續發展。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

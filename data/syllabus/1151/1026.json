@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "1026",
+ "name": "沈克分析法",
+ "enName": "Schenkerian Analysis",
+ "teacher": "邱妍甯",
+ "className": "音碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t理論深化：精確理解申克分析的核心概念，包括結構階層（Structural levels）、延長（Prolongation）與基本結構（Ursatz）。\n2.\t圖表繪製：掌握申克分析圖表（Voice-leading graphs）的繪製技術，能將理論落實於樂譜視覺化表達。\n3.\t實務應用：具備將申克分析應用於巴洛克至浪漫時期作品之能力，並能連結作品的詮釋與演奏實踐。\n4.\t學術論述：培養閱讀經典文獻與撰寫專業分析報告之學術能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一階段：基礎概念與基礎技術\n\t第 1 週：課程導論與申克哲學\n\t內容：結構階層（Structural Levels）、減縮法（Reduction）、有機整體觀。\n\t讀本：Cadwallader, Ch. 1.\n\t第 2 週：旋律與對位架構\n\t內容：複合旋律（Compound Melody）、嚴格對位法在自由創作中的轉化、暗示音（Implied Tones）。\n\t讀本：Cadwallader, Ch. 2.\n\t第 3 週：低音線條與和聲延長\n\t內容：和聲音級（Stufe）、和聲延長技術（Chord Prolongation）。\n\t讀本：Cadwallader, Ch. 3.\n\t第 4 週：線性技術與線性音程樣式\n\t內容：線性進行（Linear Progressions / Zug）、LIP (Linear Intervallic Patterns)、鄰接音的結構化。\n\t讀本：Cadwallader, Ch. 4.\n\t第 5 週：申克圖表符號與繪製規範\n\t內容：符頭、符桿、連音線（Slurs）在前景與中景圖表中的結構意義與使用規範。\n\t讀本：Cadwallader, Ch. 5.\n\n第二階段：結構階層與基本型態 (Structural Levels & Fundamental Structure)\n\t第 6 週：基本結構：基本旋律與基本底音\n\t內容：Ursatz 概念、Urlinie (3 ˆ,5 ˆ,8 ˆ 下行) 與 Bassbrechung 的結合。\n\t讀本：Cadwallader, Ch. 6.\n\t第 7 週：前景與中景的延長技術（I）：高音聲部展開\n\t內容：Anstieg（上行導音）、Ubergreifen（跨越聲部）、Untergreifen（下層聲部介入）等高音展延手法。\n\t讀本：Cadwallader, Ch. 7.\n\t第 8 週：前景與中景的延長技術（II）：低音與和聲展延\n\t內容：Auxiliary Cadence（輔助終止）、Arpeggiation（轉調與音型化展延）。\n\t讀本：Cadwallader, Ch. 7.\n\t第 9 週：期中專題報告\n\t內容：學生進行小型曲目（如 Bach Prelude, Chopin Prelude, Schumann Songs）分析圖表發表與研討。\n\n第三階段：曲式與大型結構應用 (Application to Musical Forms)\n\t第 10 週：單元曲式與二段體（One-Part & Binary Forms）\n\t內容：連續性與中斷性在二段體中的運作。\n\t讀本：Cadwallader, Ch. 8.\n\t第 11 週：三段體與迴旋曲式（Ternary & Rondo Forms）\n\t內容：Recapitulation在中景與背景中的結構接合與 prolongational 變化。\n\t讀本：Cadwallader, Ch. 9.\n\t第 12 週：奏鳴曲式（Sonata Form）的申克觀點\n\t內容：呈示部、發展部與再現部在大規模 Ursatz 與 Interruption 框架下的統一性。\n\t讀本：Cadwallader, Ch. 10.\n\t第 13 週：申克分析與演奏實踐（Performance Practice）\n\t內容：結構理解如何影響句法（Phrasing）、速度（Tempo）、動態與音色選擇。\n\t讀本：Cadwallader, Ch. 11.\n第四階段：進階專題與整合 (Advanced Topics & Synthesis)\n\t第 14 週：申克方法的學術爭議與當代發展\n\t內容：讀解 Salzer、Schachter 及 Forte 對申克理論的擴展與現代批判。\n\t第 15 週：期末研究主題研討與診斷（I）\n\t內容：期末論文草案研討、圖表繪製個人化輔導。\n\t第 16 週：期末專題報告（Final Presentations）\n\t內容：學生發表大型曲目分析成果，提交完整申克圖表與分析論文。\n第五階段：自主學習週\n\t第 17 週：自主學習（一）——文獻研析與圖表精修\n\t內容：研讀經典申克分析論文，並修正期末報告圖表細節。\n\t第 18 週：自主學習（二）——專題成果修正與學術檔案整理\n\t內容：根據第 16 週發表之評語完成期末論文最終版，並整理個人申克分析圖表作品集上傳課程系統。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t課前後預習與實作：本課程為研究生研討會形式，每週課前須完成指定章節閱讀及樂譜分析作業。\n2.\t繪圖軟體/手繪規範：分析圖表作業須清晰標明聲部導向（Voice-leading）、音程關係及階層標示（手繪或使用製譜軟體均可）。\n3.\t課堂發表：學生須輪流針對指定單元進行樂譜分析講解。\n4.\t學術誠信：所有分析報告須為原創，引用文獻須註明出處。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂出席與討論 (30%)：包括出勤狀況、課堂課本例題研討、圖表繪製作業分享。\n期中專題報告 (30%)：小型曲目（通二段體/三段體鋼琴作品或獨奏樂段）之申克圖表繪製與文字導讀報告。\n期末專題報告 (40%)： 大型曲目（奏鳴曲式樂章或複合結構作品）之深度申克分析論文與完整圖表展示。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Aldwell, Edward, Carl Schachter, and Allen Cadwallader. Harmony and Voice Leading. 5th ed. Boston: Cengage Learning, 2018.\nForte, Allen, and Steven E. Gilbert. Introduction to Schenkerian Analysis. New York: W. W. Norton & Company, 1982.\nPankhurst, Tom. SchenkerGUIDE: A Brief Handbook and Website for Schenkerian Analysis. London: Routledge, 2008.\nSchachter, Carl. Unfoldings: Essays in Schenkerian Theory and Analysis. Edited by Joseph N. Straus. New York: Oxford University Press, 1999."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

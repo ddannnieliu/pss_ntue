@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1497",
+ "name": "高等教育統計",
+ "enName": "Advanced Educational Statistics",
+ "teacher": "楊志強",
+ "className": "生命日碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程特色：\n有無基礎統計背景者皆可選修本課程，本課程設計以實際研究問題為例，進行統計軟體分析與AI協作，無任何數理推導，期以修課同學能對論文的統計分析儘速上手。\n\nCourse Aims:\n1.Application. Students will know the purpose of statistical analysis, they will know to choose procedures of statistical analysis that are appropriate for specific practical problems in market survey.\n2.Interpretation. Students will understand the underlying logic of statistical analysis; they will be proficient in interpretation, generalization, and critique of the results of statistial analysis.\n3.Operation. Students will acquire skills in using computer software (SPSS/AMOS) for solving problems in market survey of application."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Proposed Topics*:\nWeek01 \tIntroduction to Syllabus\nWeek02 \tReview of Basic Statistics\nWeek03 \tReview of Basic Statistics\nWeek04 \tScale Development and Validation: reliabiliy\nWeek05 \tScale Development and Validation: validity\nWeek06 \tComparative Analysis: Paired t Test\nWeek07 \tComparative Analysis: independent t Test\nWeek08 \tComparative Analysis: ANOVA & ANCOVA\nWeek09 \tComparative Analysis: MANOVA\nWeek10 \tComparative Analysis: MANCOVA\nWeek11 \tCorrelation Analysis\nWeek12 \tRegression Analysis\nWeek13 \tRegression Analysis\nWeek14 \tStructural Equation Modeling: Path Analysis\nWeek15 \tStructural Equation Modeling: CFA\nWeek16 \tStructural Equation Modeling: CFA & SEM\nWeek17 \tOnline Course: Introduction of JASP and PSPP\n                        https://www.youtube.com/watch?v=fH5PCBglhms (中文，含JASP和PSPP)\n                        https://www.youtube.com/watch?v=bVR3LrmfNYA&list=PLVI_iGT5ZuRnIqpav1UaadEJmj2e8QHzn (英文，JASP)\nWeek18 \tOnline Course: Introduction of JASP\n                        https://www.youtube.com/watch?v=NoIfDB9TKY0&list=PL4OIs3AT-hnoIfsB1dOG-uUi3NGSlHQ8A (中文，JAMOVI)\n                        https://www.youtube.com/watch?v=frF5RXdltY4&list=PLvYqRUmlLZUOSjDKeEiukZWayxpuiFPRp (英文，JAMOVI)\n\n*Please download the handouts and worksheets from my website: https://sites.google.com/mail.ntue.edu.tw/cyang/  ->講義下載/學習單下載->高等教育統計"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecturing, Discussing and Operating in Computer Lab"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Participation (40%): Participation is based upon attendance and involvement in class activities.\n2. Worksheet (30%): The worksheets will be assigned after each lecture.\n3. Self-Evaluation (30%): A questionnaire for self-evaluation will be given in the final week."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "References:\n1.Hair, J. F., Anderson, R. F., Tatham, R. L. & Black, W. C. (1998). Multivariate data analysis 5th ed. New Jersey: Prentice Hall Inc.\n2.Hoyle, R. H. (1995). Structural equation modeling. New Delhi, India: SAGE Publications, Inc.\n3.Johnson, R. A. & Wichern, D W. (1992). Applied multivariate statistical analysis 3rd ed. New Jersey: Prentice Hall Inc.\n4.Raykov, T. & Marcoulides, G. A. (2000). A first course in structural equation modeling. NJ: Lawrence Erlbaum Associates, Inc., Publishers.\n5.Scheaffer, R. L., Mendenhall, W. & Ott, L. (1990). Elementary survey sampling, 4th ed. Boston: PWS-KENT.\n6.Stevens, J. (1996). Applied multivariate statistics for the social sciences. NJ: Lawrence Erlbaum Associates, Inc., Publishers."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備生命關懷與批判思考解決生命教育問題能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

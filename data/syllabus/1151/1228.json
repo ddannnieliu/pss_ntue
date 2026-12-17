@@ -1,0 +1,92 @@
+{
+ "semester": "1151",
+ "code": "1228",
+ "name": "擊樂(一上)",
+ "enName": "Percussion I",
+ "teacher": "翁明榆",
+ "className": "音碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "俱備各類擊樂器的基本知識、演奏技巧並累積相當曲目，找出自己所長所愛並符合職場所需，兼具個人特質、本土特色、國際視野與前瞻性的發展方向及實踐目標的規劃。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "ㄧ. 獨奏\n\t包括Marimba、Vibraphone、Timpani、Snare Drum、Drumset、Multi–Percussion、Hand Percussion ...... 的獨奏能力並建立豐足且獨特、適合自己的曲目（也包含協奏曲）\n\n二. 室內樂\n\t包含經典擊樂重奏曲（如 J.Cage 3rd Construction、極限音樂S.Reich 系列作品）和加入其他器樂或聲樂的室內樂曲（如B.Bartok Sonata for 2 pianos and percussion、G.Crumb Unto the Hills for soprano,percussion quartet and piano 等）\n\n三. 管絃樂團\n\t除了經典管弦樂及交響曲分部，也加入O.Messiaen、P.Boulez、G.Ligetti、L.Berio等當代代表性作家之現代作品的鑽研。\n\n四. 打擊樂團\n\t除了西洋擊樂重奏作品（尤其是較大編制如E.Varèse Ionisation)，也包含東方傳統與創新的樂曲（如鴨子拌嘴、老虎磨牙、八哥洗澡、滾核桃或賴德和、錢南章、鍾耀光老師等人的創作），更可以是甘美朗、搖竹樂團甚至陣頭鼓樂等；研究生可自行尋找志同道合的對象如學長姐學弟妹，或嘗試與音樂班或社團合作。\n\n五. 擊樂劇場\n\t從G.Aperghis 、V.Globokar、M.Kagel到Thierry DeMey，一系列趣味橫生充滿創意的作品堪稱豐富，可以結合燈光舞蹈及電子電腦等科技來滿足戲癮！更鼓勵自行創作，打造具個人風味的本土作品。\n\n六. 學術研究\n\t從單一作品的分析（如K.Saariaho Six Japanese Gardens for percussion solo）、特殊風格的探討（如擊-極限音樂的內涵）、敲擊樂器的沿革乃至世界打擊樂團的發展、記譜法的演進等等，學習資料攝取整理分析研究驗證歸納的方法並發表。\n\n七. 創作\n\t我規定我的的主修學生都得在大學四年內至少發表一首自己的擊樂作品，編制不拘，一方面重新思考音樂的本質，對樂曲的內容結構與記譜方式能更確切的研究了解，也較能體會作曲家的辛勞，在發表作品時有較有效的溝通；另一方面，也培養寫作的樂趣，將來需要為自己的學生或樂團量身編寫樂曲時不致束手無策；二十年來的畢業音樂會上倒也不乏機智、靈性的作品呢！\n\n八. 教學\n\t我在巴黎的鋼琴老師Marie-Paule Siruquet也擔任 C.A.（法國教師資格）的教授，學生們上課很自然成為彼此的教育實驗對象，對如何應對不同程度、問題、年齡、文化背景的學生，有很深刻的認知與經驗。除了特殊考量（心理因素、個性、特殊遭遇等）我鼓勵學生上個別課時彼此聆聽（有如大師班），甚至跨校進行交流，並及時詢問意見，也提供討論的方向、補充資料並歸納重點，期收教學相長之功，也為他們將來（或目前已進行中）的教學打下更紥實的基礎。"
+  },
+  {
+   "title": "實施方法",
+   "text": "依據學生能力興趣及意願，討論並訂定短、中、長期目標與練習計劃，於每週個別課時指導、修正及督促"
+  },
+  {
+   "title": "評量方式",
+   "text": "期末術科考試：自選至少兩項（但必須包含Ａ）\n(A) Marimba or Vibraphone or Xylophone solo\n(B) Snare Drum & Timpani solo\n(C) Mutipercussion solo\n(D) Chamber music"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "獨奏、室內樂、管絃樂團、打擊樂重奏曲譜及專業詞典、書籍\nAdato/Judy-Percussionist's Dictionary\nAdato/Judy-Percussion Instruments of the World"
+  }
+ ],
+ "core": [
+  {
+   "competency": "2.美感鑑賞能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "3.團隊合作能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "6.多元文化理解能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "8.跨域整合能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "9.專業知識能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0832",
+ "name": "化學數學",
+ "enName": "Mathematics for Chemistry",
+ "teacher": "王辰文",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "協助學生掌握化學群論的基本原理，和相關化學的應用，並加深其專業的認知"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction\n2. Symmetry Element Operations\n3. Cyclic Group in Chemistry\n4. Point Groups\n5. Non-degenerate Representations\n6. Matrices\n7. Degenerate Representations\n8. Applications to Chemical Bonding\n9. Molecular Vibration\n10. Linear Combinations\n\n*第17週 彈性教學－課程總整\n  請同學利用本學期的課堂筆記及課本，整理各章節的重要觀念，並針對自己較不熟悉的部分加強複習。\n *第18週 彈性教學－自主學習\n  請同學重新演練課堂上討論過的例題，並思考當題目條件改變時，原先的解題方式是否仍然適用。\n\n評量方式\n由同學自行對照課本及課堂筆記，以及課程檢討的批改閱卷檢視教師示範的解題過程並加以訂正。"
+  },
+  {
+   "title": "實施方法",
+   "text": "板書講解為主，投影片播放為輔"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席成績佔10%\n兩次期中考各佔25%\n期末考佔40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定用書: Molecular Symmetry And Group Theory 2nd Ed by John Wiley & Sons Ltd, Wiley (2001).\n參考用書: Chemical Applications of Group Theory , Cotton, 3rd , (John Wiley and Sons) 2002.\n\n注意: 因配合著作權法規範，請勿非法影印，轉傳和下載以免觸法"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備科學素養與跨領域的思維，遵守專業倫理，培養跨領域的學習能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

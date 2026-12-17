@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1549",
+ "name": "社會關懷與生命教育專題研究",
+ "enName": "Seminar on Social caring and Life Education",
+ "teacher": "林偉文",
+ "className": "生命日/夜碩(全)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.探究社會關懷的哲學、心理學與社會學基礎\n2.探究同理心、仁慈與利社會行為之內涵及其與生命教育的關係\n3.探究增進社會關懷的生命教育課程與教學方案"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.社會關懷的哲學與宗教基礎\n2.社會關懷的心理學與腦神經科學基礎\n3.演化心理學與利他主義\n4.同理心與慈悲心的心理機制\n5.「關懷行為（Caring behavior）」、「親社會行為（Prosocial behavior）」的心理機制\n6.社會關懷的發展\n7.依附與關懷的發展\n8.社會關懷的生命教育課程與教學方案\n9.認知為本的慈悲訓練\n10.社會、情緒與倫理學習\n11.兒童設計思考\n12.公民行動方案"
+  },
+  {
+   "title": "實施方法",
+   "text": "專題研討、實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與及討論 (30%)：出席率、課堂發言與引言導讀。\n每週文獻閱讀反思 (30%)：針對每週指定閱讀文獻，提出批判性反思。\n研究實踐計畫 (40%)：針對特定社會關懷機構或議題進行初步探究或實踐計劃。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Paul Bloom (2016). Against Empathy: The Case for Rational Compassion.\nDaniel Goleman (2006). Social Intelligence: The New Science of Human Relationships.\nJonathan Haidt (2012). The Righteous Mind: Why Good People Are Divided by Politics and Religion.\nDalai Lama (2011). Beyond Religion: Ethics for a Whole World.\nEmory University (2019). The SEE Learning Playbook / SEE Learning Framework.\nDaniel Goleman & Peter Senge (2014). The Triple Focus: A New Approach to Education.\nElaine Miller-Karas (2015). Building Resilience to Trauma: The Trauma and Community Resiliency Models.\nStephen W. Porges (2017). The Pocket Guide to the Polyvagal Theory.\nMatthew D. Lieberman (2013). Social: Why Our Brains Are Wired to Connect.\nStephen W. Porges (2017). The Pocket Guide to the Polyvagal Theory: The Transformative Power of Feeling Safe.\nRichard J. Davidson & Daniel Goleman (2017). Altered Traits: Science Reveals How Meditation Changes Your Mind, Brain, and Body.\nTania Singer & Olga M. Klimecki (2014). Empathy and compassion. Current Biology."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備生命教育 專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備生命關懷與批判思考解決生命教育問題能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備生命教育課程與方案之經營與協作能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

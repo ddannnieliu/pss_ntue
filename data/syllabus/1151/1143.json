@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1143",
+ "name": "鋼琴(副)(一上)",
+ "enName": "Applied Music Minor (Piano)",
+ "teacher": "劉瓊淑",
+ "className": "音一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "提升鋼琴演奏能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Bach French Suites\nCzerny Etudes op 849 299"
+  },
+  {
+   "title": "實施方法",
+   "text": "示範教學\n口述說明"
+  },
+  {
+   "title": "評量方式",
+   "text": "每週作業檢查修正\n期末統一考試"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

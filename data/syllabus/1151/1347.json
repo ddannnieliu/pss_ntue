@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1347",
+ "name": "教育史哲畢業專題(一)",
+ "enName": "Graduation Project on Educational History/Philosophy I",
+ "teacher": "陳慧蓉",
+ "className": "教育三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在協助同學聚焦地找到自己畢業專題的研究方向，在一個學期的共學歷程中同學彼此提供建議，在助人中成長，並由任課老師給予論文撰寫上的建議。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 社會科學論文之結構\n2. 論文主題之尋找與確立\n3. 問題意識\n4. 論文主題與研究問題之關聯性\n5. 研究背景與研究動機的重要性\n6. 文獻探討與研究目的之關聯性\n7. 文獻蒐集與分析\n8. 文獻探討之撰寫方式\n9.  準實驗研究法\n10. 行動研究\n11. 混合方法研究法\n12. 質性研究\n13. 內容分析法\n14. 研究對象與場域之重要性\n15. 資料分析方法\n16. 研究倫理的重要性\n17. 文獻查詢與分析實作\n18. 研究方法之規劃與討論"
+  },
+  {
+   "title": "實施方法",
+   "text": "發展主題與研究方法, 與老師及同學討論, 持續回饋修正, 期末報告(論文前三章)"
+  },
+  {
+   "title": "評量方式",
+   "text": "出缺席及參與情形20%、作業 30%、期末報告50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 林天佑 APA 格式第六版。http://web.ed.ntnu.edu.tw/~minfei/APA6th.pdf\n2. American Psychological Association. (2009). Publication manual of the American Psychological Association (6th ed.). Washington, DC: Author.\n3. 楊孟麗、謝水南譯（2013）。教育研究法：研究設計與實務。台北市：心理。（原著：Fraenkel, J. R., Wallen, N. E., & Hyun, H. H.(2011). How to design and evaluate research in education. McGraw-Hill Education）\n4. 胡龍騰、黃瑋瑩、潘中道譯（2014）。研究方法：步驟化學習指南。台北市：學富。(原著：Kumar, R. (2000). Research methodology: A step-by-step guide for beginners. Sage)\n5. 畢恆達(2005)。教授為什麼沒告訴我。台北市:學富。\n6. 王麗斐 審訂（2010）。研究論文寫作－撰寫與投稿的武功祕笈。台北市：洪葉文化。（原著：”Writing and publishing your thesis, dissertation & research” by Heppner, P. P., & Heppner, M. J.）"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育學專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與批判思考解決教育問題能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

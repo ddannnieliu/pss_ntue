@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1368",
+ "name": "創作工作室/跨領域影像研究",
+ "enName": "Studio: Study in Trans-disciplinary Digital Imaging",
+ "teacher": "蕭美玲",
+ "className": "藝設碩二（藝創、工創組）",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 自主學習, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "影像藝術為當代藝術中重要的語彙，本課程在於介紹跨領域影像表現，如錄像藝術、紀錄片、 實驗短片、跨領域創作與科技媒體…等，同時指導學生從事影像藝術的創作，藉由現代科技媒體來傳達生活感受、生命情意，以及作為分析與批判的工具。錄像藝術從早期錄像藝術之父—白南準及其他藝術家試著探索電視播映系統和錄像藝術的關係,電視媒材到實驗性的嘗試，進而發展出錄像與身體、觀念、紀錄、電影、電腦、互動、裝置等相互結合的概念，分析當代國內外重要的錄像藝術家及其作品。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次/ 課程內容:\n1 / 教師錄像藝術作品介紹\n2 /錄像藝術家 --比爾．維歐拉（Bill Viola）\n3/錄像藝術家 --比爾．維歐拉（Bill Viola）\n4/ 錄像藝術之父—白南準（Nam June Paik）\n5 / 錄像與影格動畫藝術家--廉姆 · 肯特里奇（ William Kentridge ）\n6 /影像裝置藝術juiien issac艾薩克·朱利安\n7 /台灣錄像藝術家王俊傑/ 袁廣鳴/黃心健/ 崔廣宇\n8 /法國藝術家Christian Boltanski/Annette Messager\n9 /沈浸式視覺錯視藝術資根廷藝術家Leandro Erich\n10 / 影像與聲音藝術Janet Cardiff and George Bures Miller\n11/ 影像與行為藝術家sophie call\n12 / 影像與行為藝術教母Marina Abramovic\n13 / 影像藝術與紀錄片agnes vada / chris  maker\n14/ 影像裝置藝術  蓋瑞．希爾（Gary Hill）、湯尼．奧斯勒（Tony Oursler）\n15 / 影像裝置藝術安利．沙拉Anri Sala/ Pierre Huyghe -「觸及那難以捉摸的」 回顧展/ Philippe Parreno任何地方，這個世界之外的任何地方」（Anywhere, Anywhere Out Of The World）\n16 / 全球科技藝術中心互動影像裝置藝術介紹\n17/學生影像作品發表\n18 /學生影像作品發表"
+  },
+  {
+   "title": "實施方法",
+   "text": "1分析當代國內外中要的錄像藝術家及其作品。\n2參觀美術館、影片欣賞\n2學生專題報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1平時出席狀況30%\n2專題報告一篇 30%\n3期末影音作品一件40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "錄像藝術啟示錄\n作者： 陳永賢\n出版社：藝術家"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備藝術創作專業發展與實踐之能力，並具創造思考、反省思辨與創新轉化的專業態度與能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

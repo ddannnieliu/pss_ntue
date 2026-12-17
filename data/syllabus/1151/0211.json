@@ -1,0 +1,76 @@
+{
+ "semester": "1151",
+ "code": "0211",
+ "name": "教育期刊導讀",
+ "enName": "Literature Review in Education",
+ "teacher": "林柏翰",
+ "className": "學習國際碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives:\n•\tTo be able to do a systematic literature review\n•\tTo be able to evaluate and critique academic readings\n•\tTo be able to apply the knowledge gained from the literature review to one’s own research\n•\tTo be able to modify the research design according to one’s own research"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1: Explain the syllabus. Explain the goal, responsibilities, and Objects.\nWeek 2: What literature review is (and is not)\nWeek 3: National Holiday\nWeek 4: Framing or forming the problem & questions\nWeek 5: National Holiday\nWeek 6: Familiarize oneself with recognizing relevant references and organizing them\nWeek 7: Efficient critical reading & first-pass screening\nWeek 8: Paraphrasing, summarizing, and avoiding patchwriting\nWeek 9: Evaluating evidence quality & study designs 1: Quantitative papers\nWeek 10: Evaluating evidence quality & study designs 2: Qualitative papers\nWeek 11: Mapping the field: themes, theories, and camps\nWeek 12: From summaries to synthesis: Gaps, significance, and implications\nWeek 13: Structuring the review (macro-organization)\nWeek 14: Drafting sections & tables/figures\nWeek 15: Full draft workshop I (logic & coherence)\nWeek 16: National Holiday\nWeek 17: National Holiday\nWeek 18: Revision sprint: Clarity, concision, formatting"
+  },
+  {
+   "title": "實施方法",
+   "text": "Instructional Activities:  This course's primary format will involve students finding journal papers relating to their research topic. This course aims to provide some tips or guidelines on how to read academic papers quickly and precisely. This usually included reading, classroom discussion, and writing a short literature review paper."
+  },
+  {
+   "title": "評量方式",
+   "text": "Grading:\nPre-reading worksheet (20 pts): The total points for the pre-reading worksheet are 20 points. After Week 8, the student must write a pre-reading worksheet for one of the journal articles each week. The goal of the pre-reading worksheet is to check your understanding of the article and to facilitate discussion in the class. The worksheet will ask you about the main points, design, result, advantages, disadvantages/shortcomings, and potential modifications of the articles. We will be reading journal articles for seven weeks. Out of these seven weeks, you need to do 5 pre-reading worksheets for this semester. Each pre-reading sheet is worth 4 points of your total grade. They need to be turned in at 9 P.M. on the day before the presentation so that the presenters can use them to facilitate the discussion the next day.\n\neJournals (10 pts): After listening to other people’s presentations, you need to think about what you learned from the presentation. We have 18 presentations altogether; you can pick 5 to write in this semester. Each eJournal is worth 2 pts.\n\nIndividual presentation (20 pts): The total points for the presentation are 20. Each student is expected to be present and lead the discussion. The student is expected to answer questions that their classmate brought to the class. Because you will be writing up a master's thesis, you will be reading and presenting a paper on your area of interest. The number of presentations will depend on the number of students taking this class. However, you will likely present less than three times this semester.  The presentation part will be worth 10 points. You need to upload the PPT/PDF after the presentation.\n\nPresentation Reflection Paper (10 pts):  After your presentation, you need to write a short reflection paper on your new teaching method. You can reflect on (1) what worked (to elicit learning or discussion) and what did not work in your presentation, and (3) how you are going to improve or try next time (A4 document: half a page and double-spaced). The total score for short reflection papers will be worth 10 points of your final grade. The number of reflections depends on the number of your presentations. For example, if there are two presentations, you need to provide two reflections.\n\nIn-Class Participation (20 pts): The total points for in-class participation are 20. In-class participation will be based on your attendance (10 pts) and actual class participation (10 pts). The rules are simple. Talking, talking, and talking.\n\nFinal proposal (20 pts): Write a short proposal for your thesis topic. The proposal will include the first three chapters of a regular thesis: an introduction, a literature review, and a method. The introduction should describe the motivation, the significance of doing this study, and the purpose of the study. The literature review should give a brief history of the research, a description of the theories and debates, and, most importantly, the logic or reason behind your research idea or hypothesis. It would be best if you “led” your audience. Finally, the method section. It will be a short description of the research methodology or paradigms you will be using, and also your participants' population."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "•\tSnyder, H. (2019). Literature review as a research methodology: An overview and guidelines. Journal of Business Research, 104, 333-339.\n•\tAdditional readings are also required."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0988",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "張秀穗",
+ "className": "人文4",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is designed to enhance students’ English proficiency. With online resources (English news and visual materials) selected as teaching materials, students will have in-class English practice and discussion. Opportunities will be provided for students to build their expression skills orally and in written form.\n☆ Note: English is the instructional language in this course. However, Chinese will be used whenever it is necessary to ensure student learning and to better classroom interaction."
+  },
+  {
+   "title": "教材大綱",
+   "text": "☆Course Calendar\nWk\tDate\tTopic & Activity\n1\tSept. 7\tCourse Introduction; English News (Handout)\n2\tSept. 14\tEnglish News (Handout)\n3\tSept. 21\tEnglish News (Handout)\n4\tSept. 28\tNo Class Meeting\n5\tOct. 5\tReadings 1, 2, 3, & 4; English News (Handout)\n6\tOct. 12\tEnglish News (Handout)\n7\tOct. 19\tMid-Term Exam (Handouts; Readings 5, 6, & 7)\n8\tOct. 26\tNo Class Meeting\n9\tNov. 2\tDiscussion on Final Exam; English News (Handout)\n10\tNov. 9\tReadings 8, 9, 10 & 11; English News (Handout)\n11\tNov. 16\tEnglish News (Handout)\n12\tNov. 23\tEnglish News (Handout)\n13\tNov. 30\tVideo Oral Report Due\n14\tDec. 7\tReadings 12, 13, & 14; English News (Handout)\n15\tDec. 14\tEnglish News (Handout)\n16\tDec. 21\tFinal Exam (Handouts; Readings 15, 16, & 17)\n17\tDec. 28\tDiscussion on Final Exam; In-Class Practice\n18\tJan. 4\tMake-up Task for People Who Need Extra Credits (for In-Class Practice)"
+  },
+  {
+   "title": "實施方法",
+   "text": "lecture & questioning;\nreading & video watching;\ndiscussion & writing;\nvido reports;\nWritten Mid-Term and Final Exam"
+  },
+  {
+   "title": "評量方式",
+   "text": "☆\tGrading Policies: Video Report—10%; Attendance, Active Participation, Tests & Quizzes--30%; Mid-Term Exam—30%; Final Exam--30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. materials from the Internet\n2. Nation, P., & Malarcher, C. (2017). Timed reading for fluency. Sachse, TX: Seed Learning. (Volume 4)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

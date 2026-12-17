@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1004",
+ "name": "英語會話(一)",
+ "enName": "English Conversation I",
+ "teacher": "張文嘉",
+ "className": "兒英二A班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "The purpose of this course is to build students’ confidence in speaking English and enhance their conversational skills in daily and academic contexts. Through a variety of speaking activities and multimodal projects, students will be able to express opinions, respond to others, and participate actively in English conversations."
+  },
+  {
+   "title": "教材大綱",
+   "text": "W1 Course Overview\nW2 Online speaking test/ Introductions: show and tell\nW3 Free Talk\nW4 Shadowing and Dubbing\nW5 Storytelling: Techniques and Practice\nW6 Guided Discussion and Storytelling I\nW7 Guided Discussion and Storytelling II\nW8 Small Talk and Deep Conversations\nW9 Interview Skills: Techniques and Practice\nW10 Mock Interviews and Role-Play\nW11 Academic Discussion: Techniques and Practice\nW12 Academic Discussion: Opinion Sharing and Responding to Others\nW13 Academic Discussion: Debate\nW14 Podcast/Video Analysis and Brainstorming\nW15 Podcast/Video Production\nW16 Podcast/Video Project Sharing and Reflection\nW17 Self-Directed Learning: Online Speaking Test\nW18 Self-Directed Learning: AI and Speaking"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures\nDiscussions\nPresentations\nRole-play\nDebate"
+  },
+  {
+   "title": "評量方式",
+   "text": "In-class Speaking Activities (e.g., dubbing, role-play, academic discussions, and debates) 40%\nParticipation 10%\nMidterm Project: Storytelling 20%\nFinal Group Project: Podcast/Video Production 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Frazier, L., & Leeming, S. (2013). Lecture ready 3: Strategies for academic listening and speaking (2nd ed.). Oxford University Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備知識整合並運用跨域創新思維解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

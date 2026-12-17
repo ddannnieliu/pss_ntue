@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0998",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "陳彥衡",
+ "className": "教育7",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to motivate students into self-learning and leverage language learners to apply their knowledge in daily lives. Discussing and analyzing the novel will allow students to integrate listening, speaking, reading, and writing skills. The novel also broadens learners' cultural perspectives and concepts over various topics. Discussions about everyday life and global events will build students' confidence when they have opportunities to express themselves in English."
+  },
+  {
+   "title": "教材大綱",
+   "text": "week 01: Course introduction\nweek 02: Windmill & brainstorm\nweek 03: Introduction to stories\nweek 04: Frindle chapters 1+2\nweek 05: Frindle chapters 3+4\nweek 06: Frindle chapter 5\nweek 07 Frindle chapters 6+7\nweek 08: MIDPOINT\nweek 09: Frindle chapter 8\nweek 10: Frindle chapter 9\nweek 11: Frindle chapters 10+11\nweek 12: Frindle chapter 12 & Thanksgiving\nweek 13: Frindle chapters 13+14\nweek 14: Frindle chapter 15\nweek 15: Movie retrospective\nweek 16: FINAL & Christmas\nweek 17: Wrap-up\nweek 18: Extended discussion"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures will be given throughout the course. Group discussions will take place during plot discussion and analysis. Students will also have opportunities to practice icebreaking and other forms of oral communication."
+  },
+  {
+   "title": "評量方式",
+   "text": "Participation: 40%\nHomework: 30%\nAssignments: 10%\nFinal: 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Frindle by Andrew Clements [ISBN-13: 978-0689818769]"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

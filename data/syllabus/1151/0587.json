@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0587",
+ "name": "計算機網路",
+ "enName": "Computer Network",
+ "teacher": "陳永昇",
+ "className": "資二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程目標主要在培養具備基本的網路實務技術，然後進一步成為修習更專精網路課程的基石。課程內容首先將討論基本的數位通訊原理與網路架構，然後介紹網路通訊介面與設備規格及線材規格，網路的佈線與安裝，封包的格式與作業系統的網路設定等。課程以ISO的網路七層模型(OSI 7 Layer Model)為主軸，探討每ㄧ層的意義與對應的協定之運作原理。無線網路的媒體存取協定也是討論重點之一。此外，也會簡略探討網路管理、行動電話網路、資安、物聯網、感測網路、軟體定義網路等較進階的議題。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、網路基礎\n    資料通訊原理、網路架構、網路拓樸基礎、傳輸線路、網路設備、Internet的服務\n二、網路通訊架構與協定技術(OSI 7 Layer Model)\n    1.Physical Layer:資料傳輸理論基礎、編碼技術、傳輸媒體等\n    2.Data Link Layer: 錯誤控誤(Error control),流量控制(flow control),滑動視窗(Sliding window),多重存取(Multiple Access),CSMA/CD協定等\n    3.Network Layer: IP protocol, 壅塞控制(congestion control),繞徑協定(routing protocol)等\n    4.Transport Layer: TCP protocol, UDP, 服務品質(QoS)等\n    5.Session/Presentation/Application Layer:網路資訊安全(network security)技術與協定, PKI, 網管協定(如SNMP), multimedia傳輸協定等\n三、無線網路\n     CSMA/CA, IEEE 802.11 協定\n四、網路封包解析\n    wireshark 與packet tracer的使用\n五、網路建構與管理\n    子網路規劃，Switching技術，Routing protocol，Firewall，Proxy，SNMP\n六、行動電話網路(3G, 4G, 5G)\n七、Internet of Things\n八、Software Defined Networks\n九、常見的網路協定，如DNS、PPP、DHCP、FTP、HTTP等協定之探討\n十、網路安全： DES, RSA, 數位憑證等"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂解說；配合操作Wireshark/Packet Tracer軟體增進對封包傳送與網路設備運作的了解；\n第16週期末考；第17、18週彈性補充教學：研讀網路相關研究論文(論文主要來源：全國碩博士論文網)。"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時作業與平時測驗(20%)、課堂參與及報告（20%），期中考（30%），期末考（30%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 施威銘，最新網路概論，旗標\n2. 楊豐瑞，網路概論與實務，學貫\n3. 陳雲龍，電腦網路概論，全華\n4. William Stallings, Data and Computer Communications, Prentice-Hall,中譯本:滄海\n5. Andrew S. Tanenbaum, Computer Networks, Prentice-Hall,中譯本:東華\n6. Douglas E. Comer, Computer Network and Internets, Prentice-Hall,中譯本:全華\n7. Cisco Academy, https://www.netacad.com/\n8.王協源,陳永昇,柯志亨,思銳科技, Eestinet 網路模擬實驗與應用, 旗標出版"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

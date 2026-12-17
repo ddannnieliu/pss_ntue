@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "1086",
+ "name": "生涯諮商專題研究",
+ "enName": "Seminar in Career Counseling",
+ "teacher": "蔡松純",
+ "className": "心日碩12",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 個案研討, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 瞭解生涯諮商不同理論如何運用諮商技巧進而能應用於實務工作上。\n2. 熟悉重要的生涯諮商理論相關研究結果。\n3. 學習重要生涯諮商與評量之實作過程，介紹生涯測驗、生涯牌卡、生涯活動、生涯諮商應用之相關工具。\n4. 學習這門課程之後能靈活應用生涯理論、技巧與工具於諮商工作中。\n5. 學習這門課程之後能進行生涯議題之研究。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "主要教材：\nSteven D. Brown (Editor), Robert W. Lent (Editor) (2020). Career Development and Counseling: Putting Theory and Research to Work, 3rd Edition.\nSteven D. Brown (Editor), Robert W. Lent (Editor) (2013). Career Development and Counseling: Putting Theory and Research to Work, 2rd Edition.\n田秀蘭 (2015)。生涯諮商與輔導。臺北：學富文化。\n\n授課進度與週次安排會再公佈。"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授、小組報告、生涯諮商演練、生涯諮商案例討論與督導、生涯諮商測驗、牌卡、活動實施與解釋演練。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 期末個人生涯諮商實務報告(25%)\n2. 課堂教材閱讀報告(20%)(包括老師評分與同學評分)\n3. 個案演練與報告(30%)\n4. 課堂心得(15%)\n5. 課堂參與(10%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "參考文獻：\n田秀蘭、吳芝儀、王玉珍、楊育儀、林昱芳、劉怡佳 (2020)。生涯諮商：優勢、多元、全方位。臺北：心理。\nGysbers, N. C., Heppner, M. J., & Johnston, J. A. (2014). Career Counseling: Holism, Diversity andStrengths. (4th ed.) Alexandria, VA: American Counseling Association.\nSharf, R. S. (2013). Applying career development theory to counseling (6th ed). Belmont, CA: Thomson.\nSwanson, J. L., Fouad, N. A. (2020). Career Theory and Practice: Learning through Case Studies. (4nded.) Thousand Oaks, CA: Sage.\n與生涯諮商研究相關之期刊資料\n\tJournal of Career Assessment\n\tJournal of Vocational Behavior\n\tJournal of Applied Psychology\n\tJournal of Counseling Psychology\n\tThe Counseling Psychologist\n\tCareer Development Quarterly\n\tJournal of College Student Development\n\tJournal of Counseling and Development\n\tJournal of Multicultural Counseling and Development"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備心理學專業知識與能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備諮商心理學基礎知識與諮商專業素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備心理諮商相關研究之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備專業諮商倫理與人文關懷之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備獨立執行諮商與心理治療的專業能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元文化觀點的諮商能力與國際觀點",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

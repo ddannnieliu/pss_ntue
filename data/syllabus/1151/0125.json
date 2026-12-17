@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0125",
+ "name": "行銷理論與企劃實務專題",
+ "enName": "Marketing Theory and Practice",
+ "teacher": "林詠能,邱明慧",
+ "className": "文創系EMBA週末假日班碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程結合行銷學理論、實務與個案研究，以培養文化創意產業行銷之研究能力，與進入職場所應具備之行銷管理技能如市場調查、競爭分析、消費者調查、行銷計劃書的撰寫、行銷活動的執行等等。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、何謂行銷？行銷研究、行銷與策略\n二、行銷外部宏觀分析—個案教學\n三、文創產業的市場區隔、消費者行為分析\n四、文化產業品牌塑造—A&R\n五、行銷產品、定價、促銷、通路、參與人員、過程、體驗(7P)策略\n六、數據行銷或社群行銷實務分享\n七、客戶旅程與行銷4C\n八、科技新趨勢—行銷人員如何運用生成式AI\n九、期末簡報—利用AI協作，提出一份文創專案、產品的行銷企畫書"
+  },
+  {
+   "title": "實施方法",
+   "text": "授課、個案教學、分組討論、實作報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率與課堂討論參與度15%、期中報告40%、期末報告45%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "許恬寧譯、Anita Elberse (2014) 超熱賣商品的秘密。台北：大塊。\n鄭毓煌（2024）科特勒經典行銷學：一本掌握「現代行銷學之父」菲利浦‧科特勒完整行銷理論及重點。台北：商周。\n林步昇譯、Philip Kotler（2021）行銷5.0。台北：天下雜誌。\nElberse, A. (2008). Should you invest in the long tail?. Harvard business review, 86(7/8), 88.\nHannagan, T.J. (1992) Marketing for the Non-profit Sector. Hampshire: MacMillan Press.\nHill, E. et al. (1995) Creative Arts Marketing. Oxford: Butterworth Heinemann.\nKolb, B.M. (2000) Marketing Cultural Organizations: new strategies for attracting audience to classical music, dance, museums, theatre and opera. Dublin: Oak Tree Press.\nKotler, P. and Armstrong, G. (2022) Marketing: an introduction. New Jersey: Prentice Hall.\nKotler, P. and Kotler, N. (1998) Museum Strategy and Marketing. San Francisco: Jossey-Bass.\nOxford College (2026). How Marketers Use Generative AI. https://blog.oxfordcollegeofmarketing.com/2026/04/01/how-marketers-use-generative-ai/.\n\n個案\n邱明慧，胡昌亞（2021）。英雄或殺手？個案編號10-BC-04。台北：政大商管個案中心。\n邱明慧，胡昌亞（2022）。情非得已戲院生存之道，個案編號11-CC-01。台北：政大商管個案中心。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "企業管理觀念知識與技術能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

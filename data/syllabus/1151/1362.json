@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1362",
+ "name": "創作工作室/媒材研究（一）",
+ "enName": "Studio: Medium and Media  I",
+ "teacher": "陶文岳",
+ "className": "藝設碩一（藝創、工創組）",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "「媒材研究」的第一學期以研究、探索各種「媒材」在當代藝術的發展。目的在學習研究的方法，並透過這些方法去體認當代藝術中各種媒材的質感及應用的可能性，並作為自己在藝術創作中多元開發與論述的優勢基礎。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、\t前言。媒材就是一切；一切就是媒材\n二、\t文件大展、Muster雕塑展與威尼斯雙年展分析介紹與研究\n三、\t各屆台北雙年展的分析介紹與研究\n四、\t媒材在當代藝術扮演的角色與發展\n  1.\t寫實與抽象的對話\n  2.\t東方與西方的對話\n  3.\t古典與前衛的對話\n五、\t造形和「媒材」的關係探討\n  1.\t「Collage」拼貼藝術分析討論與研究\n  2.\t「Assemblage」集合藝術分析討論與研究\n  3.\t「Objec」現成物藝術分析討論與研究\n六、\t色彩和「媒材」的關係探討\n  1.\t增添和緒減\n  2.\tPush and Pull\n  3.\t力量、張力和均衡\n七、\t空間和「媒材」的關係探討\n  1.\t形體和空間\n  2.\t兩度和三度空間的關係\n  3.\t空間之直覺的組織\n  4.\t空間之有意義的組織"
+  },
+  {
+   "title": "實施方法",
+   "text": "一、\t上課討論與表現\n二、\t作品表現\n三、\t展覽實務"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、\t上課討論與表現\n二、\t作品表現\n三、\t展覽實務"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "一、The Avant－Garade in Exhibition  Bruce Altshuler\n      Harry N﹒Abrams Inc﹒Publisher  1994\n二、Collage，Assemblage，and the found Object\nDiane Waldman  Harry N﹒Abrams Inc﹒Publisher  New York  1992\n三、The Art of Seeing   Paul Zelanski   Mary Dat Fisher  2nd Edition 1994\n四、The Anti－Aesthetic ， Essays on Postmodern Culture  Hal Foster\nBay Press，Seattle，Washington  1983\n五、美學的經濟。 詹偉雄著（2005）；  台北：風格者出版社\n六、複合媒體。  廬明德著（1992）：  台中：台灣省立美術館。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備藝術創作專業發展與實踐之能力，並具創造思考、反省思辨與創新轉化的專業態度與能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "發展學生多元思考能力，培養具跨領域學習知能及人文關懷意識。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生具備藝術與造形設計之專業倫理、跨領域團隊合作之專業能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

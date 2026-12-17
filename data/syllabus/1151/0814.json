@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0814",
+ "name": "普通生物學(一)",
+ "enName": "General Biology(Ι)",
+ "teacher": "梅惠卿",
+ "className": "自一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "介紹生物細胞之構造與功能、自然界的能量循環、細胞週期、遺傳學、分子生物學之原理，以及病毒、微生物、真菌多樣性，藉由認識生物本身與自然界，體會生命彼此間環環相扣的關係，進而產生對自然界的尊重與關懷。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程連結 https://meet.google.com/upd-sjdu-jpu\n\n1. The chemistry of organic molecules\n2. Cell structure and function\n3. Membrane structure and function\n4. Metabolism: energy and enzymes\n5. Photosynthesis\n6. Cellular respiration\n7. The cell cycle and cellular reproduction\n   Mid-term examination\n8. Mendelian patterns of inheritance\n9. Molecular biology of the gene\n10. Darwin and evolution\n11. Taxonomy, systematics, and phylogeny\n12. Viruses, bacteria, and archaea\n13. Fungi evolution and diversity\n  Final Examination"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講解授課，觀賞相關影片"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課態度及出席 10%\n平時考試、作業   20%\n期中、期末考試 各佔35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Sylvia S. Mader, Michael windelspecht. Biology 14th edition, 2024\n2. Campbell, et al. Biology, a global approach. 11th edition 2018"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

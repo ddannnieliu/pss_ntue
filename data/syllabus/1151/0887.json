@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0887",
+ "name": "管樂合奏(三)",
+ "enName": "Wind Ensemble III",
+ "teacher": "林慶俊",
+ "className": "音一甲至音四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "提升室內樂演奏能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Mozart Woodwind Quintet"
+  },
+  {
+   "title": "實施方法",
+   "text": "分組排練"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率\n音樂會"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Mozart Woodwind Wuintet"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

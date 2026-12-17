@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0850",
+ "name": "科學教育專題討論(一)",
+ "enName": "Seminar on Science Education",
+ "teacher": "周金城,邱美虹",
+ "className": "自科博1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t能了解科學教育相關心理學理論與科學教育教學與評量相關面向\n2.\t能夠分析與評論科學教學設計背後的心理學基礎。\n3.\t探討國內外科學教育的重要議題及發展趨勢"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第01周 課程簡介\n第02周Humanistic Theories in Science Education (I)\n第03周Humanistic Theories in Science Education (II)\n第04周Humanistic Theories in Science Education (III)\n第05周Behaviourist Theories in Science Education (I)\n第06周Behaviourist Theories in Science Education (II)\n第07周Behaviourist Theories in Science Education (III)\n第08周Cognitivist Theories in Science Education (I)\n第09周Cognitivist Theories in Science Education (II)\n第10周Cognitivist Theories in Science Education (III)\n第11周Constructivist Theories in Science Education (I)\n第12周Constructivist Theories in Science Education (II)\n第13周Constructivist Theories in Science Education (III)\n第14周Intellectually-Oriented and Skill-Based Theories in Science Education (I)\n第15周Intellectually-Oriented and Skill-Based Theories in Science Education (II)\n第16周Intellectually-Oriented and Skill-Based Theories in Science Education (III)\n第17周 彈性課程：學生論文進度與主題討論\n第18周 彈性課程：學生論文進度與主題討論"
+  },
+  {
+   "title": "實施方法",
+   "text": "主要以討論與講述式方式進行，並讓學生進行課堂報告。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 課堂參與口頭報告與評析60%\n2. 期末報告\t 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tAkpan, B., & Kennedy, T. J. (Eds.). (2020). Science education in theory and practice: An introductory guide to learning theory (Corrected publication 2021). Springer. https://doi.org/10.1007/978-3-030-43620-9\n2.\tAkpan, B. (Ed.). (2017). Science education: A global perspective. Springer. https://doi.org/10.1007/978-3-319-32352-7\n3.\tThomas, G. P., & Boon, H. J. (Eds.). (2023). Challenges in science education: Global perspectives for the future. Palgrave Macmillan. https://doi.org/10.1007/978-3-031-18092-7\n4.\tTeo, T. W., Tan, A.-L., & Ong, Y. S. (Eds.). (2020). Science education in the 21st century: Re-searching issues that matter from different lenses (Corrected publication 2021). Springer. https://doi.org/10.1007/978-981-15-5155-0"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備自我提升科學教育學習能力，並進行國際學術交流，與國際科學教育領域接軌。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

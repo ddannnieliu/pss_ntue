@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0173",
+ "name": "互動跨平台前端工程開發",
+ "enName": "Interactive Cross-Platform Front-End Engineering Developments",
+ "teacher": "俞齊山",
+ "className": "玩遊一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "結合理論與實務，提升學生前後端工程進階能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "進階前端UI/UX流程練習\n跨平台前端互動概念\nAPI設計\nDocker/Container實作\n後台開發\n專案開發練習"
+  },
+  {
+   "title": "實施方法",
+   "text": "上課操作與講解"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席\n實作\n口頭報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "自行準備投影片"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與研發的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合研究與合作協調素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "擁有研發互動環境與產品的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

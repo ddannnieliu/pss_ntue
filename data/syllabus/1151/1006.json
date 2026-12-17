@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1006",
+ "name": "英國文學概論：中古時期至十八世紀",
+ "enName": "Introduction to English Literature: From the Middle Ages to the Eighteenth Century",
+ "teacher": "賴維菁",
+ "className": "兒英二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to give a brief introduction to English literature from the Middle Ages to the Eighteenth Century.  Through the course, students may acquire a systematic understanding of the historical and social context of English literature; they may also read some canonical (i.e. anthologized) poems, plays, fiction, and essays selected from the rich pool of English literature. Students’ preview and enthusiastic participation in class are required."
+  },
+  {
+   "title": "教材大綱",
+   "text": "This is merely a tentative schedule. The finalized version will be given at the first class.\nweei 1\nOrientation\nThe Middle Ages (to ca. 1485)\nweek 2\nBeowulf\nweek 3\nSir Gawain and the Green Knight\nweek 4\nSir Gawain and the Green Knight\nweek 5\nA brief introduction to \"The General Prologue\"\n“The Miller’s Tale” from The Canterbury Tales by Geoffrey Chaucer\nweek 6\nThe Sixteenth Century (1485—1603)\nA stanza from Edmund Spenser's The Faerie Queene\nweek 7\nEnglish sonnets and William Shakespeare\nweek 8\nmid-term exam\nThe balcony scene from Romeo and Juliet\nweek 9\nA Midsummer Night's Dream by William Shakespeare (v)\nweek 10\nDoctor Faustus by Christopher Marlowe\nweek 11\nThe Early Seventeenth Century (1603—1660)\n“A Valediction: Forbidding Mourning” by John Donne\nweek 12\nA brief introduction to John Milton's Paradise Lost\nBook 9 from Paradise Lost\nweek 13\nBook 10 from Paradise Lost by John Milton\nweek 14\nThe Restoration and the Eighteenth Century (1660—1785)\n\"The Aims of the Spectator\" by Joseph Addison\nweek 15\nThe Rape of the Lock by Alexander Pope\nweek 16\nFinal exam\nweek 17\nSelf-directed learning\nweek 18\nself-directed learning"
+  },
+  {
+   "title": "實施方法",
+   "text": "lecture, discussion, video-watching"
+  },
+  {
+   "title": "評量方式",
+   "text": "2 exams 50 %; in-class assignments 30%; class participation 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "The reading articles are from Norton Anthology of English Literature (11th edition)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

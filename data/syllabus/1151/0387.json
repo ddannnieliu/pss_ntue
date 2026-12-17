@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0387",
+ "name": "英語口語表達",
+ "enName": "Oral English Training",
+ "teacher": "盧欣宜",
+ "className": "語創系1、2、3、4年級",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程擬透過大量的英語會話的口語練習，配合不同主題單元進行主題式討論。授課教師每週挑選適合主題的材料，(一)引導學生用英語進行日常會話溝通，(二)能簡單表達自己想法，(三)可以介紹自己自身經驗與敘述故事，(四)培養學生英語口說能力與信心，(五)進而讓學生可以將所學技巧應用到日常生活中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程每週會安排一個討論主題，課程討論的主題包括以下幾類，視需求及實際上課進度增減：\nFood and cooking\nLeisure time/holidays\nSports and games\nTransportation and travel\nInvention and gadgets\nThe environment (movies/music)\nNews and current events\nEntertainment and art\nComedy and humor\nEducation\nCity life\nAdvertising"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂討論活動\n個人或小組活動\n辯論\n主題討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance and participation\t\t\t \t\t20%\nTalk show\t\t\t\t\t\t\t20%\nDebates\t\t\t\t\t\t\t\t20%\nTopic discussion and presentation\t\t\t\t20%\nFinal Oral Exam\t\t\t\t\t\t\t20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "自編講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備語文創作與表達專業能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備語文跨域創新應用之素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備宏觀思考與獨立思辨精神",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

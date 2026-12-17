@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0692",
+ "name": "教育研究法",
+ "enName": "Research Methods in Education",
+ "teacher": "吳君黎",
+ "className": "幼碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 認識教研究的典範與取向。\n2. 熟悉研究計畫的設計與執行步驟。\n3. 運用教育研究法的核心知能評論研究論文和撰寫研究計畫書。\n4. 培養從事教育研究應有的專業倫理與態度。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 教育研究的典範轉移與取向綜覽\n2. 問題意識與研究問題\n3. 文獻查找、探討與資料引用\n4. 研究對象與抽樣設計\n5. 研究工具發展與資料蒐集\n6. 資料處理與分析\n7. 常用研究取向之介紹與論文導評析\n8. 研究計畫書架構與書寫\n9. 學術研究倫理"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授、課堂實作與分享、實例討論、小組任務分享"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 學習態度 (20%)\n2. 課堂實作與分享 (20%)\n2. 個人作業(閱讀省思及論文評述) (35%)\n3. 團體研究計畫的發展歷程與成果報告 (25%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Fraenkel, J.R., Wallen, N.E., & Hyun, H.H.（2021）。教育研究法：研究實務與設計（第三版）（楊孟麗、謝水南譯）。心理出版社。\n2. 畢恆達（2020）。教授為什麼沒告訴我（2020進化版）。小畢空間出版社。\n3. American Psychological Association (2020). Publication manual of the American Psychological Association (7E). American Psychological Association.\n4. Babbie, E.R. (2021）。社會科學研究方法（15版）（林秀雲譯）。雙葉。\n5. Harber et al. (2025). USing AI in Academic Writing and Research. Palgrave Macmillan."
+  }
+ ],
+ "core": [
+  {
+   "competency": "探究、運用與轉化專業知識，以規劃與評估專業方案。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "進行獨立或合作性研究。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "信守專業與學術倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

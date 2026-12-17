@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0538",
+ "name": "兒童生長與發展",
+ "enName": "Children Growth and Development",
+ "teacher": "蔡曉薇",
+ "className": "特療碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 了解兒童生理、心理、社會/情緒等能力與行為的發展\n2. 了解兒童在不同階段的成長與發展特徵或任務\n3. 從實務工作者角度看兒童發展資料的臨床應用價值與問題。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週\t課程介紹、小組報告方式與導論\n第二週\t年齡與發展進程、社會情緒發展\n第三週\t氣質與教養\n第四週\t領域發展: 0-2 m\n第五週\t領域發展: 2-4 m\n第六週\t領域發展: 4-8 m\n第七週\t領域發展: 8-12 m\n第八週\t領域發展: 12-16 m\n第九週\t領域發展: 16-20 m\n第十週\t領域發展: 20-24 m\n第十一週\t領域發展: 24-30 m\n第十二週\t領域發展: 30-36 m\n第十三週\t領域發展: 36-42 m\n第十四週\t領域發展: 42-48 m\n第十五週\t領域發展: 48-54 m\n第十六週\t領域發展: 54-60 m\n第十七週        兒童發展中心參訪(日期待確定)\n第十八週        親子館參訪(日期待確定)"
+  },
+  {
+   "title": "實施方法",
+   "text": "教師講授、小組討論及口頭報告。\n主動參與小組合作討論及口頭報告。\n參訪"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與與討論 40%\n主題報告 40%\n出席, 參訪反思 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "• McLean, M. E., Wolery, M., & Bailey, D. (2004). Assessing infants and preschoolers with special needs (3rd ed.). Pearson.\n• Shaffer, D. R.（1996）. Developmental psychology: Childhood and adolescence. Pacific Grove, CA: Brooks/Cole.\n• Squires, J., Twombly, E., Bricker, D., & Potter, L. (2009). ASQ-3 user's guide. Brookes Publishing.\n• U.S. Department of Health and Human Services & U.S. Department of Education (2014). Birth to 5: Watch Me Thrive! A primary care provider's guide for developmental and behavioral screening.    https://www.acf.hhs.gov/sites/default/files/documents/ecd/pcp_screening_guide_march2014.pdf\n• Vitrikas, K., Savard, D., & Bucaj, M. (2017). Developmental delay: When and how to screen. American Family Physician, 96(1), 36–43.\n• 蘇建文等（2002）：發展心理學。台北：心理出版社。\n• 雷庚玲、黃世諍、許功餘 (2002)。情緒、氣質與親子關係。台北：信誼。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "掌握早期療育趨勢與相關議題",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "追求專業發展與在地關懷",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

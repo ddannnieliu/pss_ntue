@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "1457",
+ "name": "資訊科技軟體應用",
+ "enName": "Information Technology Software Application",
+ "teacher": "許揚",
+ "className": "全校大一通識課程數位科技與傳播領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "High-level programming languages (such as Python, C++, C#, Java, etc.) form the foundation of modern information technology. To write and develop programs efficiently, it is necessary to utilize Integrated Development Environment (IDE) software. This course will guide students in an easy and straightforward manner to learn and understand how to operate and use these software development tools, including IDEs and the Python Interpreter. (Teaching from scratch with no prior programming experience or foundation required, and the course pace and difficulty will be adjusted appropriately based on students' learning progress.)"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1．PyCharm for Python\nOptional:\n2．Visual Studio for C++\n3．Eclipse for Java"
+  },
+  {
+   "title": "實施方法",
+   "text": "The instruction will be primarily lecture-based with operational demonstrations by the instructor, supplemented by students' post-class self-practice and experimentation."
+  },
+  {
+   "title": "評量方式",
+   "text": "The final project consists of an individual work exhibition and presentation, while the midterm is a simple written test (to be held depending on the course progress and students' learning status)."
+  }
+ ],
+ "core": [
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

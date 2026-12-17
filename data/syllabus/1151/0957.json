@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "0957",
+ "name": "英語語音學理論與實踐",
+ "enName": "English Phonetics: Theory and Practice",
+ "teacher": "林盈妤",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG17 夥伴關係, SDG4 優質教育, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to connect the fundamental theories in English Phonetics with real use of language. The goals are (1) to apply English Phonetics theories in pronunciation improvement and self-correction (2) to help the students advance phonetic skills in English pronunciations and teaching methods."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1 Introduction: Course Syllabus\nWeek 2 English words and sentences\nWeek 3 English words and sentences; group discussion\nWeek 4 Stress\nWeek 5 Stress pattern; read-aloud activity\nWeek 6 Stress rules\nWeek 7 Stress rules; group discussion\nWeek 8 Independent study\nWeek 9 Midterm review: progress report\nWeek 10 Intonation\nWeek 11 Intonation; group discussion\nWeek 12 Target tones\nWeek 13 Target tones; group discussion\nWeek 14 Performance exercises\nWeek 15 Linguistics Phonetics; group activity\nWeek 16 Read-aloud workshop\nWeek 17 Independent study\nWeek 18 Final presentation"
+  },
+  {
+   "title": "實施方法",
+   "text": "In this EMI course on English Phonetics, the students will advance their research and teaching abilities through the learning of English phonetics and acquire how phonetic theories and approaches are applied in language acquisition and education studies. Through the lectures, group discussions, pronunciation exercises, read-aloud activities, workshops, independent study, and presentations, the students will practice on English pronunciation skills, improve their own pronunciation, develop their research proposal gradually, and present their final project based on useful analytic approaches and resources in oral skills."
+  },
+  {
+   "title": "評量方式",
+   "text": "Class Participation (30%): Attendance and in-class participation and discussion\nMid-term review (20%)\nFinal Project presentation (30%)\nFinal Research Paper (20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Learning resources:\n\nPRIMARY READING:\nLadefoged, Peter & Keith Johnson. 2011. A Course in Phonetics. 6th ed. International Student Edition. Boston: Wadsworth Cengage Learning.\n\nCelce-Murcia, Marianne, Donna Brinton, and Janet Goodwin. Teaching Pronunciation: A Reference for Teachers of English to Speakers of Other Languages. Cambridge: Cambridge University Press, 1996.\n\nLanguage Files. 12th Edition. Ohio State University Press\n\nFromkin, Victoria et al. (2010). Linguistics: An Introduction to Linguistic Theory. Blackwell Publishing.\n\nPHONETIC DICTIONARIES:\nJones, Daniel, James Hartman, Jane Setter, and Peter Roach. English Pronouncing Dictionary. 17th ed. Cambridge: Cambridge University Press, 2006.\n\nWells, John. Longman Pronunciation Dictionary.3rd ed. Harlow: Pearson ESL, 2008.\n\n (Other materials will be announced in class.)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫溝通協調及問題解決能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元的國際宏觀視角及研究問題與分析資料之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語專業自我成長之終身學習與研究發展之精神",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

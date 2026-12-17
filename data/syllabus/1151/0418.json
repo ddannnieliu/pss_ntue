@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0418",
+ "name": "體育課程概論",
+ "enName": "Introduction of physical education curricula",
+ "teacher": "鐘敏華",
+ "className": "雙語教學次專長-體育系D模組專班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives\nTo have students:\n1.\tUnderstand a variety of physical education curriculum models, strengths/ weaknesses.\n2.\tBecome knowledgeable of current physical education literature, issues and trends of teaching in the primary level.\n3.\tBe able to present in verbal and written form position statements the focus on current issues in primary physical education."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Class Agenda\nOverview Value Orientations\n  Sport Education model\nFitness Education model\nOutdoor Education model\nTeaching Game for Understanding model (TGFU)\nPresentations/ Peer teachings"
+  },
+  {
+   "title": "實施方法",
+   "text": "lecture，discussion，peer teaching，and reflaction"
+  },
+  {
+   "title": "評量方式",
+   "text": "Model Program (Group) 40%\nClass Presentation/ Peer teachings (personal) 40%\nIn Class Participation 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Required Reading\nJewett, Bain, and Ennis (1995). The curriculum process in physical education. IL, Champaign: Human\nKinetics.\nSiedentop, D., Hastie, P., and Van Der Mars, H. (2019). Complete Guide to Sport Education. IL,\nChampaign: Human Kinetics."
+  }
+ ],
+ "core": [
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以規劃素養導向課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備任教領域/群科/科目所需的專門知識與學科教學知能，以進行教學。",
+   "type": "系級核心能力"
+  }
+ ]
+}

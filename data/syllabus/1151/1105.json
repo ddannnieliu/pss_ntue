@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1105",
+ "name": "單簧管(一上)",
+ "enName": "Clarinet I",
+ "teacher": "林慶俊",
+ "className": "音碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "提升演奏能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Mozart k622"
+  },
+  {
+   "title": "實施方法",
+   "text": "個別課"
+  },
+  {
+   "title": "評量方式",
+   "text": "術科考試"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Rose 40 studies"
+  }
+ ],
+ "core": [
+  {
+   "competency": "2.美感鑑賞能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

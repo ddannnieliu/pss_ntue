@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "1028",
+ "name": "二十世紀音樂作品分析(上)",
+ "enName": "Twentieth-Century Music",
+ "teacher": "邱妍甯",
+ "className": "音三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "核心理論之掌握： 熟練運用半音階導進、音級集合理論（Pitch-class Set Theory）與十二音列矩陣（12-Tone Matrix）等分析工具。\n1.\t美學脈絡之梳理：深究從晚期浪漫調性極限、印象主義、表現主義至第二維也納樂派之美學演進與哲學思潮。\n2.\t音樂作品寫作與研討：培養20世紀音樂風格寫之能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "上學期\n課程導論：調性的極限與意志的張力\n過渡期風格：世紀末的聲響擴張\n印象主義（一）：德布希的中心音與音階\n印象主義（二）：德布希晚期織體解構\n拉威爾（一）：新古典形式與調式轉調\n拉威爾（二）：精緻室內樂織體\n表現主義（一）：自由非調性的誕生\n表現主義（二）：聲響與戲劇張力\n音級集合理論實踐 (Pitch-class Set Theory)\n荀白克：十二音列體系的確立\n荀白克：大型形式中的序列\n貝爾格（一）：過渡期的晚期浪漫殘影\n貝爾格（二）：序列中的情感與符號\n魏本（一）：極簡格言與音程密度\n魏本（二）：鏡像對稱與序列精鍊\n\n下學期\n史特拉汶斯基（一）：原始主義與節奏革命\n史特拉汶斯基（二）：新古典主義轉型\n巴爾托克（一）：民俗調式與微觀音響\n巴爾托克（二）：幾何對稱與軸心系統\n亨德密特與實用音樂\n法國六人組與新古典主義\n美國現代主義（一）\n美國現代主義（二）\n全面序列主義（Total Serialism）\n梅湘：有限移位調式與節奏理論\n機遇音樂與預置鋼琴\n聲響物理與管樂/獨奏現代語彙\n微複調與聲響音樂\n頻譜音樂與極簡主義\n期末專題成果發表與綜合研討"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講解、風格寫作"
+  },
+  {
+   "title": "評量方式",
+   "text": "•\t課堂出席與討論30% (出席要求：勿無故遲到或早退。如需請假，請務必提前依學校規定辦理。)\n•\t期中作品發表 40%\n•\t期末作品30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "•\t高惠宗。 《20世紀音樂的理論、發展與分析：從貝多芬到後現代》。臺北市：文華圖書館花園，2012。\n•\tStraus, Joseph N. Introduction to Post-Tonal Theory. 4th ed. New York: W. W. Norton & Company, 2016.\n•\tPerle, George. Serial Composition and Atonality: An Introduction to the Music of Schoenberg, Berg, and Webern. 6th ed. Berkeley: University of California Press, 1991.\n•\tMachlis, Joseph. Introduction to Contemporary Music, 1979.\n•\tMorgan, Robert P. Twentieth-Century Music: A History of Musical Style in Modern Europe and America. New York: W. W. Norton & Company, 1991.\n•\tTaruskin, Richard. The Oxford History of Western Music: Volume 4 & 5 (The Early/Latter Twentieth Century). Oxford: Oxford University Press, 2005."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

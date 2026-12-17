@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "1487",
+ "name": "音樂賞析",
+ "enName": "Music Appreciation",
+ "teacher": "郭嘉琳",
+ "className": "全校大二到大四通識課程藝術美感與設計領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程為學生培養欣賞音樂應具備的基礎常識與概念，包括：樂曲的類型、樂曲時代背景與脈絡、對作曲家的認識與其作品風格等。\n範圍從巴洛克至20世紀初期的西洋音樂史發展，從中挑選具代表性的經典作品，做導讀，聆賞及課堂討論， 透過修習本課程, 除了培養學生的藝術品味與對古典音樂的興趣。對於部分已有音樂基礎並想進一步學習的同學們, 也能透過課後自我學習方式,具備對樂曲詮釋與解讀的能力。\n除此之外，學期間會有數週，透過課堂活動單元，例如小組報告、校外來賓來課堂分享、班上同學的樂器示範與示範等活動、音樂會分享，將學習範圍延伸到認識樂器、流行音樂、音樂劇/音樂電影的欣賞。\nGoal and Content:\nThis course aims to cultivate students' foundational knowledge for listening to music. Students will explore music compositions through their historical and cultural backgrounds, forms, styles, and major composers. Spanning from the Baroque era to the early 20th century, the instructor will select representative and well-known pieces for guided listening and interpretations.\nAdditionally, several weeks will be dedicated to classroom activities such as group presentations, guest lectures, instrumental demonstrations by classmates, and sharing experiences from attending concerts. These activities aim to broaden the learning scope to include the recognition of musical instruments, popular music, musicals, and film music."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.Introduction\n2. Appreciation of Hollywood Musical Films   音樂電影欣賞\n3.小品欣賞與認識交響樂團\n4.Chamber Music ：認識室內樂。 韋瓦第 :「四季」小提琴協奏曲。 Vivaldi's \" Four Seasons\"\n5. Yo-Yo Ma's  Documentary 馬友友的巴哈靈感計畫\n6. Classical Era 1 ( 古典時期的三位最知名的大作曲家) : 海頓, 莫札特、貝多芬 / 影片欣賞與討論. Hydan, Mozart and Beethoven\n7.清明連假\n8.浪漫樂派經典小品介紹\n 9- 13: Student Presentations  學生小組報告與展演\n14.二十世紀音樂\n15.百老匯音樂劇\n16.總結"
+  },
+  {
+   "title": "實施方法",
+   "text": "教師講授, 分組報告, 影片欣賞,   參加一場實體音樂會(live)\nlectures, group presentations and demonstration, attending a concert and video appreciation."
+  },
+  {
+   "title": "評量方式",
+   "text": "出席與參與度( 40%)\n小組報告 (30%)\n個人期末音樂會作業,  課堂Q&A ( 30%)\nAttendance and class participation (40%)\nGroup presentation or demonstration (30%)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

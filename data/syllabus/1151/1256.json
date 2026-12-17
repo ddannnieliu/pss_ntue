@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1256",
+ "name": "國小自然科學實驗教學",
+ "enName": "Teaching for the Elementary School Science Experiments",
+ "teacher": "周金城,鄭宏文",
+ "className": "自然系專班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. Students can describe the content of the elementary science textbook unit.\n2. Students can describe the experimental content of the elementary science textbook unit.\n3. Students can correctly operate the teaching aids of elementary school science experiments.\n4. Students can analyze the common mistakes made by elementary school students in the operation of science experiments.\n5. Students can analyze common misconcepts in science experiments of elementary school students."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 01  Introduction to Physics and Earth Sicence of Elementary Schools\nWeek 02  The movement of the sun-1”: the apparent solar motion in one day.\nWeek 03  The movement of the sun-1”: the apparent solar motion in a year.\nWeek 04  Time measurements-1”: pendulum and time measurements.\nWeek 05  Time measurements -2”:measurements, records and analysis.\nWeek 06  Simple circuit-1”: connections of batteries.\nWeek 07  Simple circuit-2”: connections of bulbs\nWeek 08  Stars in the sky-1”: where is Polaris, how to identify constellations\nWeek 09  Stars in the sky-2”:Sun, moon and stars\nWeek 10  Introduction to biology and chemistry of Elementary Schools\nWeek 11 Unit 1: Comparing Dissolved Amounts, Unit 2: Growing Vegetables\nWeek 12 Unit 4: The Life of Insects, Unit 6: Planting Plants\nWeek 13 Unit 3: Experiments on Aquatic Plants, Unit 5: Observation of Plant Structure,\nWeek 14 Unit 14 Causes of food spoilage Unit 15 Iron rusting\nWeek 15 Unit 7: Manufacturing and testing of oxygen in, Unit 8: manufacturing and testing of carbon dioxide in\nWeek 16 Unit 12: Use litmus paper to test the acid-base of aqueous solution, Unit 13: Homemade red cabbage juice acid-base indicator\nWeek 17 Unit 11: Animal Appearance Unit 10: Animal Classification Chart Operation\nWeek 18 Unit 9 Simulating arm straightening and bending, Unit 16: Observing and making a model of a water strider"
+  },
+  {
+   "title": "實施方法",
+   "text": "It is mainly carried out by hands-on operation of experimental equipment, and students are grouped to operate and record."
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\tHomework and Classroom Participation 70%.\n2.\tMidterm report 15%\n3.\tFinal term report 15%,"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\t三到六年級上下學期康軒版國小自然科學課本。\n2.\t三到六年級上下學期南一版國小自然科學課本。\n3.\t三到六年級上下學期翰林版國小自然科學課本。\n4.\thttps://cirn.moe.edu.tw/ -->教育資源-->國小數位教材教法-->影音專區-->自然\n5.\t自編講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

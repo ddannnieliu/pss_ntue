@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0977",
+ "name": "學科內容與語言整合學習：課程設計與實務",
+ "enName": "Content and Language Integrated Learning: Course Design and Practice",
+ "teacher": "陳錦芬",
+ "className": "兒英夜碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 自主學習, 專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "Fully understand different types of bilingual education implemented globally.\nDeeply explore the CLIL in terms of theories , implementation patterns, teaching activities, and assessment.\nScrupulously analyze the appropriateness and feasibility of CLIL in Taiwan's education contexts"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1-2 Shopping week；Policies and Implementation of Taiwan’ Bilingual Ed.\n12-year National Curriculum & Guidelines\nWeek 3-4 Theoretic Basis of BE: Language Acquisition & Incidental Learning (G1、G2)\nWeek 5-6\tBilingual Education, Canada & USA (G3、G4)\n\tCLIL in Europe: Eurydice European Unit, 2006) (G5)\nWeek 7-8\tTeaching strategies of bilingual instruction (Life experience, inquiry instruction, hands-on activities, & multimedia) (G6)\nWeek 8-9吳璧純教授 (Video, 生活課程特色與主題教學設計 (一)(二)\nWeek 10-11  Case studies 生活  綜合活動 (活動設計理念)\nWeek 12-13 \tCase studies  健康 視覺藝術 音樂 (教學策略分析)\nWeek 14-15  Format and practice of bilingual lesson plan.\n     (https://cirn.moe.edu.tw/Module/index.aspx?sid=1192\nWeek 16-18 \tFormat and practice of bilingual lesson plan.\n6/30  交final paper\n[Teaching samples recommended]\n勝利綜合(Integrated) https://fune.ntue.edu.tw/main/Example/detail?id=13\t       \t宜蘭中興生活(Life)  https://fune.ntue.edu.tw/main/Example/detail?id=61\n大勇體育(PE) https://fune.ntue.edu.tw/main/Example/detail?id=56\n新竹實小(Science) https://fune.ntue.edu.tw/main/Example/detail?id=63\n慈濟健康(Health) https://fune.ntue.edu.tw/main/Example/detail?id=67"
+  },
+  {
+   "title": "實施方法",
+   "text": "group discussion, weekly presentation, practical lesson plan and demonstration"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\tFeedback on life education speeches (30%)\n2.\tONE UNIT Lesson plan (詳案) 30%\n3.\tTeaching demonstration 30%\n4.\tPresentation rate 10"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "蔡清華 (2021)。台灣當前提升中小學生英語力的教育政策與推動策略初探。雙語教學理論與實務。國北教大，南一出版。\n陳錦芬 (2021)。雙語教育之緣起、理念與實施。雙語教學理論與實務。國北教大，南一出版。\nCoyle, D., Hood, P., & Marsh, D. (2010). Content and language integrated learning. Cambridge University Press.\nDale, L. & Tanner, R. (2012). CLIL activities. Cambridge handbooks for language teachers.\nKloss, H. (1998). The American bilingual tradition: Language in education. McHenry, IL: Center for Applied Linguistics and Delta Systems.\nEurydice European Unit. (2006). Content and language integrated learning (CLIL) at school in Europe. Brussels: The European Commission.\nSwain, M. & Lapkin, S. (1981). Bilingual education in Ontario: A decade of research. Ontario, Canada: Ontario Government Bookstore"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元的國際宏觀視角及研究問題與分析資料之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備對英語專業自我成長之終身學習與研究發展之精神。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

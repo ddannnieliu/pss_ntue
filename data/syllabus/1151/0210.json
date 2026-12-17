@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "0210",
+ "name": "學習理論與策略",
+ "enName": "Learning Theories and Strategies",
+ "teacher": "林柏翰",
+ "className": "學習國際碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives: Teaching is based on different learning theories. Understanding the principles of learning and different learning strategies based on these principles will significantly increase one’s reservoir of teaching methods.  After successfully completing this course, you will be able to:\n•\tUnderstand the thoughts and rationales behind different learning theories\n•\tKnowing how to apply different learning strategies to make learning more efficient\n•\tEvaluate and expand the research literature on teaching and learning\n•\tBeing able to analyze the use of learning theories when evaluating others’ teachings\n•\tBeing able to teach other people to become more efficient learners"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week1\tExplain the syllabus. Talk about the course goal, responsibilities, and objectives.\nWeek2\tStudy of Learning: Some basic learnings\nWeek3\tBehavioral Theories and Related Learning Strategies I: Classical Conditioning;  Operant Conditioning & Learned Hopelessness\nWeek4\tBehavioral Theories and related learning strategies II: Operant Conditioning & Learned hopelessness\nWeek5\tCulture and its elements\nWeek6\tConstructionism I: Stages of Cognitive Development (J. Piaget) and Cognitive Construct Theory\nWeek7\tConstructionism II: Sociocultural Theory (L. S. Vygotsky)\nWeek8\tInformation Processing Theory  I: Memory model, attention, perception,  short-term memory, long-term memory\nWeek9\tInformation Processing Theory II: Long-term memory: Retrieval and forgetting; Learning Strategies\nWeek10\tMultimedia Learning Theory   Mayer, R. (2014). Cognitive Theory of Multimedia Learning\nWeek11\tCognitive Load Theory ( van Merriënboer & Sweller, 2010)\nWeek12\tSocial Cognitive Theory (Razieh, 2012): Bandura's Social Learning Theory & Social Cognitive Learning Theory.\nWeek13\tMotivation\nWeek14\tThe Theory of Multiple Intelligences/Lesson plan sharing\nWeek15\tLesson plan sharing\nWeek16\tTrial Teaching\nWeek17\t(National Holiday)\nWeek18\tIndividual Presentation: Questions and Answers  (Final Exam)"
+  },
+  {
+   "title": "實施方法",
+   "text": "The primary format of this course will be a mini-lecture, in-class discussion, group/pair work, and audio-visual presentation. Students will be asked to give proposals based on different assigned readings. Students are also required to provide an individual presentation on a selected journal article. Students must write up a teaching proposal or a research proposal using different learning theories or strategies."
+  },
+  {
+   "title": "評量方式",
+   "text": "Homework and in-class teaching proposal (30 pts): The total points for the homework, in-class writing assignment, and proposal writing are 30 points. After listening to a presentation, students are required to write a teaching proposal based on the presentation. Each in-class assignment is worth 5 points. Each proposal should be 1/4 page long. There will be about 6 in-class assignments given this semester.\n\n In-Class Participation and an Individual Presentation (40 pts): The total points for in-class participation (20 pts) and individual paper presentation (20 pts) will be 40 points. In-class participation will be based on your attendance (10 pts) and your participation in class (10 pts). Because you will be writing up a master's thesis, you will be reading and presenting a paper on your potential topic. The number of individual presentations will depend on the number of students taking this class. But each of you will likely present only 1 article over this semester.\n\nMid-Term (0 pts): There will be no midterms. However, because we have a final, we will talk about the final on the midterm day.\n\nFinal Presentation (20 pts): The final exam will be a trial teaching. The total points for this presentation are 20. You need to propose a research idea using a specific learning theory in education. This will be good practice for your research topic.\n\nAttendance Policy:  The university's attendance policy states that if a student misses too many classes in a course, he or she will receive a 0 for that particular course. The University Administration determines the amount of class considered “too much.” (over 1/2 of the expected attendance weeks, approximately 8 unexcused absences). I am very strict about attendance. Please do not ask me to remove an absence from your record; I will not. Arriving in class more than fifteen minutes late will be considered an absence. If you need to miss class for any reason, please remember to submit the electronic notification to the administration office so your absence will be excused.\n\nAcademic Honesty: The University has deemed instructors with the responsibility of handling cases of dishonesty (i.e., cheating in any form) or plagiarism (i.e., copying someone’s written work). My policy is that on the first occurrence of academic dishonesty, a student will receive 0% on that particular assignment.  A student will fail the course after the second occurrence of dishonesty. Cheating is not tolerated. Academic dishonesty will be referred to the department chair.\n\nGrading Procedures:  Course grades will be calculated in the following manner:\nHomework (6 @ 5 pts. each) and in-class proposal\t\t\t\t\t30 pts.\nIn-class participation (attendance and talking)\t\t\t\t\t20 pts.\nIndividual paper presentation  \t\t\t\t\t\t\t20 pts.\nMid-Term Exam\t\t\t\t\t\t\t\t\t  0 pts.\nFinal Exam (trial teaching)\t\t\t\t\t\t\t\t30 pts.\nTotal: 100 pts.\nA: 100-90  \tB: 89-80\tC: 79-70\tD: 69-60\tF: 59 & Below"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Requirement/Elective: Schunk, D. H. (2012). Learning theories: An educational perspective. (6th Edition). Boston, MA. Person Education Inc. ISBN-10: 0-13-707195-7"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

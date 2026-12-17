@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1112",
+ "name": "小提琴(主)(四上)",
+ "enName": "Applied Music Major (Violin)",
+ "teacher": "謝宜君",
+ "className": "音四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "加強小提琴演奏的技術水平，對於音樂歷史上各個時期音樂曲目的風格需要有相當精確的詮釋，同時增進演奏音樂會上台的臨場經驗及反應。能夠銜接畢業後職場工作的需要，培養小提琴教學者、演奏家及樂團音樂家。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Beethoven Violin Concerto\nBeethoven Sonata\nBabre Violin Concerto\nDvorak Violin Concerto\nElgar Violin Sonata\nFrank Violin Sonata\nGrieg Violin Sonata\nLalo Violin Concerto\nMozart Violin Concerto #3-5\nMozart Violin Sonata\nPaganini Violin Concerto\nRavel Tzigane\nSarasate Concert Pieces\nVivaldi Four Seasons\nPaganini Caprieces\nCarl Flesh Scales System\n小野安娜音階教本"
+  },
+  {
+   "title": "實施方法",
+   "text": "每週一小時"
+  },
+  {
+   "title": "評量方式",
+   "text": "期初評量/期中考50%\n期末考及音樂會50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Beethoven Violin Concerto\nBeethoven Sonata\nBabre Violin Concerto\nDvorak Violin Concerto\nElgar Violin Sonata\nFrank Violin Sonata\nGrieg Violin Sonata\nLalo Violin Concerto\nMozart Violin Concerto #3-5\nMozart Violin Sonata\nPaganini Violin Concerto\nRavel Tzigane\nSarasate Concert Pieces\nVivaldi Four Seasons\nPaganini Caprieces\nCarl Flesh Scales System"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

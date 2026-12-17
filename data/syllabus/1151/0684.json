@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0684",
+ "name": "海外教育見習",
+ "enName": "Oversea Practicum in Early Childhood Education",
+ "teacher": "唐功培",
+ "className": "幼三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程將帶領學生至德國漢堡PEDIA 中德以及英德幼兒園參訪，透過一週參訪活動理解德國幼兒園教學模式以及雙語幼兒園的執行方式。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "分為行前準備與實際參訪兩部分。\n行前準備於第一週至第四週，內容包含 1.參訪機構簡介2.德語字母發音與日常用語3. 觀察田野筆記方法 4. 當地教師訪談大綱研擬\n實際參訪日期將於10月9日從台灣出發，10月18日從德國離開。參訪活動為週一至周五上午入園觀察，下午有幼兒園文化活動以及與學生進行課後觀察報告座談。"
+  },
+  {
+   "title": "實施方法",
+   "text": "行前準備採課堂講授，實際參訪採田野筆記與經驗反思學習。\n1、本課程預計10月至德國漢堡中德雙語幼兒園進行海外實習。  2、限經甄選通過之學生修習。"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率佔40%\n行前準備課堂作業10%\n五日參訪筆記及反思日誌50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "PEDIA中德幼兒園官網　https://pedia-bildung.de/deutsch-chinesischer-kindergarten/\nEvans, S., Pude, A., & Specht, F. (2012). Menschen: Deutsch als Fremdsprache. A1. 1: Kursbuch [mit Lerner-DVD-ROM]. Hueber Verlag."
+  }
+ ],
+ "core": [
+  {
+   "competency": "創新、探索、批判與解決問題。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "信守專業倫理，重視團隊協作與領導管理。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "展現國際與跨域視野、多元文化觀點及美感素養。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

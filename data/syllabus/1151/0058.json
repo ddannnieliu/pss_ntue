@@ -1,0 +1,76 @@
+{
+ "semester": "1151",
+ "code": "0058",
+ "name": "媒體、文化與社會",
+ "enName": "Media, Culture and Society",
+ "teacher": "呂佩怡,歐陽檉",
+ "className": "策展全英碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 人文關懷課程, 個案研討, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG11 永續城市與社區, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG5 性別平等, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "Upon completion of the course, students will be able to:\n(1) Be informed about current trends and discourses in media and cultural policy in relation to contemporary arts and contemporary curatorial practices meaningfully.\n(2) Understand the positions, dispositions and agendas of different actors in the field of cultural production.\n(3) To situate their own topic of interest and observations among theories, a body of international literature and specific “local” cases at home."
+  },
+  {
+   "title": "教材大綱",
+   "text": "In recent years, the signifiers “curation” and “curatorship” have gained widespread currency beyond the established contemporary arts system of galleries, critics, museums, biennales and art fairs. It has been adopted by the cultural economy at large, including the culture industry, mass media and a variety of channels and venues that produce and distribute content and experiences to audiences. , and art fairs. They have been adopted by the cultural economy at large, including the culture industry, mass media,\n\nIn addition, since the British state introduced the “Creative Industries” construct in the late 1990s, governments worldwide have been keen to adopt it for their own political agendas. The resultant academic interest, known as “cultural policy studies,” enlightens us on overt or clandestine state intervention in culture. It also enriches our interpretation and understanding of spectacular cultural phenomena and the promise and peril of major cultural infrastructure projects.\n\nThis course begins by examining a growing academic literature and intellectual debate focusing on the intersection of communication/media studies, cultural studies, critical theories and sociology of the arts. The overall objective of this course is to give students confidence in engaging in debates in such areas as the position and disposition of the arts in society, the relationship between the arts and cultural politics, the role of the arts in shaping cultural identity, and the social characteristics of artists/art worlds.\n\nThere is an ever-growing need for people originating from different art forms to collaborate in the contemporary arts field, be it an exhibition, a performance, or a myriad of other kinds of presentations and shows. This course addresses the connections between grand theories, mid-range theories, and empirical studies related to Media, Culture and Society. It is very suitable for students who aspire to be curators, art critics, art administrators, educators, and those interested in the current ecology of the arts and creative industries.\n\nModule I: Critical and Contemporary Theories of Media, Culture and Society\n1. Art Worlds and the Production of Culture in Contemporary Context\n2. Economics Reversed? Cultural Capital and the Field of Cultural Production\n3. Reproducing Mediocracy? Critical Theories and the Culture Industry Revisited\n4. The Guardian and the Innovator: The State and the Arts\n5. Mass Self-communication? Re-understanding Media and Technology\n6. Culture is Ordinary: The Everyday Life as Familiar and Strange\n\nModule  II: Sites and Situations of Creativity\n7. Landlords and Bohemians: Art Precinct and Art Villages\n8. Dialogue with guest\n9. Rebels with a Cause: Unpopular (Sub)culture and Popular Arts\n10. Multiple Tigers and Dragons: East Asian Cultural Policies\n\nModule III:  Doing Things Together\n11. The Double-Edged Sword for Creativity: Intellectual Property\n12. Curating Community Arts : The Politics of Participation\n13. To be the Same or be Different? Cultural Citizenship and Multiculturalism\n14. Dialogue with guest: community art theory and practice in action\n15. Shifting Boundaries: Supra National and Subnational Cultural Policies\n16. Conclusion, Updates and Student Presentations"
+  },
+  {
+   "title": "實施方法",
+   "text": "In addition to lectures and class discussions, this course includes “meet the practitioners” sessions. Artists, culture and media producers from different stages (young, mid-career and veteran), who have completed an advanced degree in a related field, will generously share their first-hand experiences of theory and practice with students, actively mediated by the course instructor."
+  },
+  {
+   "title": "評量方式",
+   "text": "Coursework assignments\n1. Book review\n2. Reflective Journal (Image + Text )\n3. Class Presentation and Attendance\n4. Term Essay"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Alexander, V.D. (2003). Sociology of the Arts: Exploring Fine and Popular Forms. Blackwell.\nBecker, H.S. (1982, 2008). Art Worlds: 25th Anniversary Edition. Berkeley and L.A., CA.:University of California Press.\nBennett, T. (2009). Culture, class, distinction (Culture, economy and the social). Abingdon, Oxon ; New York: Routledge.\nCastells,M. (2009). Communication in the Digital Age. Communication Power. Oxford: Oxford University Press.\nDurrer, V.,  Miller, T., and O'Brien,D. (eds). (2017) 'Sociology and Cultural Policy' in  The Routledge Handbook of Global Cultural Policy, London: Routledge.\nPang, L. (2012). Creativity and Its discontents: China’s creative industries and intellectual property rights offenses. Durham, North Carolina, USA: Duke University Press.\nSingh, J. P. (2011) United Nations Educational, Scientific, and Cultural Organization (UNESCO): Creating Norms for a Complex World (London: Routledge).\nZolberg, V. L. (1990). Constructing a sociology of the arts. Cambridge University Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能發展當代藝術與策展的思想與理論",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生具備藝術與文化創意產業之專業倫理、跨領域團隊合作之專業能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具備當代藝術思潮及藝術評論的深入知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培育具文化創意產業競爭力的專業人才",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能進行當代藝術及博物館學的學術研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能正確以專業語文理解及表達，進行作品或展覽分析、問題發掘及研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具創造思考、反省思辨與創新轉化的專業態度與能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "發展學生多元思考能力，培養具跨領域學習知能及人文關懷意識",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1037",
+ "name": "音樂文獻及研究方法",
+ "enName": "Bibliography & Research in Music",
+ "teacher": "曾毓芬",
+ "className": "音碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 能理解並運用 APA 與 Chicago 兩種主要的論文寫作格式。\n2. 能理解兼容美學的精神以及多層次的音樂意義。\n3. 能掌握並運用十階段分析法。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 曾毓芬(2020)。《兼容美學與音樂評論──哲學路徑、批評方法與實踐》。台北:五南圖書。\n2. APA Style 官網 https://apastyle.apa.org/\n3. APA Style 中文範例 http://joemls.dils.tku.edu.tw/wp-\ncontent/uploads/2020/08/APA-7th-ed-0710.pdf\n4. Chicago Style 官網\nhttps://www.chicagomanualofstyle.org/tools_citationguide.html\n5. 國家圖書館 Chicago Style 中文範例\nhttps://www.ntl.edu.tw/public/Attachment/110281113220.pdf"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程實施方式,將以教師授課及學生報告(口頭&書面報告)兩種進行。教\n師授課內容將聚焦於各個音樂時期之人文思想與音樂美學發展脈絡之梳理,並\n引介 Lawrence Ferrara 的兼容式美學思維及其方法論「十階段分析法」,\n其目的,在於藉由此層次分明的音樂思考方式,引導學生發展出兼具宏觀與微\n觀的音樂視野和思辨能力。\n學生之報告分為兩個階段:\n1. 第一階段:兩種論文寫作格式 APA 與 Chicago 的報告。學生需於期中\n繳交書面報告,其內容即為經過討論修改之口頭報告的完整書面內容。\n2. 第二階段,則由各組同學自行選定一個研究主題(以作品為主),並針\n對此主題進行「十階段分析」,依循由外而內、層層深入的分析步驟,\n逐一剖析出研究對象之形式結構與指涉意義。學生需於期末繳交書面報\n告,其內容即為經過討論修改之口頭報告的完整書面內容。報告請依據\nAPA 或 Chicago 格式來做學術性的書寫。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出缺席&課堂表現 30%\n2. 期中報告 30%\n3. 期末報告 40%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "9.專業知識能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

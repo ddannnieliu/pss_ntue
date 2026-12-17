@@ -1,0 +1,40 @@
+{
+ "semester": "1151",
+ "code": "0574",
+ "name": "大數據在教育產業的應用",
+ "enName": "Application of Big Data in Education Industry",
+ "teacher": "江柏賢",
+ "className": "社習假碩一二",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "本課程以現職國小教師及教育現場工作者為主要對象，培養能帶回學校實際使用的教育資料素養。課程將以「從教育問題到教學與校務行動」為主軸，帶領學生理解資料分析流程：問題定義、資料來源盤點、資料品質檢查、資料清理、描述統計、視覺化、結果解釋、行動建議與成效回饋。\n本課程假設學生沒有統計與程式基礎，因此統計概念將以教育案例、圖表判讀與實作活動導入，避免公式推導與程式語法成為學習門檻。學生可使用試算表、學校既有平台匯出資料、開放教育資料或經教師提供之模擬資料進行練習，並可運用生成式 AI 協助提出分析問題、整理欄位、建議圖表、檢查解釋與撰寫報告。\n課程同時強調教育資料倫理與隱私保護。學生將學習如何辨識個人資料與敏感資料、如何進行資料最小化與去識別化、如何設定資料使用目的與保存期限、如何避免學生標籤化與演算法偏誤，以及如何在使用 AI 工具時避免上傳可識別學生身分的資料。期末專題要求學生完成一份教育場域資料分析報告，並提出可執行的教學、班級經營或校務改善建議。\n1.\t能以教育現場問題為起點，完成資料分析流程\n2.\t能判讀基本描述統計與圖表，理解資料品質、偏誤、相關與因果限制，並以教育脈絡做出合理解釋。\n3.\t能完成一份教育場域資料分析專題，提出教學、班級經營或校務改善建議。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "9/11\t課程導論：教育資料素養與 AI 輔助分析的角色\n9/18\t教育資料分析流程：從問題到行動、教育現場問題定義與資料問題化\n9/25\t中秋節放假\n10/2\t教育資料來源、資料盤點、資料清理與資料品質\n10/9\t國慶日放假\n10/16\t基本統計與資料判讀、資料視覺化、AI 輔助分析工作法\n10/23\t期中專題提案\n10/30\t應用一：學習成效與評量資料分析/應用二：學習扶助、差異化教學與早期支持\n11/6\t應用三：班級經營、出缺席與作業資料/應用四：閱讀、素養與學習歷程資料\n11/13\t應用五：校務行政、家長問卷與資源分配/教育資料倫理與隱私/安全處理教育資料\n11/20\t專題期末報告1\n11/27\t專題期末報告2"
+  },
+  {
+   "title": "實施方法",
+   "text": "AI 協作使用規範\n本課程鼓勵使用 AI 工具進行協作，包括但不限於：\n•問題研究\n•模型設計\n•演算法開發\n•程式撰寫\n•結果分析\n•報告撰寫\n然而，學生必須：\n•誠實且公開透明地披露 AI 使用情況\n•明確說明使用之工具種類\n•記錄 AI 問答過程\n•附上重要 prompt 與修正紀錄"
+  },
+  {
+   "title": "評量方式",
+   "text": "本課程評分方式以實作、反思與專題為核心，不安排傳統紙筆考試。評分重點為學生是否能把教育現場問題轉化為可分析問題，是否能正確判讀資料並提出合理教育解釋。\n1.課堂參與與案例討論（30%）: 包含課堂出席、案例討論、同儕回饋。評分重點為能否連結自身教育現場經驗，提出具體問題、限制與改善想法。\n2.個人作業(20%) : 依各週主題安排作業，內容包含問題改寫、資料字典、資料品質檢查、基本統計判讀、圖表解釋、AI 輔助分析紀錄等。評分重點為完成度、方法合理性、查核意識與表達清晰度。\n3.專題報告（50%）: 期中提出一個教育場域資料分析專題，內容需包含教育問題、資料來源、欄位說明、分析流程、預期圖表、可能限制與初步倫理風險評估；期末完成書面報告與課堂發表。成果需包含問題定義、資料來源與資料字典、資料清理與品質檢查、基本統計與視覺化、教育解釋、限制說明、行動建議、AI 使用紀錄與可重現附件。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "[主要教科書]\n1.Estrellado, R. A. (2022). The K-12 educator's data guidebook: Reimagining practical data use in schools. Routledge.\n2.Mandinach, E. B. (2025). Data ethics: How educators can use data effectively and responsibly. Bloomsbury Academic.\n [其他參考資料]\n1.張博一、張紹勳、張任坊（2020）。大數據分析概論。全華圖書。\n2.王仲麒（2021）。Excel商業智慧分析｜樞紐分析x大數據分析工具PowerPivot及PowerView。碁峰。\n3.教育部（2025）。教育部中小學數位教學指引3.0版。https://pads.moe.edu.tw/news_detail.php?id=956\n4.Miao, F., & Holmes, W. (2023). Guidance for generative AI in education and research. UNESCO.\n5.Miao, F., & Cukurova, M. (2024). AI competency framework for teachers. UNESCO.\n6.教育部（2024，12月3日）。2024教育大數據分析競賽成果豐碩：產學研攜手推動教育大數據，競賽激發數位學習創新實踐。教育部全球資訊網。https://www.moe.gov.tw/News_Content.aspx?n=9E7AC85F1954DDA8&s=0047DFE64E43084D\n7.Hase, A., & Kuhl, P. (2024). Teachers’ use of data from digital learning platforms for instructional design: A systematic review. Educational Technology Research and Development, 72, 1925-1945.\n8.Paolucci, C., Vancini, S., Bex, R. T., Cavanaugh, C., Salama, C., & de Araujo, Z. (2024). A review of learning analytics opportunities and challenges for K-12 education. Heliyon, 10(4), Article e25767\n9.Patidar, P., Ngoon, T., Vogety, N., Behari, N., Harrison, C., Zimmerman, J., Ogan, A., & Agarwal, Y. (2024). Edulyze: Learning analytics for real-world classrooms at scale. Journal of Learning Analytics, 11(2), 297-313."
+  }
+ ],
+ "core": [
+  {
+   "competency": "3.具備發現、設計、資料蒐集整理、分析比較、撰寫及解決研究問題的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "4.具備社會領域課程與教學創新議題研究與實踐能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

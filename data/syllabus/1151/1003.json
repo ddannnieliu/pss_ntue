@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1003",
+ "name": "西洋文學概論：上古時期",
+ "enName": "Introduction to Western Literature: The Ancient World",
+ "teacher": "陳嘉煥",
+ "className": "兒英一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 人際互動, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to give students a comprehensive knowledge of early Western Literature, from Greek tragedies and mythology to the Hebrew Bible and folklore of the Middle Ages.  Students will be able to identify distinctive features of early Western literature and cultures after completing this course successfully.  Besides, students are encouraged to develop their abilities in doing literary analysis as they read works of literary criticism by famous scholars against the literary texts."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week       Work\n\nWeek 1     Orientation and Introduction to the Ancient World\nWeek 2     Euripides: Medea\nWeek 3     Euripides: Medea\nWeek 4     Euripides: Medea\nWeek 5     Euripides: Medea\nWeek 6     First Quiz\nWeek 7     The Hebrew Bible\nWeek 8     The Hebrew Bible\nWeek 9     Ovid: Metamorphoses\nWeek 10    Ovid: Metamorphoses\nWeek 11    Ovid: Metamorphoses\nWeek 12    Second Quiz; Chaucer: The Wife of Bath’s Tale\nWeek 13    Chaucer: The Wife of Bath’s Tale\nWeek 14    The Thousand and One Nights\nWeek 15    The Thousand and One Nights\nWeek 16    Third Quiz\nWeek 17    Supplementary Week: Oral Report Group 1 to 6\nWeek 18    Supplementary Week: Oral Report Group 7 to 12"
+  },
+  {
+   "title": "實施方法",
+   "text": "Class Discussion, Lecture, Oral Report, Quiz"
+  },
+  {
+   "title": "評量方式",
+   "text": "1st Quiz: 30%\n2nd Quiz: 30%\n3rd Quiz: 30%\nAttendance: 10%\nOral Report: Bonus Points\nBonus points will be awarded to students who deliver their oral presentations in the supplementary weeks.\nStudents who fail to attend classes more than three times without acceptable excuses may not get any points at the end of the semester."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Euripides.  Medea.  Trans. Rex Warner.  New York: Dover, 1993.\nPuchner, Martin.  Eds.  The Norton Anthology of Western Literature.  Vol. 1, 9th ed.  NY: W. W. Norton, 2014.\nOnline resources and handouts on individual works."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

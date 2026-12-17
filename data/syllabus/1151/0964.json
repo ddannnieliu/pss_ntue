@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0964",
+ "name": "英語教案編寫與活動設計",
+ "enName": "Lesson Plans and Activity Design for English Language Teaching",
+ "teacher": "許炳煌",
+ "className": "兒英日碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程藉由聆聽、討論、編寫、演練和觀賞，來幫助修課學生強化對英語教案編寫與活動設計的相關理論、原則與概念，進而拓展其對相關議題的知識與技能，以培養學生「帶得走」的「設計能力」，以及提升學生英語教學專業知能。\n    順此理念，課程的設計與實施乃透過課堂授課、分組討論及試教演練及心得分享，幫助學生了解及剖析英語教案編寫與活動設計的內涵。藉此實際演練，進而發展其教案編寫及活動設計的能力。心得分享則是提供學生與他人分享自己或是聆聽他人想法與心得的機會，達到合作學習的目的。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 概論\n2. 英語教案編寫相關理論\n3. 英語教案編寫原則與概念\n4. 英語教案編寫的重點\n5. 英語教案編寫注意事項\n6. 臺灣國小英語領綱\n7. 英語教案編寫的步驟\n8. 期中考\n9. 英語教案的項目及內容\n10. 英語教案的展示\n11. 英語活動設計的相關理論\n12. 英語活動設計原則與概念\n13. 英語活動設計的重點及注意事項\n14. 英語活動設計的步驟\n15. 英語教案活動設計練習\n16. 英語教案撰寫練習\n17. 試教演練\n18. 國小教學現場試教與演練"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 課堂講授：由授課老師說明相關重點。\n2. 撰寫：依授課內容，同學分組或個別撰寫英語教案及活動設計。\n3. 試教及演練：同學分組或個別就所撰寫之教案及所設計之活動進行試教及演練，並進行討論及意見分享。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出席率 20%\n2. 期末作業 30%\n3. 平時作業(含撰寫英語教案及活動設計與試教及演練) 50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "鄒文莉 (2009)。兒童英語教學13堂課。三民。\nBrewster, J., Ellis, G., & Girard, D. (2002). The primary English teacher's guide. Penguin.\nLarsen-Freeman, D. (1986). Techniques and principles in language teaching. Oxford University Press.\nMaurer, J. (1997). Presentation, practice and production in the EFL class. The Language Teacher online, 21.\nRivers, W. (1981). Teaching foreign language skills (2nd ed.). University of Chicago Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

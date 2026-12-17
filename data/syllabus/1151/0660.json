@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0660",
+ "name": "功能性動作訓練",
+ "enName": "Functional Movement Training",
+ "teacher": "詹元碩",
+ "className": "特二B",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG3 良好健康和福祉, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t瞭解神經與動作系統發展的關係\n2.\t瞭解知覺動作與認知發展的交互作用\n3.\t瞭解知覺動作訓練的課程內容設計原理\n4.\t會觀察兒童的動作行為表現與評估兒童的動作發展\n5.\t會針對特殊需求兒童的發展狀況及規劃適當的運動訓練計畫"
+  },
+  {
+   "title": "教材大綱",
+   "text": "素養導向課程說明\n感覺動作能力發展的神經心理/生理背景\n知覺運動訓練的元素與案例運用(1)\n知覺運動訓練的元素與案例運用(2)\n聽覺、前庭平衡系統與訓練課程\n觸覺與本體感覺系統訓練課程\n知覺運動訓練計畫設計架構\n智能障礙兒童訓練計畫\n腦性麻痺兒童的訓練計畫\n閱讀障礙兒童訓練計畫\n注意力缺失過動症兒童訓練計畫\n自閉症兒童訓練計畫\n發展協調障礙兒童的訓練計畫\n發展遲緩兒童訓練計畫\n個別討論時間"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授、共同討論、實際操作、請報告二週前與我meeting"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課參與學習態度 50%\n訓練計劃安排與書面報告(10頁，論文寫法，APA格式)，拍攝5分鐘影片50%   ，報告做完一週後繳交書面報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tGlenn Dman, Douglas Doman, Bruce Hagy  (譯者：啟端感覺統合編輯部): 運動翻轉孩子的未來Fit Baby, Smart Baby, Your Baby! 2017\n2.\t陳俊湰: 感覺統合活動與應用。群英，台北 2004\n3.\t吳昇光、蔡佳良 (編譯)： 發展協調障礙/Sharon A. Cermak, Dawne Larkin 原著。 湯姆生 2006\n4.\tDordel, Sigrid：Bewegungsförderung in der Schule. Verlag modernes lernen Dortmund 2007\n5.\tMilz, Ingeborg：Neuropsychologie für Pädagogen – Neuropädagogik für die Schule. Borgmann Dortmund 2006\n6.\tNaschwitz-Moritz, Regina: Die Psychomotorische Idee- Grundlagen und Praxisanregungen. Meyer und Meyer Aachen 2000"
+  }
+ ],
+ "core": [
+  {
+   "competency": "特殊教育專業知能及態度",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "創意思考、勇於批判與解決問題",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "特殊教育實踐參與及省思",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

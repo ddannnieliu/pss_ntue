@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0889",
+ "name": "弦樂合奏(一)",
+ "enName": "Chamber Music (String) I",
+ "teacher": "謝宜君",
+ "className": "音碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程以弦樂團訓練為核心，透過不同時期弦樂作品的合奏實踐，培養學生在音樂演奏中的團隊合作能力。學習目標如下：\n1.建立團隊合作的演奏能力\n學生能在合奏中傾聽他人聲部，理解自身角色，並與團隊達成音樂上的一致性與默契。\n2.提升個別演奏技巧並轉化為合奏能力\n除了精進個人技術（音準、節奏、音色與運弓），學生能將個人能力有效融入團隊演出，而非以個人表現為唯一目標。\n3.培養合奏中的責任感與紀律\n學生能準時出席排練、完成分部準備，並在團隊中承擔應有的音樂與合作責任。\n4.理解音樂史風格並於合奏中實踐\n透過巴洛克至現代弦樂作品的演出，學生能掌握不同時期的風格特徵，並在團隊演奏中展現適切的詮釋。\n5.完成期末公開演出\n學生須全程參與期末音樂會之排練與演出，將整學期的合奏學習成果以舞台呈現作為課程總結。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "整體共 14 個教學單元＋期末音樂會\n弦樂團曲目規劃（巴洛克 → 現代）\n【教學與排練曲目｜14-16 單元】\n巴洛克時期\n\t•\tCorelli：Concerto Grosso Op.6 No.8《Christmas》\n\t•\tVivaldi：Concerto for Strings in G major, RV 151《Alla Rustica》\n\t•\tJ.S. Bach：Air（選自 Orchestral Suite No.3）\n\n⸻\n\n古典時期\n\t•\tMozart：Divertimento in D major, K.136\n\t•\tHaydn：String Symphony in B-flat major, Hob. II:1\n\t•\tHaydn：Adagio for Strings（弦樂團改編）\n\n⸻\n\n古典／浪漫過渡\n\t•\tBeethoven：Romance in F major, Op.50（弦樂團版）\n\t•\tSchubert：String Quartet No.14《Death and the Maiden》（弦樂團改編）\n\n⸻\n\n浪漫時期\n\t•\tMendelssohn：String Symphony No.10\n\t•\tGrieg：Holberg Suite, Op.40\n\t•\tTchaikovsky：Serenade for Strings, Op.48（選章）\n\n⸻\n\n20 世紀與現代\n\t•\tBartók：Romanian Folk Dances（弦樂團版）\n\t•\tBritten：Simple Symphony\n\t•\tShostakovich：Waltz No.2（弦樂團改編）\n【期末音樂會呈現（第 15–16 週）】16-18  週 自主學習，聆聽指定樂曲及上傳錄影音"
+  },
+  {
+   "title": "實施方法",
+   "text": "每週二小時"
+  },
+  {
+   "title": "評量方式",
+   "text": "50%平時的參與及上課的投入態度\n50%期末音樂會評量"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "巴洛克時期\n\t•\tCorelli：Concerto Grosso Op.6 No.8《Christmas》\n\t•\tVivaldi：Concerto for Strings in G major, RV 151《Alla Rustica》\n\t•\tJ.S. Bach：Air（選自 Orchestral Suite No.3）\n\n⸻\n\n古典時期\n\t•\tMozart：Divertimento in D major, K.136\n\t•\tHaydn：String Symphony in B-flat major, Hob. II:1\n\t•\tHaydn：Adagio for Strings（弦樂團改編）\n\n⸻\n\n古典／浪漫過渡\n\t•\tBeethoven：Romance in F major, Op.50（弦樂團版）\n\t•\tSchubert：String Quartet No.14《Death and the Maiden》（弦樂團改編）\n\n⸻\n\n浪漫時期\n\t•\tMendelssohn：String Symphony No.10\n\t•\tGrieg：Holberg Suite, Op.40\n\t•\tTchaikovsky：Serenade for Strings, Op.48（選章）\n\n⸻\n\n20 世紀與現代\n\t•\tBartók：Romanian Folk Dances（弦樂團版）\n\t•\tBritten：Simple Symphony\n\t•\tShostakovich：Waltz No.2（弦樂團改編）\n其他國際和平相關曲目會在課堂再公告"
+  }
+ ],
+ "core": [
+  {
+   "competency": "2.美感鑑賞能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "3.團隊合作能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "9.專業知識能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0334",
+ "name": "認知行為治療",
+ "enName": "Cognitive  Behavioral Therapy",
+ "teacher": "李則儀",
+ "className": "心諮三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程全英語授課，學生能運用CBT架構與個案工作，並於低風險情境中演練基本CBT 技巧，理解倫理與安全界線，並透過反思整合所學與提升專業表達能力。\nUpon completion of this course, students will be able to:\n1.\tExplain the core principles and clinical framework of cognitive behavioural therapy, including cognitive models, maintenance cycles, case formulation, and treatment goal setting.\n2.\tIdentify and assess psychological and behavioural factors associated with insomnia, including sleep hygiene, sleep diaries, sleep efficiency, sleep-related worry, catastrophic beliefs, and maladaptive sleep behaviours.\n3.\tDemonstrate an understanding of the basic principles of cognitive behavioural therapy for insomnia (CBT-I), including cognitive restructuring, behavioural interventions, treatment planning, comorbidity considerations, and referral decisions.\n4.\tApply basic CBT skills to case analysis and preliminary intervention planning, including identifying automatic thoughts and cognitive distortions, using Socratic questioning, designing behavioural experiments, and assigning graded tasks.\n5.\tCompare the shared and disorder-specific applications of CBT by examining CBT-I and CBT-E, with attention to maintenance cycles, self-monitoring, behavioural change, and relapse prevention.\n6.\tDevelop awareness of clinical ethics and interdisciplinary collaboration in psychological intervention, including risk recognition, professional boundaries, medical collaboration, and appropriate referral.\n7.\tCommunicate basic CBT concepts in English through EMI-based discussions, specialist workshops, case-based assignments, and reflective learning activities."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Perlis, M. L., Smith, M. T., Benson-Jungquist, C., & Posner, D. A. (2005). Cognitive behavioral treatment of insomnia: A session-by-session guide. Springer. https://doi.org/10.1007/0-387-29180-6\nCentre for Clinical Interventions. (2026, May 18). Disordered eating. https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Disordered-Eating"
+  },
+  {
+   "title": "實施方法",
+   "text": "W1_09/09 Introduction to the course, EMI learning expectations, and the core principles of CBT, including collaborative empiricism, structured sessions, homework, and case formulation. The course structure, including CBT foundations, CBT-I, and CBT-ED, will also be introduced.\nW2_09/16 Introduction to the cognitive model, the five-part model, maintenance cycles, problem lists, and treatment goals. Students learn how CBT moves from symptom description to case formulation.\nW3_09/23 Automatic thoughts, cognitive distortions, Socratic questioning, and thought records. Emphasis will be placed on how to guide clients in identifying thoughts and emotions using English clinical language.\nW4_09/30 Behavioural activation, graded task assignment, the basic rationale of exposure, and behavioural experiments. The session explains how behavioural change and cognitive change work together in CBT.\nW5_10/07 Sleep specialist workshop, Part I: 2 hours. Topics include basic sleep science, common sleep problems, insomnia assessment, sleep diaries, sleep efficiency, sleep hygiene, and indications for medical assessment.\nW6_10/14 Sleep specialist workshop, Part II: 2 hours. Topics include pharmacological and non-pharmacological treatments for insomnia, the role of CBT-I in clinical care, common comorbidities, interdisciplinary collaboration, and referral decisions.\nW7_10/21 Sleep specialist workshop, Part III: 2 hours. Topics include pharmacological and non-pharmacological treatments for insomnia, the role of CBT-I in clinical care, common comorbidities, interdisciplinary collaboration, and referral decisions.\nW8_10/28 Mid-term. No in-person class. Students submit the midterm assignment, focusing on CBT-I case formulation and sleep diary interpretation.\nW9_11/04 Sleep-related worry, catastrophic beliefs about sleep, cognitive restructuring, relaxation, and relapse prevention. The session focuses on how to address unhelpful sleep-related beliefs.+Presentation1\nW10_11/11 Overview of eating disorders, diagnostic and risk awareness, the basic structure of CBT-ED / CBT-E, and ethical boundaries. The emphasis is on understanding the model rather than conducting high-risk clinical intervention.\nW11_11/18 Self-monitoring, regular eating, meal planning, and the binge-eating cycle. Students learn how CBT-ED uses structured monitoring and regular eating to interrupt maintaining cycles.\nW12_11/25 Movie: Heavy Craving more information: https://www.youtube.com/watch?v=qU_l4CMFIoM\nW13_12/02 Rule-driven eating, all-or-nothing thinking, problem solving, and relapse prevention. The session integrates cognitive and behavioural interventions in CBT-ED while emphasising ethical limits and referral principles. .+Presentation2\nW14_12/09 Integration of CBT, CBT-I, and CBT-ED. The session compares how stress, insomnia, and eating-related difficulties can be understood through shared CBT principles while also requiring different clinical considerations.\nW15_12/16 Final practice assignment, including ethical boundaries, informed consent, session structure, documentation, and reflective writing.\nW16_12/23 No in-person class. Students write the final assignment.\nW17_flexible session: reading. https://beckinstitute.org/cbt-resources/resources-for-professionals-and-students/\nW18_flexible session: writing (final assignment)."
+  },
+  {
+   "title": "評量方式",
+   "text": "Attending: 15%: each one for 1%, a total of 15 weeks.\nMidterm Assignment 40%: CBT-I Case Formulation and Sleep Diary Interpretation\nThis assignment focuses on case formulation for insomnia, sleep diary interpretation, calculation of sleep efficiency, identification of maintaining factors, and preliminary CBT-I intervention recommendations.\nFinal Assignment 40%: One-Session Low-Risk CBT Skills Practice and Reflective Report\nThis assignment focuses on the practice of CBT skills for low-risk everyday difficulties, ethical and safety boundaries, case understanding, and the completion of a reflective report in English."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Perlis, M. L., Smith, M. T., Benson-Jungquist, C., & Posner, D. A. (2005). Cognitive behavioral treatment of insomnia: A session-by-session guide. Springer. https://doi.org/10.1007/0-387-29180-6\nCentre for Clinical Interventions. (2026, May 18). Disordered eating. https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Disordered-Eating"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備諮商專業基礎知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備自我了解、獨立思考、人際協調的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備學校輔導專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "實踐助人與諮商專業處遇能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

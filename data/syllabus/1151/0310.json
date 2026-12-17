@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0310",
+ "name": "國民小學語文領域教材教法-國語教材教法",
+ "enName": "Teaching Methods and Materials of Language Field in Elementary School-Materials and Methods of teaching Mandarin",
+ "teacher": "翁聖峯",
+ "className": "113師資生(大三)、114教程生/碩士級師資生",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.輔導學生對12年國教國語文教育目標有正確的認識。\n2.培養學生掌握國民小學語文教材教法的基本知識。\n3.養成學生具備從事國小語文教學的基本能力。\n4.透過本校教學平台（https://md.ntue.edu.tw/）溝通師生與同學間學習成果與心得。\n5.協助學生了解教師資格檢定考試國語文能力測驗及教師甄試相關學識。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程介紹、語文教育基本原則、混合教學的要旨與實施\n12年國教國語文課綱、九年一貫課程（微調）綱要\n標（注）音符號教學研究1、報告分組、教案再說明\n識字與寫字教學探究2\n聆聽教學探究、\n口語表達（說話）教學探究3\n讀書教學探究（1）：內容深究4、\n讀書教學探究（2）：形式深究5\n課外閱讀指導6\n寫作教學探究7\n國小國語教學觀摩\n國小國語科教案（修訂版）編寫方法與實作\n國語教學模擬試教（教學演示）、撰寫 教學評鑑表\n學期討論（上課收穫及學習心得）\n彈性學習：教科書分析、教育雲、教育部語文成果網、文化部兒童文化館、12年國教課綱國語文新聞等\n\n（開學後視修課人數及同學意見，可能微調教材大綱）"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、討論、習作、演練等。 E-mail：weng1256@gmail.com （優先），singhong@tea.ntue.edu.tw（備用），校分機：82111，圖書館館長室。"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時成績30%、教案習作10%、分組報告20%、教學演示20%、期末報告20%。（因修課人數多少，可能微調評量分項的比例）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "十二年國教課綱，https://www.naer.edu.tw/PageSyllabus?fid=52 。\n教育部國語辭典簡編本，http://dict.concised.moe.edu.tw/cgi-bin/jbdic/gsweb.cgi?ccd=Bvg0mo&o=e0&sec=sec1&index=1 。　\n《國語文教學理論與應用》，王珩等，洪葉文化，2008。\n《國小語文科教材教法》，羅秋昭，五南出版社，2000。\n教育部教育雲，https://cloud.edu.tw/。\n國小國語課本、習作、教學指引。   出版社課本、習作聲音，https://listening.hle.com.tw/ech/listen?volumeSeq=371 、https://listening.hle.com.tw/ech.html 。\n教育部語文成果網，http://language.moe.gov.tw/index.aspx\n教育部異體字辭典，https://dict.variants.moe.edu.tw/variants/rbt/home.do 。\n閱讀相關網站：文化部兒童文化館，https://children.moc.gov.tw/index 。\n北市圖閱讀網，https://reading.tpml.gov.taipei/。      上課補充講義。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "了解我國教育政策、法規及學校實務，以作為教育實踐基礎。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "了解並運用學習原理，以符合學生個別學習需求與發展。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以規劃素養導向課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用多元教學策略、教學媒材與學習科技，以促進學生有效學習。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用正向支持原理，共創安全、友善及對話的班級與學習環境，以養成學生良好品格及有效學習。",
+   "type": "系級核心能力"
+  }
+ ]
+}

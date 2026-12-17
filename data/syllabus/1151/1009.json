@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1009",
+ "name": "國小英語教材教法",
+ "enName": "English Language Teaching Materials and Methodology for Elementary Schools",
+ "teacher": "簡雅臻",
+ "className": "兒英三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "By the end of this course students will be able to write lesson plans for targeting elementary school English learning, put teaching sequences together, ones that develop balanced language skills. You will be able to teach a lesson based on your lesson plan. You will be engaged in the exploitation of textbooks and the planning of lessons. In a collaborative learning environment, you will be engaged in classroom activities, group discussions, and teaching practicum."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Teaching beliefs\n2. Teaching beginners literacy: the alphabets\n3. Teaching phonemic awareness and phonics\n4. Teaching vocabulary\n5. Developing Listening comprehension: pre-, during, post-listening\n6. Teaching read-aloud\n7. Developing reading comprehension\n8. Designing speaking activities\n9. The role of writing in language learning\n10. Curriculum design and lesson planning\n11. writing lesson plans\n12. mini lessons - phonics\n13. mini lessons - vocabulary\n14. mini lessons - listening comprehension\n15. mini lessons - read aloud and reading comprehension\n16. mini lessons - speaking\n17. 40 minute lesson demo\n18. 40 minute lesson demo"
+  },
+  {
+   "title": "實施方法",
+   "text": "You will be engaged in the exploitation of textbooks and the planning of lessons. In a collaborative learning environment, you will be engaged in classroom activities, group discussions, and teaching practicum."
+  },
+  {
+   "title": "評量方式",
+   "text": "Class Participation & Assignments\t20%\nGroup Reports & Project Performance\t30%\nSyllabus and Lesson plans\t                20%\nMicro-Teaching & Feedback\t               30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Brown, H. Douglas. 2007. Teaching by Principles: An Interactive Approach to Language Pedagogy (3rd ed.). New York: Pearson Education, Inc."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

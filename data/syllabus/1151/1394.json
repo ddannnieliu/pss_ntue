@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1394",
+ "name": "初階德文(一)",
+ "enName": "Basic German I",
+ "teacher": "張詠欣",
+ "className": "全校大一通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t學會正確德語發音；\n2.\t勇於開口說德語；\n3.\t認識德國重要節慶；\n4.\t了解德國文化與生活。\n\n1. Learn correct German pronunciation;\n2. Be brave to speak German;\n3. Understand important German festivals;\n4. Learn about German culture and way of life."
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程概述:\n本課程針對初學者設計，從德語字母及發音開始教起，讓同學掌握正確的發音要領、認識德語特色與句子結構、進行基本對話練習，並融合德國文化特色。上課重視口語表達，搭配有基本練習題、日常生活對話、遊戲、歌唱等，帶領同學輕鬆進入德文領域，並具備國際視野。評量方式有筆試和發音，發音為唱或朗讀一首德語歌曲。\n\n1.\t德語簡介\n2.\t字母與發音\n3.\t常見發音規則與拼音練習\n4.\t名詞詞性\n5.\t句子結構與動詞字尾變化\n6.\t動詞字尾變化練習\n7.\t介紹與認識\n8.\t德國節慶介紹\n9.\t期中考\n10.\t數字：年齡、電話號碼、時間\n11.\t數字練習／遊戲\n12.\t家庭\n13.\t家人介紹練習\n14.\t國家與城市\n15.\t城市介紹\n16.\t期末考\n17.\t動詞與語言\n18.\t德語電影介紹與回饋\n\n1.\tIntroduction to German\n2.\tLetters and Pronunciation\n3.\tCommon Pronunciation Rules and Phonetic Exercises\n4.\tNoun Classification\n5.\tSentence Structure and and Verb Conjugation\n6.\tVerb Conjugation Exercises\n7.\tIntroduction and Getting to Know Each Other\n8.\tIntroduction to German Festivals\n9.\tMidterm Exam\n10.\tNumbers: age, phone numbers, time\n11.\tNumber Exercises/ Games\n12.\tFamily\n13.\tFamily Introduction Exercises\n14.\tCountries and Cities\n15.\tCity Introductions\n16.\tFinal Exam\n17.\tVerbs and Languages\n18.\tIntroduction to German Films and Feedback"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 課堂講解\n2. 對話練習\n3. 小組練習\n4. 作業練習\n5. 課堂心得分享\n\n1. Classroom explanation\n2. Dialogue practice\n3. Group exercises\n4. Homework assignments\n5. Classroom reflections and sharing"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t出席率20%\n   A.\t第一週請務必出席課程。課程出席率評量一律以「課堂點名」為唯一方式，不接受本週課程結束後以任何方式補點。\n   B.\t修課基本需求：未達點名出席率1/2者學期成績0分。每節課程均點名。無論任何假，缺課超過四週（8小時），建議期中停修以免影響你的修課成績。\n   C.\t如果經常無法參與的同學，建議請勿修此課。公假者請於第14/15/16週出示證明。無論任何假（包含公假），缺席超過四週（8小時）者，平時成績以0分計算。\n2.\t課堂參與20%\n   A.\t手寫作業\n   B.\t上課開口說德語\n3.\t期中考30%\n   A.\t筆試與聽力\n   B.\t期中考必須親自出席，若當天無法到考，須於2週內補考，且成績*0.8。\n4.\t期末考30%\n   A.\t口試或繳交作業\n   B.\t期末口試必須親自出席，若當天無法到考，須於2週內補考，且成績*0.8。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Erste Schritte plus Neu Einstiegskurs\n2. 自編教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

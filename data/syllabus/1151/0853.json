@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0853",
+ "name": "高等科學教育專題討論(一)",
+ "enName": "Seminar on Advanced Science Education",
+ "teacher": "林靜雯",
+ "className": "自科博2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.瞭解全球與台灣的科學教育研究發展主題與趨勢。\n2.能應用所學核心概念於自身的教學與研究工作中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週  課程及教科書簡介\n第二週  科教重要期刊及研討會簡介\n第三週～第六週  分析全球近年來的科學教育研究與發展趨勢。\n第七週～第十二週 分析亞洲近年來的科學教育研究與發展趨勢。\n第十三週～第十七週  分析台灣近年來的科學教育研究與發展趨勢。\n第十八週 期末報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、報告、討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.期末報告成績 (40%)\n2.平常成績 (60%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Akpan, Ben (Ed.) (2017). Science Education: A Global Perspective. Springer  Switzerland. ISBN 978-3-319-32351-0\n2.Chiu, M. H. (Eds.) (2016). Science Education Research and Practice in Asia. Springer Singapore. (ISBN: 978-981-10-0845-0).\n3.Chiu, M. H. (Eds.) (2015) Science Education Research and Practices in Taiwan--Challenges and Opportunities. Springer-Verlag Singapur. (ISBN: 978-981-287-472-6)."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備完整科學教育的整體認知及研究能力，建立有創意的科學教育研究架構。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備自我提升科學教育學習能力，並進行國際學術交流，與國際科學教育領域接軌。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

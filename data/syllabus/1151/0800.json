@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0800",
+ "name": "教學專業英文(一)",
+ "enName": "English Usage and Teaching Practice I",
+ "teacher": "陳劍涵",
+ "className": "114師資生(大二)、115教程生/碩士級師資生",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is taught in English (EMI), focusing on English learning and teaching with educational issues. 本課程為全英語授課課程，以教育議題為主軸進行英語學習與教學設計。\n1. Students can develop the academic English skills needed for bilingual education.\n2. Students can improve their English proficiency for the needs of bilingual education.\n3. Students can design and practice teaching in English."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.\tClass introduction\n2.     What are educational issues?\n3.\tEnglish learning with educational issues.\n4.\tReading skills 1\n5.     Reading Skills 2\n6.\tListening Skills 1\n7.\tListening Skills 2\n8.\tSpeaking Skills 1\n9.\tSpeaking Skills 2\n10.\tWriting Skills 1\n11.\tWriting Skills 2\n12.\tMidterm Practice Test\n13.\tGuest Speaker: Lecture on Educational Issues\n14.\tTechnology Tools for Teaching in English\n15.\tClassroom English\n16.  English Teaching Design 1\n16.\tEnglish Teaching Design 2\n17.\tTeaching Demonstration 1\n18.\tTeaching Demonstration 2"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture, Practice, Group work, Teaching Design and Demonstration"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Educational Issues for English Learning-Resources Sharing 30%\n2. Practice Test 30%\n3. Teaching Design and Demo 20%\n4. Assignments and Participation 20%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0996",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "郭儀風",
+ "className": "教育5",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "人際互動, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "The course aims to develop students' listening techniques, spoken English, and critical thinking. To reinforce listening training and speaking skills, a variety of texts will be selected from newspapers, magazines, and TV. Additionally, some controversial or interesting issues will be discussed in class to encourage students’ independent and critical thinking."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1\tOrientation\nWeek 2\tUnit 1 Design-Heritage Crafts (Video)\nWeek 3\tUnit 1 Design-Beautifully Broken\nWeek 4\tUnit 1 Design-Beautifully Broken\nWeek 5\tUnit 1 Design-Beautifully Broken\nWeek 6\tUnit 1 Design-Biomimicry Design\nWeek 7\tUnit 1 Design-Biomimicry Design\nWeek 8\t Review\nWeek 9\tMidterm Exam\nWeek 10\tUnit 2-Thought-Vitual Reality (Video)\nWeek 11\tUnit 2-Thought-Can Machines Think?\nWeek 12\tUnit 2-Thought- Can Machines Think?\nWeek 13\tUnit 2-Thought-Emotional Thinking\nWeek 14\tUnit 2-Thought- Emotional Thinking\nWeek 15\tUnit 2-Thought- Emotional Thinking\nWeek 16\tReview + Final Exam\nWeek 17\tFinal Exam\nWeek 18\tFlexible learning (Thought Sharing Video)"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture and in-class discussion"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance 20%\nDaily performance 20%\nMidterm 30%\nFinal 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Cyber resources"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "環境與自然科學領域具備1.專業精進與終身學習2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

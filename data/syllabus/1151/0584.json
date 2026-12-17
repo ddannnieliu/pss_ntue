@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0584",
+ "name": "視窗程式設計",
+ "enName": "Windows Programming",
+ "teacher": "游象甫",
+ "className": "資二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "教授 Java 及以其撰寫視窗程式"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Java\n2. Variables, Array, String\n3. Operator, Conditions, and Loop\n4. Object-Oriented Programming\n5. Inheritance, Inner Class, Interface\n6. I/P Stream and file access\n7. AWT (Abstract Windowing Toolkit)\n8. Swing Window programming"
+  },
+  {
+   "title": "實施方法",
+   "text": "老師授課\n上機實習\n專題報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中考 (35%)\n期末考 (35%)\n作業 (15 %)\n期末專題 (15%)(第17~18週自主學習繳交)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "以下課本則一:\nJava 2 JDK 5.0, 3rd edition, 洪維恩, 博碩文化\nJava 2 JDK 5/6, 4th edition,洪維恩, 旗標\nJava 7, 5th edition, 洪維恩, 旗標\nJava 教學手冊, 6th edition, 洪維恩, 旗標"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有參與研究計畫、撰寫報告、簡報、溝通與合作之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "尊重學術、工程倫理及智慧財產權。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

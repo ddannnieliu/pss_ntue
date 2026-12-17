@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0965",
+ "name": "認知語言學與外語教學研究",
+ "enName": "Cognitive Linguistics and Foreign Language Teaching Studies",
+ "teacher": "林盈妤",
+ "className": "兒英日碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG17 夥伴關係, SDG4 優質教育, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This EMI seminar aims to connect the fundamental theories in Cognitive Linguistics with real use of language in teaching context. The goals are (1) to apply Cognitive Linguistic theories in English teaching materials and (2) to help graduate students advance analytical skills in Linguistic data, including teaching plans, online resource, and multimodality with specific educational goals."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1 Introduction: Course Syllabus\nWeek 2 Cognitive Linguistics and Cognitive Discourse Function\nWeek 3 Reading task\nWeek 4 Group presentation\nWeek 5 Data Analysis: Teaching materials\nWeek 6 Reading task\nWeek 7 Group presentation\nWeek 8 Midterm Review\nWeek 9 Cognitive Linguistics and Conceptual Metaphor Theory\nWeek 10 Reading task\nWeek 11 Group Presentation\nWeek 12 Abstract submission workshop\nWeek 13 Abstract submission workshop\nWeek 14 Independent Study\nWeek 15 Independent Study\nWeek 16 Final Project Proposal Presentation\nWeek 17 Final Project Revision\nWeek 18 Final Project Submission"
+  },
+  {
+   "title": "實施方法",
+   "text": "The students will advance their research and teaching abilities through the learning of Cognitive Linguistics and acquire how Cognitive Linguistics theories and approaches are applied in language education studies. Through the lectures, reading tasks, group discussion, group activities, workshops, independent study, presentations, abstract submission workshop, the students will apply the Cognitive Linguistic theories in their research proposal and present their final project based on useful analytic approaches and analytical skills."
+  },
+  {
+   "title": "評量方式",
+   "text": "Class Participation (30%): Attendance and in-class participation and discussion\nMid-term review (20%)\nFinal Project presentation (30%)\nFinal Research Paper (20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Online Platform: Moodle NTUE\nLearning resources:\nReading materials will be announced in class"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫溝通協調及問題解決能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元的國際宏觀視角及研究問題與分析資料之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語專業自我成長之終身學習與研究發展之精神",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

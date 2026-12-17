@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1567",
+ "name": "小提琴(主)(一上)",
+ "enName": "Applied Music Major (Violin)",
+ "teacher": "謝宜君",
+ "className": "音一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程在提升學生演奏技術\n培養解決問題之能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Carl Flesh音階教本\nBach Sonata and Partitas for Solo Violin\nBeethoven Concerto\nBeethoven Sonata\nBruch Violin Concerto\nMendelssohn Violin Concerto\nMozart Violin Concert\nMozart Sonata\nTchaikovsky Violin Concerto\nPaganini 24 Caprices\nWieniawski Violin Concerto"
+  },
+  {
+   "title": "實施方法",
+   "text": "每週一小時"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課及積極度及出席率/期中考50％\n期末考50％"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "音階教本\nBach Sonata and Partitas for Solo Violin\nBeethoven Concerto\nBeethoven Sonata\nBruch Violin Concerto\nMendelssohn Violin Concerto\nMozart Violin Concert\nMozart Sonata\nTchaikovsky Violin Concerto\nPaganini Capriices"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

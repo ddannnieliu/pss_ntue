@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0942",
+ "name": "測力板計量分析研究",
+ "enName": "Studies in Force Platform Measurement",
+ "teacher": "翁梓林",
+ "className": "日體碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "行動研究, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG5 性別平等, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、能熟悉運動生物力學各重要議題及實驗研究方法。\n二、培養運動生物力學實驗有關處理分析之基礎能力。\n三、能夠將運動生物力學實驗之知識，應用於運動中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程內容簡介\n運動生物力學各重要議題\n運動生物力學測量與分析方法介紹\n實驗儀器介紹\n運動學測量與分析方法\n動力學測量與分析方法\n肌電圖測量與分析方法\n實驗儀器同步方法與功能"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授\n分組討論\n報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、上課書面報告：50%。\n二、期末口頭報告：50%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Robertson, D. G. E., Caldwell, G. E., Hamill, J., Kamen, G., & Whittlesey, S. N.(2004). Research Methods in Biomechanics. Champaign, IL: Human Kinetics."
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動專業實踐",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動學術跨域學習",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

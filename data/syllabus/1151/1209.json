@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1209",
+ "name": "大提琴(主)(三上)",
+ "enName": "Applied Music Major (Cello)",
+ "teacher": "潘怡慈",
+ "className": "音三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "教導學生弦樂演奏技巧，培養優秀的演奏能力，注重音樂的風格探索以及應用與發展，藉以提升演奏能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "G. Henle Verlag, Bärenreiter, Schott Musik, Ricordi, Paderewski Edition 等出版樂譜"
+  },
+  {
+   "title": "實施方法",
+   "text": "經由個別授課的方式，探討與研究音樂演奏技巧，在情感與理性之間透過器樂演奏，展現音樂藝術。"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率30% 上課態度30%  期末考40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "圖書館典藏及其他出版影音資料。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

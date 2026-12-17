@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1401",
+ "name": "初階韓文(一)",
+ "enName": "Elementary Korean (I)",
+ "teacher": "吳忠信",
+ "className": "全校大一通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "教學目標 Instructional objectives\n1.認識世界語言的分類與特色\n2.認識韓語語言系統的構造\n3.熟悉韓語音韻的規則與實用\n4.熟悉韓語簡單構詞與句法的運用\n\n1. Understand the classification and characteristics of world languages.\n2. Understand the structure of the Korean language system.\n3. Familiarize oneself with the rules and practical application of Korean phonetics.\n4. Become familiar with the use of basic Korean word formation and syntax."
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一周: 認識世界語言、韓語歷史\n第二周: 認識韓語母音體系\n第三周: 認識韓語子音體系\n第四周: 認識韓語音節構造與韓語終聲規則(代表音)  ,\n第五周: 韓語音韻規則: 連音\n第六周: 韓語音韻規則: 氣音化\n第七周: 韓語音韻規則: 口蓋音化\n第八周: 期中考\n第九周: 韓語音韻規則: 硬音化\n第十周: 韓語音韻規則: 鼻音化\n第十一周: 韓語音韻規則: 總複習\n第十二周: 韓語句型介紹: 格式體\n第十三周: 動詞、形容詞、格式體\n第十四周: 名詞、敘述格助詞、格式體\n第十五周: 複習與運用\n第十六周: 期末考\n第十七周: 總複習\n第十八周: 總複習\n\nWeek 1: Understanding World Languages、Korean Language History\nWeek 2: Understand the Korean vowel system\nWeek 3: Understand the Korean consonant system\nWeek 4: Understand Korean syllable structure and Korean final tone rules (representative sounds),\nWeek 5: Korean phonetic rules: linking sound\nWeek 6: Korean phonetic rules: aspiration\nWeek 7: Korean phonetic rules: palatalization\nWeek 8: Midterm exam\nWeek 9: Korean Phonology Rules: birthplace\nWeek 10: Korean Phonological Rules: nasalization\nWeek 11: Korean Phonology Rules: General Review\nWeek 12: Introduction to Korean Sentence Patterns: Format\nWeek 13: Verbs, adjectives, formats\nWeek 14: Nouns, narrative particles, formats\nWeek 15: Review and Application\nWeek 16: Final exam\nWeek 17: General Review\nWeek 18: General Review"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.前14小時為發音教學時期，採授課後輪流發音學習。\n2.課文講解，於每2小時約莫授課1課\n3.練習操作，於課中約10分鐘時段做題目練習。\n4.口述對話，於課中依照教材語言需求，不定時要求學生練習。\n\n1. The first 14 hours are dedicated to pronunciation instruction, with students taking turns practicing pronunciation after each lesson.\n2. Text explanation: approximately one lesson every two hours.\n3. Practice exercises: approximately 10 minutes of practice time during class.\n4. Oral dialogues: students are required to practice dialogues at irregular intervals during class, according to the language requirements of the textbook."
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席率20%  (請假扣5分, 曠課扣10分, 公假不扣分)\n2.課堂參與率10% (每學期至少參與一次練習)\n3.期中考30% (口頭考試，若補考時，最高80%分)\n4.期末考40% (紙筆考試，若補考時，最高80%分)\n\n1. Attendance rate 20% (5 points deducted for absence, 10 points deducted for truancy, no points deducted for official leave)\n2. Class participation rate 10% (participation in at least one exercise per semester)\n3. Midterm exam 30% (oral exam; if retaken, maximum 80%))\n4. Final exam 40% (paper-based exam; maximum 80% if retake)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.書名:我的韓語第一步\n2.作者:吳忠信\n3.出版社:瑞蘭國際出版社"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

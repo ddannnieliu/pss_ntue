@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0638",
+ "name": "計算機網路專題研究",
+ "enName": "Special Topic Reaserch on  Computer  Network",
+ "teacher": "陳永昇",
+ "className": "資科系在職專班夜碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課以探討網路相關技術主題為主，包含有線與無線通訊與行動通訊技術，透過研讀論文與討論，來對重要的網路基本技術與應用議題等有所認知與了解。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 網路通訊架構與協定技術(OSI 7 Layer Model)\n2. 網路封包解析\n3. 網路建構與管理\n4. 基礎通訊原理\n5. Wireless communication\n6. Sensor networks\n7. Wireless networks\n8. Network security\n9. Software defined networks\n10. 5G/6G networks"
+  },
+  {
+   "title": "實施方法",
+   "text": "蒐集論文、報告論文研讀、討論論文。\n第17、18週彈性補充教學：研讀網路相關研究論文(論文主要來源：全國碩博士論文網、IEEE Xplore、ACM digital library)。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與及論文報告（80%），論文撰寫(20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Andrew S. Tanenbaum, Computer Networks, Prentice-Hall\n2. IEEE 與ACM 相關conference 或journal papers\n3. IEEE 802.11/802.11e/802.15.4 Standards\n4. 全國碩博士論文網中相關論文"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

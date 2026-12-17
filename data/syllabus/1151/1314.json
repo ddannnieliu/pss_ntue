@@ -1,0 +1,40 @@
+{
+ "semester": "1151",
+ "code": "1314",
+ "name": "教育經濟學專題研究",
+ "enName": "Studies in Economics of Education",
+ "teacher": "張芳全",
+ "className": "教政所博二",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "本科目在讓學習者學完本科目之後，可以瞭解教育經濟學意義、教育經濟學演進、教育經濟學的理論基礎、教育經濟學的範圍、教育成本、教育經費、教育利益、教育收益、教育生產函數、我國的教育經濟投資及教育經濟學未來的發展方向。學習者在學完教育經濟學之後，瞭解到教育經濟學的相關概念，應用到學校及教育之中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、瞭解學生、瞭解老師、瞭解上課型態、進度及要求。\n    二、教育經濟學意義、教育經濟學演進（林1）。\n三、教育經濟學的理論基礎、範圍（林1）。\n四、教育生產概念及生產函數（林2與薛8）。\n五、教育對經濟成長作用與教育投資標準（薛2、薛6與林12）。\n六、教育成本理論與實際(林3、薛3、薛7)。\n七、教育利益(林4)與教育收益(林5)。\n八、期中考。\n九、教育規模經濟(林6)。\n十、教育經濟投資的公平考量(林7、8、薛9)。\n十一、教育市場(林11)與教育與人力供需(林10、薛4)。\n十二、教育經濟-英文專題報告（教育對經濟的貢獻分組報告討論）。\n十三、教育經濟-英文專題報告（教育成本分析的分組報告討論）。\n十四、教育經濟-英文專題報告(教育收益的分組報告討論)。\n    十五、教育經濟-英文專題報告（教育市場的分組報告討論）。\n    十六、教育經濟-英文專問題報告（勞動市場與人力供需分組報告討論）。\n    十七、教育經濟-英文期刊報告\n十八、期末考試。"
+  },
+  {
+   "title": "實施方法",
+   "text": "教師授課、學生報告，師生討論、英文期刊閱讀及心得分享，必要時需要找一份資料進行實證分析。本科目上課，同學請假請依學校規定請假，如請假節數超過三分之一則予以扣考。每次上課依進度進行。"
+  },
+  {
+   "title": "評量方式",
+   "text": "期末一次考試，期中學生應參與上課討論，前者占40﹪，後者占30﹪。期末應繳交一份英文的心得報告，占30﹪。心得報告閱讀有關教育經濟學的書籍及期刊（Economic of Education Review），除完整的報告之外，每個人在該報告讀後的心得報告。報告應於課程結束一週內交齊。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "*林文達(民76)。教育經濟學。台北:三民。\n  蓋浙生(民75)。教育經濟學。台北:三民。\n*薛伯英(民80)。教育投資分析。台北:五南。\n張芳全(2010)。教育與知識經濟。高雄市：麗文。\n    Bennell, P.(1996a).Using and abusing rate of return :A critique of the World Bank’s 1995 education sector review, International Journal Educational Development,16(3),2335-248.\n    Bennell, P. (1996b). General versus vocational secondary education in developing countries : A review of rates of return evidence, The Journal of Development Studies,33(2),230-247.\n    Birdsall, N. (1988). Public spending on higher education in developing countries: Too much or too little? Washingion D.C.: World Bank : .\n    Cohn, E. (1990). The economics of education(3rd). Oxford: Pergamon.\nPsacharopoulos, G., Velez, E., Panagides, A., & Yang, H.(1996). The returns to education during boom and recession: Mexico 1984, 1989 and 1992. Education Economics, 4(3), pp.219-230.\n    Psacharopoulos, G., Arieira, C. R., & Mattson, R. (1997). Private education in a poor country: The case of urban Bolivia. Economics of Education Review, 16(4), 395-406.\n    Wheeles, D. (1984). Human resource policy, economic growth, and demographic changes in developing countries. Oxford: Clarendon."
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育政策與管理知識的探究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理議題的分析能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

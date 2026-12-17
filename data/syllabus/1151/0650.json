@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0650",
+ "name": "智能障礙",
+ "enName": "Intellectual Disabilities",
+ "teacher": "蔡曉薇",
+ "className": "特一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.瞭解智能障礙的發展史、定義、類別與成因\n2.認識智能障礙者的鑑定評量與程序\n3.瞭解智能障礙者各階段的發展需求\n4.認識智能障礙者的課程與教學\n5.瞭解教育、社福與司法系統對於智能障礙者的支持"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週： 課程導論與智能障礙基本認識\n第2週： 智能障礙的歷史演進與社會觀點\n第3週： 智能障礙的類別、成因與共病\n第4週： 智能障礙兒童的發展與特質\n第5週： 紀錄片觀賞與討論\n第6週： 早期發展與介入\n第7–9週： 智能障礙的鑑定\n第10週： 安置制度與分組報告（一）\n第11週： 教室管理與分組報告（二）\n第12週： 輔具與科技應用；分組報告（三）\n第13週： 生涯發展與轉銜；分組報告（四）\n第14週： 性別教育與司法保護；分組報告（五）\n第15週： 成人與老年照顧、家庭支持；分組報告（六）\n第16週： 期末考試\n第17週:    國定假日\n第18週:    課程學習反思與經驗統整: 繳交個人作業"
+  },
+  {
+   "title": "實施方法",
+   "text": "教師講述、分組報告與活動、個人作業。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.分組報告(30%)\n全班共分成6組，針對所指定的主題進行報告，報告前兩週與老師確認主題內容之適切性，針對智能障礙的特質與相關時事議題做整合，並準備2-3題問題討論。\n填寫組內、個人評分表\n2.個人心得作業(30%)\n假想自己的孩子為智能障礙者，以各週的報告進度為主軸思索可能會面臨的問題與情緒狀況，可使用的資源與未來期望，以三頁為上限。繳交期限 第18週\n3.期末考(20%)  : 第16週 (各組繳交5題題庫)\n4.出席與討論(20%) 隨堂抽點未到 : 下一堂課繳交 A4 單行間距 12大小書面資料"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "林素貞等(譯) (2013)。特殊需求學生的教材教法。臺北市：華騰文化 (原著出版\n年: 2014)\n孫淑柔、吳雅萍、陳明聰、莊妙芬、盧台華、林純真、陳立圓、詹孟琦、吳佩芳、何素華（2016）。智能障礙。臺北市：華騰文化。\n鈕文英（2003）。啟智教育課程與教學設計。台北：心理。\nBrown, R.I., Schalock, R.L., & Brown, I. (2009). Quality of life: Its application to persons with intellectual disabilities and their families—Introduction and overview. Journal of Policy and practice in Intellectual Disabilities, 6(1), 2-6.\nCarr, A., Linehan, C., O'Reilly, G., Walsh, P.N., & McEvoy, J. (2016). The handbook of intellectual disability and clinical psychology practice (2nd ed.). NY: Routledge.\nChadwick, D.D., Mannan, H., Garcia Iriarte, E., McConkey, R., O'Brien, P., Finlay, F., . . . Harrington, G. (2013). Family voices: life for family carers of people with intellectual disabilities in Ireland. Journal of Applied Research in Intellectual Disabilities, 26(2), 119-132.\nSchalock, R.L., Borthwick-Duffy, S.A., Bradley, V.J., Buntinx, W.H., Coulter, D.L., Craig, E.M., . . . Reeve, A. (2010). Intellectual disability: Definition, classification, and systems of supports (11th ed.). Washington: American Association on Intellectual and Developmental Disabilities.\nSchalock, R.L., Brown, I., Brown, R., Cummins, R.A., Felce, D., Matikka, L., . . . Parmenter, T. (2002). Conceptualization, measurement, and application of quality of life for persons with intellectual disabilities: Report of an international panel of experts. Mental Retardation, 40(6), 457-470.\nSherri Melrose, Debra Dusome, John Simpson, Cheryl Crocker, & Elizabeth Athens. (2015). Supporting Individuals with Intellectual Disabilities & Mental Illness. Vancouver: BCcampus.\nVissers, L.E., Gilissen, C., & Veltman, J.A. (2016). Genetic studies in intellectual disability and related disorders. Nature Reviews Genetics, 17(1), 9-18."
+  }
+ ],
+ "core": [
+  {
+   "competency": "特殊教育專業知能及態度",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "特殊教育實踐參與及省思",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "服務特殊需求學生及其家庭，體現生命價值",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0877",
+ "name": "戈登教學研究",
+ "enName": "Study of Gorden Music TeachingTheory",
+ "teacher": "李之光",
+ "className": "音碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. Students will understand the connotation of Gordon's teaching\n2. Through both papers and class discussion, students will critically analyze the connotation of Gordon's teaching\n3. Through both papers and class discussion, students should constructively synthesize the theoretical literature exploring Gordon's teaching\n4. Students may also creatively construct their own application of Gordon teaching as a way to better understand and practice their own creative worlds"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Music Learning Theory is an explanation of how we learn when we learn music. Based on an extensive body of research and practical field testing by Edwin E. Gordon and others, Music Learning Theory is a comprehensive approach for teaching audiation, Gordon’s term for the ability to think music in the mind with understanding. Music Learning Theory principles guide music teachers of all stripes–early childhood, elementary general, instrumental, vocal, and the private studio–in establishing sequential curricular goals in accord with their own teaching styles and beliefs. The primary objective is the development of students’ tonal and rhythm audiation. Through audiation students are able to draw greater meaning from the music they listen to, perform, improvise, and compose. 第17週：期末檢討\n第18週：期末檢討"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture and individual presentation"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance 50% and individual presentations50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Gordon, Edwin, 1927-2015. (1997). Learning sequences in music : skill, content, and patterns : a music learning theory : study guide. Chicago :GIA,"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

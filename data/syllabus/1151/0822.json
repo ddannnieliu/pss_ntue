@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0822",
+ "name": "物理數學(一)",
+ "enName": "Physical Mathematics (I)",
+ "teacher": "鄭宏文",
+ "className": "自二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "物理數學基本概念的理解與應用"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.\t微積分複習：微分\n2.\t微積分複習：積分\n3.\t微積分複習：泰勒展開式\n4.\t微分方程式：separation of variables\n5.\t微分方程式：homogeneous differential equations\n6.\t微分方程式：exact differential equations\n7.\t微分方程式：integrating factors\n8.\t微分方程式：Wronskian, Lagrange’s method of constant coefficients\n9.\t微分方程式：method of undetermined coefficient\n10.\t微分方程式：method of inverse operator\n11.\t微分方程式：Laplace transform\n12.\t微分方程式：冪級數解法"
+  },
+  {
+   "title": "實施方法",
+   "text": "上課方式：講述教學、習題講解"
+  },
+  {
+   "title": "評量方式",
+   "text": "成績計算：期中考、期末考、隨堂作業、小考、出席率、回家作業"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "參考資料：自編講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

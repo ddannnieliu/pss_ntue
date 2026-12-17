@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1011",
+ "name": "美國文學概論：從1900到當代",
+ "enName": "Introduction to American Literature：From 1900 to the Present",
+ "teacher": "賴維菁",
+ "className": "兒英三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to give a brief introduction to American literature since 1900. In this course, students will read some canonical/anthologized poems, short stories, essays, and plays selected from the rich pool of American literature. They may learn to appreciate and analyze different kinds of literary works, as well as familiarize themselves with the great writers and their masterpieces."
+  },
+  {
+   "title": "教材大綱",
+   "text": "week 1\nOrientation\nAmerican Literature Between the Wars (1914-1945)\nweek 2\n“The Sculptor’s Funeral” (Willa Cather)\nweek 3\n\"Hands\" from Winesburg, Ohio (Sherwood Anderson)\nweek 4\nRobert Frost\n“The Road Not Taken”\n“Nothing Gold Can Stay”\n“Fire and Ice”\n“Stopping by Woods on a Snowy Evening”\nweek 5\nImagism and Other Short Poems\n“In a Station of the Metro” (Ezra Pound)\n“Fog” (Carl Sandburg)\n“Oread” (H. D.)\n“The Red Wheelbarrow” (William Carlos Williams)\n“Anecdote of the Jar” (Wallace Stevens)\n“in Just-” (e. e. cummings)\nweek 6\n“Babylon Revisited” (F. Scott Fitzgerald)\nweek 7\n   Harlem Renaissance\n\"The Negro Speaks of Rivers\" (Langston Hughes)\n\"I, Too\" (Langston Hughes)\n\"Harlem\" (Langston Hughes)\n\"Incident\" (Countee Cullen)\nweek 8\nMid-term exam\nAmerican Literature 1945 to the Present\nweek 9\nTheodore Roethke, “My Papa’s Waltz”\nGwendolyn Brooks, “We Real Cool”\nElizabeth Bishop, “One Art”\nSylvia Plath, “Lady Lazarus”\nweek 10\nSports Day\nweek 11\nFlannery O’Connor, “Good Country People”\n week 12\nAllen Ginsberg, \"A Supermarket in California\"\nBilly Collins, “I Chop Some Parsley While Listening to Art Blakey’s Version of ‘Three Blind Mice’”\nweek 13\nGloria Anzaldua, \"How to Tame a Wild Tongue\"\nweek 14\nSandra Cisneros, \"Woman Hollering Creek\"\nweek 15\nLi-Young Lee, “Persimmon\"\nDavod Ives, \"Sure Thing\"\nweek 16\nfinal exam\nweek 17\nSelf-study: Form a group to read a literary work taught in this semester.\nweek 18\nDiscuss the work with your instructor on-line."
+  },
+  {
+   "title": "實施方法",
+   "text": "lecture and discussion"
+  },
+  {
+   "title": "評量方式",
+   "text": "mid-term exam 25%; final exam 25%; class assignments 30%; class participation 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Day, Martin. A Handbook of American Literature. Taipei, Bookman, 1988.\nGail, McDonald. American Literature and Culture: 1900-1960. Chichester, UK: Blackwell, 2006.\nGiles, Paul. The Global Remapping of American Literature. Princeton, NJ: Princeton UP, 2011.\nGray, Richard. A Brief History of American Literature. Chichester, UK: Blackwell, 2012.\nHigh, Peter B. An Outline of American Literature. New York: Longman, 1986.\nLevine, Robert S. The Norton Anthology of American Literature. New York: Norton, 2017.\nSalzman, Jack. Cambridge Handbook of American Literature. New York: Columbia UP, 1986.\nSkipp, Francis E. American Literature (EZ-101 Study Keys). New York: Hauppauge, 1992.\nTanney, Tony.  American Mystery: American Literature from Emerson to DeLillo. Cambridge, England: Cambridge UP, 2000.\nYannella, Philip. American Literature in Context after 1929. Chichester, UK: Wiley-Blackwell, 2010."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

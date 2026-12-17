@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "1232",
+ "name": "低音號(主)(一上)",
+ "enName": "Applied Music Major (Tuba)",
+ "teacher": "蔡孟昕",
+ "className": "音一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "在大學四年內根據不同學生的特性,訓練學生成為一位專業低音號演奏家、教師、或是稱職的樂團演奏團員。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Tägliche Übungen         Walter Hilgers\n\nWarm-ups+Studies        James Stamp\n\nBasstuba-einfach fit        Michael Kleefoot\n\n                60 Selected Studies        C.Kopprasch\n\n                70 Etudes for BBbTuba     V.Blazhevich\n\n                40 Preludes for F Tuba      J.F. Gallay\n\n                Orchestral Repertoire       Abe Torchinsky"
+  },
+  {
+   "title": "實施方法",
+   "text": "每週一對一個別教學，隔週另開基本技巧課大班教學。每個月並舉辦公開之小型音樂會，使學生能夠吸收大量曲目並且增加在公開場合之上台經驗。"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時學習狀況及音樂會、期末考等實際表現，每學期並舉辦至少一次管弦樂團甄選之模擬考試"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

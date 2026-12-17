@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0529",
+ "name": "神經心理學",
+ "enName": "Neuropsychology",
+ "teacher": "詹元碩",
+ "className": "特碩早療二合",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG17 夥伴關係, SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "了解大腦神經機制與心理狀況"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程說明\n神經心理緒論\n大腦的結構與組成1\n大腦的結構與組成2\n知覺訊息與注意力控制\n運動與神經科學\n文獻分析-動機\n1.\t神經機制\n2.\t動機障礙\n3.\t教學策略建議\n文獻分析-動作\n1.\t神經機制\n2.\t動作障礙\n3.\t教學策略建議\n文獻分析-愉悅感(開心)\n1.\t神經機制\n2.\t焦慮\n3.\t教學策略建議\n文獻分析-睡眠\n1.\t神經機制\n2.\t睡眠障礙\n3.\t協助睡眠建議\n文獻分析-注意力\n1.\t神經機制\n2.\t注意力缺失\n3.\t教學策略建議\n文獻分析-閱讀\n1.\t神經機制\n2.\t閱讀障礙\n3.\t教學策略建議\n文獻分析-記憶\n1.\t神經機制\n2.\t記憶障礙\n3.\t教學策略建議\n綜合評量"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授、共同討論、專題報告(書面資料前一天放上iNTUE)"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課參與狀況及學習態度 30%     口頭與書面報告 40%   期末口試  30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "五、參考書籍：\n1.\t梅錦榮(2011)。神經心理學。科技圖書股份有限公司，台灣。\n2.\tSilber, Kevein (1991): the physiological basis of behaviour – Neural and hormonal processes. （林宜美 等譯 2003，行為的生理基礎。五南，台北市）\n3.\tJames P. Byrnes : Minds, brains, and learning: understanding the psychological and educational relevance of neuro-scientific research.(游婷雅 譯: 心智、大腦與學習: 認識心理及教育相關之神經科學研究 2004 紅葉文化)\n4.\tRobert J. Sternberg: Cognitive Psychology. (李玉琇，蔣文祁 譯：認知心理學 雙葉書廊 2006)\n5.\tCarola, R. et al.: Human Anatomy. McGraw-Hill 1992 (李玉菁 等譯: 人體解剖學. 文京)\n6.\t中外專業期刊\n延伸閱讀：\n1.\t洪蘭(譯)(2001)：發展的認知神經科學。(Mark H. Johnson) 信誼基金出版社\n2.\t洪蘭(譯)(2004)：大腦總指揮：一位神經科學家的大腦之旅。遠流出版\n3.\t洪蘭(譯)(2011)：大腦的祕密檔案。遠流出版\n4.\t洪蘭(譯)(2011)：記憶vs.創憶：尋找迷失的真相(2版)。遠流出版\n5.\t謝維玲(譯)(2009)：運動改造大腦：IQ和EQ大進步的關鍵。野人\n6.\t游婷雅(譯)(2007)：樂在學習的腦－神經科學可以解答的教育問題。遠流出版\n7.\t李俊仁、阮啟弘 (2010)：大腦、認知與閱讀。信誼"
+  }
+ ],
+ "core": [
+  {
+   "competency": "掌握早期療育趨勢與相關議題",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備批判思考與研究評析能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

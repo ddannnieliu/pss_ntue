@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1307",
+ "name": "結構方程模式",
+ "enName": "Structure Equation",
+ "teacher": "陳建志",
+ "className": "教經系博士班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "結構方程模式（Structural Equation Modeling, SEM）是當代社會科學研究中新興的量化研究方法之一。它融合了兩大統計技術——因素分析與路徑分析，形成了一套功能全面且強大的統計資料分析工具。因素分析專注於潛在變數的定義與估計，而路徑分析則用於檢測變數間的因果關係。SEM的特色在於它不僅提供對複雜資料結構的深入理解，還能讓研究者與全球量化研究典範接軌。\n本課程旨在讓學習者全面掌握SEM的理論基礎與實務應用。透過課程親身操作SEM習得相關技能，包括結構方程模式的基本原理與技術、資料分析方法的實作與報表解讀、驗證性因素分析的執行，以及路徑分析的應用等。透過本課程的學習，同學將能熟練操作SEM(預計採用SmartPLS軟體)，提升研究能力，為學術研究奠定基礎。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.結構方程模式概論與統計基礎 (week1-3)\n2.因素分析：從探索性分析到驗證性分析(week4-6)\n3.驗證性因素分析與信度效度評估(week7-8)\n4.模型適配評估、修正策略與模型比較(week9-10)\n5.路徑分析：從迴歸模型到結構方程模式(week11-12)\n6.調節式中介與中介式調節分析(week13-15)\n7.多群組分析(week16-17)\n8.結構方程模式的整合模型分析與實務應用(week18)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.課堂講授：授課教師針對核心概念進行深入講解，結合實際範例協助學生理解理論與應用。\n2.實作練習：課堂講解結束後，透過設計好的學習單進行操作練習。\n3.期刊導讀：引導學生閱讀與課程相關的期刊文章，培養批判性思維，並掌握學術研究的最新進展與實務應用。\n4.期末投稿期刊發表：於課程結束時進行成果發表。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席與互動討論 30%\n2.課程作業 30%\n3.期末作業 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "陳寬裕(2023)。論文統計分析實務：SPSS與SmartPLS的運用（5版）。五南。\n蕭文龍(2023)。統計分析入門與應用：SPSS中文版+SmartPLS 4(PLS-SEM)(第四版)。碁峰。\n邱皓政(2025)。結構方程模式：原理與應用 使用Mplus, LISREL (SIMPLIS), R, AMOS（三版）。雙葉。\nLin, Y. H., & Chen, C. C. (2023). Relationships among school principals' work values, organisational climate, and organisational adaptation: Taiwan's 2018 TALIS data. Journal of Educational Administration, 61(6), 586-603.  https://doi.org/10.1108/JEA-01-2023-0012\nSharma, R. K., & Kaur, S. (2024). Analysing the mediating role of organisational citizenship behaviour between transformational leadership and education 4.0 using PLS-SEM approach. International Journal of Educational Management, 38(2), 391-412.\nAlfaiza, S. A., Abed, A. Y., Sultan, A. A., & Riyadh, H. A. (2023). Moderating role of leadership between mass collaboration and quality of knowledge: a case of Iraq’s pharmaceutical sector. International journal of organizational analysis, 31(4), 988-1000."
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育政策與管理知識的探究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校經營的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理議題的分析能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理理論的發展能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校管理的創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

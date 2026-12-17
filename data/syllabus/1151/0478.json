@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0478",
+ "name": "批判思考與創作",
+ "enName": "Critical Thinking and Creations",
+ "teacher": "廖堉安",
+ "className": "藝設二甲-藝術組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知\n以研究、探索各種叛逆的「反美學」藝術創作，目的在學習叛逆的思維方法，並透過這些方法去體認當代藝術中各種媒材的美感及應用的可能性。\n二、技能\n強調叛逆思考對當代藝術開發的重要性，體會多元化、多樣化的「反美學」學習，並對作品完整度的實際創作驗證。\n三、情意\n兼顧創意與視覺感受能力的具體學習，培養對當代藝術的敏銳判斷能力，並凝聚豐富的創作能量。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、\t前言。叛逆思考的重要性\n二、\t叛逆思考的策略與方法\n三、\t從美術史的角度分析研究「反美學」的藝術發展\n四、\t「反美學」藝術家的案例分析介紹與研究\n五、\t從「對話」開始反美學的創作\n1.\t寫實與抽象的對話\n2.\t東方與西方的對話\n3.\t古典與前衛的對話\n六、\t從「媒材」切入探討反美學思維與創作\n1.\t「Collage」拼貼藝術分析討論與研究\n2.\t「Assemblage」集合藝術分析討論與研究\n3.\t「Objec」現成物藝術分析討論與研究\n七、\t從「色彩、形式與內容」切入探討反美學思維與創作\n1.\t增添和緒減\n2.\tPush and Pull\n3.\t力量、張力和均衡"
+  },
+  {
+   "title": "實施方法",
+   "text": "一、上課討論與表現\n二、作品表現\n三、展覽實務"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席、平時作業、期中末作業"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "一、The Avant－Garade in Exhibition  Bruce Altshuler\n      Harry N﹒Abrams Inc﹒Publisher  1994\n二、Collage，Assemblage，and the found Object\nDiane Waldman  Harry N﹒Abrams Inc﹒Publisher  New York  1992\n三、The Art of Seeing   Paul Zelanski   Mary Dat Fisher  2nd Edition 1994\n四、The Anti－Aesthetic ， Essays on Postmodern Culture  Hal Foster\nBay Press，Seattle，Washington  1983\n五、美學的經濟。 詹偉雄著（2005）；  台北：風格者出版社\n六、複合媒體。  廬明德著（1992）：  台中：台灣省立美術館。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備從當代藝術創作中汲取專門知識、基礎學理及實踐能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能體認藝術與造形設計領域之多元性，並能由其培養跨領域整合能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

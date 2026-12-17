@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1064",
+ "name": "影視配樂製作(一)",
+ "enName": "Scoring for Film and Multimedia I",
+ "teacher": "劉晉瑄",
+ "className": "音一甲至音四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程將帶學生透過音樂與影像等角度認識配樂，進而深入探討配樂的情感與應用。課程以Logic Pro X為主要軟體（學生可自備其他軟體例如Cubase, Ableton Live, Protools, Digital Performer等能同時搭配影片之編曲軟體），透過音樂賞析、理論與電腦實務製作技巧，熟悉配樂製作流程而完成創作。課程中會聆聽同學的作品，理解每個人的觀點並從中學習。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "配樂基礎概論：認識配樂製作流程、功用\n如何解析劇本及分析影視畫面\n各類風格配樂賞析\n熟悉電腦數位編曲軟體應用與創作\n製作配樂基本硬體、軟體設備介紹\n基礎樂器學\n創作配樂\n利用電腦製作模擬音訊（Mock-up）\n音效、旁白製作\nLetimotif, Ostinato"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程導論：配樂流程解析，基本工作器材介紹、作業及檔案管理說明\n配樂名詞介紹、編曲軟體介面與設定、Temp Music運用。 作業：編輯Temp Music\n編曲軟體（DAW - Digital Audio Workstation) Midi基礎操作。 作業：製作簡短音樂以熟悉編曲軟體\n編曲軟體（DAW - Digital Audio Workstation) 音源及音色庫介紹。\n音色製作（Mock-up: Expression, Modulation, other CC controller)、基礎樂器學與管弦樂法。 作業：Mock-up簡短管弦樂作品。\n經典電影Cinema Paradiso(1990)或Chinatown(1974)分析 作業：經典電影分析\n劇本分析 作業：依據指定劇本進行小編制風格創作。\nLetimotif（旋律動機） 作業：依據指定主題：動作、浪漫、驚悚等創作Leitmotif。\n期中成果發表\nTheme（主題）風格寫作。 創作電影主題。\n電影配樂編制、織度分析。 作業：分析樂曲。\nSource music（來源音樂）、主題重複使用。 作業：依據同學的主題，重新編曲以符合影片要求。\n如何分析影片：剪接、鏡頭、運鏡、情緒、Spotting Session（導演與配樂討論會議）。 作業：指定短片配樂。\n經典配樂研討。 作業：指定配樂聽譜並製作Mock-up。\n錄音室概論、基礎錄音器材技巧介紹 作業：錄音室器材技巧報告\n電影裡的聲音１：配樂、Source Music、音效、Foley（擬音）、旁白配音。 作業：以上聲音配樂製作。\n電影裡的聲音２：配樂、Source Music、音效、Foley（擬音）、旁白配音。 作業：以上聲音配樂製作。\n期末作品呈現"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中成果（20%）、期末成果（20%）、平時作業（40%）、課堂參與（10%）、出席率（10%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Adler, S. (2002) The Study of Orchestration\nStone, K. (1980) Music Notation in the Twentieth Century\nTornatore, G. (1994) Cinema Paradiso\nBerklee Online, Orchestration Songwriting & Business for Film, Tv and Video Games\nDavis, R. (1999) Complete Guide to Film Scoring"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

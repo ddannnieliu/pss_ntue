@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0615",
+ "name": "密碼學原理與應用",
+ "enName": "Principles and Applications of Cryptography",
+ "teacher": "陳永昇",
+ "className": "資科碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程主題是密碼學，其是網路資訊安全的基礎，內容將包括必備的數學基礎、私密金匙加密法、公開金匙加密法與相關課題，還有數位簽章與數位憑證等網路資訊安全技術，再來是網路安全控管技術(如防火牆)與網路攻擊與防護機制(如DDoS、病毒)等議題。此外，也將探討無線網路、電信網路、物聯網、軟體定義網路等不同網路架構的安全問題。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.資訊安全概念\n2.密碼學基礎：私密金匙(Private Key)加密法，公開金匙(Public Key)加密法\n3.網路資訊安全技術：RSA, DES, 公鑰基礎架構、憑證、數位簽章與數位憑證\n4.電子商務安全技術：SSL\n5.網路安全控管技術：NAT、防火牆、VPN、入侵偵測、網路攻擊、電腦病毒等\n6.網路攻擊與防護：DoS, DDoS, DNSSEC, APT\n7.無線網路資訊安全\n8.軟體定義網路(Software defined networks)安全議題\n9.物聯網(Internet of things) 安全議題\n10.行動電信網路安全問題(GSM, 4G, 5G 網路)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.講解說明各種技術\n2.論文研讀\n3. 第17、18週彈性補充教學：研讀資訊安全相關研究論文。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與(30%)及作業（30%），期末考/期末論文報告(40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Behrouz A. Forouzan, Cryptography and Network Security, McGraw Hill (東華書局)\n2. Stallings, Cryptography and Network Security: Principles and Practice, Pearson\n3. 粘添壽、吳順裕，資訊與網路安全技術，旗標書局\n4. Michael E. Whitman and Herbert J. Mattord, Principles of information security, 滄海圖書\n5. 黃明祥、林詠章，資訊與網路安全概論，麥格羅•希爾(McGraw Hill)\n6. CCNA security 相關教材\n7. 台灣碩博士論文網, https://ndltd.ncl.edu.tw/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

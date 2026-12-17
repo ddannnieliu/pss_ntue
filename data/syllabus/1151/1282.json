@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1282",
+ "name": "社會科學研究法",
+ "enName": "Research Methods in Social Sciences",
+ "teacher": "劉怡華",
+ "className": "教經三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 個案研討, 自主學習, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG11 永續城市與社區, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "This undergraduate-level course aims to explore how sociologists, anthropologists, and scholars in related fields analyze, interpret, and make sense of the social world. We will begin by addressing fundamental questions about knowledge production that form the basis of sociological and related inquiries. Throughout the course, we will learn different mixed methods research approaches (both qualitative and quantitative), consider the epistemological and paradigmatic implications of mixed methods designs, and guide participants in thinking about and designing mixed-methods research, particularly within educational and other social scientific contexts."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Course Introduction\nFoundations of Social Scientific Research Methods; Methodology\nDialectics of Social Research; Research Ethics\nResearch Approaches: Worldviews, Design, Methods\nFoundations of Mixed Methods Research\nMixed Methods Research Designs (Part 1)\nMixed Methods Research Designs (Part 2)\nMid-Term Checkpoint\nConstructing A Research Study\nSurvey Methodology\nInterviews and Focus Group\nPutting It All Together (Part 1)\nPutting It All Together (Part 2)\nFinal Project Presentations and Feedback; Review and Concluding Thoughts\nFinal Week"
+  },
+  {
+   "title": "實施方法",
+   "text": "Participants are expected to be able to:\n1.\tInquiry. Work individually or as a team to develop your empirical research question(s) and the ability to find answers.\n2.\tInvestigation. Understand how social scientists generate our knowledge about the social world and methodologies they employ.\n3.\tIncorporation. Know how to use various methods and approaches to assist in your research."
+  },
+  {
+   "title": "評量方式",
+   "text": "1. [20%] Class attendance, punctuality, and participation\n2. [10%] In-class and individual research task\n3. [10%] Survey instrument\n4. [10%] Interview protocol\n5. [50%] Final research project (written paper and oral presentation)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Books\n1.\t*Babbie, E. R. (2016). The basics of social research (7th Ed.). Cengage Learning.\n2.\t*Babbie, E. R. (2021). The practice of social research (15th Ed.). Cengage Learning.\n3.\tBorgatti, S. P., Everett, M. G., & Johnson, J. C. (2018). Analyzing social networks (2nd Ed.). Sage.\n4.\tClark, T., Foster, L., Sloan, L., & Bryman, A. (2021). Social research methods 6E (6th Ed.). Oxford University Press.\n5.\t*Creswell, J. W. (2021). A concise introduction to mixed methods research (2nd Ed.). Sage.\n6.\t*Creswell, J. W., & Clark, V. L. P. (2018). Designing and conducting mixed methods research (3rd Ed.). Sage.\n7.\t*Creswell, J. W., & Creswell, J. D. (2022). Research design: Qualitative, quantitative, and mixed methods approaches (6th Ed.). Sage.\n8.\t*Fowler, F. J. (2013). Survey research methods (applied social research methods) (5th Ed.). Sage.\n9.\tFrankfort-Nachmias, C., Nachmias, D., & DeWaard, J. (2014). Research methods in the social sciences (8th Ed.). Worth Publishers.\n10.\tLiou, Y.-H., & Daly, A. J. (Eds.) (2023). The relational leader: Catalyzing Social networks for educational change. Bloomsbury.\n11.\tPeurach, D. J., Russell, J. L., Cohen-Vogel, L., & Penuel, W. R. (2022). The foundational handbook on improvement research in education. Roman & Littlefield.\n12.\tSchutt, R. K. (2020). Understanding the social world: Research methods for the 21st century (2nd Ed.). Sage.\n13.\tSinnema, C., Daly, A. J., Hannah, D., Rodway, J., Cann, R., & Liou, Y.-H. (2023). Improving the Relational Space of Curriculum Realisation: Social Network Interventions. Emerald.\n\nAll additional readings will be uploaded to the 新教學平台 within the designated weekly reading folders."
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育與管理領域的專門知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "溝通協調與團隊合作的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育創新與實踐的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育議題探究的態度與興趣",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "社會關懷與終身學習的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

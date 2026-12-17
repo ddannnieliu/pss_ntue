@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0813",
+ "name": "普通化學(一)",
+ "enName": "General Chemistry(Ι)",
+ "teacher": "王辰文",
+ "className": "自一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "人際互動, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.瞭解化學的概念、原理、原則、與理論。\n2.瞭解日常生活中的化學原理，並能應用所學於生活中。\n3.為進階化學課程預做準備。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction\n2. Atoms, Molecules, and Ions\n3. Stoichiometry\n4. Types of Chemical Reactions and Solution Stoichiometry\n5. Gases\n6. Chemical Equilibrium\n7. Acids and Bases\n8. Applications of Aqueous Equilibria\n\n *第17週 彈性教學－課程總整\n  請同學利用本學期的課堂筆記及課本，整理各章節的重要觀念，並針對自己較不熟悉的部分加強複習。\n *第18週 彈性教學－自主學習\n  請同學重新演練課堂上討論過的例題，並思考當題目條件改變時，原先的解題方式是否仍然適用。\n\n評量方式\n由同學自行對照課本及課堂筆記，以及課程檢討的批改閱卷檢視教師示範的解題過程並加以訂正。"
+  },
+  {
+   "title": "實施方法",
+   "text": "主要以多媒體簡報搭配板書穿插式進行講解演示"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 期中考 (45%)\n2. 期末考 (45%)\n3. 平常成績 (10%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Zumdahl, Decoste (2017) Chemical Principles (8th edition).  Cengage Learning."
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備科學素養與跨領域的思維，遵守專業倫理，培養跨領域的學習能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

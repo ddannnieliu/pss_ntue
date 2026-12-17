@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1331",
+ "name": "學習科技與媒體",
+ "enName": "Learning Technology and  Multimedia",
+ "teacher": "江淑吟",
+ "className": "課傳所課程科技碩專一/課傳所課程科技碩專二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.了解學習科技、教育媒體及AI發展趨勢。\n2.探討科技媒體與AI於不同教學情境之應用。\n3.運用ADDIE模式設計AI融入教學單元。\n4.完成一份可直接應用於國小教學現場的數位教材與教學方案。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週   學習科技、媒體與AI發展趨勢\n第2週   教學需求分析與學習者分析\n第3週   AI輔助教學設計\n第4週   AI融入數位教材設計\n第5週   AI融入教學活動設計\n第6週   AI融入評量與學習回饋\n第7週   AI融入教學單元開發與試教\n第8週   教學成果發表與反思"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.教師導學\n2.上機討論\n3.小組討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時30%\n期中30%\n期末40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "高薰芳等合著(2013)，數位原生的學習與教學。台北：高等教育。\nBowen, J. A., & Watson, C. E. (2024). Teaching with AI: A practical guide to a new era of human learning (2nd ed.). Johns Hopkins University Press.\nDick, W., Carey, L., & Carey, J. O. (2015). The systematic design of instruction (8th ed.). Pearson.\nFitzpatrick, D., Fox, A., & Weinstein, B. (2023). The AI classroom: The ultimate guide to artificial intelligence in education. Teacher Goals Publishing."
+  }
+ ],
+ "core": [
+  {
+   "competency": "能與他人協力合作，具備團隊成員溝通協調並完成任務之能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備資訊應用、程式設計、多媒體影音製作之能力",
+   "type": "系級核心能力"
+  }
+ ]
+}

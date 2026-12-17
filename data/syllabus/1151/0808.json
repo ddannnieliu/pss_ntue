@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0808",
+ "name": "英語繪本創作",
+ "enName": "Creating an English Picture Book",
+ "teacher": "黃亦孺",
+ "className": "全校通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG16 和平正義與有力的制度, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "圖畫書的構成包含許多元素，除了文本敘述，還有視覺語言、文圖關係、以及媒材的使用。從封面到封底，整本書經由嚴謹設計而成。這門課程藉由實體創作，引導學生了解圖畫書的產出過程，具體認識圖畫書創作的元素，感受圖像語言的奧妙，如何運用文字和視覺語言說故事，以及繪本創作者如何構思故事、選擇題材。由於圖畫書本也可作為語言學習的媒材，因此在創作英文圖畫書的過程中，本課程將引導學生思考如何使用適合啟蒙英語學習的文字，體驗圖畫書與語言學習的關聯。此外，也期盼創作過程提供學生關注、探究各種議題的機會。\nThe composition of picture books includes many elements. In addition to text, visual language, the interplay of the text and pictures, and the use of mediums all served the ways to tell stories. From the front cover to the back cover, the whole book is designed precisely and creatively. Through creating an English picture book, this course will guide students to understand the process of creating a picture book, the elements of picture books, feel the subtle creativity of visual language, how picture book makers get their inspiration and choose the topics of their books. Picture books can be served as the media of language learning; hence this course will also guide the students to think about the use of words suitable for emergent readers, and to think how picture books can be integrated to English learning. Furthermore, it is expected that this course will provide the students the opportunities to explore and to concern various issues around the world."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1\nOrientation & Essence of Picture Books\n課程大綱介紹、評量方式\n認識繪本特質與繪本整體設計\nWeek 2\nStory Themes & Story Structure\n故事主題與架構\nWeek 3\nStory Themes & Story Structure\n故事主題與架構\nWeek4\nCharacters\n角色安排\nWeek 5\nText\n文本敘述\nWeek 6\nHow do pictures tell the story?\n圖畫如何說故事\nWeek 7\nHow do pictures tell the story?\n圖畫如何說故事\nWeek 8\nHow do pictures tell the story?\n圖畫如何說故事\nWeek 9\nHow do pictures tell the story?\n圖畫如何說故事\nWeek 10\nText-Picture Relationship\n文圖關係\nWeek 11\nText-Picture Relationship\n文圖關係\nWeek 12\nVisual Interest\n視覺趣味\nWeek 13\nVisual Interest\n視覺趣味\nWeek 14\nBook Design\n繪本整體設計\nWeek 15\nWhat makes an interesting picture book\n好繪本所具備的元素\nWeek 16\nAssignment Deadline & Oral Presentation\n- 成果分享與報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.  講課 Lecturing\n2. 觀看有關繪本製作過程、作（繪）者訪談、相關議題等影片\n   Watching films about the process of making picture books,  interview with the authors / illustrators, related issues.\n3. 文獻閱讀與討論\n   Reading articles about picture book making and picture book  creators.\n4.. 小組討論與發表 Group discussion and presentation\n5. 實體創作 Picture book creating"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席及課堂參與 Attendance & Class Participation 40%\n2.平時作業Assignment 20 %\n3.期末創作評量 Final Exam 40 %"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Children’s Picturebooks: The art of visual sotrytelling, 2022\n2. Molly Bang. Picture This: How Pictures Work. Chronicle Books\n  LLC, 2000.\n3. Molly Bang (2018)。<<圖像語言的秘密>>。宋珮譯。\n   Image 3。\n4. Picturebook Makers. dPICTUS, 2022.\n5. Jane Doonan. Looking at the Pictures in Picture Books. The\n  Thimble Press, 1993.\n6. 珍・杜南(2006)。<<觀賞圖畫書中的圖畫>>。宋珮譯。雄\n   獅美術。\n7. Anthony Browne and Joe Browne. Playing the Shape Game.\n  Doubleday, 2011.\n8. John Burningham. John Burningham. Candlewick Press, 2009.\n9. Leonard.S.Marcus. Show Me a Story: Why Picture Books Matter.\n  Candlewick Press, 2012.\n10. Leonard S. Marcus. Pictured Worlds: Masterpieces of Children’s Book Art by 101 Essential Illustrators from around the World, 2023."
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

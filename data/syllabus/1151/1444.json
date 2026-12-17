@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "1444",
+ "name": "網站設計與賞析",
+ "enName": "Website Design and Appreciation",
+ "teacher": "張循鋰",
+ "className": "全校大一通識課程數位科技與傳播領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "網頁（web page）是一個適用於全球資訊網和網頁瀏覽器的檔案，而網站（web site）則是網頁的集合，它存放在世界某個角落的某一部或一組電腦中，而這部電腦必須是與網際網路相連。現今，網站已是我們生活中獲取資訊的主要來源，如何評斷一個網頁設計的優劣？如何設計出一個具有質感且使用者友善的網頁？已是應具備的資訊素養。本課程由淺入深，教師透過實例的講解與示範，除原理原則的說明外，更透過帶領學生做中學、學中做，逐步建構出網站。並提供說明與講解的教學影片供學生課前預習與課後複習，同步搭配課堂的練習，讓學生能聽得懂、學得會與做得到。\n\n課程目標\n知識面：能知道網頁設計的原理原則\n技能面：能掌握網頁設計的前端技術\n態度面：能提升對網頁設計學習的信心與興趣\n素養面：能主動運用所學完成網頁設計專案並進行賞析"
+  },
+  {
+   "title": "教材大綱",
+   "text": "01、（HTML）網頁設計簡介\n 02、（HTML）文件結構\n 03、（HTML）資料編輯與格式化\n 04、（HTML）圖片與表格\n 05、（HTML）影音多媒體\n 06、（HTML）表單\n 07、（CSS）CSS基本語法\n 08「自主學習」、（CSS）色彩、字型、文字與清單\n 09、（CSS）Box Model與定位方式\n 10、（CSS）背景、漸層與表格屬性\n 11、（CSS）特殊效果與媒體查詢\n 12、（JavaScript）JavaScript基本語法\n 13、（JavaScript）物件、DOM與事件處理\n 14、（Bootstrap）使用Bootstrap開發響應式網頁\n 15、（Bootstrap）Bootstrap元件\n 16、（Bootstrap）RWD網頁實例\n 17「自主學習」、（jQuery）使用jQuery Mobile開發行動網頁\n 18「自主學習」、（jQuery）jQuery Mobile UI元件"
+  },
+  {
+   "title": "實施方法",
+   "text": "- 修習本課程需配合老師研究計畫，進行問卷調查施測與抽樣訪談，請先行確認能配合再行修課。（第一週教師會詳細說明並提供研究同意書）\n- 自主學習（於課前完成觀看影片與預習）\n- 課堂實作（於課堂中，完成指定任務）\n- 合作學習"
+  },
+  {
+   "title": "評量方式",
+   "text": "- 個人（於課前完成）30%：課前學習測驗、線上討論參與、小作業，共佔30分。\n- 實作（於課堂完成）30%：課堂討論、實作與分享，共佔30分。\n- 期末個人成果網站  20%：期末需運用所學，完成個人學習成果網站（彙整課堂產出成果）並公開展示，佔20分。\n- 出缺席（課堂簽到）10%：於課堂紙本簽到，切勿代簽，經查獲學期成績以不及格論，全勤則為10分。\n- 反思心得（線上表單）10%：期出、期中與期末共三次，共佔10分。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "## 教學用書\n陳惠貞（2021）。*HTML5、CSS3、JavaScript、Bootstrap5、jQuery、jQuery Mobile跨裝置網頁設計*(5th ed.)。碁峰。\nhttp://books.gotop.com.tw/v_ACL063500\n\n## 參考資料\n陳惠貞（2021）。 *設計師一定要學的 Bootstrap 5 RWD 響應式網頁設計--行動優先的前端技術。*旗標。\nKrug, S. (2013). *Don’t Make Me Think, Revisited: A Common Sense Approach to Web Usability* (3rd ed.). New Riders Publishing.\nBeaird, J., Walker, A., & George, J. (2020). *The Principles of Beautiful Web Design*(4th ed.). Sitepoint.\nSelim, H. M. (2012). Content Evaluation Criteria for General Websites. International Journal of Online Marketing, 2(3), 21–38."
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0990",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "季天蓓",
+ "className": "人文6",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. To enhance students’ ability to master essential speaking, reading, writing, and listening skills\n2. To enhance students’ ability to produce oral and written English creatively."
+  },
+  {
+   "title": "教材大綱",
+   "text": "To produce oral and written English naturally and fluently, students are encouraged to preview each assigned reading, explore current issues on their own by making extensive use of all available learning resources, including the recommended reading text, Studio Classroom, All Plus Interactive English, English Digest, and the internet.\n\nWeek 1     Warm up/Course introduction\nWeek 2     Handout\nWeek 3     Unit 1 Making new friends/Lesson One\nWeek 4     Lesson 2/Lesson 3\nWeek 5     Lesson 4/ Unit review\nWeek 6     Unit 2  Sharing life experiences\nWeek 7     Lesson 1/Lesson 2\nWeek 8     Group activities\nWeek 9     Midterm\nWeek 10    Unit 3  Talking about movies\nWeek 11    Lesson 1/Lesson 2\nWeek 12    Lesson 3/Lesson 4\nWeek 13    Pair works\nWeel 14    Unit 4  Away from home\nWeek 15    Lesson 1/Lesson 2\nWeek 16    Lesson 3/Lesson 4\nWeek 17    Final review\nWeek 18    Final exam"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture\nPair works\nPresentation\nExam"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance, Assignments, Quizzes  & Class Participation: 40%\nMidterm presentation: 30%\nFinal Exam : 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Connectivity 2\nJohn Saslow/Allen Ascher  Pearson Education Inc. 2022/東華書局\nHandouts"
+  }
+ ],
+ "core": [
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

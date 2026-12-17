@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "1000",
+ "name": "英語語言學概論(一)",
+ "enName": "Introduction to English Linguistics Ⅰ",
+ "teacher": "賴昱達",
+ "className": "兒英一",
+ "sections": [
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course studies what language is and what knowledge of a language consists of. We will focus on the major core subfields of linguistics: morphology (structure of words), phonetics (physical properties of speech sounds), phonology (rules and patterns of speech sounds), syntax (sentence organization), and semantics (meanings), in the context of which, we also ask some fundamental questions like how children learn languages, whether language is unique to humans, why and how language evolves the way it becomes now, whether any language or dialect is superior to another …etc. The first semester concentrates on an introduction to language itself, Morphology, Phonetics, and Phonology; the second semester focuses on Syntax, Semantics, Pragmatics, and other subfields like psycholinguistics and sociolinguistics. The course objectives include:\n•\tTo equip the student with general knowledge of linguistics, including phonetics, phonology, morphology, syntax, semantics, and pragmatics\n•\tTo enable student to do basic linguistic analysis\n•\tTo enable students to apply the linguistics knowledge to English teaching and learning"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n1\tClass orientation & (Ch. 1) What is language?\n2\t(Ch. 1) What is language? Characteristics of grammar and language; Linguistics competence vs. performance\n3\t(Ch. 1) What is language? Characteristics of grammar and language; Linguistics competence vs. performance\n4\t(Ch. 1) What is language? Universal Grammar: Principles & parameters What is language?\n5\t(Ch. 2) What is language? Universal Grammar: Principles & parameters\n6\t(Ch. 2)  Language acquisition vs. language learning; Human language vs. animal’s communication systems; Language & though (Sapir-Whorf’s Hypothesis)\n7\t(Ch. 2) Language acquisition vs. language learning; Human language vs. animal’s communication systems; Language & though (Sapir-Whorf’s Hypothesis)\n8\tMid-term review exam\n9\t(Ch. 5)  Morphology: Introduction, terminology, word classes\n10\tSchool Sports Day\n11\t(Ch. 5) Morphology: Types of morphemes, types of word formation\n12\t(Ch. 5) Morphology: Types of morphemes, types of word formation\n13\t(Ch. 6) Morphology: Rules of word formation, Morphological analysis\n14\t(Ch. 6) Morphology: Rules of word formation, Morphological analysis\n15\t(Ch. 6) Review & in-class exercise\n16\tFinal exam\n17\tSelf-directed study - Online learning (watching videos & reading articles about whether \"animals have languages with Grammar\" or whether language shapes thoughts)\n18\tSelf-directed study - Working on reflection assignment"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecturing, Individual linguistic analysis, Group work, Group discussion, Oral presentation, Q & A methods\n\n1. ASSIGNMENTS:\n•\tAssignments are preferably submitted typewritten.\n•\tLate submission of assignments is NOT acceptable. If you are unable to attend class, you should remember to have your assignment submitted prior to your absence or via your classmate on the given dates. In case of absence due to emergency, assignments can be made up at a time convenient for the instructor.\n•\tAny assignment that appears to be copying of others (plagiarism) will receive a failing grade.\n2. ATTENDANCE:\n•\tYou are expected to come to class on time with assignments (if any) completed (uploaded).\n•\tAny leave without permission will subtract 5% from the 20% of the weekly attendance."
+  },
+  {
+   "title": "評量方式",
+   "text": "•\tAttendance & participation: 20%\n•\tAssignment & Quiz: 30%\n•\tMid-term exam: 20%\n•\tFinal exam & reflection assignment:  25 + 5%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Required textbook:\nFromkin, V., Rodman, R., and Hyams, N. (2017). An Introduction to Language (10th ed.; Concise Edition). Wadsworth: Cengage Learning."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備知識整合並運用跨域創新思維解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

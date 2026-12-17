@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "1284",
+ "name": "英語演說與簡報",
+ "enName": "English Public Speaking and Presentations",
+ "teacher": "林朱燕,陳建志",
+ "className": "教經四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 行動研究, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "[This course is conducted entirely in English]\n1.\tTo develop students' ability to collect and use Chinese and/or English data, enhance their knowledge of current international affairs and developments, and broaden their global perspectives.\n2.\tTrain students to integrate data from various sources and express their analysis and views in English, gradually improving their English speaking skills.\n3.\tTo enhance students' ability to impress prospective employers with exceptional English public speaking skills.\n4.\tTo prepare students for active involvement in international affairs by developing their ability to make speeches and presentations in English."
+  },
+  {
+   "title": "教材大綱",
+   "text": "All course sessions are conducted in English. The course is designed to provide students with opportunities to acquire knowledge and hone skills in English public speaking. Course contents include selecting a speech topic, gathering speech materials, analyzing the audience, organizing the speech, and developing oral presentation skills. These skills include verbal elements such as language use, voice control and variety, emotional control and manipulation, and nonverbal elements such as gestures, body language, and the effective use of audio-visual aids. This course aims to train students to achieve maximal speech objectives. Major course objectives are summarized as follows:\n\nI. Planning and Preparing Your Speech\nUnderstanding your audience\nFinding and using supporting materials\nOrganizing and outlining your speech\nBeginning and ending your speech\n\nII. Presenting Your Speech\nWording your speech\nDelivering your speech\nUsing visual media\n\nIII. Types of Public Speaking\nSpeeches to inform\nSpeeches to persuade\nArgumentation and critical thinking\nSpeaking in community settings"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.  A series of lectures on the skills of public English speaking.\n2.  Individual English speech-making, group feedback, and teacher feedback on ways to improve.\n3.  Individual presentations accompany each speech with group feedback.\n4.  Learning English outside of class by studying English speeches."
+  },
+  {
+   "title": "評量方式",
+   "text": "1. The semester requires at least 3 English speeches, excluding mid-term and final exams.\n2. To enrich the speech content, students are strongly urged to study a lesson from Studio Classroom, Live ABC, or an article from an English newspaper each week well ahead of the speech. They should incorporate the ideas into their speech or use useful expressions from the lesson or article. Students are encouraged to use new vocabulary items or expressions they recently learned actively. This approach helps students hone their speech skills and steadily improve their English.\n3. Each speech should be at least 3 minutes long but not exceed 5 minutes. PowerPoint slides should accompany each speech. Preferably, each speech should have a different purpose. The criteria on the speech feedback form may serve as a guideline to prepare a speech.\n4. English PowerPoint slides should accompany the speech, and an English handout including all slides should be given to the listeners.\n5. Regular speeches account for 50% of the final grade, while mid-term and final speeches each account for 25% of the final grade."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Dakota, H. (2024). Principles of public speaking. Routledge.\n2. German, K.M., Gronbeck, B.E., Ehninger, D., & Monroe, A. H. (2012). Principles of public speaking (18/e). Routledge."
+  }
+ ],
+ "core": [
+  {
+   "competency": "溝通協調與團隊合作的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育創新與實踐的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育議題探究的態度與興趣",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "社會關懷與終身學習的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

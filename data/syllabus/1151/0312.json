@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "0312",
+ "name": "教師知識研究",
+ "enName": "Studies in Teacher Knowledge",
+ "teacher": "林佩璇",
+ "className": "課傳所課程博二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 社會參與課程, 人文關懷課程, 自主學習, 問題導向, 專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在分析教師教學知識特性。\n課程的目標有三: (1)探索教師知識的意義; (2)分析教師知識的類型; (3)從研究及文獻中了解有關教師知識的研究議題, 作為研究及改進教學的參考。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "(一) 教師知識的意義與特性\n(三) 教師知識的基礎\n(四) 教師知識的類型\n(五) 教師知識的建構\n(六) 教師知識的理論化\n(七) 教師知識轉化與專業發展\n(八) 專業社群與教師擴展學習"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t課前配合上課主題指定篇閱讀作業, 課前學生必須完成閱讀摘要。上課時, 分小組進行討論, 以深入探討閱讀的心得以及相關的議題。\n2.\t課前一天完成閱讀摘要並提出評論。\n3.\t課程安排影片欣賞, 從影片中探討相關的問題。\n4 .   就課堂討論的相關議題進行期末報告撰寫 (字數8000-10000), 報告方式以本校教育實踐與研究為參照標準。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t上課參與 40%, 請假請儘可能事先完成, 一學期如缺課1小時, 扣2分, 缺課累9小時, 不列期末成績。\n2.\t平時作業 30%, 課前完成小組閱讀摘要, 並於課前一日上平台完成繳交。\n3.\t期末書面作業30%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "參考資料\nArnheim R. (1985). The double-edged mind：intuition and the intellect. In E. Eisner (Ed.), Learning and Teaching the Ways of Knowing,(pp. 77-96). Chicago：The University of Chicago Press\nBerscheid E. (1985). Interpersonal modes of knowing. In E. Eisner (Ed.), Learning and Teaching the Ways of Knowing,(pp. 60-76). Chicago：The University of Chicago Press\nBruner J. (1985). Narrative and paradigmatic modes of thought. In E. Eisner (Ed.), Learning and Teaching the Ways of Knowing,(pp. 97-115). Chicago：The University of Chicago Press\nEisner, E. (Ed.), Learning and Teaching the Ways of Knowing. Chicago：The University of Chicago Press\nEisner E. (1985). Aesthetic modes of knowing. In E. Eisner (Ed.), Learning and Teaching the Ways of Knowing,(pp. 23-36). Chicago：The University of Chicago Press\nElbaz, F. (1981). The teacher’s practical knowledge: Report of a case study. Curriculum Inquiry, 11 (1), 44-71.\nFenstermacher, G. D. (1994). The knower and the known: The nature of knowledge in research on teaching. In L. Darling-Hammond (Ed.), Review of research in teaching, 20 (pp. 3-56). Washington: AERA.\nFeryok, A. (2009). Activity theory, imitation, and their role in teacher development. Language Teaching Research, 13(3), 279-299.\nJohannsdottir, T. (2010). Deviation from the conventional: Contradictions as sources of change in teacher education.\nPhillips D. C. (1985). On what scientists know, and how they know it. Learning and Teaching the Ways of Knowing, 37-59.\nSchon Donald Alan (1987). Educating the reflective practioner. San Francisco: Jossey-Bass.\nSchwab, Joseph J. (1969). The Practical: A Langue for Curriculum. The School Review, 78(1), pp1-23\nShulman, L. S. (1987). Knowledge and teaching: Foundations of the new reform. Harvard Educational Review, 57(1), 1-22."
+  }
+ ],
+ "core": [
+  {
+   "competency": "關心弱勢群體的教育問題",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "批判分析教育發展現象與議題的能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備學術研究能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "課程與教學、教育科技發展的國際觀與本土觀。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用理論知識以論述課程與教學、傳播科技的能力 。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "運用研究方法以改善教育問題之能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

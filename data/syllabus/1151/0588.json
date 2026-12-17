@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0588",
+ "name": "多媒體概論",
+ "enName": "Introduction to Multimedia",
+ "teacher": "羅光志",
+ "className": "資二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.認識多媒體的基本概念、製作過程、設計原理及發展趨勢\n2.認識並實際設計操作 AI 在多媒體的應用與影響，利用生成式 AI 工具進行多媒體創作。\n3.學習並實作出多媒體網頁，並將本學期多媒體作品融入呈現。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1：認識多媒體與基本元素\nWeek 2：多媒體系統與創作\nWeek 3：多媒體開發團隊與製作流程\nWeek 4：多媒體設計原理、Mini Project\nWeek 5：介面設計與多媒體技術的未來方向\nWeek 6：生成式AI×多媒體專案實作(一)\nWeek 7：生成式AI×多媒體專案實作(二)\nWeek 8：期中評量\nWeek 9：HTML、CSS、JavaScript 基本概念及文件結構介紹\nWeek 10：HTML 語法介紹及應用\nWeek 11：文本(Text)格式化、巢狀標籤、加入圖片、標格及多媒體\nWeek 12：Mini Project\nWeek 13：CSS 簡介及規則、CSS 語法介紹及應用\nWeek 14：響應式網頁 RWD\nWeek 15：JavaScript 基本語法介紹、Mini Project\nWeek 16：期末評量\nWeek 17：彈性補充教學\nWeek 18：彈性補充教學\n課程內容將視教學進程調整"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂上課、電腦上機實作、分組討論與專案實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中評量(30%)、期末評量(30%)、平時成績(40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教師自製教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0982",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "尹元隆",
+ "className": "理3",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "The overall objective of this course is to improve students’general English ability through Keynote 4, the textbook taught in the communicative approach, with well-deigned four skills building tasks such as specially adapted reading passages and TED Talks to help students acquire communicative competence so as to develop both fluency and accuracy at the high intermediate level."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1:    Introduction to the Course\nWeek 2:    1 Embrace Stress!\nWeek 3:    1 Embrace Stress!\nWeek 4:    2 Media Influences\nWeek 5:    2 Media Influences\nWeek 6:    3 Development\nWeek 7:    3 Development (Presentation 1)\nWeek 8:    Mid-Term Exam\nWeek 9:    4 Secrets and Lies\nWeek 10:  4 Secrets and Lies\nWeek 11:  5 To the Edge\nWeek 12:  5 To the Edge\nWeek 13:  6 Money Matters\nWeek 14:  6 Money Matters\nWeek 15:  Presentation 2\nWeek 16: Final Exam\nWeek 17:  Self-Learning\nWeek 18:  Self-Learning"
+  },
+  {
+   "title": "實施方法",
+   "text": "The teaching method of this course focuses on developing students' English four skills through the textbook \"keynote 4,\" which contains some well-selected topics in the form of TED Talks. With real-world content and unique presentation sections, \"Keynote 4\" invites students to explore interesting stories to develop the confidence and skills needed to express themselves powerfully and proficiently in English as stated in \"Keynote 4\"."
+  },
+  {
+   "title": "評量方式",
+   "text": "Mid-Term Exam               30%\nFinal Exam                        40%\nWeekly Performance     30%  (Attendance & Participation)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "TED Talks Keynote 4, Helen Stephenson, Lewis Lansford, and Paul Dummett,  National Geographic Learning, a Cengage Learning Company, (Hi Language Learning CO., LTD. 海學文化代理)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

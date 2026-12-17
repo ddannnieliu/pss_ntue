@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0175",
+ "name": "Python程式設計與應用",
+ "enName": "Python Programming and Applications",
+ "teacher": "羅光志",
+ "className": "玩遊一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.學習 Python 基本語法與實務開發：包括Python基礎知識、各類型資料型態、熟悉串列/元組/集合/字典等重要資料結構用法、條件和分支控制等邏輯概念、函式及學習自建函式、檔案處理應用。\n2.熟悉 Python 核心函式庫並應用於數據處理與視覺化：包括 NumPy、Pandas、Matplotlib 等重要函式庫進行數據分析與視覺化操作，為未來資料科學與機器學習的學習打下基礎。\n3.熟練使用 Jupyter Notebook 或 Google Colab 進行開發與實作\n4.整合運算思維與 Python 技術完成實作專案\n5.探索生成式AI工具在Python學習與開發中的應用"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 01：課程簡介、Python 基本介紹、開發環境介紹與安裝、Python 各類運算子介紹與實作\nWeek 02：Python 資料型態介紹與實作、型態轉換\nWeek 03：中秋節放假\nWeek 04：Python 資料結構介紹與實作、Python 流程控制介紹與實作(I)\nWeek 05：國慶日補假\nWeek 06：Python 流程控制介紹與實作(II)\nWeek 07：Python 函式、模組與套件介紹與實作、Mini Project\nWeek 08：期中評量\nWeek 09：檔案處理\nWeek 10：NumPy 介紹與安裝、Array介紹、Array Indexing、Slicing、Operations\nWeek 11：Pandas 介紹與安裝、DataFrame介紹\nWeek 12：Pandas 輸入/輸出應用及相關應用、Mini Project\nWeek 13：Matplotlib 介紹與安裝、基本圖形繪製\nWeek 14：Matplotlib 圖形屬性設定、圖形保存及輸出\nWeek 15：生成式 AI 工具協作學習\nWeek 16：期末評量\nWeek 17：彈性補充教學\nWeek 18：彈性補充教學\n課程內容將視教學進程調整"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂上課、電腦上機實作、分組討論與專案實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中評量(30%)、期末評量(30%)、平時成績(40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教師自製教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與研發的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合研究與合作協調素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

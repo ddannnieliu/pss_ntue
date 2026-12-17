@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0991",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "詹餘靜",
+ "className": "人文7",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 人文關懷課程, 自主學習, 問題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "Objectives(教學目標):\nThis course is aimed to improve students’ ability of speaking and listening as well as reading and writing. Speaking is closely related to listening. To improve students’ oral ability, students have to improve their listening and speaking abilities. In this course, students are required to listen to some conversations to understand the contents of some topics. The topics in this course will be related to workplace English, whose objectives are to increase students’ ESP vocabulary, to strengthen their grammatical abilities, and to enhance their proficiency of workplace English, including public relations, leadership and management, professional development, conferences, product development, and transportation and shipping. Each unit contains reading, writing, listening, speaking, vocabulary, grammar, critical thinking, and unit outcome. This is a good training for the students. It’s hoped that the students can benefit from this course."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Outline of the Contents(教材大綱):\n1.\tPublic Relations\n2.\tLeadership and Management\n3.\tProfessional Development\n4.\tConferences"
+  },
+  {
+   "title": "實施方法",
+   "text": "Instruction type(實施方式):\n1.\tStudents preview the materials assigned.\n2.\tThe instructor introduces the main points and teaches the contents of the unit.\n3.\tThe instructor guide students to express their opinions and interact with their fellow classmates.\n4.\tThe instructor corrects students’ oral practice mistakes and give comments on their performance.\n\nTentative Schedule\n1. Sep. 7 Course description and Orientation. Unit 1: Public Relations\n2. Sep. 14 Unit 1: Public Relations\n3. Sep. 21. Unit 1: Public Relations\n4. Sep. 28 Day off (Teacher’s Day)\n5. Oct. 5 Unit 1: Public Relations\n6. Oct. 12 Unit 2: Leadership and Management\n7. Oct. 19 Unit 2 Leadership and Management\n8. Oct. 26 Day off (Taiwan Retrocession Day)\n9. Nov. 2 Midterm Exam\n10. Nov. 9. Unit 3: Professional Development\n11. Nov. 16 3 Unit 3: Professional Development\n12. Nov. 23 Unit 3: Professional Development\n13. Nov. 30 Unit 4 Conferences\n14. Dec. 7 Unit 4 Conferences\n15. Dec. 14 Unit 4 Conferences\n16. Dec. 21 Final Exam"
+  },
+  {
+   "title": "評量方式",
+   "text": "Grading policy and Assessment(評分方式與評量):\n1.\tParticipation, assignments, and quizzes (30%)\n2.\tMidterm Exam. (35%)\n3.\tFinal Exam. (35%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Textbook (上課用書)\n1.\tGillian Flaherty & James Bean. Roadmap: English for Life and Work (Selected version 選編版) (Crane Publishing; 文鶴出版社)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

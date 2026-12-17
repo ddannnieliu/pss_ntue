@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0589",
+ "name": "機率",
+ "enName": "Probability",
+ "teacher": "王富祥",
+ "className": "資二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "機率學是一種透過數學表示隨機現象及事件發生機率可能性的學問，而其基礎概念則是包含在許多不同的領域中如物理學、經濟學和統計學。本課程的目標就是要教授學生機率學的基礎觀念並建立出良好的數學計算背景，使其能多瞭解一些常見的隨機現象。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.Introduction\n2.Basic Probability\n3.Independent Trials and 2-Stage Experiments\n4.Exception\n5.Continuous Random Variable\n6.Jointly Distributed Random Variable\n7.Jointly Distributed Random Variable Continued\n8.Exception Again\n9.Conditional Probability\n10.Limit Theorems"
+  },
+  {
+   "title": "實施方法",
+   "text": "以口述與問答方式進行"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課問答 (35 pts); 學習態度 (30 pts); 紙筆測驗 (35 pts)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "The Probability Tutoring Book。(作者：Carol As 出版：Wiley)\n太極機率(王富祥, 游雪玲；考用出版社)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

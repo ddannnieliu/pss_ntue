@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0570",
+ "name": "量化研究",
+ "enName": "Quantitative Research",
+ "teacher": "王安民",
+ "className": "社習假碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 媒體識讀或資訊判讀"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在使學生認識及練習如何在社會科學研究中，應用統計學與計量經濟學（數量方法）的基本理論與分析模式，包括抽樣調查、迴歸模式、多變量分析等量化分析方法之應用；並介紹問卷設計與調查及其相關的統計分析方法，使學生得以獲得更多元之工具應用於未來做為社會科學專業者或政策規劃者之實務與研究工作中。教學目標包含如下：\n一、建立基礎統計知識；\n二、奠立對於社會科學之實證及探索性研究之基礎與專業能力；\n三、熟悉相關統計軟體之應用。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週：社會科學量化分析方法導論：研究設計與操作概念\n第2週：套裝軟體介紹\n第3週：Summary Statistics and Tables\n第4週：ANOVA and Other Comparison Methods I\n第5週：ANOVA and Other Comparison Methods II\n第6週：Linear Regression Analysis I\n第7週：Linear Regression Analysis II\n第8週：Advanced Regression Methods I\n第9週：期中報告\n第10週：期中報告\n第11週：Advanced Regression Methods II\n第12週：Logistic Regression\n第13週：Analysis of Panel Data I\n第14週：Analysis of Panel Data II\n第15週：Multilevel and Mixed-Effects Modeling I\n第16週：期末考\n第17週：彈性運用\n第18週：彈性運用"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授\n電腦操作練習\n文獻研讀與報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與及討論(出席率、討論參與、學習態度、課堂主題分組討論)：30%\n課堂作業(教科書章節習題、社會科學之相關資料蒐集)：30%\n期中考或實作報告：20%\n期末考或實作報告：20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Hamilton, Lawrence C. (2013) Statistics with Stata: Version 12, Cengage Learning.\nKosuke Imai (2019) Quantitative Social Science: An Introduction in Stata, Princeton University Press\nLisa Daniels, Nicholas W. Minot (2019) An Introduction to Statistics and Data Analysis Using Stata: From Research Design to Final Report, SAGE Publications\nKyle C. Longest (2019) Using Stata for Quantitative Analysis (3 ed), SAGE Publications\nNancy Whittier, Tina Wildhagen, Howard J. Gold (2019) Statistics for Social Understanding: With Stata and SPSS, Rowman & Littlefield Publishers\nRobert Kaufman (2018) Interaction Effects in Linear and Generalized Linear Models: Examples and Applications Using Stata, SAGE Publications\nMehmet Mehmetoglu and Tor Georg Jakobsen (2017) Applied Statistics Using Stata: A Guide for the Social Sciences, SAGE Publications Ltd.\nErik Mooi, Marko Sarstedt and Irma Mooi-Reci (2018) Market Research: The Process, Data, and Methods Using Stata, Springer.\nJ. Scott Long, Jeremy Freese (2014) Regression Models for Categorical Dependent Variables Using Stata, Stata Press\n劉彩卿、陳欽賢，2020，STATA基礎操作與統計模型應用（二版），雙葉書廊，臺北。\n邱皓政，2011，量化研究與統計分析(五版)，五南書局，臺北。\n邱皓政，2010，量化研究法(二)(修訂版)統計原理與分析技術，雙葉書廊，臺北。\n瞿海源、畢恆達、劉長萱、楊國樞/主編，2015，社會及行為科學研究法：總論與量化研究法，東華出版社\n吳明隆，2000，SPSS統計應用實務，松崗圖書，臺北。\n凃金堂，2015，SPSS與量化研究（二版），五南圖書，臺北。\n張芳全，2019，統計就是要這樣跑（四版），心理出版社，臺北。\n張芳全，2014，問卷就是要這樣編（二版），心理出版社，臺北。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.具備人文、社會科學領域相關專業知識與理論。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "3.具備發現、設計、資料蒐集整理、分析比較、撰寫及解決研究問題的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

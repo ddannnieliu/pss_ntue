@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0978",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "施子美",
+ "className": "兒英一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "This two-semester course will focus on listening and speaking the first semester. The course aims to help students learn to hold meaningful discussions on familiar topics through attentive listening and asking questions, as well as expressing and seeking opinions, and politely agreeing or disagreeing with the conversation partner(s).  Students will also learn to use descriptive language and give personal accounts on various familiar subjects. A routine will be established so that students have consistent listening and speaking practice throughout the semester."
+  },
+  {
+   "title": "教材大綱",
+   "text": "*The listed syllabus is tentative.  The instructor reserves the right to make adjustments as necessary to better enhance student learning, both after the first class (initial assessment of student needs) and as the class progresses through the semester. Updates to the syllabus will be announced in class and subsequently posted.\nPosted:\nCourse Outline (6/7/2026)\nClass 1\t\t9/7\tIntroduction, Survey of needs\nClass 2\t\t9/14\tActive Learning Questions, Group Contracts\nClass 3\t\t9/21\tListening Strategies + Paraphrase\nClass 4\t\t9/28\tHoliday\nClass 5\t\t10/5\tListening Strategies + Paraphrase\nClass 6\t\t10/12\tQuestioning Strategies + Paraphrase\nClass 7\t\t10/19\tQuestioning Strategies + Paraphrase\nClass 8\t\t10/26\tHoliday\nClass 9\t\t11/2\t Agree/disagree + Paraphrase\nClass 10\t11/9\tParaphrase\nClass 11\t11/16\tParaphrase\nClass 12\t11/23\tParaphrase Strategy Review\nClass 13\t11/30\tPreparation for Final Assessment\nClass 14\t12/7\tFinal Assessment\nClass 15\t12/14\tFinal Assessment\nClass 16\t12/21\tFinal Assessment\nClass 17\t12/28 \tRevisions, make up work, individual conference\nClass 18\t1 / 4\tRevisions, make up work, individual conference"
+  },
+  {
+   "title": "實施方法",
+   "text": "The course will be conducted mainly through small and large group discussions and activities, with lectures on key concepts as needed."
+  },
+  {
+   "title": "評量方式",
+   "text": "20% Attendance + Homework\n40% In-Class Participation\n30% Final Exam\n10% Go the Extra Mile"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

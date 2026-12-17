@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0807",
+ "name": "英文繪本閱讀與賞析",
+ "enName": "Text, Pictures and More  – Reading Picture Books in English",
+ "teacher": "林玲綺",
+ "className": "全校通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG10 減少不平等, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\tTo build students’ appreciation of literature through published\npicture books.\n2. To build up English reading competence, visual art competence,\n   and thinking ability through reading and analyzing picture books.\n3. To explore and concern the issues involved in the picture books."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1第一週\n1.\tCourse introduction and orientation\n2.\tWhat is picture book?\n\nWeek 2第二週\nFairy tales, fairy tales, fairy tales\n\nWeek 3第三週\nThe Subversive Stories / Ironic Stories\nWeek 4第四週\nThe Cycle Stories\nWeek 5第五週\nWordless Stories\nWeek 6第六週\nStories of feelings-1\nWeek 7第七週\nStories of feelings-2\nWeek 8第八週\nMidterm presentation\nWeek 9第九週\nStories with Morals -1\nWeek 10第十週\nStories with Morals -1\nWeek 11第十一週\nStories about love-1\nWeek 12第十二週\nStories about Love-2\nWeek 13 第十六週\nStories about life cycle-1\nWeek 14第十三週\nStories about life cycle -2\nWeek 15第十四週\nStories of self-identity-1\nWeek 16第十五週\nStories of self-identity-2\nWeek 17第十七週\nFinal presentation\nWeek 18第十八週\nFinal Presentation"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture and Modeling\nClass discussion and activities\nGroup discussion and presentation\nInvited Speakers"
+  },
+  {
+   "title": "評量方式",
+   "text": "Class participation \t\t\t\t\t\t\t\t25%\n(in-class discussion, attendance, performance)\nMidterm\t\t\t\t\t\t\t\t\t\t30%\nFinal\t\t\t\t\t\t\t\t\t\t30%\nAssignments / presentation\t\t\t\t\t\t15%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Jane Doonan. Looking at the Pictures in Picture Books. The\n  Thimble Press, 1993.\n2. Leo Lionni. Between Worlds: The Autobiography of Leo Lionni.\n  Alfred A. Knopf, Inc., 1997\n3. Molly Bang. Picture This: How Pictures Work. Chronicle Books\n  LLC, 2000.\n4. 珍・杜南(2006)。<<觀賞圖畫書中的圖畫>>。宋珮譯。雄\n   獅美術。\n5. Molly Bang (2018)。<<圖像語言的秘密>>。宋珮譯。\n   Image 3。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

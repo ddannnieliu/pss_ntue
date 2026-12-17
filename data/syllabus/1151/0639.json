@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0639",
+ "name": "人工智慧物聯網技術",
+ "enName": "Artificial Intelligence of Things (AIoTs) Technology",
+ "teacher": "劉遠楨",
+ "className": "資科系在職專班夜碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "了解進階的人工智慧，為將來應用奠定基礎"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.人工智慧概論\n2.Python語言簡介\n3.K-means演算法與實作\n4.KNN演算法與實作\n5.KNN演算法與論文研讀\n6.Regress Learning演算法與實作\n7.Decision Tree演算法與實作\n8.Decision Tree演算法與論文研讀\n9.SVM演算法與實作\n10.SVM演算法與論文研讀"
+  },
+  {
+   "title": "實施方法",
+   "text": "上課、討論、實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "討論 80%\n報告 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教師自製教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體認資訊科技對於社會、教育、經濟、文化等的影響與責任。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0833",
+ "name": "分析化學",
+ "enName": "Analytical Chemistry",
+ "teacher": "李昆展",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 人際互動, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.認知：建立分析化學領域之專業知識\n2.技能：了解及應用分析化學之基本原理；包括定性分析和定量分析理論之探討，並包含實驗技術的介紹與實驗數據的分析統計\n3.情意：建立科學態度"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Chapter1 The Nature of Analytical Chemistry\nChapter2 Chemicals, Apparatus, and Unit Operations of Analytical Chemistry\nChapter4 Calculations Used in Analytical Chemistry\nChapter5 Errors in Chemistry Analyses\nChapter6 Random Errors in Chemistry Analysis\nChapter7 Statistical Data Treatment and Evaluation\nChapter8 Sampling, Standardization, and Calibration\nChapter9 Aqueous Solutions and Chemical Equilibria\nChapter10 Effect of Electrolytes on Chemical Equilibria\nChapter11 Solving Equilibrium Problems for Complex Systems\nChapter12 Gravimetric Methods of Analysis\nChapter13 Titrations in Analytical Chemistry\nChapter14 Principles of Neutralization Titrations\nChapter15 Complex Acid/Base Systems\nChapter16 Applications of Neutralization Titrations\nChapter17 Complexation and Precipitation Reactions and Titrations"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.投影片講解\n2.問題討論\n\n*第17週 期末測試\n*第18週 彈性教學－自主學習統整\n  請同學思考上課各章節的困難點分析及統整本學期的學習成效。"
+  },
+  {
+   "title": "評量方式",
+   "text": "三次考試各佔30%\n出席狀況及學習態度: 10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定用書：\nDouglas A. Skoog, Donald M. West., F. James Holler, Stanley R. Crouch, “Fundamentals of Analytical Chemistry”; 10th ed.; Cengage Learning: New York, 2014/2022.\n\n參考書籍：\n(1)D. C. Harris, \"Exploring Chemical Analysis\", 4th Ed., 2009, W. H. Freeman and Company.\n(2)D. A. Skoog, F. J. Holler, S. R. Crouch, \"Principles of Instrumental Analysis\", 6th Ed., 2006, Brooks Cole.\n\n「遵守智慧財產權觀念，不得非法影印」"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養創造思考、變通與轉化能力，能對科學資料進行分析、歸納與研判，並提升問題解決能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0060",
+ "name": "獨立研究",
+ "enName": "Independent Study",
+ "teacher": "Thanavi Chotpradit,丁頴茵,呂佩怡",
+ "className": "策展全英碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is designed to guide students through the process of conducting an independent research project, either a thesis or an exhibition project. Students will develop their research ideas, work closely with their supervisors, and present their progress at the final research forum, the CCSCA Graduate Research Forum. The forum serves as a collaborative space for peer feedback, discussion, and support. The course emphasizes independent inquiry, critical analysis, and the development of a well-rounded research project. It also includes a study trip to strengthen students’ research skills."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1: Course Introduction & Individual Research Plans\nOverview of the course expectations.\n\nWeeks 2-14: Work Independently with Supervisors and Complete the 6-Hour Online Research Ethics Course\nEach student works closely with the supervisors. Complete the 6-Hour Online Research Ethics Course organised by the Ministry of Education: https://ethics.moe.edu.tw/newuser/2/\n\nSubmit an abstract and full paper via Google Classroom.\n\nWeek 15: Study Trip\n\nWeek 16: Presentation at the CCSCA Graduate Research Forum (Early December 2026)\nStudents will present their research at the CCSCA Graduate Research Forum. Feedback and advice from the session will be used to revise their final papers."
+  },
+  {
+   "title": "實施方法",
+   "text": "Assessment:\n• Final Research Submission: 100%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Literatures related to each student’s research topics. Work closely with supervisors to seek advice."
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備當代藝術思潮及藝術評論的深入知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能進行當代藝術及博物館學的學術研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能正確以專業語文理解及表達，進行作品或展覽分析、問題發掘及研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "發展學生多元思考能力，培養具跨領域學習知能及人文關懷意識",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

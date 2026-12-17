@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1489",
+ "name": "數位音樂創作:配樂、音效設計與AI",
+ "enName": "Digital Music:Soundtracks,Sound Design and AI",
+ "teacher": "郭嘉琳",
+ "className": "全校大二到大四通識課程藝術美感與設計領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程以音樂創作與數位多媒體(結合AI音樂)為核心，讓學生在通識教育的範疇中，認識與體驗目前數位音樂製作的多元面貌。課程內容涵蓋AI音樂生成 (使用Suno AI)、基礎樂理、數位音訊編輯 ( 含簡易MIDI編曲與音色庫) 至影音合成實作。課程以實作為主，強調生成式AI技術並非取代人類，而是協助音樂創作者快速開啟靈感、生成素材並進行再創作。透過階段性練習與分組合作簡報至期末獨立完成自媒體頻道與作品集。\n教學目標：\n1. 認識 AI 音樂生成與數位聲音設計之基本概念。Understand the fundamentals of AI music generation and digital sound design.\n2. 學習 AI 音樂工具與 DAW 整合應用方式。  Learn how to integrate AI music tools with digital audio workstations.\n3. 培養聲音編輯、混音與影音整合能力。Develop audio editing, mixing, and audiovisual integration skills.\n4. 建立數位作品集與公開平台發表能力。Build digital portfolio and online publishing skills.\n5. 理解 AI 音樂創作相關之版權、原創性與媒體應用議題。Explore copyright, originality, and media-related issues in AI music creation.\n6. 培養自主創作、跨域整合與數位內容製作能力。Strengthen independent creativity, interdisciplinary integration, and digital content production skills."
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程簡介 Introduction\nWeek 1 : 課程介紹與 AI 音樂創作概論  Course Introduction and Overview of AI Music\nWeek 2 : AI 音樂工具入門與操作  Introduction to AI Music Tools\nWeek 3 :  音樂風格與生成控制練習  Prompts and Music Generation Practice\nWeek 4 :  音樂與版權、原創性議題   Music Copyright, and Originality\nWeek 5 :   DAW 基礎與音訊編輯        DAW Basics and Audio Editing\nWeek 6 :   聲音設計與音效製作           Sound Design and Audio Production\nWeek 7-8    影音整合與短影音            Scoring and Audiovisual Integration;   Shorts and Reels\nWeek9-12   期中小組作品課堂展示與討論   Midterm Group Project Presentation and Discussion\nWeek 13-14    樂譜軟體示範教學                   Music Notation Application: MuseScore\nWeek 15-16    YouTube 頻道與作品集         數位內容包裝與發布 ;  作品修正與優化"
+  },
+  {
+   "title": "實施方法",
+   "text": "教師講解與示範，本課程安排在計算機中心電腦教室進行，類似工作坊的實作練習。\n期中作業由學生分組合作與展示，期末個人作品集以YouTube 頻道形式展示與觀摩。"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時上課出席與參與度+ 作業 40 %\nAttendance and class participation ， monthly assignments (40%)\n期中小組展示\nGroup presentation or demonstration (30%)\n期末作品集\nFinal personal project (30%)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

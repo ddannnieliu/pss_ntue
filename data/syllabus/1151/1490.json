@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1490",
+ "name": "數位學習導論與實務",
+ "enName": "Introduction and Application of E-learning",
+ "teacher": "王靖曄",
+ "className": "教育一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認識數位學習的內涵、演進歷程及未來發展方向，建立數位學習理論基礎。\n二、探討同步與非同步學習、網路學習、行動學習、遊戲式學習及運算思維等重要議題，理解其教育應用價值。\n三、學習生成式AI、電腦化心智工具、AR/VR等數位科技於教學與學習情境中的創新應用方式。\n四、透過分組討論、專題實作與成果發表，培養自主學習、溝通協作與反思能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "教材內容主題涵蓋\n一、數位學習之演進與趨勢\n二、同步與非同步網路學習活動\n三、網路學習的教與學\n四、數位學習認知歷程\n五、行動與無所不在學習\n六、數位遊戲式學習\n七、數位學習與運算思維\n八、電腦化心智工具\n九、生成式AI工具於教學應用\n十、AR/VR與設計思維\n各週次課程內容\n1. 課程介紹與概述、分組任務說明\n2. 數位學習之演進與趨勢\n3. 同步與非同步網路學習活動\n4. 網路學習的教與學\n5. 數位學習認知歷程\n6. 數位遊戲式學習-主題擬定與機制設計\n7. 數位遊戲式學習專題實務與進度討論\n8. 期中報告-數位遊戲式學習專題報告\n9. 數位心智工具與運算思維\n10. 校運會\n11. 生成式AI工具於教學應用\n12. AR/VR與設計思維\n13. 數位學習教材設計實務（一）\n14. 數位學習教材設計實務（二）\n15. 數位教材內容製作與建置\n16. 期末報告\n17. 學習反思與心得回饋作業\n18. 期末報告書面內容確認與繳交"
+  },
+  {
+   "title": "實施方法",
+   "text": "一、講述法：透過課堂講授介紹數位學習理論與重要議題，建立學生之理論基礎與整體概念。。\n二、科技工具實作與示範：透過教師示範與學生實際操作生成式AI工具、數位教材設計工具、AR/VR應用等科技資源，增進學生數位科技應用能力。\n三、分組合作與專題實作：採分組合作方式進行數位教材設計專題，歷經主題發想、內容規劃、原型設計及成果修正等階段，培養團隊合作與設計實務能力。\n四、成果發表與自主學習：透過期末專題成果展示與報告，分享數位教材設計成果；並結合自主學習活動，引導學生整合課程所學，提升自我反思與持續學習能力。"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、課程出席狀況 10%\n二、課程討論參與 20%\n三、期中報告 30%\n四、期末報告 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "一、教育部（2023）。數位時代媒體素養教育白皮書。\n二、黃國禎、蘇俊銘、陳年興（2015）。數位學習導論與實務（第2版）。博碩文化。\n三、黃國禎、涂芸芳（編）。（2024）。《生成式AI融入教育的理論、策略與研究設計》。Ainosco Press。\n四、Criollo-C, S., Guerrero-Arias, A., Jaramillo-Alcázar, Á., & Luján-Mora, S. (2021). Mobile Learning Technologies for Education: Benefits and Pending Issues. Applied Sciences, 11(9), 4111. https://doi.org/10.3390/app11094111\n五、Ding, A.-C. E., & Yu, C.-H. (2024). Serious game-based learning and learning by making games: Types of game-based pedagogies and student gaming hours impact students’ science learning outcomes. Computers & Education, 218, Article 105075. https://doi.org/10.1016/j.compedu.2024.105075\n六、Mayer, R. E. (2021). Multimedia learning (3rd ed.). Cambridge University Press. https://doi.org/10.1017/CBO9781139164603\n七、Tsai, M.-J., Chien, F. P., Lee, W.-Y., Hsu, C.-Y., & Liang, J.-C. (2022). Development and validation of the Computational Thinking Test for elementary school students (CTT-ES): Correlate CT competency with CT disposition. Journal of Educational Computing Research, 60(5), 1110-1129. https://doi.org/10.1177/07356331211051043\n八、Tsai, M.-J., Liang, J.-C., Lee, S.-W.-Y., & Hsu, C.-Y. (2022). Structural Validation for the Developmental Model of Computational Thinking. Journal of Educational Computing Research, 60(1), 56–73. https://doi.org/10.1177/07356331211017794\n九、Tsai, M.-J., Wu, A.-H., & Wang, C.-Y. (2022). Pre-training and cueing effects on students’ visual behavior and task outcomes in game-based learning. Computers in Human Behavior Reports, 6, 100188. https://doi.org/10.1016/j.chbr.2022.100188"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育學專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與批判思考解決教育問題能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

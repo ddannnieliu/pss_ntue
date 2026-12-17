@@ -1,0 +1,80 @@
+{
+ "semester": "1151",
+ "code": "0416",
+ "name": "雙語教學理論與實踐",
+ "enName": "Theories and practice of bilingual education",
+ "teacher": "陳劍涵",
+ "className": "雙語教學次專長",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is a bilingual course.\n1.     Students understand concepts and principles of bilingual education.\n2.\tStudents are able to design and implement bilingual teaching.\n3.\tStudents are able to feel the benefits of bilingual teaching thus enhance professional abilities and confidence."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.\tCourse introduction\n2.\tLanguage & Education: An Introduction to Bilingual Education\n3.\tTranslanguaging & Multimodality\n4.\tModels and Theoretical Frameworks of Bilingual Education\n5.\tBilingual Learners: An Analysis\n6.\tBilingual Ability and Development\n7.\tFactors and Variables of Bilingual Education\n8.\tMidterm Presentations\n9.    CLIL: Course Design\n10.  CLIL: Teaching Materials\n11.\tCLIL: Pedagogy and Instructional Design\n12.\tCLIL: Assessment\n13.\tTeaching Preparation\n14.\tTeaching Preparation\n15.\tTeaching Demonstration\n16.  Teaching Demonstration\n17.  Teaching Demonstration\n18.\tFinal Reflections"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Discussions on bilingual education issues\n2. Teaching Design and Demonstrations\n3. Sharing from current bilingual teachers"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Presentations on Issues of bilingual education 30%\n2. Teaching Design and Demo 30%\n3. Assignments and Participation 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Textbook: García, O. (2009). Bilingual Education in the 21st Century: A Global Perspective. Malden, MA and Oxford: Basil/Blackwell.\nReferences:\n1. Foundations of Bilingual Education and Bilingualism By: Colin Baker; Prof. Wayne E. Wright Publisher:\nMultilingual Matters (NBN) Print ISBN: 9781788929882, 1788929888 Edition: 7th\n2. García, O., Johnson, S. & Seltzer, K. (2017). The Translanguaging classroom. Leveraging student bilingualism for learning. Philadelphia: Caslon.\n3. 雙語教育-破除考科思維的20堂雙語課 林子斌著 2021/7親子天下出版\n4. 英語沉浸式跨領域雙語教學課程架構與教學活動設計 陳錦芬主編 2021/1國立台北教育大學出版"
+  }
+ ],
+ "core": [
+  {
+   "competency": "了解有關教育目的和價值的主要理論或思想，以建構自身的教育理念與信念。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "了解我國教育政策、法規及學校實務，以作為教育實踐基礎。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "了解並運用學習原理，以符合學生個別學習需求與發展。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以規劃素養導向課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以協同發展跨領域/群科/科目課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備任教領域/群科/科目所需的專門知識與學科教學知能，以進行教學。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用多元教學策略、教學媒材與學習科技，以促進學生有效學習。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "根據多元評量結果調整課程與教學，以提升學生學習成效。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "透過教育實踐與省思，以發展溝通、團隊合作、問題解決及持續專業成長的意願與能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

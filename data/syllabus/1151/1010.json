@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "1010",
+ "name": "兒童發展",
+ "enName": "Child Development",
+ "teacher": "陳湄涵",
+ "className": "兒英三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "This class introduces 28 famous persons in the history of education from the 18th century to today. These educators helped shaped educational history to what it is today. Students will learn the important theories, experiments, and practices each person worked on and make comparisons between the works."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n1\tIntroduction\n2\tRousseau/Pestalozzi\n3\tHerbart/Fröbel\n4\tStufflebeam/Freud\n5\tDewey/Steiner\n6\tMontessori/Kilpatrick\n7\tWatson/Piaget\n8\tVygotsky/Erikson\n9\tTyler/Skinner\n10\tBloom/Bruner\n11\tSports Day\n12\tGagné/ Bronfenbrenner\n13\tPeters/Goodlad\n14\tMalaguzzi/Beck\n15\tBandura/Stenhouse\n16\tKohlberg/Gardner\n17\tFinal Exam\n18\tFinal Project Presentations"
+  },
+  {
+   "title": "實施方法",
+   "text": "During each session, groups of students are asked to present two famous persons who made an impact in the history of education. From these presentations, students will learn the theories each person brought and contributed to the history of education."
+  },
+  {
+   "title": "評量方式",
+   "text": "\tAttendance + Participation (20%)\n\tTopic Presentations (40%)\n\tFeedback to Presentations (20%)\n\tFinal Exam (30%)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教師人文素養與教育服務之熱忱",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "semester": "1151",
+ "code": "0969",
+ "name": "英語語音學理論與實踐",
+ "enName": "English Phonetics: Theory and Practice",
+ "teacher": "賴昱達",
+ "className": "兒英夜碩一",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "The course introduces students basic concepts of speech sounds (phonetics) and their systematic use in language (phonology). The first part emphasizes familiarity with articulatory phonetics, i.e., the anatomical properties of speech sounds, and the improvement of students’ sensitivity to speech sounds and their pronunciation through articulation and transcription practices. The second part emphasizes the development of problem-solving skills needed for phonological analysis. The allophonic relations, distinctive feature theory, and rule-based phonological analyses will be covered. The class discussion on the two parts will be directed toward how phonetic theories and methods are utilized in language acquisition and educational studies."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n2\tOrientation: branches of phonetics & phonology + English consonants: place of articulation, manner of articulation\n4\tEnglish consonants: place of articulation, manner of articulation + In-class practice\n6\tEnglish vowel + In-class practice; Presentation 1: Fricative (Ogden, 2009: Ch. 8); Presentation 2: Plosives (Ogden, 2009: Ch. 7)\n8\tPresentation 3: Approximants (Ogden, 2009: Ch. 6) + Presentation 4: Nasals (Ogden, 2009: Ch. 9)\n10\tPresentation 5: Vowels + Mid-term review\n12\tSuprasegmental features; Introduction to Phonology (Distinctive feature theory + Concepts of phonemes & allophones)\n14\tPhonology (cont.) + Phonological analysis practice\n16\tPronunciation teaching activity demo (1)\n18\tPronunciation teaching activity demo (2)"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures, Group discussions, Pronunciation exercises, Presentations"
+  },
+  {
+   "title": "評量方式",
+   "text": "•\tAttendance & participation: 20%\n•\tAssignment: 20%\n•\tPresentation: 20% [The group presentation (3-4 ppl) is based on assigned readings. Students should use slides to cover all main points with clear examples. Additional materials, e.g., videos/audios, external references, are highly encouraged.]\n•\tMid-term exam: 20%\n•\tFinal exam (Pronunciation teaching activity demo):  20% [Each student will prepare and demonstrate a pronunciation teaching activity. The teaching goal or the pronunciation issue/problem should be identified prior to the teaching demo. 10-12 min.]"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "•\tLadefoged, Peter. (2010). A course in Phonetics (6th Ed.). Harcourt Brace College Publishers.\n•\tOgden, Richard. (2009). An Introduction to English Phonetics. Edinburgh University Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備對英語專業自我成長之終身學習與研究發展之精神。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

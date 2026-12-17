@@ -1,0 +1,80 @@
+{
+ "semester": "1151",
+ "code": "1163",
+ "name": "中提琴(一上)",
+ "enName": "Viola I",
+ "teacher": "莊孟勳",
+ "className": "音碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 訓練基本技巧，奠定良好基礎\n2. 學習重要基本曲目，了解不同樂派特色\n3. 學習如何準備演出、比賽、及考試"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週\t音階及練習曲(配合學生個別狀況選擇不同練習曲)\nCarl Flesch - Scale System // R. Kreutzer - 42 Studies\nB. Campagnoli - 41 Studies // F. Hoffmeister - Studies\nBach Solo Suite No. 1\n第2週\tBach Solo Suite No. 1；音階及練習曲\n第3週\tBach Solo Suite No. 1；音階及練習曲\n第4週\tBach Solo Suite No. 1；音階及練習曲\n第5週\tBach Solo Suite No. 1；音階及練習曲\n第6週\tBach Solo Suite No. 1；音階及練習曲\n第7週\t音階及練習曲；Schubert Sonata “Arpeggione”\n(或其他奏鳴曲，視學生狀況而定)\n第8週\t音階及練習曲；Schubert Sonata “Arpeggione”\n第9週\t音階及練習曲；Schubert Sonata “Arpeggione”\n第10週\t音階及練習曲；Schubert Sonata “Arpeggione”\n第11週\t音階及練習曲；Schubert Sonata “Arpeggione”\n第12週\t音階及練習曲；Schubert Sonata “Arpeggione”\n第13週\t音階及練習曲； Hoffmeister Concerto\n(或其他協奏曲，視學生狀況而定)\n第14週\t音階及練習曲；Hoffmeister Concerto\n第15週\t音階及練習曲；Hoffmeister Concerto\n第16週\t音階及練習曲；Hoffmeister Concerto\n第17週\t總複習；期末考準備\n第18週\t期末考"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授\n討論\n實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時成績\t\t\t\t\t30%\n期末考\t\t\t\t\t\t70%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "2.美感鑑賞能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "3.團隊合作能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "6.多元文化理解能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "8.跨域整合能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "9.專業知識能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

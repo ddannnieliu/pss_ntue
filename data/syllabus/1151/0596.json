@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0596",
+ "name": "組合語言與系統程式",
+ "enName": "Assembly Language and System Programs",
+ "teacher": "游象甫",
+ "className": "資三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程內容包含兩大主題：（一）X86 組合語言，（二）系統程式。\n（一）X86 組合語言\n講授如何撰寫X86的組合語言。組合語言的學習有兩重點：\nI. Instructions: 了解指令碼的意義，以及學習如何使用組合語言指令實作程式。\nII. Directives: 了解組譯器助譯碼的意義與用法，藉以安排組語程式的結構。\n（二）系統程式\n系統程式的設計概念，主要包含：組譯器(assembler)，連結載入器(linking loader)，巨集處理器(macro processor)，以及編譯器(compiler)。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction to Assembly Language\n2. Data Transfers, Addressing, and Arithmetics\n3. Procedures\n4. Conditional Processing\n5. Strings and Arrays\n6. Structures and Macros\n7. System Software: Machine Architecture\n8. Assemblers\n9. Linking Loaders"
+  },
+  {
+   "title": "實施方法",
+   "text": "老師授課"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 作業 (10%)\n2. 期中考 (25%)\n3. 期中考 (30%)\n4. 期末考 (30%)\n5. 研究報告 (5%)(第17~18週自主學習繳交)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Kip Irvine, \"Assembly Language for Intel-Based Computers,\" 5th Edition, Prentice-Hall, ISBN-10: 0-13-238310-1.\n2. Kip Irvine, \"Assembly Language for x86 Processors,\" 7th Edition,\" Pearson.\n3. Leland L. Beck, \"System Software: An introduction to Systems Programming, 3rd edition,” AddisonWesley Longman, 1997. ISBN-10: 0201423006."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "尊重學術、工程倫理及智慧財產權。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

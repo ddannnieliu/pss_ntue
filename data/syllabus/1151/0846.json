@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0846",
+ "name": "科學教育專論",
+ "enName": "Topics in Science Education",
+ "teacher": "周金城,林靜雯",
+ "className": "自科碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 學生能了解國內外科學教育發展趨勢。\n2. 能將科學教育理論運用於科學設計中。\n3. 能主動研究新的科學教學與評量並使用於教學之中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1: Science Education in the Digital Age\nWeek 2: Science Education in the Digital Age\nWeek 3: Analysis of Elementary School Science Textbook Content (I)\nWeek 4: Analysis of Elementary School Science Textbook Content (II)\nWeek 5: Design of Inquiry and Hands-on Science Experiments for Elementary School (I)\nWeek 6: Design of Inquiry and Hands-on Science Experiments for Elementary School (II)\nWeek 7: Technology-Assisted Science Learning (I)\nWeek 8: Technology-Assisted Science Learning (II)\nWeek 9: Introduction to Socio-Scientific Issues (SSI) in Science Education\nWeek 10: Strategies for Teaching SSI\nWeek 11: Competence-based Assessments in Science Education\nWeek 12: Implementing Competence-based Assessments\nWeek 13: Bilingual Science Teaching\nWeek 14: Practical Applications of Bilingual Science Teaching\nWeek 15: AI in Science Education\nWeek 16: Future Directions and Reflection"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 使用PPT上課講述並觀看相關影片。\n2. 課前閱讀相關文獻並於上課分組討論。\n3. 學生分組上台口頭報告。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.上課參與60%\n2.期中與期末報告40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tBlack, P., & Wiliam, D. (2010). Inside the black box: Raising standards through classroom assessment. Phi delta kappan, 92(1), 81-90.\n2.\tFlores, N., & García, E. S. (2020). Power, language, and bilingual learners. In Handbook of the cultural foundations of learning (pp. 178-192). Routledge.\n3.\tFlores, N., & García, O. (2017). A critical review of bilingual education in the United States: From basements and pride to boutiques and profit. Annual Review of Applied Linguistics, 37, 14-29.\n4.\tGarcía, O., & Lin, A. M. (2017). Translanguaging in bilingual education. Bilingual and multilingual education, 117-130.\n5.\tGulikers, J. T., Bastiaens, T. J., & Kirschner, P. A. (2004). A five-dimensional framework for authentic assessment. Educational technology research and development, 52(3), 67-86.\n6.\tHarlen, W. (2007). Criteria for evaluating systems for student assessment. Studies in Educational Evaluation, 33(1), 15-28.\n7.\tLee, H., & Witz, K. G. (2009). Science teachers' inspiration for teaching socio‐scientific issues: Disconnection with reform efforts. International Journal of Science Education, 31(7), 931-960.\n8.\tLuckin, R., & Holmes, W. (2016). Intelligence unleashed: An argument for AI in education.\n9.\tPedro, F., Subosa, M., Rivas, A., & Valverde, P. (2019). Artificial intelligence in education: Challenges and opportunities for sustainable development.\n10.\tPellegrino, J. W. (2014). A learning sciences perspective on the design and use of assessment in education.\n11.\tReflective articles on the integration of SSI, assessments, bilingual teaching, and AI in science education\n12.\tSadler, T. D. (2004). Informal reasoning regarding socioscientific issues: A critical review of research. Journal of Research in Science Teaching: The Official Journal of the National Association for Research in Science Teaching, 41(5), 513-536.\n13.\tStudent-selected articles and literature relevant to their capstone projects\n14.\tTrumble, J., Asim, S., Ellis, J., & Slykhuis, D. (Eds.). (2023). Theoretical and Practical Teaching Strategies for K-12 Science Education in the Digital Age. IGI Global.\n15.\tZeidler, D. L., & Nichols, B. H. (2009). Socioscientific issues: Theory and practice. Journal of elementary science education, 21(2), 49-58.\n16.\tZeidler, D. L., Sadler, T. D., Simmons, M. L., & Howes, E. V. (2005). Beyond STS: A research‐based framework for socioscientific issues education. Science education, 89(3), 357-377."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備進階之科學與科教專門知識，設計建立適當研究方法的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

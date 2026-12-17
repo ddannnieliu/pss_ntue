@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1302",
+ "name": "教育、媒體與社會",
+ "enName": "Education, Media & Society",
+ "teacher": "胡秋帆",
+ "className": "傳科碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在讓學生了解媒體本質，因應社群媒體發展，新媒體素養教育的意涵、重要性與反思。探討因資訊科技普及化，各種社群媒體現象對社會與個人身心的影響。也藉由教案設計，落實教育、媒體與社會的連結。\n1. 了解媒體意涵\n2. 熟悉新媒體素養理論\n3. 了解社群媒體對個人與社會的影響\n4. 探討常見的社群媒體現象\n5. 完成媒體素養X SEL教案設計"
+  },
+  {
+   "title": "教材大綱",
+   "text": "[課程內容會依修課人數與實際上課情形調整]\n媒體使用行為現況\n新媒體之定義與發展趨勢\n傳統與新媒體聚合\n媒體素養與數位素養\n媒體素養理論\n媒體素養教育政策\n數位內容產製與發展\n媒體素養教育重要議題：虛假資訊與假新聞的挑戰、深度偽造、生成式AI、數位性別暴力、AI素養與倫理…\n媒體教育的推動與反思\n文獻閱讀與評論"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t講述\n2.\t討論\n3.\t文獻閱讀\n4.\t小組報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t出席與課堂參與（10%）\n2.\t同儕互評（10%）\n3.\t課堂活動（15%）\n4.\t期中報告（20%）\n5.\t期末報告（45%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "請遵守智慧財產權，不得非法影印\n1.\t陳炳宏、柯舜智（2023）。媒體與資訊素養：數位公民培力。台北：五南。\n2.\tAhmed, S. (2023). Navigating the maze: Deepfakes, cognitive ability, and social media news skepticism. New Media & Society, 25(5), 1108-1129. https://doi.org/10.1177/14614448211019198.\n3.\tChun, J., Lee, J., Kim, J., & Lee, S. (2020). An international systematic review of cyberbullying measurements. Computers in Human Behavior, 113, 106485.\n4.\tEvangelio, C., Rodriguez-Gonzalez, P., Fernandez-Rio, J., & Gonzalez-Villora, S. (2022). Cyberbullying in elementary and middle school students: A systematic review. Computers & Education, 176, 104356.\n5.\tSarikakis, K., & Winter, L. (2017). Social media users’ legal consciousness about privacy. Social Media+ Society, 3(1), 205630511769532. https://doi.org/10.1177/2056305117695325\n6.\tLee, L., Chen, D.-T., Li, J.-Y., & Lin, T.-B. (2015). Understanding new media literacy: The development of a measuring instrument. Computers & Education, 85, 84–93. https://doi.org/10.1016/j.compedu.2015.02.006\n7.\tLin, T. B., Li, J. Y., Deng, F., & Lee, L. (2013). Understanding new media literacy: An explorative theoretical framework. Educational Technology & Society, 16(4), 160-170.\n8.\t課堂指定閱讀文章"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備當代教育傳播與科技理論之專業知識",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "能與他人協力合作，具備團隊成員溝通協調並完成任務之能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "能解讀新媒體意涵與了解媒體匯流之專業知識",
+   "type": "系級核心能力"
+  }
+ ]
+}

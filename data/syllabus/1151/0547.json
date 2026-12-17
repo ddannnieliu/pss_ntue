@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0547",
+ "name": "人工智慧與大數據導論",
+ "enName": "Introduction to AI and Big Data",
+ "teacher": "江柏賢",
+ "className": "社二甲",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "本課程為「人工智慧與大數據」之入門課程，課程以建立基本觀念與實務應用能力為主，內容分為兩大部分：第一部份，介紹常見人工智慧領域，讓學生理解不同 AI 方法在現實情境中的用途、限制與風險；第二部份，聚焦大數據分析的實作流程，培養學生具備資料整理、探索分析與基礎建模的能力。\n人工智慧部分將涵蓋機器學習與深度學習、自然語言處理與大型語言模型（LLM）、符號式 AI（規則與推理）、感知（視覺/語音）、搜尋與規劃、最佳化與多目標，以及強化學習等主題，並以案例方式說明各領域的典型問題、可用資料型態與常見誤用情境。大數據分析部分則以「從資料到決策」為主軸，帶領學生完成資料取得與資料管理（資料字典、個資與隱私、授權規範）、資料清理與轉換、探索性資料分析（EDA）與視覺化敘事、基礎模型與評估指標等核心能力。\n課程強調三個重點：(1) 能清楚判斷何時適合使用 AI、何時只需資料分析即可；(2) 能以指標與錯誤分析檢核結果是否可靠；(3) 能注意資料品質、個資與隱私保護、偏誤與公平性等議題。期末以小型專題為核心，鼓勵學生以日常生活中相關主題（如運動、交通、城市治理、公共政策、環境等）進行資料分析與簡易 AI 應用，並以可重現的方式完成報告。\n1.\t能辨識並正確說明常見 AI 領域的用途與限制。\n2.\t能完成一份可重現的大數據分析流程。\n3.\t能用指標與錯誤分析評估結果可靠性，並提出改善建議。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週　AI 與大數據的角色與邊界\n第二週　資料取得與管理\n第三週　資料清理與轉換\n第四週　EDA 與視覺化敘事\n第五週　基礎建模與評估\n第六週　Machine Learning I：監督式學習（分類／迴歸）\n第七週　Machine Learning II：非監督式學習（分群／降維）\n第八週　Deep Learning\n第九週　Reinforcement_Learning\n第十週　專題期中報告\n第十一週　NLP / LLM I：大型語言模型（LLM）入門與驗證\n第十二週　NLP / LLM II：RAG 與 Agent 工作流程\n第十三週　Symbolic AI /Perception\n第十四週　Search/Planning & Scheduling\n第十五週　Optimization\n第十六週　專題期末報告\n第十七週　專題期末報告\n第十八週　專題期末報告修改"
+  },
+  {
+   "title": "實施方法",
+   "text": "AI 協作使用規範\n本課程鼓勵使用 AI 工具進行協作，包括但不限於：\n•問題研究\n•模型設計\n•演算法開發\n•程式撰寫\n•結果分析\n•報告撰寫\n然而，學生必須：\n•誠實且公開透明地披露 AI 使用情況\n•明確說明使用之工具種類\n•記錄 AI 問答過程\n•附上重要 prompt 與修正紀錄"
+  },
+  {
+   "title": "評量方式",
+   "text": "本課程評分方式分為「個人作業」、「課堂參與與案例討論」與「期末報告」三部分，強調人工智慧基礎概念理解、大數據分析實作能力，以及以指標與錯誤分析檢核結果可靠性的能力。\n1.個人作業（50%）:\n依各週主題安排個人作業，評分重點包含作業完成度、方法合理性、結果解讀與表達清晰度，以及必要的可重現性。\n2.課堂參與與案例討論（15%）:\n包含課堂出席、案例討論、同儕回饋。評分重點為能否連結自身教育現場經驗，提出具體問題、限制與改善想法。\n3.小組報告( 35%) :\n以專題形式完成，成果包含書面報告與課堂報告，內容需包含問題定義、資料來源與資料管理說明、資料清理與轉換、探索性資料分析（EDA）與視覺化、基礎模型與評估指標、錯誤分析、限制與改善建議，以及個資/隱私與偏誤風險之說明。評分重點為分析流程完整性、方法與指標使用正確性、結論與建議之合理性、表達與格式，以及可重現性。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "[主要教科書]\n1.鴻海教育基金會（2019）。人工智慧導論。全華圖書。\n2.張博一、張紹勳、張任坊（2020）。大數據分析概論。全華圖書。\n[其他參考資料]\n1.王仲麒（2021）。Excel商業智慧分析｜樞紐分析x大數據分析工具PowerPivot及PowerView。碁峰。\n2.數位發展部（2026）。公部門人工智慧應用參考手冊（V1.0）。https://www-api.moda.gov.tw/File/Get/moda/zh-tw/WwHCroVhwWy52dw\n3.Stanford Institute for Human-Centered Artificial Intelligence. (2026). The 2026 AI Index report. Stanford University.\n4.Autio, C., Schwartz, R., Dunietz, J., Jain, S., Stanley, M., Tabassi, E., Hall, P., & Roberts, K. (2024). Artificial intelligence risk management framework: Generative artificial intelligence profile (NIST AI 600-1). National Institute of Standards and Technology.\n5.Huyen, C. (2025). AI engineering: Building applications with foundation models. O’Reilly Media.\n6.Alammar, J., & Grootendorst, M. (2024). Hands-on large language models. O’Reilly Media.\n7.Raschka, S. (2024). Build a large language model (from scratch). Manning Publications."
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.具備社會與區域發展相關專業知識之理解、評析及問題解決的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "3.具備社會與區域發展之相關專案實務之實踐創新能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "5.具備領導協調、規劃管理及美感設計能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

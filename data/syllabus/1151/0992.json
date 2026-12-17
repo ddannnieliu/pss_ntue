@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0992",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "陳嘉煥",
+ "className": "教育1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to help intermediate-level students practice and sharpen their English reading skills through extensive reading practices.  Students are expected to achieve the CEFR B2 level upon completing this course and all practice."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1: Orientation and collection of textbook\nWeek 2: Unit 1 Business and Marketing\nWeek 3: Unit 1 Business and Marketing\nWeek 4: Unit 1 Business and Marketing\nWeek 5: Handouts\nWeek 6: First Quiz\nWeek 7: Unit 2 Biological Sciences\nWeek 8: Unit 2 Biological Sciences\nWeek 9: Unit 2 Biological Sciences\nWeek 10: Handouts\nWeek 11: Second Quiz\nWeek 12: Unit 3 Technology\nWeek 13: Unit 3 Technology\nWeek 14: Unit 3 Technology\nWeek 15: Handouts\nWeek 16: Third Quiz\nWeek 17: Review of all English reading skills for intermediate-level students\nWeek 18: Submission of bonus writings"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures\nIn-Class Discussion\nWriting Assignment"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance: 10%\nFirst Quiz: 30%\nSecond Quiz: 30%\nThird Quiz: 30%\nBonus points for students who complete writing tasks in the textbook"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Ward, Colin S and Gramer, Margot F.  Q: Skills for Success, Reading and Writing. Oxford: OUP, 2025."
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

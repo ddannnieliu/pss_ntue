@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "0142",
+ "name": "特殊教育導論",
+ "enName": "Introduction to Special Education",
+ "teacher": "吳純慧,柯秋雪,陳介宇,陳佩玉,馮理詮,詹元碩,鄒小蘭,蔡欣玶,蔡曉薇,鐘偉倫",
+ "className": "特教學程：國小身障組、國小資優組及幼兒園身障組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t介紹特殊教育的基本觀念及內容、歷史發展與特殊教育相關法規及行政\n2.\t協助修課學生了解各類特殊需求兒童出現率、成因、身心特質、學習及適應問題，使其能培養其鑑定、安置、教學與輔導特殊需求兒童的能力\n3.\t協助修課學生了解「個別差異」及其因應之道\n4.\t探討特殊教育當前的議題、趨勢與展望"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週　課程簡介；口頭報告分組／蔡曉薇\n第2週　資賦優異與特殊才能者之教育／鄒小蘭\n第3週　緒論：特殊教育的定義、發展與趨勢、融合教育／柯秋雪\n第4週　教師節放假\n第5週　智能障礙者之教育／蔡曉薇\n第6週　視覺障礙者之教育／吳純慧\n第7週　學習障礙者之教育／鐘偉倫\n第8週　光復節補假\n第9週　語言障礙者之教育／鐘偉倫\n第10週　肢體障礙／腦性麻痺之教育／詹元碩\n第11週　身體病弱兒童、多重障礙之教育／馮理詮\n第12週　情緒行為障礙者之教育／陳佩玉\n第13週　聽覺障礙者之教育（邀請講座）／蔡曉薇\n第14週　自閉症者之教育／蔡曉薇\n第15週　發展遲緩者之教育（早期療育）／陳介宇\n第16週　特殊教育課程調整／蔡欣玶\n第17週　期末考／蔡曉薇\n第18週　繳交期末報告／蔡曉薇"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 講授\n2. 課堂討論\n3. 分組報告\n4. 個人書面反思報告\n5. 筆試"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席與課堂參與　10%\n2.分組主題報告　30%\n3.個人報告「特殊教育議題反思」　30%\n4.期末考　30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "吳武典、林幸台、杜正治、胡心慈、潘裕豐、林淑莉、杞昭安、張蓓莉、劉惠美、佘永吉、洪儷瑜、王曉嵐、張千惠、邱紹春、張正芬、程國選、郭靜姿、于曉平（2024）。特殊教育導論（第二版）。台北：心理。(主要讀本)\n黃裕惠、陳明媚、莊季靜譯（2010）。特殊教育導論：創造不同的人生（Deborah D. Smith著）。台北：學富。\n許天威、徐享良、張勝成主編 (2011)。新特殊教育通論。台北：五南。\n何華國（2012）。 特殊兒童心理與教育。台北：五南。\n邱上真（2004）。特殊教育導論 － 帶好班上每位學生。台北：心理。\n程鈺雄主編譯（2009）。特殊教育導論－應用在融合教育的理論與實務（Tom E.C .Smith、Edward A. Polloway、James R. Patton、Carol A.Dowdy 合著）。台北：五南。\nGargiulo, R.M. (2012). Special education in contemporary society—Media Edition : An introduction to exceptionality (4th ed.). Sage Publishing\n.Turnbull, A.P., Turnbull, H.R., Wehmeyer, M.L., & Shogren, K. (2013). Exceptional lives: Special education in today's schools (7th ed.). Boston, MA: Pearson.\n\n中文重要期刊：特殊教育季刊、特殊教育研究學刊、特殊教育與復健學報、特殊教育學報、資優季刊\n英文重要期刊：British Journal of Learning Disability、British Journal of Special Education 、Exceptional Children, Journal of Special Education、The Journal of Special Education、Remedial and Special Education: RASE、Rural Special Education Quarterly、Special Education Report、Topics in Early Childhood Special Education\n網路資源：阿寶的天空，教育部國民及學前教育署，教育部特殊教育通報網，全國特殊教育資訊網，教育部無障礙全球資訊網，有愛無礙"
+  }
+ ],
+ "core": [
+  {
+   "competency": "了解我國教育政策、法規及學校實務，以作為教育實踐的基礎。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "了解並尊重學生身心發展、社經及文化背景的差異，以作為教學與輔導的依據。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "了解特殊需求學生的特質及鑑定歷程，以提供適切的教育與支持。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "了解我國教育政策、法規及學校實務，以作為教育實踐基礎",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "了解並尊重學生身心發展、社經及文化背景的差異，以作為教學與輔導的依據",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "了解特殊需求學生的特質與鑑定歷程，以提供適切的教育與支持。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0159",
+ "name": "數位媒體整合設計",
+ "enName": "Digital Media Design",
+ "teacher": "李至軒",
+ "className": "數位三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 媒體識讀或資訊判讀, 人文關懷課程, 行動研究, 自主學習, 問題導向, 專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG10 減少不平等, SDG11 永續城市與社區, SDG12 負責任的消費與生產, SDG15 陸域生命, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "數位媒體整合設計課程旨在培養學生掌握數位影片製作的全流程，從影片拍攝到後期製作，並最終生成適合YouTube或抖音等平台的高品質影片。課程以Adobe Premiere為主，輔以AI自動上字幕等技術，讓學生能夠掌握影片剪輯、特效製作和字幕處理等技能。具體目標包括：\n掌握數位影片拍攝的基本技術與技巧，包括攝影機操作、鏡頭運用、光影處理等。\n熟練使用Adobe Premiere進行影片的剪輯、特效添加和音頻處理。\n學習並應用AI自動上字幕技術，提高影片的可讀性和觀賞性。\n理解數位媒體平台（如YouTube、抖音）的特點及其影片製作要求，能夠針對不同平台進行影片優化。\n培養學生的創意思維與設計能力，能夠獨立完成從概念構思到最終製作的完整影片產出流程。\n提高學生的團隊協作與溝通能力，通過小組討論和合作，強化解決實際問題的能力。\n培養學生的項目管理和時間管理能力，能夠在限定的時間內完成高品質的影片作品。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程主要分為四大部分：影片拍攝技術、Adobe Premiere的應用、AI自動上字幕技術與影片平台優化。教材內容涵蓋基本操作、進階技巧、實際應用和項目實踐。具體大綱如下：\n影片拍攝技術：介紹攝影機操作、基本鏡頭語言、光影處理、拍攝計劃與分鏡圖設計執行、拍攝技巧與實戰案例分析。\nAdobe Premiere的應用：基本界面與工具介紹、剪輯基礎、轉場與特效添加、AE去背、色彩校正與調色、音頻處理與混音、高級技巧與實戰案例分析。\nAI自動上字幕技術與影片平台優化：介紹AI自動上字幕技術的原理與應用、字幕處理與美化、YouTube影片上傳與優化、抖音影片上傳與優化、平台特性與觀眾分析。\n綜合項目實踐：學生將運用所學知識與其他剪輯軟體如Filmora與剪映等，從概念設計到最終成片，完成一個完整的數位媒體影片設計專案。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1\t課程介紹與數位影片製作概述\t討論數位媒體平台的特點與影片製作需求\n2\tAdobe Premiere基礎\n3\tAdobe Premiere基礎\n4\tAdobe Premiere進階功能\t專案進度討論\n5\t外拍與拍攝實作\n6\tAdobe Premiere影片剪輯進階與AE合成  專案進度討論\n7\tAdobe Premiere轉場與特效添加與AE合成\n8\t外拍與拍攝實作\n9\t期中發表\n10\t音頻處理與混音\n11\tAI自動上字幕技術介紹\n12\tAI自動上字幕技術進階與字幕處理與美化\n13\t校外參訪\n14\tAI影片生成探討   專案進度討論\n15\tFilmora與剪映 介紹   專案進度討論\n16\tFilmora與剪映 介紹   專案進度討論\n17\t期末發表\n18\t非同步遠距、自主外拍操作紀錄(彈性補充教學)"
+  },
+  {
+   "title": "評量方式",
+   "text": "20%主動學習與進度控管\n30%出席\n25%期中\n25%期末"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "\"Adobe Premiere Pro CC Classroom in a Book\" by Maxim Jago\n\"The Filmmaker's Handbook: A Comprehensive Guide for the Digital Age\" by Steven Ascher and Edward Pincus\n\"Premiere Pro for Filmmakers: A Complete Guide to Video Editing\" by Will Eagle\n\"AI for Video Editors: Using Adobe Sensei to Enhance Your Video Editing\" by Mark Christiansen\n\"YouTube Secrets: The Ultimate Guide to Growing Your Following and Making Money as a Video Influencer\" by Sean Cannell and Benji Travis\n\"TikTok Boom: China's Dynamite App and the Superpower Race for Social Media\" by Chris Stokel-Walker"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與應用的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合開發與團隊合作素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "擁有設計互動環境與產品的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養美學賞析與創新思維的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

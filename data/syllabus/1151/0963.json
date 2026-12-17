@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0963",
+ "name": "英語教學評量",
+ "enName": "English Language Assessment",
+ "teacher": "許炳煌",
+ "className": "兒英日碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is designed to offer a comprehensive understanding of essential principles and tools for language teaching assessment. Concepts are introduced with a maximum of practical exemplification and minimum of weighty definition. By the end of the course, students will have gained access to this not-so-frightening field, by having a working knowledge of a number of useful fundamental principles of assessment and having applied those principles to practical classroom contexts."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction\n2. Principles of language assessment\n3. Types of language assessment\n4. Approaches to language testing\n5. Kinds of test and testing\n6. Standardized testing\n7. Standards-based assessment\n8. Stages of language test construction\n9. Mind-term assignment\n10. Testing oral ability\n11. Testing Listening\n12. Testing Reading\n13. Testing Writing\n14. Testing vocabulary and grammar\n15. Grading and student evaluation\n16. Test administration\n17. Alternatives in assessment\n18. Final assignment"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lecture: Main ideas and key concepts of related topics will be presented, described, explained and discussed.\n2. In-class discussion: During the class, students are divided into several groups and each group are given related topics to discuss, and then to share their ideas, opinions or reflections with others.\n3. Presentation: Students are divided into several groups and each group is assigned to a related topic. Then, each group will give a presentation of their findings and reflection as their mid-term assignment.\n4. Final assignment: Each student will choice one of the four skills and discuss its related issues in current elementary school, as final assignment. Then, each group will demonstrate their lessons as their final assignment."
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Attendances\n2. In-class discussions\n3. Mid-term paper presentation\n4. Final assignment"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Brown, H. D. (2004). Language assessment: Principles and classroom practices. White Plains, NY: Pearson.\nRea-Dickins, P., & Germaine, K. (1998). Evaluation. Oxford, UK: Oxford University Press.\nWeir, C. (1993). Understanding & developing language tests. Phoenix ELT."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

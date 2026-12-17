@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1085",
+ "name": "心理病理學",
+ "enName": "Psychopathology",
+ "teacher": "游勝翔",
+ "className": "心日碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程之目標在於熟悉國內外相關專業最常使用的DSM-5精神疾病診斷系統中的主要心理疾患類群，希望修課學生能對於不同的心理疾患之臨床特徵、診斷要件、鑑別診斷等能有所掌握。此外，本課程將著重於對不同疾患之社會-心理面向之病因理論模式，探討如何藉此擬訂處遇或介入方式，以奠定未來心理衡鑑與心理治療的基礎。本課程以教授成人心理疾患為主，並選擇將情感性疾患、焦慮性疾患、創傷關聯疾患、思覺失調症、以及人格疾患為主要的探討內容，其他心理疾患將依據修課學生的興趣作選擇性的探討。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週：Introduction：What is psychopathology\n第2週：Definition and Diagnosis of mental disorders in DSM-5\n第3週：Mood disorders ：DSM-5 diagnostic features and differential diagnosis (MDD、Bipolar disorders)\n第4週：Mood disorders ： thoery\n第5週：Mood disorders ： case discussion and differential diagnosis\n第6週：Suicide ＆ Non-Suicidal Self-Injury\n第7週：Anxiety disorders ：DSM-5 diagnostic features and differential diagnosis (Social Anxiety, Panic Disoder, Specific Phobia)\n第8週：Anxiety disorders ：OCD and related disorders\n第9週：Anxiety disorders ：theory\n第10週：Anxiety disorders ： case discussion and differential diagnosis\n第11週：case conference and buffer session\n第12週：Trauma-Related disorder ：DSM-5 diagnostic features and differential diagnosis / CPTSD (ICD)\n第13週：Trauma-Related disorder ：theory\n第14週：Trauma-Related disorder ： case discussion and differential diagnosis\n第15週：Personality disorders ：DSM-5 diagnostic features and differential diagnosis\n第16週：Personality disorders ：theory &  case discussion\n第17週：transdiagnostic staging approach to emerging psychopathology\n第18週：case conference and buffer session"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 課程報告與討論\n2. 案例分析與角色扮演模擬\n3.分組報告\n4. 期末報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Attendances & Class Performance（30%）：上課討論與出席、分組報告。\n2. Reading journal (40%)：針對該段落主題之閱讀文獻，簡要說明文獻內容，並提出個人的收穫與學習。\n3.Final Reports（30%）：(1)個案描述與診斷 、(2)心理病理分析與治療建議、(3) 全學期的課程心得及回饋"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.American Psychiatric Association (2022). Diagnistic and statistical mental disorders (DSM-5-TR).( American Psychiatric Associatio)臺灣精神醫學會譯(2014)。DSM-5精神疾病診斷準則手冊。合記圖書出版社。\n2. Kring, A. M., & Johnson, S. L. (2021). Abnormal psychology: The science and treatment of psychological disorders 15th edition. John Wiley & Sons.\n3.林耀盛總校閱（2019）。變態心理學。台中市：華格那企業。張本聖、徐儷瑜、古黃君瑜、黃守廉、曾幼涵等譯(2014)。變態心理學(國際版)(中文第二版修訂版)。雙葉書廊。(翻譯自Kring, A. M., Davison, G., Neale, M. (2012). Abnormal Psychology, 12/E (ISE). NY: Wiley and Sons.)\n4.DSM-5臨床個案實戰手冊(2016)。合記圖書出版社。\n5. 精神疾病案例講堂-以ICD-11 & DSM-5為基礎(2019)。歐陽文貞等人編。台灣精神醫學會出版。\n6. Barlow, D. H. (2008). Clinical handbook of psychological disorders: A step-by-step treatment manual."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備心理學專業知識與能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備諮商心理學基礎知識與諮商專業素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備心理諮商相關研究之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備專業諮商倫理與人文關懷之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元文化觀點的諮商能力與國際觀點",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

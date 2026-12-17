@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0700",
+ "name": "教育研究法",
+ "enName": "Research Methods in Education",
+ "teacher": "唐功培",
+ "className": "夜-幼碩專班一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程將介紹學生質性量化的研究方法與使用時機，透過原則與實例說明，以及實際演練，訓練學生撰寫研究計畫。本課程將訓練學生達到以下目標：\n一、\t知道研究問題如何敘述。\n二、\t知道文獻探討如何進行。\n三、\t能根據研究問題進行研究設計。\n四、\t能根據研究設計說明研究執行步驟。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次\t授課主題\t當週教學大綱\n1\t課程介紹\t授課內容及方式 教育研究之類型\n2\t研究規劃\t研究計畫格式 研究問題的擬定\n3\t文獻探討\t文獻探討步驟 APA格式及書目編輯軟體；文獻探討撰寫原則\n4\t文獻探討\t系統性文獻回顧操作方式；文獻計量學；系統性文獻回顧實際演練\n5\t資料收集方法\t教育測驗與評量種類簡介；選擇題型編製方法；邏輯審查與實證審查\n6\t資料收集方法\t實作評量類型；評量尺規編製；評分者信度分析方式\n7\t資料收集方法\t訪談種類；訪談技巧；訪談資料紀錄與整理\n8\t資料收集方法\t行為觀察指引；觀察紀錄種類；時間取樣與次數統計法；軼事與日記式記錄法；觀察練習\n9\t資料收集方法\t問卷題目類型；編製過程與原則；問卷初稿擬定步驟；計畫行為理論相關實例\n10\t資料收集方法\t問卷專家審查實施與結果分析步驟；問卷預試實施與結果分析步驟；\n11\t量化研究設計\t實驗研究設計原則；準實驗研究設計原則；實驗及準實驗研究抽樣方法；實驗及準實驗研究資料分析方法\n12\t量化研究設計\t觀察性研究使用時機與方式；世代研究(Cohort study)；病例對照研究 (Case-control study)\n13\t質性研究設計\t扎根理論、焦點團體與取樣；主題式與樣板式分析方法；詮釋學與歷史研究；行動研究\n14\t混合研究設計\t解釋式設計；探索式設計；多重檢核設計；鑲嵌式設計\n15\t研究設計實作\t實作專題規劃\n16\t文獻評讀\t實驗及準實驗研究文獻評讀；觀察性研究文獻評讀\n17\t文獻評讀\t主題式分析文獻評讀；樣板式分析文獻評讀；詮釋學研究文獻評讀\n18\t期末報告\t研究計畫口頭報告及書面報告繳交"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授分組實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中考 期末報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "-\tOnwuegbuzie, A. J. and K. M. Collins (2007). \"A typology of mixed methods sampling designs in social science research.\" The qualitative report 12(2): 281-316.\n-\tRingsted, C., et al. (2011). \"'The research compass': an introduction to research in medical education: AMEE Guide no. 56.\" Med Teach 33(9): 695-709.\n-\tGreene, J. C., Caracelli, V. J., & Graham, W. F. (1989). Toward a conceptual framework for mixed-method evaluation designs. Educational Evaluation and Policy Analysis, 11(3), 255-274.\n-\tCreswell, J. W., & Clark, V. L. P. (2007). Designing and conducting mixed methods research.\n-\t宋曜廷, 潘佩妤 (2010) 混合研究在教育研究的應用。教育科學研究期刊。55(4),頁97-130。\n-\t吳明隆 (2003) SPSS統計應用學習實務。臺北市: 知城。\n-\t余民寧 (2011) 教育測驗與評量-成就測驗與教學評量。(第三版)臺北市: 心理。\n-\t郭生玉 (2012) 心理與教育研究法。 臺北市: 精華。\n-\t張芳全 (2014) 問卷就是要這樣編。 臺北市: 心理。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "應用與轉化專業知識，以規劃與評估專業方案。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "進行獨立或合作性研究。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

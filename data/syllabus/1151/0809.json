@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0809",
+ "name": "SDGs融入語文教學",
+ "enName": "Sustainable Development Goals integrated into language teaching",
+ "teacher": "林玲綺",
+ "className": "全校通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 個案研討, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG10 減少不平等, SDG11 永續城市與社區, SDG13 氣候行動, SDG16 和平正義與有力的制度, SDG2 消除飢餓, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等, SDG6 潔淨水與衛生"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "Making the SDGs a reality will require people with new mindsets as well as new skills.\nAs a result, education is critical for all, and must rise to the challenge of enabling learners to drive sustainable development forward at the scale and pace required.\n  This course aims at helping learners to familiarize with the SDGs objectives with the media of picture books related to each goal and how to adapt these picture books with ample resources and activities while teaching in a classroom setting."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Every week we will discuss 2 or more picture books.\nThe first two books will have in-dept discussion, and the rest is an add-on for further reading.\n\nWeek 1:\n(1)\tOrientation and introduction of SDGs issues\n(2)\tSDGs Goal # 16 Peace, Justice and Strong Institutions\nPicture book:17 Things I’m Not Allowed to Do Anymore\nPicture book: Keeping the City Going\n\nWeek 2\nSDGs Goal # 1 No Poverty\nPicture book 1: I like I Don’t Like\nSDGs Goal # 2 Zero Hunger\nPicture book 2: It’s a No-Money Day\nSDGs Goal # 10 Reduced Inequalities\nSDGs Goal # 5 Gender Equality\n  Picture book 3: Malala’s Magic Pencil\n\nWeek 3\nSDGs Goal # 3 Good Health and Well-being\nPicture book 1:I Don Not Eat the Color Green\nPicture book 2: Wash Your Hands Mr. Panda\n\nWeek 4\nSDGs Goal # 14 Life Below Water\nPicture book 1: Where’s the Starfish?\nPicture book 2: Who Swallowed Stanley?\n      ( Picture book 3: Welcome )\n\nWeek 5\nSDGs Goal # 6 Clean Water and Sanitation\nPicture book 1: The Water Princess\nPicture book 2: A Planet Full of Plastic\n\nWeek 6\nSDGs Goal # 13 Climate Action\nPicture book 1: What does it Mean to be Green?\nPicture book 2: 10 Things I Can Do to Help My World\n      (Picture book 3: My Green Day)\n\nWeek 7\nSDGs Goal # 16 Peace, Justice, and Institutions\nPicture book 1: My Name is Not Refugee\nPicture book 2: What You Need to Be Warm\n SDGs Goal # 10 Reduced Inequalities\nPicture book 3: Martin’s Big Words\n\nWeek 8\n    Book Reports (individual presentation)\n\nWeek 9\nSDGs Goal # 12 Responsible Consumption and Production\nPicture book 1: Too Much Stuff!\nPicture book 2: It’s Only One\n\nWeek 10\nSDGs Goal # 5 Gender Equality\nPicture book 1: The Pink Hat\nPicture book 2: Piggybook\n\nWeek 11\nGoal #15 Life on Land\nPicture book 1: All Kinds of Friends\nPicture book 2: My Friend Earth\n\nWeek 12\nSDGs Goal # 13 Climate Action\nPicture book 1: Our House is On Fire\nPicture book 2: The Earth Book\n\nWeek 13\nSDGs Goal # 15 Life on Land\nPicture book 1: A Seed Grows\nPicture book 2: The Curious Garden\n\nWeek 14\nGoal # 12 Responsible Consumption and Production\nPicture book 1: Joseph Had a Little Overcoat\nPicture book 2: Ghost in the House\n      Picture book 3: Perfect Square\n\nWeek 15 ~ 18 Group Presentation: Lesson Design (Final)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\tDemonstration of instruction: how to adapt picture books related to SDGs topics\n2.\tDiscussion and participation: in-dept discussion of what themes the picture books try to convey and how to adapt them in teaching\n3.\tIndividual book reports: each student will be required to search and write a book report about one or two picture books related to one of the SDGs and then present it to the class\n4.\tGroup presentation: design a lesson using picture books (with extended learning activities) related to one of the SDGs"
+  },
+  {
+   "title": "評量方式",
+   "text": "class participation (in class discussion, attendance, participation, in class assignments)  25%\nmidterm presentation  30%\nfinal presentation.     30%\nfinal project / assignments    15%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "varied"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

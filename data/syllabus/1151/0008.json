@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0008",
+ "name": "高等微積分(一)",
+ "enName": "Advanced Calculus (I)",
+ "teacher": "黃少遠",
+ "className": "數資二數學組",
+ "sections": [
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "讓學生了解基本的數學分析上的知識與理論"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 此課程不需要購買書籍。如需參考相關資料，請利用google或是下方參考資料所列出的書籍查詢\n2. 上課進度 (以實際上課為主)\n1~5周: Sets and functions in R\n6~7周: Sequences in R\n8周: 期中考\n9~15: Sequences in R\n16周: 期末考\n17~18周: 複習與補充 Sequences in R & Real Functions"
+  },
+  {
+   "title": "實施方法",
+   "text": "口述授課、報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時成績30%，期中、期末考70%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Principles of Mathematical Analysis, Walter Rudin\n2. Mathematical Analysis, T. M. Apostol\n3. Elementary Classical Analysis, Jerrold E. Marsden, Michael J. Hoffman\n4. An Introduction to Analysis, William R. Wade"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

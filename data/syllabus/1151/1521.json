@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "1521",
+ "name": "引導研究(一)",
+ "enName": "Guided research I",
+ "teacher": "王靖曄,林佑真,林偉文,洪郁婷,范利霙,張育萍,張郁雯,陳慧蓉,陳蕙芬,楊志強",
+ "className": "創評日碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t認識本系教師之研究專長、研究興趣與指導研究生主題方向\n2.\t理解不同研究典範與研究議題之差異\n3.\t發展個人研究興趣與初步研究問題意識\n4.\t建立研究主題選擇之判準\n5.\t促進師生互動與潛在指導關係之建立"
+  },
+  {
+   "title": "教材大綱",
+   "text": "節次     （時數）\t主題\t說明\n第1~6節（6小時）\t始業導入工作坊（預計於115年9月5日舉辦）\n                              1.\t本課程於學期初結合新生始業活動，規劃6小時之工作坊，為學生進入研究所學習之初步引導。\n                              2.\t內容以協助學生了解研究生學習歷程、建立基本研究概念及認識本所教師研究領域為主，並透過教師分享與課堂互動，促進學生對研究主題之初步思考。\n                              3.\t活動形式包含課程說明、研究相關議題介紹、教師研究方向簡介及學生討論交流等，期能協助學生逐步形成個人研究興趣之方向，作為後續課程學習之基礎。\n\n第7～16節（10小時）\t教師輪流分享\t教師研究專長、研究興趣、研究方法與指導研究生主題方向\n第17節     （1小時）\t自主整合與反思\t整理研究方向與學習歷程\n第18節.    （1小時）\t課程省思與延伸規劃\t撰寫學習反思與未來研究規劃"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t始業導入工作坊（與新生始業活動整合）\n2.\t教師研究分享與對談\n3.\t學生提問與互動討論\n4.\t聽講整理與自主探索\n5.\t研究興趣反思與書寫\n6.     本課程上課方式分為實體，同步或非同步，18次課程中有8次遠距教學課程，遠距教學網址公布於 Google Classroom本課程平台上，https://classroom.google.com/h/tv。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "•\t邱皓政（2019）。《量化研究與統計分析：SPSS(PASW)資料分析範例解析》（第六版）。台北市：五南。\n•\t張芳全（2017）。《論文就是要這樣寫》（第三版）。台北市：心理。\n•\t鈕文英（2015）。《教育研究方法與論文寫作》（第二版）。台北市：雙葉書廊。\n•\t蕭瑞麟（2026）。《不用數字的研究：質性研究的思辨與實證》（第六版）。台北市：五南。\n•\tAlvesson, M., & Sandberg, J. (2013). Constructing research questions: Doing interesting research. Sage Publications.\n•\tBecker, H. S. (2007). Telling about society. University of Chicago Press.\n•\tBooth, W. C., Colomb, G. G., Williams, J. M., Bizup, J., & Fitzgerald, W. T. (2016). The craft of research (4th ed.). University of Chicago Press.\n•\tCreswell, J. W., & Plano Clark, V. L. (2017). Designing and conducting mixed methods research (3rd ed.). Sage Publications.\n•\tDeVellis, R. F., & Thorpe, C. T. (2021). Scale development: Theory and applications (5th ed.). Sage Publications.\n•\tKerlinger, F. N., & Lee, H. B. (2000). Foundations of behavioral research (4th ed.). Harcourt College Publishers.\n•\tMaxwell, J. A. (2013). Qualitative research design: An interactive approach (3rd ed.). Sage Publications.\n•\tSilverman, D. (2020). Interpreting qualitative data (6th ed.). Sage Publications.\n•\tWhetten, D. A. (1989). What constitutes a theoretical contribution? Academy of Management Review, 14(4), 490–495."
+  }
+ ],
+ "core": [
+  {
+   "competency": "以創新與評鑑知能探究教育相關議題及發展教育方案",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

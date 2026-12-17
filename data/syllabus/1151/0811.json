@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0811",
+ "name": "微積分(一)",
+ "enName": "Calculus (I)",
+ "teacher": "何慧瑩",
+ "className": "自一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 透過微積分的原理推導與例題演練，讓學生對微積分具有相當程度瞭解。\n2. 經由嚴謹的微積分推導，增強學生之邏輯推理能力。\n3. 學生修完本門課之後，應具有將數學應用於進一步修讀自然科學之能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Functions and Limits\n2. Derivative\n3. Applications of Differentiation\n4. Integrals\n5. Application of Integration\n6. Inverse functions: Exponential, Logarithmic, and inverse trigonometric functions\n第17週  調整放假\n第18週  期末考卷講解"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授、分組討論、隨堂考"
+  },
+  {
+   "title": "評量方式",
+   "text": "兩次考試各佔 60% 和 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教科書\nJames Stewart, Essential Calculus: Early Transcendental, Metric Version 2/e (Custom Solutions), 2022."
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1052",
+ "name": "聲樂作品專題研究(上)",
+ "enName": "Seminar on Song Literature I",
+ "teacher": "溫穎傑",
+ "className": "音碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "Application\n(1)The study of songs that are historically and stylistically important in the development of song literature, highlighting the fusion of poetry and music inherent in the form.\n(2)Learning about composer’s song style, and the musical details that reveal composer’s “soundprint”.\n(3)The performance and researches on song literature grounded by national area (French, American, British, German, Italian, Spanish, south American)."
+  },
+  {
+   "title": "教材大綱",
+   "text": "introduction\nItalian song\nGerman lieder\nFrench melodie\nEnglish songs\nThe concerstrie"
+  },
+  {
+   "title": "實施方法",
+   "text": "Analysis\n(1)Study composer’s biography and descriptive annotation and specific compositional approaches.\n(2)Study of style of song which is grouped by melody, harmony, rhythm, accompaniment, and texts.\n(3)Students should be able to programme a stylistic concerts, and perform in classes."
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance 30%。Presentations/Homeworks 50%。Final Exam 20%。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "2.美感鑑賞能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "9.專業知識能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

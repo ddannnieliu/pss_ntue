@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0417",
+ "name": "體育文獻選讀",
+ "enName": "Selective Reading in Physical Education",
+ "teacher": "黃英哲",
+ "className": "雙語教學次專長-體育系D模組專班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.  培養閱讀體育與運動文獻的興趣。\n     To cultivate the interest in reading the literature of physical education and sport.\n2.  發展理解和評析體育與運動文獻的能力。\n     To develop the competence of understanding and evaluating the sport literature."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 運動訓練與教學文獻選讀與評析。\n    To read and reflect on the selective literature of sport training and teaching.\n2. 運動與健身心理學文獻選讀與評析。\n    To read and reflect on the selective literature of sport and exercise psychology.\n3. 運動生理學文獻選讀與評析。\n    To read and reflect on the selective literature of sport and exercise physiology. .\n4. 運動哲學文獻選讀與評析。\n    To read and reflection on the selective literature of sport philosophy."
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 講授與導讀。\n    Lecture.\n2. 小組討論與報告。\n    Group discussion and presentation."
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 閱讀作業、口頭報告和期末測驗：70%。\n    Reading assignments, oral presentations, and final exam : 70%.\n2. 上課出席率和參與度：30%。\n    Attendance and participation in class: 30%."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 教師上傳於本校智慧大師網路教學平台上的授課講義。\n    The materials on the Wisdom Master E-learning platform.\n2. 課堂分送的講義教材。\n     The materials handed out in class."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備任教領域/群科/科目所需的專門知識與學科教學知能，以進行教學。",
+   "type": "系級核心能力"
+  }
+ ]
+}

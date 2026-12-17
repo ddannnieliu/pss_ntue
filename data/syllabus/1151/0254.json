@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0254",
+ "name": "文創產業商業模式專題",
+ "enName": "Business Model Analysis in Cultural and Creative Industry",
+ "teacher": "王維元,江政達",
+ "className": "文四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程透過理論教學及個案分析研討，促進同學對於商業模式的決策範疇的瞭解，並熟悉市場調查分析、商業模式設計與施行、行銷方案研擬等層面與議題之影響與決策重點。\n1. 瞭解商業模式內涵與元素，以及系統化的分析工具。\n2. 養成商業與管理問題分析、洞察與解決的基礎能力。\n3. 掌握策略、商業模式與組織設計的整體規劃能力。\n4. 培養跨領域專業團隊的協作能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週：商業模式導論\n第二週：企業策略規劃與商業模式類型\n第三週：商業模式決策範疇與分析工具\n第四週：商業模式理論案例研究(一)\n第五週：商業模式個案討論分析(一)\n第六週：市場機會探索與分析\n第七週：界定消費族群與產品定位\n第八週：內外部環境分析\n第九週：顧客關係與通路分析\n第十週：獲利模式分析\n第十一週：生態系建構\n第十二週：商業模式測試與確認\n第十三週：商業模式理論案例研究(二)\n第十四週：商業模式個案討論分析(二)\n第十五週：商業模式之關鍵成功因素探討\n第十六週：商業模式延續性與多元商業模式探討"
+  },
+  {
+   "title": "實施方法",
+   "text": "一、\t老師講評：由老師對於討論議題進行綜整與講解\n二、\t個案討論：運用個案教材進行小組討論與實務模擬\n三、\t議題報告：由學生針對商業模式議題進行導讀與分享\n四、\t期末報告：學生針對商業模式進行規畫設計"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、\t課堂參與\t\t\t\t\t\t\t\t25%\n二、\t個案討論\t\t\t\t\t\t\t\t25%\n三、\t議題報告                        \t\t25%\n四、\t課堂商業模式設計報告   \t\t\t\t\t25%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tAlexander Osterwalder and Yves Pigneur (2010) , Business Model Generation Wiley 獲利時代\n2.\tC. R., & Wilmot, W. W. (2006). Innovation: the five disciplines for creating what customers want. NY: Crown Business.\n3.\tTimmons, J.A.(2007), New venture creation: entrepreneurship for the 21st century, 7th ed., McGraw-Hill.\n4.\tMelissa A. Schiling(2010) Strategic Management of Technology Innovation (3rd Edition) McGraw-Hill\n5.\tTidd, J., Bessant, J.(2010). Managing innovation: Integrating technological, market and organizational change (4th Ed.). New Jersey: John Wildey & Sons Inc.\n6.\tCarlson C. R., & Wilmot, W. W. (2006). Innovation: the five disciplines for creating what customers want. NY: Crown Business\n7.\tTimmons, J.A.(2007), New venture creation: entrepreneurship for the 21st century, 7th ed., McGraw-Hill. (華泰)\n8.\tDorf, Thomas H. Byers.(2008) Technology Ventures: From Idea to Enterprise. McGraw Hill\n9.\tHenry Chesbrough (2006), Open Business Models\n10.\t哈佛管理評論個案 &光華管理基金會管理個案資料庫\n11.\t國家圖書館碩博士論文網論文選集"
+  }
+ ],
+ "core": [
+  {
+   "competency": "企業管理觀念知識與技術能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "企業產業經營模式與市場調查能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

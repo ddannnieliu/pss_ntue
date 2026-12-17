@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0859",
+ "name": "3D列印教具導入科學教育之應用",
+ "enName": "Application of 3D Printing Technology in Science Education",
+ "teacher": "何慧瑩",
+ "className": "自碩一、自碩專一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "學生修習完這門課後，已具備3D建模與3D列印之基本操作能力，並能初步設計出解決科學實驗問題的3D圖並列印出成品。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Tinkercad 線上建模軟體操作\nOnshape 線上建模軟體操作\n科學教具製作\n\n第17、18週  成果展示"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授、實作、討論、發表"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席10%\n科學教具3D建模設計50%\n科學教具成品 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "自製3D建模操作講義 (https://rcst.mail.ntue.edu.tw/publish)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備跨領域的學習能力，增加科學教育研究領域的廣度。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

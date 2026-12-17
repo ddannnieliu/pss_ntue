@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0009",
+ "name": "數學概念發展",
+ "enName": "Conceptual Development in Mathematics",
+ "teacher": "陳玟樺",
+ "className": "數資二數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course introduces pre-service teachers to the discipline of mathematics, its nature, history, philosophy, and place in primary education. Chen will guide pre-service teachers to inquire and reflect on the processes of mathematics learning and engage with, explore, and explicate big ideas about mathematics curriculum, pedagogy, and the assessment of school students' acquisition of mathematical concepts."
+  },
+  {
+   "title": "教材大綱",
+   "text": "This course will cover the following topics:\n1. Theories on the teaching and learning of mathematics conceptual understanding\n      - key ideas in Numbers and Algebra (including Algebra, Counting, Whole number, Addition, Subtraction, Multiplication, Division, Fraction, and Decimals)\n      - key ideas in Measurement and Geometry (including Measurement, Geometry, and Location)\n      - key ideas in Statistics and Probability (including Chance, Data investigation and Interpretation)\n2. The working mathematical experiences: mathematical modeling and reasoning\n3. ICT and its use and problem-based contexts to develop the concept of mathematics in the primary mathematics classroom\n4. Designing real-world, authentic tasks, communicating and assessing mathematical reasoning"
+  },
+  {
+   "title": "實施方法",
+   "text": "週次\t日期\t主題\t指定閱讀\n1\t09/09\t什麼是數學概念發展？\n2\t09/16\t兒童如何建構數學概念？\n3\t09/23\t如何看見兒童的數學思考？\n4\t09/30\t數、計數、零與位值\n5\t10/07\t加法與減法概念\n6\t10/14\t乘法與除法概念\n7\t10/21\t分數與小數概念\n8\t10/28\t期中任務 複習第1至7週指定閱讀\n9\t11/04\t比、比率與百分率\n10\t11/11\t測量與保留概念\n11\t11/18\t幾何與空間思考\n12\t11/25\t規律與代數思考\n13\t12/02\t統計與機率概念\n14\t12/09\t數學問題解決與運算思維\n15\t12/16\t數學概念的縱向發展與教學轉化\n16\t12/23\t全學期成果與課程統整、自評和互評\n17   12/30     期末任務(國際教科書數學概念發展比較)\n18    1/06       回顧與成果主題相關的既有章節\n-----------\nThrough independent thinking, literature review, interactive discussion, group collaboration, seminars, etc.\n*若有線上會議，網址如下:  https://meet.google.com/rqj-jdaj-nzb"
+  },
+  {
+   "title": "評量方式",
+   "text": "評量方式\n1.\t出席（必要條件）\n1.1 一律透過系統請假（以系統紀錄為準）。\n1.2 若系統無紀錄，且當日遲到超過15分鐘，即視為「無故缺席」。\n1.3 兩次以上「無故缺席」，本課程成績為「不合格」\n2.\t個人課前、中、後反思：30%\n3.\t個人/小組任務：30%\n4.\t期中/期末報告：40%\n** Everyone is responsible for being aware of his/her attendance status in class and making responsible decisions about attending all classes regularly. The student should monitor his/her attendance and obtain, and make-up class work missed due to absences. Everyone should be responsible for his/her study."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Hiebert, J., & Lefevre, P. (1986). Conceptual and procedural knowledge in mathematics: An introductory analysis. In J. Hiebert (Ed.), Conceptual and procedural knowledge: The case of mathematics (pp. 1-27). Hillsdale, NJ: Erlbaum.\n2. Chen's handout.\n *請遵守智慧財產權覬念，不得非法影印。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

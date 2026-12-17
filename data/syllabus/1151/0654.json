@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0654",
+ "name": "國民小學語文教材教法--國語教材教法",
+ "enName": "Teaching Methods and Materials of Language in Elementary School-Materials and Methods of teaching Mandarin",
+ "teacher": "賴婷妤",
+ "className": "特二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 人文關懷課程, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.探究國小本國語文教學的意義、目的和功能；\n2.了解國小本國語文創新教學的內容與方法；\n3.培養國小本國語文教學議題的洞察力和反思能力；\n4.增進對國小本國語文教學活動的規劃和實踐能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週 國語文領域教育的本質\n第二週 國語文領域基礎教學(一)—注音符號教學法-1\n第三週 國語文領域基礎教學(一)—注音符號教學法-2\n第四週 國語文教學的教材編選\n第五週 十二年國教本國語文的課程結構與教學實踐\n第六週 國語文領域基礎教學(二)—識字與寫字教學法\n第七週 國語文領域基礎教學(三)—詞語、句子教學法\n第八週 國語文領域基礎教學(四)—段篇教學法\n第九週 現行本國語文的評量與改進策略\n第十週 國語文領域進階教學(一)—閱讀教學與閱讀理解策略\n第十一週 國語文領域進階教學(二)—口語表達教學法\n第十二週 國語文領域進階教學(三)—寫作教學與作文批改實務\n第十三週 國語文教學的課室觀察\n第十四週 教案分析與討論\n第十五週 教案分析與討論\n第十六週 教案分析與討論\n第十七週 彈性教學週\n第十八週 彈性教學週"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂參與、教學實作與演練、學習歷程檔案建置"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、出席及課程參與情形(40%)：三次點名不到，此項以零分計；遲到以0.5次計算；課堂參與包含課堂討論、實作、發表、作業實際繳交狀況……等。\n二、期中報告(20%)：語文教科書分析(自選一個版本、一個年級、分析一個重點)。\n三、教案分析與討論練(20%)。\n四、學習檔案、期末省思 (10%)。\n五、加分：協助教學與研究、課堂表現優異。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "王珩等（2010）。國語文教學理論與應用。臺北市：紅葉文化。\n馮永敏、邢小萍（2016）。論國語文專業教師課室觀察的實施。國教新知，63(1)，24-39。\n張郁雯（2016）。評量二十一世紀的技能 –– 如何評量學習力。T&D飛訊，217，1-20。\n吳敏而（2013）。多文本閱讀的教學研發。臺北教育大學語文集刊，23，123-157。\n慕彦瑾、段金菊（2012）。基於認知心理學理論的深度學習設計研究。內蒙古師範大學學報（教育科學版），25(7)，65-69。\n蔡清田（2008）。DeSeCo能力三維論對我國十二年一貫課程改革的啟示。課程與教學，11(3)，1-16。\n從兒童認知發展談注音符號教學https://www.naer.edu.tw/ezfiles/0/1000/attach/8/pta_361_2502743_52083.pdf\n素養導向「紙筆測驗」要素與範例試題(定稿版) https://www.naer.edu.tw/ezfiles/0/1000/img/67/159548289.pdf\n十二年國教總綱https://cirn.moe.edu.tw/WebContent/index.aspx?sid=11&mid=282\n十二年國教國語文領域課程綱要https://cirn.moe.edu.tw/WebContent/index.aspx?sid=11&mid=5721\n\n \n網站學習資源\n\n成語典http://dict.idioms.moe.edu.tw/cgi-bin/cydic/gsweb.cgi?ccd=mo_1ag&o=e0&func=diccydicfunc.cydicdispatchpage&init=1&cache=1522830740706\n國語小字典http://dict.mini.moe.edu.tw/cgi-bin/gdic/gsweb.cgi?o=ddirectory\n國語辭典簡編本http://dict.revised.moe.edu.tw/cgi-bin/cbdic/gsweb.cgi?ccd=3WawYX&o=e0&sec=sec1&index=1\n《國語一字多音查詢》http://163.32.242.22/lin/lookword/classmate.asp\n國民中小學課程與教學資源整合平臺https://cirn.moe.edu.tw/Facet/Group/index.aspx?HtmlName=readindex"
+  }
+ ],
+ "core": [
+  {
+   "competency": "創意思考、勇於批判與解決問題",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備學習新資訊和運用新技能的能力及態度(含外語)",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "恪守專業倫理與社會責任",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "因應多元文化，尊重個別差異",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "服務特殊需求學生及其家庭，體現生命價值",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
