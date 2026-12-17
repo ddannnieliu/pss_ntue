@@ -48,6 +48,7 @@ window.onload = function() {
   toastEl = new bootstrap.Toast(document.getElementById('liveToast'), {delay: 2000});
   initCreditPanel();
   initFilterControls();
+  applyLinks();
   trackTopbarHeight();
   window.addEventListener('beforeunload', function (e) { if (isDirty) { e.preventDefault(); e.returnValue = ''; } });
   
@@ -101,6 +102,7 @@ async function initApp() {
 
     setupData = res.setupData || {};
     schedules = res.schedules || [];
+    applyLinks();
     document.getElementById("footerInfo").innerText = `資料更新：${setupData['DataUpdateDate'] || 'N/A'} | 版本：${setupData['SystemVerDate'] || 'V3.0'}`;
     
     if (setupData['Announcement'] && setupData['Announcement'].trim() !== "") {
@@ -614,6 +616,11 @@ function showCourseDetails(id) {
               <tr><th>備註</th><td class="text-danger">${r[COL.NOTE] || ""}</td></tr>`;
   
   document.getElementById("modalBody").innerHTML = html;
+  const syl = syllabusUrl(r), sys = linkConfig().system;
+  document.getElementById("courseModalFoot").innerHTML =
+    (syl ? `<a class="btn btn-sm btn-primary" href="${escapeHtml(syl)}" target="_blank" rel="noopener"><i class="bi bi-journal-richtext"></i> 查看課程大綱</a>` : '') +
+    (sys ? `<a class="btn btn-sm btn-soft" href="${escapeHtml(sys)}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> 校務系統</a>` : '');
+  document.getElementById("courseModalFoot").hidden = !syl && !sys;
   courseModal.show();
 }
 
@@ -745,87 +752,308 @@ function initSidebarFit() {
   fit();
 }
 
+// ===================================================================
+// 學校系統連結（可在後台 Setup 表覆寫，不必改程式）
+//   SchoolSystemUrl：校務系統入口
+//   SyllabusUrl    ：課程大綱網址樣板，可用 {sem} {year} {term} {id} {id4}
+// ===================================================================
+const DEFAULT_LINKS = {
+  system: "https://nsa.ntue.edu.tw/",
+  syllabus: ""
+};
+function linkConfig() {
+  return {
+    system: String(setupData['SchoolSystemUrl'] || DEFAULT_LINKS.system).trim(),
+    syllabus: String(setupData['SyllabusUrl'] || DEFAULT_LINKS.syllabus).trim()
+  };
+}
+function applyLinks() {
+  const { system } = linkConfig();
+  document.querySelectorAll('[data-link="system"]').forEach(a => {
+    a.href = system; a.hidden = !system;
+  });
+}
+function syllabusUrl(row) {
+  const tpl = linkConfig().syllabus;
+  if (!tpl || !row) return "";
+  const sem = String(row[COL.SEM] || "").replace('-', '');
+  const m = sem.match(/^(\d{2,3})(\d)$/) || [];
+  const id = String(row[COL.ID] || "");
+  return tpl.replace(/\{sem\}/g, encodeURIComponent(sem))
+            .replace(/\{year\}/g, encodeURIComponent(m[1] || ""))
+            .replace(/\{term\}/g, encodeURIComponent(m[2] || ""))
+            .replace(/\{id4\}/g, encodeURIComponent(id.padStart(4, '0')))
+            .replace(/\{id\}/g, encodeURIComponent(id));
+}
+
+// ===================================================================
+// 選課時程（v4.5）：倒數提示、時間軸、一鍵加入行事曆
+// ===================================================================
+const REMIND_KEY = "sched_remind";
+const WEEK_ZH = ["日", "一", "二", "三", "四", "五", "六"];
+let schedFilterCurrent = 'ALL', schedShowPast = false, schedTicker = null;
+
 function openInfoModal() {
-  const sem = document.getElementById("globalSemester").value; 
-  document.getElementById("infoModalTitle").innerText = formatSemesterTitle(sem).replace(" 預排課表", "") + " 選課時程公告";
-  currentSchedulesForModal = schedules.filter(item => item.semester === sem);
-  
+  const sem = document.getElementById("globalSemester").value;
+  document.getElementById("infoModalTitle").innerText = formatSemesterTitle(sem) + " 選課時程";
+  currentSchedulesForModal = schedules
+    .filter(item => item.semester === sem)
+    .map((item, i) => ({ ...item, _i: i, _start: new Date(item.startISO), _end: new Date(item.endISO) }))
+    .sort((a, b) => (a._start - b._start) || (a._i - b._i));
+
+  const sel = document.getElementById('remindSelect');
+  sel.value = getRemindPref();
+  if (sel.selectedIndex < 0) sel.value = "60";
+
   const filterGroup = document.getElementById('scheduleFilterGroup');
-  
+  schedShowPast = false;
   if (/1$/.test(sem) && currentSchedulesForModal.length > 0) {
-      filterGroup.style.setProperty('display', 'flex', 'important');
-      document.getElementById('schedOld').checked = true; 
-      renderScheduleCards('舊生');
+    filterGroup.hidden = false;
+    document.getElementById('schedOld').checked = true;
+    renderScheduleCards('舊生');
   } else {
-      filterGroup.style.setProperty('display', 'none', 'important');
-      renderScheduleCards('ALL'); 
+    filterGroup.hidden = true;
+    renderScheduleCards('ALL');
   }
+  applyLinks();
   infoModal.show();
+  clearInterval(schedTicker);
+  schedTicker = setInterval(() => renderScheduleCards(schedFilterCurrent), 60000);
+  document.getElementById('infoModal').addEventListener('hidden.bs.modal', () => clearInterval(schedTicker), { once: true });
+}
+
+function schedMatches(item, filterTarget) {
+  const target = item.target || '全部';
+  if (filterTarget === 'ALL' || target === '全部') return true;
+  if (target === '新生' && (filterTarget === '大學部新生' || filterTarget === '碩博班新生')) return true;
+  return target.includes(filterTarget);
+}
+function validDate(d) { return d instanceof Date && !isNaN(d); }
+function schedStatus(item, now) {
+  if (!validDate(item._start) || !validDate(item._end)) return 'unknown';
+  if (now < item._start) return 'upcoming';
+  if (now > item._end) return 'past';
+  return 'active';
+}
+function safeThemeOf(item) {
+  const valid = ['primary', 'secondary', 'success', 'danger', 'warning', 'info', 'dark'];
+  return valid.includes(item.theme) ? item.theme : 'primary';
+}
+
+// 「3 天 5 小時」「2 小時 10 分」「8 分鐘」
+function humanDuration(ms) {
+  const min = Math.max(1, Math.round(ms / 60000));
+  const d = Math.floor(min / 1440), h = Math.floor((min % 1440) / 60), m = min % 60;
+  if (d >= 2) return h ? `${d} 天 ${h} 小時` : `${d} 天`;
+  if (d === 1) return `${24 + h} 小時`;
+  if (h) return m ? `${h} 小時 ${m} 分` : `${h} 小時`;
+  return `${m} 分鐘`;
+}
+function relDay(date, now) {
+  const a = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  const b = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const diff = Math.round((a - b) / 86400000);
+  return diff === 0 ? '今天' : diff === 1 ? '明天' : diff === -1 ? '昨天' : '';
+}
+function fmtTime(d) { return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; }
+function fmtDay(d, now) {
+  const rel = now ? relDay(d, now) : '';
+  return `${d.getMonth() + 1}/${d.getDate()}（${WEEK_ZH[d.getDay()]}）${rel ? ' ' + rel : ''}`;
+}
+function fmtRange(item, now) {
+  const s = item._start, e = item._end;
+  if (!validDate(s) || !validDate(e)) return escapeHtml(item.dateRange || '');
+  const sameDay = s.toDateString() === e.toDateString();
+  if (sameDay) return `<span class="nw">${fmtDay(s, now)} ${fmtTime(s)} – ${fmtTime(e)}</span>`;
+  return `<span class="nw">${fmtDay(s, now)} ${fmtTime(s)}</span> <i class="bi bi-arrow-right"></i> <span class="nw">${fmtDay(e, now)} ${fmtTime(e)}</span>`;
+}
+function stepsOf(item) {
+  return String(item.steps || '').split('\n').map(t => t.replace(/^[\d\.\-•、\s]+/, '').trim()).filter(Boolean);
+}
+
+function schedHeroHtml(list, now) {
+  const active = list.filter(it => schedStatus(it, now) === 'active');
+  const next = list.find(it => schedStatus(it, now) === 'upcoming');
+  if (active.length) {
+    const it = active.slice().sort((a, b) => a._end - b._end)[0];
+    const pct = Math.min(100, Math.max(0, (now - it._start) / (it._end - it._start) * 100));
+    const left = it._end - now, urgent = left < 86400000;
+    return `<div class="sched-hero is-active${urgent ? ' is-urgent' : ''}">
+      <div class="hero-main">
+        <div class="hero-kicker"><span class="live-dot"></span> 正在進行</div>
+        <div class="hero-title">${escapeHtml(it.title)}</div>
+        <div class="hero-sub">距離截止還有 <b>${humanDuration(left)}</b> · ${fmtDay(it._end, now)} ${fmtTime(it._end)} 截止</div>
+        <div class="hero-bar" role="progressbar" aria-valuenow="${Math.round(pct)}" aria-valuemin="0" aria-valuemax="100" aria-label="時程進度"><span style="width:${pct.toFixed(1)}%"></span></div>
+      </div>
+      <a class="btn btn-primary hero-cta" data-link="system" href="#" target="_blank" rel="noopener"><i class="bi bi-box-arrow-in-right"></i> 前往校務系統選課</a>
+    </div>`;
+  }
+  if (next) {
+    return `<div class="sched-hero">
+      <div class="hero-main">
+        <div class="hero-kicker"><i class="bi bi-hourglass-split"></i> 下一個階段</div>
+        <div class="hero-title">${escapeHtml(next.title)}</div>
+        <div class="hero-sub"><b>${humanDuration(next._start - now)}</b>後開始 · ${fmtDay(next._start, now)} ${fmtTime(next._start)}</div>
+      </div>
+      <div class="hero-actions">${calBtnsHtml(next, true)}</div>
+    </div>`;
+  }
+  if (list.length) {
+    return `<div class="sched-hero is-done"><div class="hero-main"><div class="hero-kicker"><i class="bi bi-check2-circle"></i> 本學期選課時程已全部結束</div><div class="hero-sub">如需加退選或其他申請，請洽教務處或前往校務系統。</div></div></div>`;
+  }
+  return '';
+}
+
+function calBtnsHtml(item, compact) {
+  const k = item._i;
+  return `<a class="cal-btn" href="${googleCalUrl(item)}" target="_blank" rel="noopener" title="加入 Google 日曆"><i class="bi bi-google"></i>${compact ? '' : ' Google 日曆'}</a>` +
+         `<button type="button" class="cal-btn" onclick="downloadIcs(${k})" title="下載 .ics（Apple 行事曆、Outlook 適用，含提醒）"><i class="bi bi-calendar-plus"></i>${compact ? ' 加入行事曆' : ' Apple / Outlook'}</button>`;
+}
+
+function schedCardHtml(item, now) {
+  const st = schedStatus(item, now);
+  const theme = safeThemeOf(item);
+  const s = item._start;
+  const statusMap = {
+    active: `<span class="sched-chip is-active">進行中 · 剩 ${humanDuration(item._end - now)}</span>`,
+    upcoming: `<span class="sched-chip">${humanDuration(s - now)}後開始</span>`,
+    past: `<span class="sched-chip is-past">已結束</span>`,
+    unknown: ''
+  };
+  const steps = stepsOf(item);
+  const date = validDate(s)
+    ? `<div class="sched-date"><span class="m">${s.getMonth() + 1}月</span><span class="d">${s.getDate()}</span><span class="w">週${WEEK_ZH[s.getDay()]}</span></div>`
+    : `<div class="sched-date"><i class="bi bi-calendar3"></i></div>`;
+  const target = item.target && item.target !== '全部' ? `<span class="sched-target">${escapeHtml(item.target)}</span>` : '';
+  return `<article class="sched-card is-${st}" style="--item-theme: var(--bs-${theme});">
+    ${date}
+    <div class="sched-info">
+      <div class="sched-title-row"><h6 class="sched-title">${escapeHtml(item.title)}</h6>${statusMap[st]}</div>
+      <div class="sched-when"><i class="bi bi-clock"></i> ${fmtRange(item, now)} ${target}</div>
+      ${steps.length ? `<ul class="sched-steps">${steps.map(t => `<li>${escapeHtml(t)}</li>`).join('')}</ul>` : ''}
+      ${st !== 'past' && st !== 'unknown' ? `<div class="sched-actions">${st === 'active' ? `<a class="cal-btn primary" data-link="system" href="#" target="_blank" rel="noopener"><i class="bi bi-box-arrow-in-right"></i> 前往校務系統</a>` : ''}${calBtnsHtml(item, false)}</div>` : ''}
+    </div>
+  </article>`;
 }
 
 function renderScheduleCards(filterTarget) {
-  const container = document.getElementById("infoModalBody"); 
-  if(!currentSchedulesForModal || currentSchedulesForModal.length === 0) { 
-      container.innerHTML = '<div class="text-center text-muted py-4 w-100">本學期尚無選課公告</div>'; 
-      return; 
+  schedFilterCurrent = filterTarget;
+  const container = document.getElementById("infoModalBody");
+  const hero = document.getElementById("schedHero");
+  const toolbar = document.getElementById("schedToolbar");
+  const list = (currentSchedulesForModal || []).filter(it => schedMatches(it, filterTarget));
+  const now = new Date();
+
+  hero.innerHTML = schedHeroHtml(list, now);
+  const pending = list.filter(it => ['active', 'upcoming'].includes(schedStatus(it, now)));
+  toolbar.hidden = pending.length === 0;
+
+  if (!currentSchedulesForModal || currentSchedulesForModal.length === 0) {
+    container.innerHTML = '<div class="sched-empty"><i class="bi bi-calendar-x"></i><div>本學期尚無選課公告</div></div>';
+    applyLinks(); return;
   }
-  
-  const now = new Date(); 
-  let html = "";
-  
-  currentSchedulesForModal.forEach(item => {
-    let target = item.target || '全部';
-    
-    if (filterTarget !== 'ALL' && target !== '全部') {
-        if (target === '新生' && (filterTarget === '大學部新生' || filterTarget === '碩博班新生')) {
-        } else if (!target.includes(filterTarget)) {
-            return; 
-        }
-    }
+  if (!list.length) {
+    container.innerHTML = '<div class="sched-empty"><i class="bi bi-funnel"></i><div>查無符合條件的選課時程</div></div>';
+    applyLinks(); return;
+  }
 
-    let startTime = new Date(item.startISO); 
-    let endTime = new Date(item.endISO); 
-    let statusClass = "", badgeHtml = "";
-    
-    let validThemes = ['primary', 'secondary', 'success', 'danger', 'warning', 'info', 'dark'];
-    let safeTheme = validThemes.includes(item.theme) ? item.theme : 'primary';
-    let themeColor = `var(--bs-${safeTheme})`;
+  const past = list.filter(it => schedStatus(it, now) === 'past');
+  const rest = list.filter(it => schedStatus(it, now) !== 'past');
+  let html = '';
+  if (past.length) {
+    html += `<button type="button" class="sched-past-toggle" aria-expanded="${schedShowPast}" onclick="togglePastSchedules()">
+      <i class="bi bi-chevron-${schedShowPast ? 'up' : 'down'}"></i> ${schedShowPast ? '收合' : '顯示'}已結束的 ${past.length} 個階段</button>`;
+    if (schedShowPast) html += past.map(it => schedCardHtml(it, now)).join('');
+  }
+  html += rest.map(it => schedCardHtml(it, now)).join('');
+  container.innerHTML = html;
+  applyLinks();
+}
+function togglePastSchedules() { schedShowPast = !schedShowPast; renderScheduleCards(schedFilterCurrent); }
 
-    if (now >= startTime && now <= endTime) { 
-        statusClass = "active"; 
-        badgeHtml = `<span class="badge bg-${safeTheme} float-end small fw-bold">進行中</span>`; 
-    } else if (now > endTime) { 
-        statusClass = "past"; 
-        badgeHtml = '<span class="badge bg-secondary float-end small fw-bold">已結束</span>'; 
-    } else {
-        badgeHtml = '<span class="badge bg-light text-secondary border float-end small fw-bold">未開始</span>';
-    }
-    
-    let stepsHtml = '<ul class="step-list">'; 
-    item.steps.split('\n').forEach(step => { 
-        let cleanStep = step.replace(/^[\d\.\-•、\s]+/, '');
-        if(cleanStep) {
-            stepsHtml += `<li class="step-item"><i class="bi bi-dot text-${safeTheme}"></i> ${cleanStep}</li>`; 
-        }
-    }); 
-    stepsHtml += '</ul>';
-    
-    html += `
-      <div class="timeline-item ${statusClass}" style="--item-theme: ${themeColor};">
-        <div class="timeline-content shadow-sm" style="${statusClass === 'active' ? `border-color: ${themeColor};` : ''}">
-          ${badgeHtml}
-          <h6 class="fw-bold text-dark mb-1 fs-5" style="padding-right: 70px;">${item.title}</h6>
-          <div class="small text-muted fw-bold mb-2"><i class="bi bi-clock"></i> ${item.dateRange}</div>
-          ${stepsHtml}
-        </div>
-      </div>`;
+// ---------- 加入行事曆 ----------
+function getRemindPref() { try { return localStorage.getItem(REMIND_KEY) || "60"; } catch (e) { return "60"; } }
+function setRemindPref(v) { try { localStorage.setItem(REMIND_KEY, v); } catch (e) {} showToast('<i class="bi bi-bell-fill me-2"></i> 已更新提醒設定，下載行事曆時套用'); }
+
+function calTitle(item) { return `【北教大選課】${item.title}`; }
+function calDetails(item) {
+  const steps = stepsOf(item).map((t, i) => `${i + 1}. ${t}`).join('\n');
+  const sys = linkConfig().system;
+  return [item.target && item.target !== '全部' ? `適用對象：${item.target}` : '', steps, sys ? `校務系統：${sys}` : '', '官方選課專區：https://academicntue.ntue.edu.tw/p/412-1002-485.php']
+    .filter(Boolean).join('\n\n');
+}
+function utcStamp(d) { return d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); }
+function googleCalUrl(item) {
+  if (!validDate(item._start) || !validDate(item._end)) return '#';
+  const p = new URLSearchParams({
+    action: 'TEMPLATE', text: calTitle(item),
+    dates: `${utcStamp(item._start)}/${utcStamp(item._end)}`,
+    details: calDetails(item), ctz: 'Asia/Taipei'
   });
-  
-  if (html === "") {
-      container.innerHTML = `<div class="text-center text-muted py-4 w-100">查無符合條件的選課時程</div>`;
-  } else {
-      container.innerHTML = html; 
+  return 'https://calendar.google.com/calendar/render?' + p.toString();
+}
+function icsEscape(t) { return String(t).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n'); }
+// RFC 5545：每行最多 75 octets，續行以空白開頭（中文字一字 3 bytes，要以 byte 計）
+function icsFold(line) {
+  const enc = new TextEncoder(); const out = []; let cur = '', bytes = 0;
+  for (const ch of line) {
+    const b = enc.encode(ch).length;
+    if (bytes + b > (out.length ? 74 : 75)) { out.push(cur); cur = ''; bytes = 0; }
+    cur += ch; bytes += b;
   }
+  out.push(cur);
+  return out.join('\r\n ');
+}
+function icsEvent(item) {
+  const mins = getRemindPref().split(',').map(Number).filter(n => n > 0);
+  const lines = [
+    'BEGIN:VEVENT',
+    `UID:ntue-${item.semester}-${item._i}-${utcStamp(item._start)}@pss-ntue`,
+    `DTSTAMP:${utcStamp(new Date())}`,
+    `DTSTART:${utcStamp(item._start)}`,
+    `DTEND:${utcStamp(item._end)}`,
+    `SUMMARY:${icsEscape(calTitle(item))}`,
+    `DESCRIPTION:${icsEscape(calDetails(item))}`
+  ];
+  const sys = linkConfig().system;
+  if (sys) lines.push(`URL:${sys}`);
+  mins.forEach(m => lines.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${icsEscape(item.title + ' 即將開始')}`, `TRIGGER:-PT${m}M`, 'END:VALARM'));
+  // 跨日的時程多加一個「截止前 3 小時」提醒，避免只記得開始卻忘了截止
+  if (mins.length && item._end - item._start > 86400000) {
+    lines.push('BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${icsEscape(item.title + ' 即將截止')}`, 'TRIGGER;RELATED=END:-PT3H', 'END:VALARM');
+  }
+  lines.push('END:VEVENT');
+  return lines;
+}
+function buildIcs(items) {
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//PSS NTUE//Course Schedule//ZH-TW', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:北教大選課時程', 'X-WR-TIMEZONE:Asia/Taipei'];
+  items.forEach(it => lines.push(...icsEvent(it)));
+  lines.push('END:VCALENDAR');
+  return lines.map(icsFold).join('\r\n') + '\r\n';
+}
+function saveIcs(items, filename) {
+  const blob = new Blob([buildIcs(items)], { type: 'text/calendar;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = filename;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+function downloadIcs(idx) {
+  const item = currentSchedulesForModal.find(it => it._i === idx);
+  if (!item || !validDate(item._start)) return;
+  saveIcs([item], `${item.title}.ics`);
+  showToast('<i class="bi bi-calendar-check me-2"></i> 已下載，開啟檔案即可加入行事曆');
+}
+function downloadAllIcs() {
+  const now = new Date();
+  const items = currentSchedulesForModal.filter(it => schedMatches(it, schedFilterCurrent) && ['active', 'upcoming'].includes(schedStatus(it, now)));
+  if (!items.length) return;
+  saveIcs(items, `${formatSemesterTitle(items[0].semester)}選課時程.ics`);
+  showToast(`<i class="bi bi-calendar-check me-2"></i> 已下載 ${items.length} 個時程，開啟檔案即可匯入`);
+}
+function showToast(html) {
+  document.getElementById('toastMsg').innerHTML = html;
+  toastEl && toastEl.show();
 }
 
 
