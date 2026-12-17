@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1305",
+ "name": "資訊科技應用與教育專題研究",
+ "enName": "Applied of Information Technology in Education",
+ "teacher": "曾錦達",
+ "className": "教經系博士班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.  能熟悉資訊科技應用於教育的相關理論\n2.  能熟悉資訊科技應用於教育的 哲學 社會學 心理學基礎\n3.  能熟悉 AI used in education literacy 與 AI literacy\n4.  能熟悉 AI used in instruction and assessment\n5.  能熟悉資訊科技(含 AI) 應用於相關領域的量化或質性研究\n6. 願意在日後繼續耕耘此領域"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1 教育科技與論文寫作\n2 資訊科技應用於教育的相關理論(一) TPACK\n3 資訊科技應用於教育的相關理論(二) TPACK 新近理論與應用\n4 AI used in education 的發展軌跡與現況分析\n5 AI used in education 的哲學基礎\n6 AI used in education 的社會學基礎\n7 AI used in education 的心理學基礎(一)\n8 AI used in education 的心理學基礎(二)\n9 專題研究報告\n10 AI used in education literacy\n11 AI used in 教學設計\n12 AI used in 教學評量\n13 AI used in 教育管理\n14 AI used in 研究\n15 AI literacy\n16 AI ethics\n17 18 自主學習(完成專題研究報告)"
+  },
+  {
+   "title": "實施方法",
+   "text": "課前閱讀所提供的文獻\n課中 講授 討論 操作\n課後 專題研究 及 作業"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席與討論 20%\n平時作業 40%\n專題研究報告 口頭 20%\n專題研究報告 書面 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "各週課前文獻"
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育政策與管理知識的探究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校經營的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理議題的分析能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理理論的發展能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校管理的創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

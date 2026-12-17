@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1413",
+ "name": "韓國民俗與文化",
+ "enName": "KOREAN FOLKLORE AND CULTURE",
+ "teacher": "吳忠信",
+ "className": "全校大二到大四通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "時下韓國已經是一個已開發國家，同時也是一個歷史悠久、崇尚禮節的民族國家，至今累積了許多豐富的文化與資產，值得我們做為借鏡參考，本門課程立意於介紹韓國的各種禮節、歲時習俗、衣食住行等文化背景，以淺顯易懂的說明，結合圖片詳述韓國習俗的典故，達到以下的效果。\n\n(1)了解韓國文化歷史背景\n(2)了解韓國民俗文化項目\n(3)認識韓國民俗文化含意\n(4)學習尊重外國文化禮儀\n(5)反思比較自我文化優缺\n\nNowadays, South Korea is already a developed country. It is also a nation-state with a long history and respect for etiquette. It has accumulated a lot of rich culture and assets, which are worthy of our reference. This course aims to introduce various etiquette and etiquette in Korea. Cultural backgrounds such as age-old customs, food, clothing, housing, and transportation are explained in easy-to-understand terms and combined with pictures to detail allusions to Korean customs to achieve the following effects.\n\n(1) Understand Korean cultural and historical background\n(2) Understand Korean folk culture project\n(3) Understand the meaning of Korean folk culture\n(4) Learn to respect foreign cultural etiquette\n(5) Reflect on and compare the strengths and weaknesses of one’s own culture"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一周: 介紹韓國歷史\n第二周: 介紹韓國‘食(飲食)’生活\n第三周: 介紹韓國‘衣(衣著)’生活\n第四周: 介紹韓國‘住(房屋)’生活\n第五周: 介紹韓國‘行(交通)’生活\n第六周: 學生自主報告-1\n第七周: 學生自主報告-2\n第八周: 學生自主報告-3\n第九周: 學生自主報告-4\n第十周: 學生自主報告-5\n第十一周: 學生自主報告-6\n第十二周: 學生自主報告-7\n第十三周: 學生自主報告-8\n第十四周: 學生自主報告-9\n第十五周: 學生自主報告-10\n第十六周: 期末考\n第十七周: 自主學習\n第十八周: 自主學習\n\nWeek 1: Introduction to Korean History\nWeek 2: Introduction to Korean Food\nWeek 3: Introduction to Korean Clothing\nWeek 4: Introduction to Korean Housing\nWeek 5: Introduction to Korean Transportation\nWeek 6: Student Self-Report - 1\nWeek 7: Student Self-Report - 2\nWeek 8: Student Self-Report - 3\nWeek 9: Student Self-Report - 4\nWeek 10: Student Self-Report - 5\nWeek 11: Student Self-Report - 6\nWeek 12: Student Self-Report - 7\nWeek 13: Student Self-Report - 8\nWeek 14: Student Self-Report - 9\nWeek 15: Student Self-Report - 10\nWeek 16: Week 16: Final Exams\nWeek 17: Independent Learning\nWeek 18: Independent Learning"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.每周按照排定介紹之進度進行講解。\n2.前五周為教師講課。\n3.五周後為學生報告(題目自訂) 。\n4.每周第二小時若無學生報告則為該週主題影片教學。\n\n1. Lectures will be conducted weekly according to the scheduled pace.\n2. The first five weeks will consist of teacher lectures.\n3. After five weeks, students will present their findings (topics are self-selected).\n4. If there are no student presentations during the second hour of each week, the lesson will focus on the week's theme video."
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席率40%  (請假扣10分, 曠課扣20分, 公假不扣分)\n2.課堂報告10% (每學期至少參與一次練習)\n3.報告作業20%\n4.期末考試30%(各同學報告內容作為考題)\n\n1. Attendance rate 40% (10 points deducted for absence, 20 points deducted for truancy, no points deducted for official leave)\n2. Class Reports: 10% (At least one assignment per semester)\n3. Report Assignments: 20%\n4. Final Exam: 30% (Report content will be used as exam questions)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.自製講義\n2.韓國的民俗與文化(2006), 扈貞煥, 臺灣商務印書館股份有限公司"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

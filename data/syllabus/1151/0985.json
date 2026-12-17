@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0985",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "蔡宗斌",
+ "className": "人文1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "The course is aimed at helping students develop a basic English capacity by incorporating the four skills of English learning, while focusing more on vocabulary development and reading strategies.\n(本班為人文1組，課程有一定的堅持，欲重修的同學選課前請多加考慮)"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次\t日期\t課程\n第1週\t9/7\t        Unit 1: Strange & Unusual\n第2週\t9/14\tUnit 1: Strange & Unusual\n第3週\t9/21\tUnit 2: Computers & Technology\n第4週\t9/28\t教師節\n第5週\t10/5\tUnit 2: Computers & Technology\n第6週\t10/12\tUnit 3: Health & Medicine\n第7週\t10/19\tUnit 3: Health & Medicine\n第8週\t10/26\t光復節補假\n第9週\t11/2\t期中考\n第10週\t11/9\tUnit 4: Social Issues\n第11週\t11/16\tUnit 4: Social Issues\n第12週\t11/23\tUnit 5: Environmental Issues\n第13週\t11/30\tUnit 5: Environmental Issues\n第14週\t12/7\tUnit 5: Environmental Issues\n第15週\t12/14\tUnit 6: Law & Crime\n第16週\t12/21\tUnit 6: Law & Crime\n第17週\t12/28\t期末考\n第18週\t1/4\t        彈性週：請自主完成錄音作業及線上英檢測驗"
+  },
+  {
+   "title": "實施方法",
+   "text": "The class is conducted with lectures, in-class drills, and group discussion."
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance 10%  Students are required to attend class regularly.  Leave-taking requires a form of proof or verbal reasonable explanation.   For student who misses more than 6 hours of class, one point will be deducted from his/her semester ultimate score from his/her 7th absent hour onward.   (請假以 Moodle 紀錄為主)\nClass Participation 10%\nOnline Test 5%   Text Reading Recording 5%\nMidterm Exam + Final Exam 70%  Midterm exam and Final exam don't allow students to take MC leave without medical proof."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Textbook: Reading for the Real World 1, 4th Edition, (2022), Compass Publishing\ninstructor's email:  glenn@mail.ntue.edu.tw"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

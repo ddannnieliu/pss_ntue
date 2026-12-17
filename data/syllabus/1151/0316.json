@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0316",
+ "name": "認知心理學",
+ "enName": "Cognitive Psychology",
+ "teacher": "鄭谷苑",
+ "className": "心諮二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "介紹認知心理學的重要議題，了解大腦如何發展，認知能力如何發展與退化，以及注意力，記憶力等認知歷程的重要性。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Sep. 9\t\tIntroduction to the class\nSep. 16\t\tChap 1: Introduction to Cognitive Psychology\nSep. 23\t\tChap 2: Cognitive Neuroscience\nSep. 30\t\tChap 3: Perception\nOct. 7 \t\tChap 4: Attention\nOct. 14\t\tChap 5: Short-Term and Working Memory\nOct. 21\t\t期中考\nOct. 28\t\tmidterm review，Chap 6: Long-Term Memory: Structure\nNov. 4 \t\tChap 7: LTM: Encoding, Retrieval, and Consolidation\nNov. 11\t\tChap 8: Everyday Memory and Memory Errors\nNov. 18\t\tChap 9: Conceptual Knowledge (possible online, TBA)\nNov. 25\t\tChap 10: Visual Imagery\nDec. 2\t\tChap 11: Language\nDec. 9\t\tChap 12: Problem solving and creativity\nDec. 16 \t \tChap 13: Judgment, Decisions, and Reasoning，(possible online, TBA)\nDec. 23\t\t（期末考週）期末考\nDec. 30\t\t自主學習（思考歷程）online\nJan. 6\t\t自主學習（Mirror Neurons）online"
+  },
+  {
+   "title": "實施方法",
+   "text": "授課與考試"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中考（40%），期末考（60%），以及平時成績。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Textbook: Cognitive Psychology: Connecting Mind, Research, and Everyday Experiences (2026) by Bruce Goldstein & Hale (6th ed.)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備心理學基礎知識",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0361",
+ "name": "多元學習評量",
+ "enName": "Multiple Assessments for Learning",
+ "teacher": "楊志強",
+ "className": "112師資生(大四)、113教程生/碩士級師資生",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "教學目標：\n本課程旨在協助學生理解各類多元學習評量之理論基礎、編製原則與實施方法，培養學生判斷不同評量工具適用情境及其限制之能力，並能正確解釋與運用評量結果，以提升教學診斷、學習輔導與教育決策之專業素養。\n\n課程特色：\n1.\t熟悉教師資格考試與教師甄試之學習評量命題趨勢，提升應試實力。\n2.\t具備運用數位評量工具進行評量編製、施測與結果分析之基礎能力。\n3.\t能善用AI輔助評量設計與資料分析，並理解其應用限制與倫理規範。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第01週\t課程大綱介紹與討論\n第02週   基礎介紹（一）：評量的意義澄清與分數解釋\n第03週\t基礎介紹（二）：多元學習評量\n第04週\t基礎介紹（三）：信度\n第05週\t基礎介紹（四）：效度\n第06週\t基礎介紹（五）：項目分析\n第07週\t電腦分析軟體操作與實例分析（一）\n第08週\t電腦分析軟體操作與實例分析（二）\n第09週\t電腦分析軟體操作與實例分析（三）\n第10週\t電腦分析軟體操作與實例分析（四）\n第11週\t電腦分析軟體操作與實例分析（五）\n第12週\t問卷編製與AI協作/線上問卷實作（一）\n第13週\t問卷編製與AI協作/線上問卷實作（二）\n第14週\t成就測驗編製與AI協作/線上測驗實作（一）\n第15週\t成就測驗編製與AI協作/線上測驗實作（二）\n第16週\t素養導向評量文獻導讀\n第17週   自主學習週：線上非同步課程\n                https://www.youtube.com/watch?v=TZY2xosOvrg&list=WL&index=2\n                https://www.youtube.com/watch?v=EPbJi_vzgzQ&list=WL&index=4\n                https://www.youtube.com/watch?v=LiteXkCWlfo&list=WL&index=8\n第18週   自主學習週：線上非同步課程\n                https://www.youtube.com/watch?v=dWh3gQQH8eU&list=WL&index=3\n                https://www.youtube.com/watch?v=Gdehx1syBZI&list=WL&index=14\n                https://www.youtube.com/watch?v=lsc-Nq9DBYs&list=WL&index=16\n\n* 請自行上網下載上課講義與學習單\n上課講義下載路徑：https://sites.google.com/mail.ntue.edu.tw/cyang/ →講義下載→多元學習評量→handout 01~11\n學習單下載路徑：https://sites.google.com/mail.ntue.edu.tw/cyang/ →學習單下載→多元學習評量→ worksheets 01~08"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程採講授與討論方式並須於電腦教室進行上機實作，其評量重點有課堂參與、評量編製實作報告、評量試題分析報告。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 上課參與及作業：（40%）\n2. 評量試題分析電腦實作：（30%）\n3. 評量工具編製/養導向評量文獻整理：（30%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "參考文獻\n1. Davies, A., et al. (2012). Leading the way to assessment for learning: Practical guide, 2nd ed. Bloomington, IN: Solution Tree Press.\n2. Thorndike, R. M, & Thorndike-Christ, T. M. (2010). Measurement and evaluation in psychology and education, 8th ed. Carmel, IN: Pearson.\n3. https://ws.moe.edu.tw/001/Upload/23/relfile/8006/56181/50da6237-355a-4421-84bd-6fb8ab49f324.pdf\n4. http://www.ater.org.tw/journal/article/6-3/topic/07.pdf\n5. https://ws.moe.edu.tw/001/Upload/23/relfile/8336/60714/d3714d93-b6b3-4378-80fb-bec2b2786265.pdf\n6. http://tedu.child.must.edu.tw/attachments/article/268/020402.pdf"
+  }
+ ],
+ "core": [
+  {
+   "competency": "了解我國教育政策、法規及學校實務，以作為教育實踐基礎。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以規劃素養導向課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以協同發展跨領域/群科/科目課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用多元教學策略、教學媒材與學習科技，以促進學生有效學習。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "根據多元評量結果調整課程與教學，以提升學生學習成效。",
+   "type": "系級核心能力"
+  }
+ ]
+}

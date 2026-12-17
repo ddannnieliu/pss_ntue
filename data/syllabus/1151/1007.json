@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "1007",
+ "name": "新聞英語",
+ "enName": "Journalistic English",
+ "teacher": "張秀穗",
+ "className": "兒英二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is designed to enhance students’ English proficiency. With online resources (English news and visual materials) selected as teaching materials, students will have in-class English practice and discussion. Opportunities will be provided for students to build their expression skills orally and in written form.\n☆ Note: English is the instructional language in this course. However, Chinese will be used whenever it is necessary to ensure student learning and to better classroom interaction."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Wk\tDate\tTopic & Activity\n1\tSept. 8\tCourse Introduction; English News (Handout)\n2\tSept. 15\tEnglish News (Handout)\n3\tSept. 22\tEnglish News (Handout)\n4\tSept. 29\tEnglish News (Handout)\n5\tOct. 6\tEnglish News (Handout)\n6\tOct. 13\tVideo Oral Report 1 Due\n7\tOct. 20\tHow to Read News Headlines (Handout) & Related Practice\n8\tOct. 27\tMid-Term Exam\n9\tNov. 3\tDiscussion on the Mid-Term Exam; English News (Handout)\n10\tNov. 10\tEnglish News (Handout)\n11\tNov. 17\tEnglish News (Handout)\n12\tNov. 23\tEnglish News (Handout)\n13\tDec. 1\tVideo Oral Report 2 Due\n14\tDec. 8\tEnglish News (Handout)\n15\tDec. 15\tEnglish News (Handout)\n16\tDec. 22\tFinal Exam\n17\tDec. 29\tDiscussion on the Final Exam; In-Class Practice\n18\tJan. 5\tMake-up Task for People Who Need Extra Credits (for In-Class Practice)"
+  },
+  {
+   "title": "實施方法",
+   "text": "lecture & questioning;\nreading & video watching;\ndiscussion & writing;\nvido reports;\nwritten exams"
+  },
+  {
+   "title": "評量方式",
+   "text": "☆\tGrading Policies: Video Reports—20%; Attendance, Active Participation, Tests & Quizzes--25%; Mid-Term Exam—25%; Final Exam--30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "materials from the Internet"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

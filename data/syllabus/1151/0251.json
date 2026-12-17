@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0251",
+ "name": "電腦輔助平面設計",
+ "enName": "Computer-Aided Graphic Design",
+ "teacher": "蔡富湞",
+ "className": "文二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "教學目標\n1.\t(認知)：學生能瞭解平面設計的基本原理與技巧，並能說明電腦輔助在平面設計及印刷方面的應用\n2.\t(情意)：學生能正確欣賞與評論各類平面設計作品，掌握色彩及視覺傳達效果與廣告心理，並能適當地使用電腦進行平面設計、圖文編排與視覺傳達工作\n3.\t(技能)：培養學生具有使用電腦輔助進行平面設計、視覺傳達與圖文編排的專業能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 01  課程內容介紹、課程計畫與目標\nWeek 02  工作區、基本繪圖與編輯\nWeek 03  符號、圖樣、描圖\nWeek 04  筆刷與鉛筆工具, 貝茲曲線與鋼筆工具\nWeek 05  包裝設計-展開與完稿\nWeek 06  外觀與樣式(3D)\nWeek 07  期中作業練習\nWeek 08  期中作業\nWeek 09  人像向量-影像描圖\nWeek 10  漸層與漸變\nWeek 11  文字圖層設計與期末作業說明\nWeek 12  商標概念與設計\nWeek 13  文化意象與符碼\nWeek 14  企業識別系統\nWeek 15  文化商品設計程序1\nWeek 16  文化商品設計程序2\nWeek 17  期末作業討論與製作\nWeek 18  期末作業發表"
+  },
+  {
+   "title": "實施方法",
+   "text": "簡報教學與電腦實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出缺席與課堂互動：20%\n2.實作練習：20%\n3.期中與期末專題設計與展示：60%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "參考書籍\n1.\t吳國慶（譯）（2019）。跟Adobe 徹底研究Adobe Illustrator CC（原作者：Brain Wood）。台北市：上奇資訊。\n2.\tSharon Steuer (2014). The Adobe Illustrator WOW! Book for CS6 and CC (2nd ed.). Peachpit Press.\n其它學習資源\nAdobe Illustrator CC 學習與支援\nhttps://helpx.adobe.com/tw/illustrator.html\nAdobe InDesign CC 學習與支援\nhttps://helpx.adobe.com/tw/indesign.html\nAdobe TV\nhttp://tv.adobe.com/product/illustrator/\nhttp://tv.adobe.com/product/indesign/\nAdobe Illustrator CS6 基礎培訓課程\nhttps://www.youtube.com/playlist?list=PLHOqLxXumAI9LBQl6xOkCXwIp2IUbAl03\nAdobe Illustrator CC 基礎教學\nhttps://www.youtube.com/watch?v=xeKWGlu6tc0&list=PLxJhXwUEmX1V804rloP4koGrWUXdpQaS1\nAdobe Illustrator CC 教學1班\nhttps://www.youtube.com/playlist?list=PLxJhXwUEmX1V804rloP4koGrWUXdpQaS1"
+  }
+ ],
+ "core": [
+  {
+   "competency": "行銷企劃和設計表現整合能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "現代傳媒及科技應用創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

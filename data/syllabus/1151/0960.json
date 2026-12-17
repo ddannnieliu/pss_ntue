@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0960",
+ "name": "識字與閱讀教學",
+ "enName": "Teaching Word Recognition and Reading",
+ "teacher": "許炳煌",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 了解兒童英語識字與閱讀發展的相關理論\n2. 探討兒童英語識字與閱讀發展的歷程\n3. 提升兒童英語識字與閱讀教學能力\n4. 剖析兒童英語識字與閱讀發展的相關研究"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 課程介紹及概論\n2. 語言與英語文概論\n3. 音韻/音素覺醒 (拼讀)\n4. 拼字\n5. 字彙與識字\n6. 閱讀能力\n7. 閱讀理解與策略\n8. 期中考\n9. 閱讀教學理論\n10. 分級讀本/繪本\n11. 閱讀材料評選原則\n12. 閱讀材料評量\n13. 小書製作\n14. 教學活動設計\n15. 字彙桌遊\n16. 英語識字與閱讀相關研究剖析\n17. 試教演練\n18. 小學教學現場試教"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 課堂授課\n2. 教學活動設計及試教\n3. 教學觀摩及演練\n4. 小組討論及報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出席率 20%\n2. 課堂討論 20%\n3. 小組討論及報告 30%\n4. 教學觀摩及試教 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "王雅茵（主編）（2014）。讀讀、談談、寫寫：教兒童讀寫英語的概念、策略、活動。書林。\nBear, D., Invernizzi, M., Templeton, S., & Johnston, F. (2012). Words their way: Word study for phonics, vocabulary, and spelling instruction (5th ed.). Pearson.\nClay, M. M. (2001). Change over time in children’s literacy development. Heinemann.\nHill, S. (1999). Phonics: Focus on literacy. Eleanor Curtain.\nSamuels, S. J., & Farstrup, A. E. (1992). (Eds.). What research has to say about reading instruction. IRA.\nStrickland, D. S., & L. M. Morrow, (Eds.). (1989). Emerging literacy: Young children learn to read and write. IRA."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

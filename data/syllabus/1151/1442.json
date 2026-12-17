@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1442",
+ "name": "多元文化教育",
+ "enName": "Multicultural Education",
+ "teacher": "林怡安",
+ "className": "全校大二到大四通識課程品德思考與社會領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 建立對其他族群文化的容忍;\n2. 消除族群的偏見與歧視;\n3. 理解不同族群文化的內涵;\n4. 從各種不同族群文化的觀點看世界。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第01週\t\t課程說明\n第02週\t\t多元文化教育的基本概念\n第03週\t\t多元文化教育的基本概念\n第04週\t\t多元文化教育的理論基礎\n第05週\t\t多元文化教育的理論基礎\n第06週\t\t性別與多元文化教育\n第07週\t\t性別與多元文化教育\n第08週\t\t階級與多元文化教育\n第09週\t\t階級與多元文化教育\n第10週\t\t跨國婚姻與多元文化教育\n第11週\t\t跨國婚姻與多元文化教育\n第12週\t\t多元文化課程轉化\n第13週\t\t多元文化課程轉化\n第14週\t\t文化回應教學\n第15週\t\t文化回應教學\n第16週            多元文化學校環境之營造\n第17週            多元文化學校環境之營造\n第18週\t        多元文化教育的反思與前瞻\n\nWeek 01: Course Introduction\nWeek 02: Basic Concepts of Multicultural Education\nWeek 03: Basic Concepts of Multicultural Education\nWeek 04: Theoretical Foundations of Multicultural Education\nWeek 05: Theoretical Foundations of Multicultural Education\nWeek 06: Gender and Multicultural Education\nWeek 07: Gender and Multicultural Education\nWeek 08: Class and Multicultural Education\nWeek 09: Class and Multicultural Education\nWeek 10: Transnational Marriage and Multicultural Education\nWeek 11: Transnational Marriage and Multicultural Education\nWeek 12: Transformation of Multicultural Curriculum\nWeek 13: Transformation of Multicultural Curriculum\nWeek 14: Cultural Responsive Teaching\nWeek 15: Cultural Responsive Teaching\nWeek 16: Creating a Multicultural School Environment\nWeek 17: Creating a Multicultural School Environment\nWeek 18: Reflections and Prospects of Multicultural Education"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 講授理論與教學應用\n2. 影片賞析\n3. 小組討論\n4. 田野調查\n\n1. Lectures\n2. Film Appreciation\n3. Group Discussions\n4. Fieldwork"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 分組報告 30%\n2. 課程參與 25%\n3. 出席率 10%\n4. 個人學習檔案 35%\n\n1. Group Presentation: 30%\n2. Class Participation: 25%\n3. Attendance: 10%\n4. Individual Learning Portfolio: 35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定閱讀：\n多元文化教育(四版) (2016) 劉美惠、游美惠、李淑菁 編著 高等教育出版\n參考書目：\n多元文化教育名著導讀 (2009) 劉美惠主編 學富文化事業有限公司\n參考網站：\n多元文化與媒體再現：https://oge.ntu.edu.tw/course/material/47TThztXpubxw@2BsIaMxRgw@3D@3D"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0879",
+ "name": "音樂課程設計理論",
+ "enName": "Theory of Music Curriculum Planning",
+ "teacher": "許允麗",
+ "className": "音碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知方面：\n    1.能瞭解我國音樂課程的發展。\n    2.能瞭解兒童學習音樂的理論。\n    3.能瞭解課程設計的模式。\n    4.能瞭解音樂課程設計的理論。\n    5.能瞭解雙語音樂教學設計相關理論。\n 二、技能方面：\n    1.能對同儕所提出之觀點與意見提出想法、反思、與建議。\n三、情意方面：\n  1.能樂於研究音樂課程與教材。\n  2.能樂於改良音樂課程與教材的缺失。\n  3.能樂於設計開發新的音樂課程與教材。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.我國國民小學音樂課程之變革\n2. How Children Learn Music\n3. Planning Curricula\n4.音樂雙語教學設計理論\n5.雙語音樂素養導向課程設計-由教科書轉化的歷程\n6. The Music Program\n7. The Music Lesson"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.教師講授。\n2.指定閱讀討論。\n3.指定作業報告。\n4.討論與建議。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 平時上課活動表現及指定作業：70﹪\n2. 上課筆記(含補充閱讀)：20﹪\n3. 出缺席：10﹪"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 呂燕卿（2001）。藝術與人文基本能力轉化課程設計之發展順序。取自hppt://www.aerc.nhctc.edu.tw。\n2. 呂燕卿（2002）。落實人文精神在藝術領域的教學。取自hppt://www.aerc.nhctc.edu.tw。\n3. 江姮姬（2001）。試論藝術與人文領域知課程內涵與設計。國民教育，42（2），19-23。\n4. 許允麗（2001）。九年一貫課程藝術與人文領域中音樂課程的統整與實施。國民教育，42（2），24-28。\n5. 教育部（1993）。國民小學課程標準。臺北市：台捷。\n6. 教育部（2000）。國民中小學九年一貫課程（第一學習階段）暫行綱要。臺北市：教育部。\n7. 教育部（2003）。國民中小學九年一貫課程綱要。取自http://teach.eje.edu.tw/9CC2/9cc_92.php。\n8. 教育部（2008）。國民中小學九年一貫課程綱要。取自http://teach.eje.edu.tw/9CC2/9cc_97.php。\n9. 黃光雄、楊龍立（2000）。課程設計：理念與實作。臺北：師大書苑。\n10. 黃政傑（2014）。課程設計。臺北市：東華。\n11. 劉英淑（1998）。國民小學音樂科新舊課程標準之比較。載於臺灣省國民學校教師研習會，國民小學新課程標準的精神與特色（頁171-187）。臺北縣：臺灣省國民學校教師研習會。\n12. P. Carder. (Ed.)(1990): The eclectic curriculum in American music education. Reston: Menc.\n13. C. R. Hoffer & M. L. Hoffer (1976): Basic musicianship for Classroom teachers. Belmont: Wadsworth.\n14. P. Irwin & J. Nelson (1986): The teacher, the child, and music. Belmont: Wadsworth.\n15. S. Jonathan(2013): The guided reader to teaching and learning music. New York: Routledge.\n16. D. T. McDonald & G. M. Simons (1989): Musical growth and development. New York: Schirmer.\n17. R. E. Nye & V. T. Nye (1985): Music in the elementary school. New Jersey: Prentice-Hall.\n18. Journal of research in education文章選讀"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

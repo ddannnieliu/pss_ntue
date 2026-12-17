@@ -1,0 +1,40 @@
+{
+ "semester": "1151",
+ "code": "0006",
+ "name": "微積分(一)",
+ "enName": "Calculus (I)",
+ "teacher": "黃少遠",
+ "className": "數資一AI資教組",
+ "sections": [
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程主要在介紹微積分的理論、方法、計算及應用，內容包括：極限與連續、導數、微分公式與 技巧、導數、積分技巧、微積分基本定理、指數與對數函數。讓學生了解微積分的基本理論、方法 和計算，為以後各學科建立數學基礎。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 上課用書: 微積分精華版(第9版) [王慶安/陳慈芬譯(Stewart)]\n2. 上課進度(預估1~18周，實際以上課為主)\n 1. Limits\n 2. Derivatives\n 3. Applications of Differentiation\n 4. Integrals\n 5. Inverse Function\n 6. The Natural Logarithm Function"
+  },
+  {
+   "title": "實施方法",
+   "text": "口述上課"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時成績 30%，期中考:35%，期末考:35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "微積分精華版(第九版)(Stewart 9/e)\n作者：王慶安/陳慈芬譯(Stewat)\nISBN：9786269793198"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

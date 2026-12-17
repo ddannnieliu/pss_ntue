@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1462",
+ "name": "創意數位影像",
+ "enName": "Creative Digital Images",
+ "teacher": "許逸弘",
+ "className": "全校大二到大四通識課程數位科技與傳播領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在建立學生對數位影像處理的完整觀念，並熟練掌握Photoshop與Illustrator兩大核心軟體的應用能力 。教學方法結合系統性的範例講解與專題導向的上機實作，從做中學，強調理論與創意的結合 。內容涵蓋點陣與向量圖核心差異，前期聚焦於Photoshop影像修復、色彩調整與合成技巧；後期則深入Illustrator向量繪圖、字體設計及版面整合應用 。學期末設有預備週以利彈性運用。評量方式結合出席與態度(20%)、平時作業(20%)、期中作業(30%)與期末專題(30%)，綜合評估學習成效與實務能力 。\nThis course aims to build a comprehensive understanding of digital imaging and develop proficiency in Adobe Photoshop and Illustrator. The methodology combines instructor demonstrations with extensive hands-on practice, emphasizing the integration of theory and application. Content covers the core differences between raster and vector graphics, focusing first on Photoshop for image editing and composition, then transitioning to Illustrator for vector drawing, pattern creation, and layout design. The semester includes Flex Weeks for project completion. Assessment evaluates practical skills through attendance and attitude (20%), assignments (20%), a midterm project (30%), and a final project (30%)."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 影像色彩概念\n2. 圖層基本概念及編輯\n3. 修片技巧\n4. 圖層應用與效果製作\n5. 路徑工具\n6. 去背技巧\n7. 影像合成\n8. 濾鏡應用\n9. 圖層混色\n\n第一周 課程介紹與數位影像基礎:介紹課程內容與目標，介紹點陣圖與向量圖的基本概念，說明數位影像處理的基本原理。\n第二周 Photoshop基礎操作: 認識Photoshop介面與基本工具，學習圖層管理、選取工具、裁剪與調整影像大小等操作。\n第三周 影像修復與色彩調整: 掌握修補工具的使用，進行影像修復；學習色階、曲線與色相/飽和度的調整技巧。\n第四周 圖像合成與特效應用: 進行影像的合成，添加濾鏡與特效，製作創意影像。\n第五周: Illustrator基礎操作\t認識Illustrator介面與基本工具，學習繪製基本圖形、路徑操作與色彩填充。\n第六周:向量圖形創作與字體設計\t繪製複雜圖形，設計標誌與字體，掌握漸層與圖案填充技巧。\n第七周:圖案設計、四方連續\n第八周: 色彩與漸層設計。\n第九周:期中作業\n第十周:排版與相關工具介紹(尺規、參考線)\n第十一周:網格工具與3D效果。\n第十二周:變形與漸變。\n第十三周:整合設計運用: 重複、比例。\n第十四周:整合設計運用: 對比、強調。。\n第十五周:整合設計運用: 點、線、面運用。\n第十六周:期末作業\n第十七周:預備周\n第十八周:預備周\n\nCourse Content\n1.Image Color Concepts\n2.Basic Concepts and Editing of Layers\n3.Photo Editing Techniques\n4Layer Applications and Effects Creation\n5.Path Tools\n6.Background Removal Techniques\n7.Image Composition\n8.Filter Applications\n9.Layer Blending Modes\n\nWeekly Course Outline\nWeek 1: Course Introduction and Basics of Digital Imaging\n\nOverview of course content and objectives.\nIntroduction to basic concepts of raster and vector graphics.\nExplanation of the fundamental principles of digital image processing.\nWeek 2: Basic Photoshop Operations\n\nFamiliarization with the Photoshop interface and essential tools.\nLearning layer management, selection tools, cropping, and resizing images.\nWeek 3: Image Restoration and Color Adjustment\n\nMastering repair tools for image restoration.\nTechniques for adjusting levels, curves, and hue/saturation.\nWeek 4: Image Composition and Special Effects\n\nCreating image compositions.\nAdding filters and special effects for creative images.\nWeek 5: Basic Illustrator Operations\n\nIntroduction to the Illustrator interface and basic tools.\nLearning to draw basic shapes, operate paths, and apply color fills.\nWeek 6: Vector Graphics Creation and Typography Design\n\nDrawing complex shapes and designing logos and typography.\nMastering gradient and pattern filling techniques.\nWeek 7: Pattern Design and Tiling\n\nWeek 8: Color and Gradient Design\n\nWeek 9: Midterm Project\n\nWeek 10: Layout and Related Tools Introduction (Rulers, Guidelines)\n\nWeek 11: Grid Tools and 3D Effects\n\nWeek 12: Transformation and Gradation\n\nWeek 13: Integrated Design Applications: Repetition and Proportion\n\nWeek 14: Integrated Design Applications: Contrast and Emphasis\n\nWeek 15: Integrated Design Applications: Points, Lines, and Planes\n\nWeek 16: Final Project\n\nWeek 17: Preparation Week\n\nWeek 18: Preparation Week"
+  },
+  {
+   "title": "實施方法",
+   "text": "上機操作\n範例講解\n\nHands-On Practice\nExample Demonstration"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率與學習態度20%\n平時作業20%\n期中作業30%\n期末作業30%\n\nAttendance and Learning Attitude: 20%\nRegular Assignments: 20%\nMidterm Project: 30%\nFinal Project: 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "自編教材\nPhotoshop & Illustrator設計超入門(CC/CS6適用)\n世界一わかりやすい Illustrator & Photoshop操作とデザインの教科書 CC/CS6対応版"
+  }
+ ],
+ "core": [
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

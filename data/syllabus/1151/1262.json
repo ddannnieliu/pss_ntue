@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1262",
+ "name": "職涯管理",
+ "enName": "Career Management",
+ "teacher": "魏郁禎",
+ "className": "教經一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "人際互動, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "請參考教學網頁 https://wei1005.wixsite.com/career-home/115-1"
+  },
+  {
+   "title": "教材大綱",
+   "text": "請參考教學網頁 https://wei1005.wixsite.com/career-home/115-1\n第十七周：影片欣賞：不幹了！我開除了黑心公司\n第十八周：職涯訪問"
+  },
+  {
+   "title": "實施方法",
+   "text": "請參考教學網頁 https://wei1005.wixsite.com/career-home/115-1"
+  },
+  {
+   "title": "評量方式",
+   "text": "外在形象管理5%，課堂參與20%，作業75%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "請參考教學網頁 https://wei1005.wixsite.com/career-home/115-1"
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育與管理領域的專門知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "溝通協調與團隊合作的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0881",
+ "name": "音樂教育概論(上)",
+ "enName": "Introduction to Music Education",
+ "teacher": "許允麗",
+ "className": "音一甲至音四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知\n  1. 認識當前音樂教育的趨勢。\n  2. 瞭解音樂教育的本質、目的與價值。\n  3. 瞭解學前及國小兒童發展之特色。\n  4. 瞭解學前及國小兒童音樂教學之要點。\n  5. 瞭解特殊兒童特質與教學重點。\n  6. 認識著名音樂教育法（達克羅茲、奧福）。\n二、技能\n  1.能根據兒童發展理論分析案例行為，並針對其特質擬定可能的教學方法與要點。\n三、情意\n  1. 能瞭解音樂教育的重要性。\n  2. 能建立從事音樂教育工作的正確態度。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、當前音樂教育的趨勢。\n二、音樂教育的本質、目的與價值。\n三、學前及國小兒童發展之特色。\n四、學前及國小兒童音樂教學之要點。\n五、特殊兒童特質與教學重點。\n六、著名音樂教育法之發展背景與特色（達克羅茲、奧福）。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.教師講授\n2.指定閱讀\n3.小組討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.討論題綱應答（小組）：30﹪\n2.筆記（個人）：30﹪。\n3.期中、期末測驗及其他指定作業：25﹪。\n4.出缺席：15﹪。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.江姮姬(2002)。試論藝術與人文領域知課程內涵與設計，國民教育,42:2，19-23。\n2.余丹紅(2006)。音樂教育手冊。上海：上海音樂學院。\n3.呂燕卿(2001)。藝術與人文基本能力轉化課程設計之發展順序。取自http://www.aerc.nhctc.edu.tw\n4.呂燕卿(2002)。落實人文精神在藝術領域的教學。取自http://www.aerc.nhctc.edu.tw\n5.周世斌、宮正(2007)。國外音樂教育文獻選讀與分析。上海：上海音樂學院。\n5.許允麗(2001)。九年一貫課程藝術與人文領域中音樂課程的統整與實施，國民教育,42:2，24-28。\n5.教育部(1993)。國民小學課程標準。臺北：台捷。\n6.教育部(2000)。國民中小學九年一貫課程（第一學習階段）暫行綱要 。臺北：教育部。\n6.教育部(2003)。國民中小學九年一貫課程綱要。取自http://teach.eje.edu.tw/9CC2/9cc_92.php。\n7.教育部(2008)。國民中小學九年一貫課程綱要。取自http://teach.eje.edu.tw/9CC2/9cc_97.php。\n8.劉英淑(1998)。國民小學音樂科新舊課程標準之比較。國民小學新課程標準的精神與特色，171-187。\n9.班奈特‧雷默(B. Reimer，2003)。音樂教育的哲學。（熊蕾譯）。北京：人民音樂出版社。\n10.H. F. Abeles, C. R. Hoffer, R. H. Klotman (1984): Foundations of Music Education. New\n   York:Schirmer Books.\n11.C. R. Hoffer & M. L. Hoffer (1976): Basic musicianship for Classroom teachers. Belmont:\n   Wadsworth publishing company.\n12.P. Irwin & J. Nelson (1986): The teacher, the child, and music. Belmont: Wadsworth\n   publishing company.\n13.D. T. McDonald & G. M. Simons (1989): Musical growth and development. New York: Schirmer\n   Books.\n14.R. E. Nye & V. T. Nye (1985): Music in the elementary school. New Jersey: Prentice-Hall.\n15.B. Reimer (1989): A Philosophy of Music Education. New Jersey: Prentice-Hall."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

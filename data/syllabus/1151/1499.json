@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1499",
+ "name": "社會科學研究方法",
+ "enName": "Research Methodology in Social",
+ "teacher": "張郁雯",
+ "className": "生命夜碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、能瞭解社會科學研究的派典與基本類型。\n二、學會獲致社會科學知識的研究歷程：研究問題的選擇、文獻蒐集、研究設計、資料蒐集及論文寫作等一系列活動\n三、了解不同研究方法的優點與限制。\n四、培養評價研究品質及從事研究的能力。\n五、尋找研究論文主題，完成研究計畫。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. PART 1教育研究法導論\n2. Chapter 1教育研究的性質\n    PART 2教育研究法的基礎\n3 Chapter 2研究問題\n4 Chapter 3尋找與探討文獻\n5 Chapter 4倫理與研究\n6 Chapter 5變項與假設\n   Chapter 6抽樣\n7 Chapter 7工具的使用\n Chapter 8效度與信度\n8 Chapter 9內部效度\n\n    PART 4量化研究方法論\n9  Chapter 13實驗研究法\n10 Chapter 15相關性研究法\n11 Chapter 17調查研究法\n\nPART 5質性研究法導論\n12 Chapter 18質性研究的性質\n13 Chapter 19觀察與訪談\n\nPART 6質性研究方法論\n14 Chapter 21民族誌研究法\n\nPART 7混合方法研究\n15 Chapter 23混合方法研究法\n\nPART 8實務者做的研究\n16 Chapter 24行動研究\n\nPART 9準備研究計畫與報告\n17 Chapter 25準備研究計畫與報告\n18 研究計畫報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授\n小組報告\n自主學習\n碩士論文主題初探"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率與課堂參與\n         依學則27條，缺、曠課累積達該科目授課總時數二分之一者，該科學期成績以零分計算。\n小組報告\n個人報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Fraenkel,Wallen, Hyun著；楊孟麗、謝水南譯（2013）。教育研究法-研究設計實務（第二版）。\nBabbie, Earl. 林秀雲等翻譯。社會科學研究方法。臺北市 : 新加坡商聖智學習, 2010\nRanjit Kumar著，胡龍騰等譯（2006）。研究方法：步驟化學習指南。台北市：學富文化。\nW. Lawrence Neuman （2014）蘇文賢等譯。當代社會研究法：質化與量化取向(第二版)。台北市：學富文化。\n\n其他相關論文文獻"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備生命教育 專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備生命關懷與批判思考解決生命教育問題能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備生命教育專業責任與倫理精神",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0614",
+ "name": "最佳化演算法",
+ "enName": "Optimization Algorithm",
+ "teacher": "蕭瑛東",
+ "className": "資科碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "傳授演算法設計方法與分析技巧，並解答同學對演算法問題之疑惑"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週: (Introduction)\n第2週: (The Complexity of Algorithms and the Lower Bounds of Problems)\n第3週: (The Complexity of Algorithms and the Lower Bounds of Problems)\n第4週: (Greedy Method)\n第5週: (Hill Climbing)\n第6週: (Genetic Algorithm)\n第7週: (Simulated Annealing)\n第8週: (Ant Colony Optimization)\n第9週: 期中報告\n第10週: (Introduction to Artificial Neural Network)\n第11週: (Gradient Descent)\n第12週: (Learning Algorithm)\n第13週: (Back Propagation Neural Network)\n第14週: (Back Propagation Neural Network)\n第15週: (Self Organization Map)\n第16週: (Self Organization Map)\n第17週: (Projects)\n第18週: 期末報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "講習、報告與討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "考試\n報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "相關學術研討會及期刊論文"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

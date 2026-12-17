@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0164",
+ "name": "人工智慧",
+ "enName": "Artificial Intelligence",
+ "teacher": "羅光志",
+ "className": "數位四",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.建立人工智慧的基本素養與未來視野\n2.理解AI技術的核心概念與相互關係\n3.掌握深度學習與生成式AI的進階應用\n4.靈活運用生成式AI工具與技術\n5.透過AI活動及實作專案提升綜合能力，並對整個課程的融會貫通\n6.強化AI倫理意識與負責任的應用觀念\n附註：需有Python基礎實作能力（可參考下方資料或其他課程資源）"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1：什麼是人工智慧、AI 能做什麼？AI 不能做什麼？\nWeek 2：機器學習介紹與活動\nWeek 3：中秋節放假\nWeek 4：機器學習實作(1) - 線性回歸、機器學習實作(2) - 決策樹\nWeek 5：國慶日補假\nWeek 6：深度學習與神經網路介紹\nWeek 7：神經網路活動及專案實作\nWeek 8：期中評量\nWeek 9：卷積神經網路介紹、活動及專案實作\nWeek 10：循環神經網路介紹、活動及專案實作\nWeek 11：電腦視覺介紹、活動及專案實作\nWeek 12：自然語言處理介紹、活動及專案實作\nWeek 13：聊天機器人介紹、活動及專案實作\nWeek 14：生成式 AI 介紹與應用 (包括 RAG、Transformer 介紹及應用工具使用)\nWeek 15：人工智慧道德與社會影響\nWeek 16：期末評量\nWeek 17：彈性補充教學\nWeek 18：彈性補充教學\n課程內容將視教學進程調整"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂上課、分組討論、電腦上機實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中評量(30%)、期末評量(30%)、平時成績(40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "【上課教材】：\n1.「生成式⇄AI」：52 個零程式互動體驗，打造新世代人工智慧素養 (出版社：旗標)\n2. 教師自編補充教材\n【參考資料】：\n1. Python 基礎建立 (https://simplelearn.tw/)\n2. Python for Beginners  https://simplelearn.tw/python-for-beginners/\n3. Python 開發環境與工具  https://simplelearn.tw/development-environment-and-tools/\n4. Python 常用套件  https://simplelearn.tw/data-science-and-visualization/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與應用的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合開發與團隊合作素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

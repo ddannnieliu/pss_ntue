@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0370",
+ "name": "高等微處理機設計專題",
+ "enName": "Special Topic in Advanced Microprocessor Design",
+ "teacher": "陳友倫",
+ "className": "玩遊二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程主要聚焦於身心障礙的醫療人機介面發展的主要課題，在各類型的身心障礙者不能完全有效利用肢體功能，而造成了溝通或生活上的障礙。現今隨著科技的進步，電子化與資訊化的導入來改善身心障礙者的生活，對於改善身心障礙者的溝通與生活之人機介面因應而生，透過本課程可以讓同學了解參與並嘗試設計對於身心障礙者之人機介面。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "email: allen@tea.ntue.edu.tw\n\n1.各類身心障礙者輔具之人機介面介紹\n2.各式肌電訊號之人機介面介紹\n3.各類型人機介面介紹\n\n課程規劃\n\n1:課程介紹 Paper導讀\n2:傳統身心障礙者輔具介紹\n3:課程討論(I)\n4:肌電訊號處理與人機介面\n5:課程討論(II)\n6:Brain–computer interface\n7:期中、期末報告主題確定\n8:期中報告摘要報告討論\n9:課程討論(II)\n10:期末報告 I\n11:期末報告 II"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.瞭解人機介面定義\n2.分組討論\n3.期中、期末主題專案內容及問題\n4.蒐集資料\n5.模擬解決問題的策略\n6.討論、報告、結案"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.期中報告 40%\n2.期末報告 40%\n3.平時成績 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Assistive Technologies: Principles and Practice 5th edition, Albert M. Cook PhD PE (ret.) (Author), Janice Miller Polgar BScOT PhD FCAOT (Author), Pedro Encarnação PhD (Author)\n\n2.Assistive Technologies: Principles and Practice 4th edition,  Albert M. Cook PhD PE (ret.) (Author), Janice Miller Polgar BScOT PhD FCAOT (Author)\n\n3.Assistive Technology Assessment Handbook (Rehabilitation Science in Practice Series) 2nd edition, Stefano Federici (Editor), Marcia Scherer (Editor)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與研發的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合研究與合作協調素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

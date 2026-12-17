@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0209",
+ "name": "社會科學研究方法",
+ "enName": "Research Methodology in Social",
+ "teacher": "蓋允萍",
+ "className": "學習國際碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "Students will be able to\n• Understand the philosophy and paradigms embedded in research method\n• Realize the basic research methods in qualitative and quantitative approaches\n• Apply in one’s own research topic and appropriate design method\n• Write a research proposal as the term report"
+  },
+  {
+   "title": "教材大綱",
+   "text": "The context of educational research\n1. Sep/7 Chapter 1 the nature of inquiry (focus on p1-26) - setting the field (grouping into pairs, thinking about the topic for investigation) Yun-Ping\n2. Sep /14 Online Literature Searching and EBSCO Instruction, Yun-Ping\nPlease bring a laptop.\nChoose a research topic, search for at least three relevant academic sources, and report what you learned from the literature search.\n\nResearch design\n3. Sep /21 Chapter 3 Planning educational research -\n4. Sep/28 National Holiday\n5. Oct /5 Chapter 4 Sampling + Chapter 6 Validity and reliability -\n\nMethodologies for educational research\n6. Oct/12 Chapter 7 Qualitative, naturalistic and ethnographic research\nChapter 8 Historical and documentary research\n\n7. Oct /19 Chapter 9 Surveys, longitudinal, cross-sectional and trend studies\n8. Oct /26 National Holiday\n9. Nov/02 Chapter 10 Internet surveys, Chapter 11 Case studies -\n10. Nov /09 Chapter 13 Experiments, Quasi-experiments, single-case research and meta-analysis\n\nMethods of data collection\n11. Nov /16 Chapter 15 Questionnaires, Chapter 16 Interviews\n12. Nov /23 field trip to NGU experimental school\n\nData analysis and reporting\n13. Nov/30 Lecture: My experience in conducting an action research\n14. Dec /07 Chapter 18 Observation, Chapter 19 Tests\n15. Dec /14 Chapter 22 Approaches to qualitative data analysis, Chapter 24 Approaches to quantitative data analysis –\n16. Dec /21 Report of your study\n17. Dec /28 Revision of your study\n18. Jan/4 Complete written report and submit to Moodle."
+  },
+  {
+   "title": "實施方法",
+   "text": "• Lecture & discussion\n• Student report/presentation\n• A research proposal"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Class Attendance 10%\n2. Presentation 20%\n3. In-Class Discussion 30%\n4. Final Project: Research Proposal 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "*Cohen, L., Manion, L., & Morrison, K. (2017). Research Methods in Education (8th ed.). Routledge. https://doi.org/10.4324/9781315456539\nCreswell, J. W. (2016). 30 Essential Skills for the Qualitative Researcher. London: Sage.\nGe, Y.-P., & Yang, H. (2019). Do We Need Arrows In Representing An Energy Pyramid? International Journal of Science and Mathematics Education, 17(7), 1301-1316.  doi:10.1007/s10763-018-9929-4.\nGe, Y.-P., Unsworth, L., Wang, K.-H., & Chang, H.-P. (2018). What Images Reveal: a Comparative Study of Science Images between Australian and Taiwanese Junior High School Textbooks. Research In Science Education, 48(6), 1409-1431.\nGarthwait A, Weller HG. A Year in the Life: Two Seventh Grade Teachers Implement One-to-One Computing. Journal of Research on Technology in Education. 2005, 37(4), 361-377.\nKumar, R. (2014). Research Methodology: A Step-by-step Guide for Beginners (3rd Eds.). London: Sage Publications Ltd.\nLodico, M. G., Spaulding, D. T., & Voegtle, K. H. (2010). Methods in educational research: From theory to practice (Vol. 28). John Wiley & Sons.\nMarshall, C. & Rossman, G. B. (2016). Designing qualitative research. Sage publications.\nTobin, K., & McRobbie, C. J. (1996). Cultural myths as constraints to the enacted science curriculum. Science education, 80(2), 223-241."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

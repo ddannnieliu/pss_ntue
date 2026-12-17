@@ -1,0 +1,80 @@
+{
+ "semester": "1151",
+ "code": "0368",
+ "name": "創新教學趨勢",
+ "enName": "Seminar of Innovative Instruction",
+ "teacher": "陳劍涵",
+ "className": "112師資生(大四)、113教程生/碩士級師資生",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程為雙語課程，以國際教育(International Education)及國際專案式學習(Global Project-based Learning)為授課主軸，介紹國際教育創新教學趨勢。\nThis course is a bilingual course focusing on international education and global project-based learning to introduce innovations in education worldwide.\n1.學生能認識與理解國際教育與國際專案式學習之理論基礎。\nStudents are able to know and understand the theoretical foundations of international education and global project-based learning.\n2.學生能設計國際專案式學習之教學方案。\nStudents are able to design instructional plans for global project-based learning.\n3.學生能進行國際專案式學習之教學實作並進行反思。\nStudents are able to implement global project-based learning and reflect on the teaching practices."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 課程簡介 Course Introduction\n2. 國際教育概論 Introduction to International Education\n3. 國際交流 International Exchange\n4. 跨文化溝通 Cross-cultural Communication\n5. 學校國際化 School Internationalization\n6. 國際教育之課程與教學 Curriculum and Instruction of International Education\n7. SDGs期中報告 Midterm Paper on SDGs\n8. 國際專案式學習概論 Introduction to Global Project-based Learning\n9. 國際專案式學習的基本理論 Theoretical Foundations of Global Project-based Learning\n10. 國際專案式學習的設計原則 Design Principles of Global Project-based Learning\n11. 國際專案式學習的教學實務 Global Project-based Learning: Teaching Practices\n12. 國際專案式學習的學習評量 Global Project-based Learning: Learning Assessment\n13. 國際專案式學習的科技工具應用 Global Project-based Learning: Technology Tools\n14. 國際專案式學習的實例分析 Global Project-based Learning: Examples\n15. 國際專案式學習的教學實作 Design for Project-based Learning\n16. 國際專案式學習的回顧與反思 Review & Reflection\n17. 期末試教與報告 Final Presentations\n18. 期末試教與報告 Final Presentations"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 教師講述國際教育與國際專案式學習之原理原則並與學生討論\nTeacher explains and discuss rules and principles of international education and global project-based learning with students.\n2.學生以工作坊方式進行教學實作\nStudents practice teaching design and implementation in workshops."
+  },
+  {
+   "title": "評量方式",
+   "text": "1. SDGs期中報告30%  Midterm Paper on SDGs 30%\n2. 期末試教與報告30%  Final Presentations 30%\n3.出席與作業40%  Attendance & Assignment 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Textbook: Your Project-based Learning Journey: A Guide for Teachers  https://go.pblworks.org/pbl-journey-guide-teachers?_ga=2.6201523.1862891968.1644664862-415648096.1644664862\n\n參考資料\n臺灣國際教育資源網學會(2018) 21世紀的PBL教學有效培養4C能力: 批判性思考、協同合作、溝通和創造力"
+  }
+ ],
+ "core": [
+  {
+   "competency": "了解我國教育政策、法規及學校實務，以作為教育實踐基礎。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "了解並運用學習原理，以符合學生個別學習需求與發展。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以規劃素養導向課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以協同發展跨領域/群科/科目課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備任教領域/群科/科目所需的專門知識與學科教學知能，以進行教學。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "掌握社會變遷趨勢與議題，以融入課程與教學。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用多元教學策略、教學媒材與學習科技，以促進學生有效學習。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "根據多元評量結果調整課程與教學，以提升學生學習成效。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "透過教育實踐與省思，以發展溝通、團隊合作、問題解決及持續專業成長的意願與能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

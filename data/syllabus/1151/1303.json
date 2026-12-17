@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1303",
+ "name": "教育學方法論一",
+ "enName": "Research Methodology in Education",
+ "teacher": "劉怡華",
+ "className": "教政所博一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 人文關懷課程, 行動研究, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG11 永續城市與社區, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This doctoral-level course is designed to equip participants with advanced skills and knowledge in research design and methodology within educational and other social scientific contexts. Throughout the course, we will learn a range of research methodologies, including qualitative, quantitative, and mixed methods approaches. Special attention will be given to the epistemological and paradigmatic implications of mixed methods designs, guiding participants in the critical examination, design, implementation, and critique of mixed-methods research. In addition to traditional research methods, we will explore emerging contemporary research methods to broaden the scope of evolving landscape of educational and social sciences research."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Tentative Schedule:\nCourse Introduction\nFoundations of Research in Education\nResearch Paradigms and Approaches\nEthical Considerations in Social and Educational Research\nFocusing the Research: The Search Process\nQuantitative Research\nQualitative Research\nMixed Methods Research Designs (Part 1)\nMixed Methods Research Designs (Part 2)\nMixed Methods Research Designs (Part 3)\nMixing Methods in Your Research Design\nMini-conference\nImproving Your Research Design\nFinal Project Presentations and Feedback\nFinal Week (No Class)"
+  },
+  {
+   "title": "實施方法",
+   "text": "Individual learning tasks: read, reflection and review, and discussion\nIndividual and small group tasks and discussion\nWhole class tasks and discussion\nPeer review and discussion\nFieldtrip tasks\nPresentation of research project"
+  },
+  {
+   "title": "評量方式",
+   "text": "Class attendance, punctuality and participation, 20%\nIndividual research task, 10%\nInstrument Design, 10%\nFinal research project, 50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tBabbie, E. R. (2016). The basics of social research (7th Ed.). Cengage Learning.\n2.\tBabbie, E. R. (2021). The practice of social research (15th Ed.). Cengage Learning.\n3.\tBorgatti, S. P., Everett, M. G., & Johnson, J. C. (2018). Analyzing social networks (2nd Ed.). Sage.\n4.\tBuckler, S., & Moore, H. (2023). Essentials of research methods in education. Sage.\n5.\tClark, T., Foster, L., Sloan, L., & Bryman, A. (2021). Social research methods 6E (6th Ed.). Oxford University Press.\n6.\tCoe, R., Waring, M., Hedges, L. V., & Ashley, L. D. (Eds.) (2021). Research methods and methodologies in education (3rd Ed.). Sage.\n7.\tCohen, L., Manion, L., & Morrison, K. (Eds.) (2017). Research methods in education (8th Ed.). Routledge.\n8.\tCreswell, J. W. (2021). A concise introduction to mixed methods research (2nd Ed.). Sage.\n9.\tCreswell, J. W., & Clark, V. L. P. (2018). Designing and conducting mixed methods research (3rd Ed.). Sage.\n10.\tCreswell, J. W., & Creswell, J. D. (2022). Research design: Qualitative, quantitative, and mixed methods approaches (6th Ed.). Sage.\n11.\tFowler, F. J. (2013). Survey research methods (applied social research methods) (5th Ed.). Sage.\n12.\tFrankfort-Nachmias, C., Nachmias, D., & DeWaard, J. (2014). Research methods in the social sciences (8th Ed.). Worth Publishers.\n13.\tKara, H., Lemon, N., Mannay, D., & McPherson, M. (2021). Creative research methods in education: Principles and practices (1st Ed.). Policy Press.\n14.\tLiou, Y.-H., & Daly, A. J. (Eds.) (2023). The relational leader: Catalyzing Social networks for educational change. Bloomsbury.\n15.\tMatias, C. E. (Ed.) (2021). The handbook of critical theoretical research methods in education (1st Ed.). Routledge.\n16.\tMertens, D. M. (2024). Research and evaluation in education and psychology: Integrating diversity with quantitative, qualitative, and mixed methods (6th Ed.). Sage.\n17.\tPeurach, D. J., Russell, J. L., Cohen-Vogel, L., & Penuel, W. R. (2022). The foundational handbook on improvement research in education. Roman & Littlefield.\n18.\tSchutt, R. K. (2020). Understanding the social world: Research methods for the 21st century (2nd Ed.). Sage.\n19.\tSinnema, C., Daly, A. J., Hannah, D., Rodway, J., Cann, R., & Liou, Y.-H. (2023). Improving the Relational Space of Curriculum Realisation: Social Network Interventions. Emerald."
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育政策與管理知識的探究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校經營的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理議題的分析能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理理論的發展能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校管理的創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

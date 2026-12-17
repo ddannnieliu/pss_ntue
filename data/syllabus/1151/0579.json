@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0579",
+ "name": "計算機概論",
+ "enName": "Introduction to Computer Science",
+ "teacher": "許佳興",
+ "className": "資一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG2 消除飢餓, SDG3 良好健康和福祉, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "計算機學科是一門一直在演化和進步的年輕學科，在我們日常生活佔了很重要的地位。本課程是大學理工相關科系及相關專業的基礎課程，課程內容涉及到電腦科學的各方面：電腦及資料、硬體與軟體、資料組織型態、程式語言、演算法、資訊安全等。本課程著重基本概念的講解、模型和技術，希望建構出電腦科學體系的框架，奠定電腦科學知識的基礎，為今後深入學習各資訊專業課程做好鋪底的工作。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1 Introduction\n2 Number Systems\n3 Data Storage\n4 Operations on Data\n5 Computer Organization\n6 Computer Networks and Internet\n7 Operating Systems\n8 Algorithms\n9 Programming Languages\n10 Software Engineering\n11 Data Structure\n12 Abstract Data Types\n13 File Structure\n14 Databases"
+  },
+  {
+   "title": "實施方法",
+   "text": "口頭講授"
+  },
+  {
+   "title": "評量方式",
+   "text": "(1) 出席狀況 20%\n(2) midterm and final exams. 80%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "[教科書]Foundations of Computer Science, 5th Edition, Behrouz A. Forouzan，Published: (ISBN 9781473787322) © 2023  , 歐亞書局\n[參考書]計算機概論， 張雅惠   趙坤茂   黃俊穎   黃寶萱 ， 全華圖書\n[參考書]Computer Science Illuminated, author: Dale, Jones & Bartlett"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

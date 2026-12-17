@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1013",
+ "name": "英語聽說教學",
+ "enName": "Teaching of English Listening and Speaking",
+ "teacher": "陳湄涵",
+ "className": "兒英三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "The goal of this class is to introduce theories, methods, and skills of teaching English listening and speaking abilities to students majoring in Children’s English Education. After providing background theories and methods, students will have an opportunity to what they have learned into practice with trial teaching sessions in the classroom."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n1\tIntroduction\n2\t聽的技巧\n3\t聽力測驗\n4\t發音教學\n5\t對話教學\n6\t朗讀教學\n7\t說故事/演講教學\n8\t讀者劇場教學\n9\tMid-term Exam\n10\t分組試教x3\n11\t分組試教x3\n12\t分組試教x3\n13\t分組試教x3\n14\t分組試教x3\n15\t分組試教x3\n16\tFinal Presentation\n17\tFinal Presentation\n18\tFinal Presentation"
+  },
+  {
+   "title": "實施方法",
+   "text": "Each week, class will be conducted with a specific topic. Students are asked to present issues on such topic and to ask questions and lead discussion."
+  },
+  {
+   "title": "評量方式",
+   "text": "\tAttendance and participation (10%)\n\tTrial teaching (25%)\n\tPeer feedback to trial teaching (10%)\n\tMid-term Exam (30%)\n\tFinal Project (25%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Brown, D. (2001). Teaching by principles: An interactive approach to language pedagogy. White Plains: Addison Wesley Longman, Inc.\nCelce-Murcia, M. (2001). Teaching English as a second or foreign language. Boston: Heinle & Heinle.\nCross, D. (1995). A practical handbook of language teaching. Hertfordshire: Prentice Hall Europe.\nGower, R., Phillips, D. and Walters, S. (1995). Teaching practice handbook. Jordan Hill: Heinemann English Language Teaching.\nHarmer, J. (2001). How to teach English. Essex: Pearson Education Limited.\nLinse, C. T. (2005). Practical English language teaching: Young learners. New York: McGraw-Hill ESL/ELT."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

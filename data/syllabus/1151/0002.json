@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0002",
+ "name": "微積分(一)",
+ "enName": "Calculus (I)",
+ "teacher": "鄭彥修",
+ "className": "數資一數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "讓學生了解微積分的基本理論、方法和計算，為以後各學科建立數學基礎。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程主要在介紹微積分的理論、方法、計算及應用，內容包括：極限與連續、導數、微分公式與技巧、導數、積分技巧、微積分基本定理、指數與對數函數、羅必達法則、反三角函數、雙曲函數。課程進度如下：\n\n週  次\t\t\t進度\n第1週9/8,10\t\t\tSalas 2.1-2.2: Limit process; Definition of limit\n第2週9/15,17\t\tSalas 2.3-2.4: Limit theorems; Continuity\n第3週9/22,24\t\tSalas 2.5-2.6: Trigonometric limits; Basic theorems for continuous functions\n第4週9/29,10/1\t\tLarson 1.5: Infinite limits\n第5週10/6,8\t\t\tLarson 2.1-2.3: Tangents; The derivative as a function; Differentiation rules\n第6週10/13,15\t\tLarson 2.4-2.5: Chain rule; Implicit differentiation\n第7週10/20,22\t\tLarson 3.1-3.3: Extrema; Rolle's and mean value theorem; The first derivative test\n第8週10/27,29\t\tLarson 3.4-3.6: The second derivative test; Limits at infinity; Curve sketching\n第9週11/3,5\t\t\t期中考\n第10週11/10,12\t\t校運會\n第11週11/17,19\t\tSalas 5.1-5.3: Area and definite integrals\n第12週11/24,26\t\tSalas 5.4-5.6: Fundamental theorems of integral calculus;  Indefinite integrals\n第13週12/1,3\t\tSalas 5.7-5.9: Chain rule, u-substitution; Mean-value theorem for integrals\n第14週12/8,10\t\tLarson 5.1-5.3: The natural logarithmic functions; Inverse functions\n第15週12/15,17\t\tLarson 5.4-5.6: Exponential functions; Bases other than e; L'Hopital's rule\n第16週12/22,24\t\tLarson 5.7-5.8: Inverse trigonometric functions; Hyperbolic functions\n第17週\t\t\t期末考\n第18週\t\t\t教師彈性補充教學"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授與討論。"
+  },
+  {
+   "title": "評量方式",
+   "text": "小考 40％；期中考 25％；期末考 35％。\n註：缺考者，若有依學校規定請假，可在一星期內補考。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Calculus, R. Larson and B. Edwards, 11th Ed Metric Version\n2. Calculus: One and Several Variables, S.L. Salas, G.J. Etgen and E. Hille\n3.自編講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

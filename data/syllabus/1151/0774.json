@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0774",
+ "name": "國際企業管理",
+ "enName": "International Business Management",
+ "teacher": "張義杰",
+ "className": "東南亞碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "隨著時代的變遷，跨國商業活動愈來愈頻繁，全球性產業之發展也更加快速。本課程目標希望修課同學對國際企業所處環境有所知悉，並了解國際企業經營架構。本課程並透過企業個案討論方式，讓同學對於國際企業實務能有進一步的認識，以培養出同學國際管理視野。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "張義杰老師網頁：https://ycchangtw.wordpress.com/\n第1週 課程說明\n第2週 CH1全球化\n第3週 CH2政、經、法律制度與經濟發展\n第4週 CH3國家文化差異與比較\n第5週 CH4國際企業倫理、社會責任與永續性\n第6週 CH5 國際貿易與海外投資\n第7週 CH6 政府政策與國際貿易國際企業 個案(一)\n第8週 期中考\n第9週 CH7區域性經濟整合\n第10週 CH8全球外匯市場與金融制度\n第11週 CH9全球資本市場\n第12週 CH10國際企業策略與組織結構\n第13週 CH11海外市場進入策略與策略聯盟\n第14週 CH14全球行銷與研發國際化 個案(二)\n第15週 CH15全球人力資源管理\n第16週 期末考\n第17週 線上自主學習課程: 美國公司治理 安隆案 (https://youtu.be/7EpChLVOx4I?si=JGuGfBmRW0Qg_N4D)\n第18週 線上自主學習課程: 企業倫理 台灣史上最大工殤案 青春與血淚換來的經濟奇蹟 (https://youtu.be/MLdeVzvb7Fo?si=8e9e3iCcHLaLHVgM)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 課文講授\n2. 問題討論\n3. 個案研討"
+  },
+  {
+   "title": "評量方式",
+   "text": "20%：出席及課堂參與\n30%：期中考\n30%：期末考\n20%：個案作業(分組報告，3人一組)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.國際企業(Hill/International Business: Competing in the Global Marketplace 14e)／14版，許嘉文, 華泰文化(主要教材) https://eshop.hwatai.com.tw/SalePage/Index/10000527\n2.自編教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "瞭解產業管理的發展、議題與管理模式",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "瞭解東南亞知名企業的管理議題與管理模式",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

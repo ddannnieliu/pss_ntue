@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0956",
+ "name": "英語教學理論與實踐",
+ "enName": "English Language Teaching: Theory and Practice",
+ "teacher": "戴雅茗",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "The purpose of this course is to offer a comprehensive account of theories of\nlanguage and language teaching. The course also helps students to explore their\nown beliefs and practices in language teaching."
+  },
+  {
+   "title": "教材大綱",
+   "text": "(1) Teaching Methods\n(2) Learners and teachers\n(3) Language skills\n(4) Teaching Materials\n\n教學進度 Course Schedule\n9/7\t\tIntroduction; Language, Learning, and Teaching (B: C1)\n9/14\tJigsaw Reading: Second Language Acquisition (B: C2)\n9/21\tATC: Learning the spoken language (C: C3)\n9/28\tHoliday\n10/5\tATC: Learning words (C: C4)\n10/12\tATC: Learning grammar (C: C5)\n10/19\tATC: Learning literacy skills (C: C6)\n10/26\tHoliday\n11/2\tATC: Theme-based teaching and learning (C: C8)\n11/9\tSchool Visit (Classroom Observation)\n11/16\tTheory: Age and Language Development (B: C3)\n                Neurobiology of Language Learning (B: C4)\n                Issue (1) 12-year Compulsory Education (English Subject)\n                Issue (2) English Textbooks\n11/23\tTheory: Motivation, Identity, and Agency (B: C5)\n                Aptitude and Cognitive Differences (B: C6)\n                Issue (3) Remedial Programs\n                Issue (4) Differentiated Instruction\n11/30   Theory: Cognitive and Processing Approaches (B: C8)\n               Sociocultural Theory and Additional Language Learning (B: C9)\n               Issue (5) Technology Enhanced Language Learning\n               Issue (6) Use of Multimedia in Classroom Teaching\n12/7     Theory: Learner Language and Crosslinguistic Influences\n               Supplementary Readings\n\t\tIssue (7) Bilingual Education\n\t\tIssue (8) Interdisciplinary Teaching\n12/14\tEmergent Issues\n12/21\tTBA (Final Exam Week)\n12/28\tReflections Writing\n1/4          Theory-to-Practice Decision Lab"
+  },
+  {
+   "title": "實施方法",
+   "text": "(1) Lecture\n(2) Discussion\n(3) Presentation"
+  },
+  {
+   "title": "評量方式",
+   "text": "(1) Participation      10%\n(2) Presentation      40%\n(3) Reflections       20%\n(4) Trend Research   30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Cameron, L. (2001). Teaching Languages to Young Learners."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1525",
+ "name": "教育創新與評鑑的心理學研究",
+ "enName": "Research on Psychology of Educational Innovation and Evaluation",
+ "teacher": "張郁雯",
+ "className": "創評日碩(全)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "創新與評鑑的心理學基礎，課程之焦點為探討心理學相關文獻，以瞭解如何開發創新所須具備的核心能力，以及如何利用心理學知識，發展有效的評鑑工具以及評量創新之成效。雖然創新與評鑑可以廣泛的運用到不同的領域，然而，本門課以教育場域為主要的運用場域。修習本門課後，達成下述學習目標：\n\n認識創新須具備的基本能力之心理歷程\n理解動機、自律、人際互動之發展歷程\n運用學習科學研究成果，創新教育"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1課程簡介\n2失控的焦慮世代/脆弱的謬誤\n3教師管教權/親師溝通\n4意義感\n5使用AI與認知發展\n6. 死後數位分身\n7-8 AI在教學應用的實作 (配合彈性教學週)\n9正向心理學與正向教育\n10 24個性格優勢:基本結構與運用\n11社會情緒學習\n12 自主學習\n13 數位自我\n14 社群媒體與心理健康\n15 動機介入\n16 AI同理心研究\n17 幸災樂禍心理學\n18 期末報告+平台展示與分享"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授\n小組閱讀文獻分享與討論\n小組實作\n學生個別期末報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率與課堂參與\n小組閱讀文獻分享與討論\n小組實作\n學生個別期末報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "本門課之閱讀文獻將於第一次上課，參照學生學習興趣挑選後定稿。\n\n幸福課程-正向心理學。https://www.youtube.com/watch?v=K8qpn6kNfPc\n\nMartin Seligman (2011). 邁向圓滿：掌握幸福的科學方法&練習計畫\n\nBlackburn, B. (2011) 打造全自動學生。師德\n\nHulleman, C. & Baren , K.(2016). Motivation interventions in education. In L. Corno, E. M. Anderman (eds.). Handbook of Educational Psychology. Routledge, Taylor and Francis\n\nCorcoran, R. P., Cheung, A. C.K., Kim, E. Xie, Chen (2018). Effective universal school-based social and emotional learning programs for improving academic achievement. Educational Research Review, 25, 56-72"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育創新與評鑑理論的專業知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "以創新與評鑑知能探究教育相關議題及發展教育方案",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "以多元文化觀點從事創新與評鑑，並同時具備本土觀與國際觀",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

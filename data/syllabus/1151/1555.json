@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1555",
+ "name": "遊戲企畫",
+ "enName": "Game Planning",
+ "teacher": "俞齊山",
+ "className": "玩遊碩2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 個案研討, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "了解遊戲企劃的基本概念：學生將學習遊戲企劃的基本理論和方法。\n掌握遊戲設計的流程：了解從概念發想到最終實現的各個步驟。\n提升創意思維：培養學生的創意和創新能力，能夠獨立設計遊戲方案。\n實踐遊戲企劃能力：通過實際項目操作，讓學生能夠將所學知識應用於實際遊戲企劃中。\n了解行業趨勢：認識當前遊戲行業的發展趨勢和未來方向。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程簡介與遊戲企劃概述\n\n課程介紹\n遊戲企劃的基本概念\n遊戲企劃的重要性\n遊戲設計基礎\n\n遊戲類型和風格\n遊戲元素（故事、角色、關卡、系統）\n遊戲平衡與可玩性\n遊戲企劃書撰寫\n\n企劃書結構\n目標市場分析\n遊戲核心玩法描述\n項目計劃與預算\n遊戲開發流程\n\n項目管理與團隊合作\n迭代開發與測試\n發佈與運營\n遊戲市場與商業模式\n\n遊戲市場分析\n商業模式與收益模式\n遊戲的行銷策略\n實戰演練\n\n小組企劃實作\n案例分析與評估\n企劃書展示與反饋"
+  },
+  {
+   "title": "實施方法",
+   "text": "老師授課\n小組討論\n報告與討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中報告，佔總分30%。期末實作，佔總分30%。平時成績：出缺席情形，佔總分40%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "《The Art of Game Design: A Book of Lenses》by Jesse Schell\n《Game Design Workshop: A Playcentric Approach to Creating Innovative Games》by Tracy Fullerton\n《Rules of Play: Game Design Fundamentals》by Katie Salen and Eric Zimmerman"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與研發的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合研究與合作協調素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "擁有研發互動環境與產品的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0057",
+ "name": "臺灣文化史",
+ "enName": "Cultural History of Taiwan",
+ "teacher": "林信男(高森信男),翁智琦",
+ "className": "策展全英碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 行動研究, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG16 和平正義與有力的制度, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. Students will gain familiarity with the cultural history of Taiwan from multicultural and contemporary perspectives.\n\n2. Students will develop an understanding of research methodologies applicable to the study of Taiwanese cultural history."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Tentative syllabus (Note: The week with “*” will be on-line courses.)\n\n9 SEP / Introduction\n16 SEP / Field Trip 01: Xinzhuang Temple Street\n23 SEP / Guest Speaker 01: Formosa and the Age of Discovery: Taiwan under Dutch Colonial Rule in the 17th Century / by Dr. Terrence Yingtai Lai\n30 SEP / Spatial Culture in Taiwan I: People and the Natural Environment; Indigenous Communities, Traditional Settlements, and Township Development.*\n7 OCT / Spatial Culture in Taiwan II: Colonial Urban Planning, Postwar Modern Architecture, and Contemporary Spatial Culture in Taiwan’s Metropolitan Regions.*\n14 OCT / Religion in Taiwanese Society: Temple Architecture, Folklore, Religious Beliefs, Festivals, and the Role of Religion in Taiwanese Cultural History.*\n21 OCT / Social Movements and Artistic Engagement: An Introduction to Taiwan’s Social Movements and Democratization Process, and the Interaction between the Art World and Social Activism.*\n28 OCT / Midterm\n4 NOV / Gender Culture in Taiwanese Art and Society: Gender roles and identities in traditional Taiwanese society, and the history of LGBTQ representation in Taiwanese art and literature.*\n11 NOV / Guest Speaker\n18 NOV / Food and Taste: Taiwanese Cultural History at the Table—Food, Dining Culture, and the Cultural Values and Social Meanings Embedded in Taiwanese Cuisine.*\n25 NOV / Field Trip 03: Colonial Beitou\n2 DEC / Exhibition Visiting\n9 DEC / Field Trip 04: National Human Rights Museum\n16 DEC / Performance, Popular Music, Karaoke, and Mass Media: A Brief Cultural History of Public Entertainment in Modern and Contemporary Taiwan, and Its Interactions with the Arts, Society, and Politics.*\n23 DEC / Final exam"
+  },
+  {
+   "title": "實施方法",
+   "text": "This course provides an introduction to Taiwanese culture through the study of literature, visual arts, spatial culture, performance culture, and the cultural history of contemporary society.\n\nThe course is organized around a range of subjects, including different artistic disciplines (such as literature, visual arts, and film) as well as key cultural dimensions, including space, food, and gender. Through these topics, students will explore Taiwanese culture from multiple perspectives and analytical frameworks. The course emphasizes critical discussion and in-depth analysis of the diverse layers and complexities that shape Taiwan’s cultural development."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "References:\n\nM-C. Wu (editor) (2004) A History of Taiwan in Comics. Third Nature, Taipei.\nP. S. Tai (2007) The Concise History of Taiwan. Taiwan Historica, Taipei.\nN. Lin (ed.) (2020) A Taiwanese Literature Reader. Cambria Press, NY\nJ. Manthorpe (2008) Forbidden Nation: A History of Taiwan. St. Martin's Press: NY\nP. D. Barclay (2017) Outcasts of Empire: Japan's Rule on Taiwan's \"Savage Border,\" 1874-1945. University of California Press\nL. T. S. Ching (2001) Becoming Japanese: Colonial Taiwan and the Politics of Identity Formation. University of California Press\nG. Hong (2011) Taiwan Cinema: A Contested Nation on Screen. Palgrave Macmillan\nZ. Wu (2008) Orphan of Asia. Columbia University Press\nJ. Damm (2002) Homosexualität und Gesellschaft in Taiwan 1945 bis 1995. Freie Universität: Berlin\n青井 哲人 (2005) 植民地神社と帝国日本。吉川弘文館\n青井 哲人 (2004) 彰化一九〇六年―市区改正が都市を動かす (シリーズ・都市の血肉 )。編集出版組織体アセテート\n呂紹理（2011）展示臺灣：權力、空間與殖民統治的形象表述。麥田\n王德威（2009）臺灣：從文學看歷史。麥田\n洪郁如（2017）近代台灣女性史：日治時期新女性的誕生。國立臺灣大學出版中心"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能發展當代藝術與策展的思想與理論",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具備當代藝術思潮及藝術評論的深入知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能進行當代藝術及博物館學的學術研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能正確以專業語文理解及表達，進行作品或展覽分析、問題發掘及研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具創造思考、反省思辨與創新轉化的專業態度與能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "發展學生多元思考能力，培養具跨領域學習知能及人文關懷意識",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

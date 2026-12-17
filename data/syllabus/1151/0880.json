@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0880",
+ "name": "音樂教學法研究",
+ "enName": "Advance Methods and Approaches in Music Teaching",
+ "teacher": "許允麗",
+ "className": "音碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 創新, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知方面：\n  1.認識著名音樂教學法創立者的生平及其對音樂教育之貢獻。\n  2.瞭解著名音樂教學法的音樂教育思想。\n  3.瞭解著名音樂教學法教學法的教學素材、教學內容、教學原則及其應用方法。\n  4.瞭解分析著名音樂教學法教學之教學素材的方法。\n  5.能適當的使用著名音樂教學法的教學素材設計教學活動。\n二、技能方面：\n  能熟練的在教學中應用著名音樂教學法的教學工具。\n三、情意方面：\n  1.能學習著名音樂教學法創立者對音樂教育工作之熱忱。\n  2.能喜愛應用著名音樂教學法進行音樂教學活動。\n  3.能適當的運用著名音樂教學法進行音樂教學活動，使受教者樂於學習音樂。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.著名音樂教學法創立的生平及其對音樂教育之貢獻。\n2.著名音樂教學法的音樂教育思想。\n3.著名音樂教學法的教學素材、教學內容、教學原則及其應用方法。\n4.瞭解分析著名音樂教學法之教學素材的方法。\n5.著名音樂教學法的教學素材應用練習。\n6.著名音樂教學法教學活動之設計方法。\n7.實際應用著名音樂教學法進行音樂教學。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.教師講授與示範。\n2.指定閱讀討論。\n3.練習與指導。\n4.指定作業呈現。\n5.教學設計與演示。\n6.討論與建議。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.平時上課表現與指定作業：40％。\n2.指定教學說明：10﹪。\n3.教學演示：40﹪。\n4.出缺席：10﹪。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.李妲娜、修海林、尹愛青（2005）。奧爾夫音樂教育思想與實踐。上海：上海教育出版社。\n2.徐天輝（1992）。奧福音樂教學法。學習與成長，第二期，頁348-360。\n3.陳惠齡（2003）。快樂的小豆芽。臺北：光佑文化事業股份有限公司。\n4.威廉˙凱勒（Wilhelm Keller）著，金經言譯（2003）。「奧爾夫學校音樂教材」入門。上海：上海教育出版社。\n5.卡爾˙奧爾夫（、古尼爾特˙凱特曼著，廖乃雄譯（2004）。為兒童的音樂—奧爾夫「學校音樂教材」精選。上海：上海教育出版社。\n6.P. Carder. (Ed.)(1990): The eclectic curriculum in American music education. Reston: Menc.\n7.J. Frazee & K. Kreuter (1987): Discovering Orff-A curriculum for music education. New York:\n  Schoot Music Corporation.\n8.C. R. Hoffer & M. L. Hoffer (1976): Basic musicianship for Classroom teachers. Belmont: Wadsworth\n  publishing company.\n9.P. Irwin & J. Nelson (1986): The teacher, the child, and music. Belmont: Wadsworth publishing\n  company.\n10.V. H. Mead (1994): Dalcroze eurhythmics in todays music classroom. New York: Schoot Music\n   Corporation.\n11.D. T. McDonald & G. M. Simons (1989): Musical growth and development. New York: Schirmer Books.\n12.R. E. Nye & V. T. Nye (1985): Music in the elementary school. New Jersey: Prentice-Hall."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

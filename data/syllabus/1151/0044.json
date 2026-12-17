@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0044",
+ "name": "國小數學教育文獻閱讀與批判",
+ "enName": "Critical Literature Reading for Elementary Mathematics",
+ "teacher": "陳玟樺",
+ "className": "數資系數教在職一二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.   Course Description\n    This course is aimed to support graduate students in identifying appropriate research topics by reading and discussing theories and practices of mathematics education.\n2.   Course Objectives\n    Be able to understand important issues related to theories and practices of mathematics education (cognitive domain).\n    Be able to analyze and critique research in theories and practices of mathematics education (psychomotor domain).\n    Be able to develop enthusiasm and interest in exploring topics in theories and practices of mathematics education (affective domain)."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Reys, B. J. (2010). Mathematics curriculum issues, trends, and future direction. Reston, VA: NTCM"
+  },
+  {
+   "title": "實施方法",
+   "text": "W\tDate\tTopic\n1 0909\t   Introduction: Course outline, learning framework, and grouping\n2 0916\t  主題：建構式數學之成或敗？多元觀點\nReading:\n- 周祝瑛（2003）。誰捉弄了臺灣教改？。心理。「建構式數學下的白老鼠」。\n- 張素宜（2009）。一位課程總召集人的心路歷程：黃敏晃口述八十二年版國小數學課程發展。國北數資所。\n- 陳玟樺（2023）。芬蘭與臺灣的數學課程改革之研究1960年至2021年。台灣教育研究期刊，4（1），223-254。\n- 其他觀點\n3-4  0923~0930\t1.  Reading: Makar, K. (2024). Primary teachers’ early and retrospective instructional vision of mathematical inquiry. J Educ Change 25, 173–196.\n5-6\t1007~1014   2. Reading: Nguyen, D. T., & Pham, Q. V. (2025). The evolving landscape of Al integration in mathematics education: A systematic review of trends (2015-2025). EURASIA Journal of Mathematics, Science and Technology Education, 21(10), Article em2714.\n7-8  1021~1028\tMidterm-term exam week (self-directed learning)\n9   \t1104  Critical Literature Reading for Elementary Mathematics 1\n10\t1111  Critical Literature Reading for Elementary Mathematics 2\n11\t1118  Seminar or workshop\n12\t1125  Critical Literature Reading for Elementary Mathematics 3\n13\t1202  Critical Literature Reading for Elementary Mathematics 4\n14\t1209  Critical Literature Reading for Elementary Mathematics 5\n15\t1216  期末反思/研究論文撰寫分享與討論: I\n16\t1223  期末反思/研究論文撰寫分享與討論: II  Final-term exam week (self-directed learning)\n17-18  Self-reflection and Feedback\n---------------\nThrough pre-class previews, literature exploration, discussion, practice, reports, etc.\n*若有線上會議，連結如下: https://meet.google.com/fkn-gpvw-isc"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\tClass participation: 30%\n2.\tTasks: 70%\n** Everyone is responsible for being aware of his/her attendance status in class and making responsible decisions about attending all classes regularly. The student should monitor his/her attendance and obtain and make-up class work missed due to absences. Everyone should be responsible for his/her study."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Reys, B. J. (2010). Mathematics curriculum issues, trends, and future direction. Reston, VA: NTCM\n *請遵守智慧財產權覬念，不得非法影印。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學學科與數學教育學科的專業知識及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究和分析數學及數學教育問題及論文的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

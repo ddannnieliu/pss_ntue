@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0701",
+ "name": "性別教育專題研究",
+ "enName": "Seminar on Gender Education",
+ "teacher": "郭葉珍",
+ "className": "夜-幼碩專班一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程擬透過性別平等相關法令的介紹及性別教育議題的探索與實作，帶領學生了解如何於幼兒園及家庭中實施性別教育，藉以建構性別平等的友善社會。主要學習目標包括：\n1. 培養學生的性別意識。\n2. 學生瞭解性別教育的理論與實務。\n3. 是培養學生性別教育專題研究的能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程介紹\n性別教育的重要性\n性/別的建構\n\t影片: 女子漢的顛倒性世界\n\t教師自編講義\n\tPaechter, C. (2006). Masculine femininities/feminine masculinities: Power, identities and gender. Gender and education, 18(3), 253-263.\n\n性/別的複製\n\t教師自編講義\n\tWest, C., & Zimmerman, D. H. (1987). Doing gender. Gender & society, 1(2), 125-151.\n\n家庭與性別刻板印象\n教師自編講義\n\tFreeman, N. K. (2007). Preschoolers’ perceptions of gender appropriate toys and their parents’ beliefs about genderized behaviors: Miscommunication, mixed messages, or hidden truths?. Early Childhood Education Journal, 34(5), 357-366.\n\n幼兒性教育\n\t影片:青春水漾\n\t教師自編講義\n\tJones, T. M. (2011). Saving rhetorical children: Sexuality education discourses from conservative to post-modern. Sex Education, 11(4), 369-387.\n\tGeasler, M. J., Dannison, L. L., & Edlund, C. J. (1995). Sexuality education of young children: Parental concerns. Family Relations, 184-188.\n\n多元的性別特質\n\t教師自編講義\n\tBlaise, M., & Taylor, A. (2012). Using queer theory to rethink gender equity in early childhood education. YC Young Children, 67(1), 88-96\n\tRobinson, K. H. (2005). 'Queerying'Gender: Heteronormativity in Early Childhood Education. Australian Journal of Early Childhood, 30(2), 19.\n\n多元家庭\n\t教師自編講義\n\tRobson, R. (2000). Our Children: Kids of Queer Parents and Kids Who Are Queer: Looking at Sexual Minority Rights From a Different Perspective. Alb. L. Rev., 64, 915.\n\t桌遊: 扮家家遊\n\n台灣性別平等教育的發展與現況\n\t教師自編講義\n性別平等教育白皮書\n\tKuo, Yeh-chen (in press). The Practice of Gender Equity Education in Taiwan. Journal of Modern Education Review.\n\n幼兒園性別平等教育實施\n\t「幼稚園性別平等教育參考教材」\n\t性別平等教育季刊第57期 幼稚園與小學性別平等教育的實踐\n\n期末報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授\n參訪\n指定閱讀與報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "指定閱讀 30%\n每週省思 30%\n期末報告（口頭與書面）30%\n平時成績 10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教科書：\n\t教師自編講義(含性別平等教育法及英文指定閱讀期刊)\n\t白秀玲與柯淑敏（2007）。兩性關係與性別教育。台北：心理。\n\t性／別教育通訊 (http://sex.ncu.edu.tw/publication/education/education.htm)\n\t性／別校園 (http://sex.ncu.edu.tw/course/young/school/school.html)\n\t進步的性教育 (http://sex.ncu.edu.tw/course/young/progressive_sexedu/index.html)\n\t幼稚園性別平等教育參考教材 (www.ssvs.tp.edu.tw/ezfiles/0/1000/img/12/2-8-7-5-3-6.pdf )\n參考書：\n\t幼稚園教學資源 - 教育部性別平等教育全球資訊網 (https://www.gender.edu.tw/study/index_kid.asp)\n\t性別平等教育輔導群網頁「課程綱要/能力指標」的「資源搜尋」(http://genderedu.moe.edu.tw/app/ability.php)\n\t李銀河（2004）。兩性關係。台北：五南。\n\t劉秀娟（1998）。兩性關係與教育。台北：揚智\n\t劉夢雲 (2008)。幼兒性教育 (譯)。台中:華騰"
+  }
+ ],
+ "core": [
+  {
+   "competency": "應用與轉化專業知識，以規劃與評估專業方案。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "進行獨立或合作性研究。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "善盡社會責任，實踐改革，積極促進永續發展。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "信守專業與學術倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

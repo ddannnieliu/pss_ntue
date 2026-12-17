@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "1240",
+ "name": "大鍵琴(副) (一上)",
+ "enName": "Harpsichord",
+ "teacher": "須藤真地子",
+ "className": "音一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 人文關懷課程, 自主學習, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程的目標是全面地學習大鍵琴相關主題。獲得大鍵琴的基本演奏技巧，以及從歷史的角度再現各個時期和地區的大鍵琴音樂所需的風格。另外，透過歷史文獻的閱讀及探討讓學生們學習古樂演奏法及大鍵琴歷史。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程進度：\n第1-2堂課：習慣於大鍵琴的聲音與觸鍵。\n教材：François Couperin: Preludes (from ‘L'Art de toucher le clavecin’), Johann Sebastian Bach: Praeambulum in C major BWV924, Application BWV994\n第3-5堂課：17世紀前期的音樂記譜方法及不同調律法。\n教材：Jan Pieterszoon Sweelinck, Girolamo Frescobaldi, Johann Jakob Froberger等作曲家的作品\n第6-8堂課：17世紀後期的Unmeasured Prelude及數字低音。\n教材：Louis Couperin, Jean-Henri d'Anglebert等作曲家的作品\n第9-13堂課：給Johann Sebastian Bach影響的音樂與作曲家及晚期巴洛克時期的音樂作品。\n教材：Johann Sebastian Bach, Johann Kuhnau, Georg Böhm, Georg Friedrich Händel, Domenico Scarlatti等作曲家的作品\n第14-15堂課：Carl Philipp Emanuel Bach的文獻及他的音樂作品\n教材：C. P. E. Bach: 6 Keyboard Sonatas, Wq.63等\n第16堂課: 期末考試\n\n＊考試内容：\n大1：\n第一學期：準備大約10分鐘的曲目 (要包含17世紀的作品或Domenico Scarlatti的作品)"
+  },
+  {
+   "title": "實施方法",
+   "text": "老師根據學生進度跟興趣給作業。另外，每位學生還自選曲目。"
+  },
+  {
+   "title": "評量方式",
+   "text": "根據學生的出缺席（不可超過三次無故缺席）、平時課堂表現以及期末考試來評分。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

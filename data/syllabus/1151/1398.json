@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1398",
+ "name": "初階法文(一)",
+ "enName": "Basic French I",
+ "teacher": "袁華鴻",
+ "className": "全校大一通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程目標即認識法文字母與發音規則，透過教材中的基本生活對話，學習基礎法語對話。從初學法語時，就清楚掌握法語發音以及語法的原則。冀養成學生能夠記憶動詞變化以期能自然而然以法語表達日常生活用語，與人溝通。教材提供符合真實生活語境的表達方式，並且使學生了解法語文化概念。\n上課亦會要求學生以小考方式使學生掌握學習要點。\nThe goal of this course is to become familiar with the French alphabet and pronunciation rules. Through basic daily-life dialogues in the teaching materials, students will learn fundamental conversational French. From the very beginning, learners will clearly grasp the principles of French pronunciation and grammar. The course aims to help students memorize verb conjugations so that they can naturally express everyday phrases in French and communicate with others. The materials provide expressions suited to real-life contexts and help students understand concepts of French culture.\nIn class, students will also be given short quizzes to ensure they grasp the key learning points.\n1.\t認識法語的字母\nLearn the French alphabet\n2.\t基礎發音規則講解\nExplanation of basic pronunciation rules\n3.\t學習基礎生活會話表達\nLearn basic everyday conversational expressions\n4.\t法語語法（含動詞變化規則、語法模式等）\nFrench grammar (including verb conjugation rules and grammatical patterns)"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1\tLa phonétique française (法語語音)\nÉpeler son nom, l’alphabet (拼寫自己的名字，法文字母)\n2\tLa phonétique française (法語語音)\nFaire connaissance, dire la nationalité (認識新朋友，國籍形容詞)\n3\tLa phonétique française (法語語音)\nConnaître les noms du pays (認識國家名), identifier un nombre, compter (辨識數字，算數)\n4\tDossier 1 L1 Saluer et se présenter (打招呼及自我介紹)\n5   L1 Saluer et se présenter (打招呼及自我介紹)\n6\tL 2  Demander des informations (詢問資訊)\n7   L 2  Demander des informations (詢問資訊)\n8\tL2 Questionner sur l'identité (詢問身分)\n9\tMidterm exam期中考\n10  檢討期中考卷\n11\tL2 Comprendre/Dire des coordonnées (理解/說出地址)\n12\tL2 Comprendre/Dire des coordonnées (理解/說出地址)\n13\tL3 Donner des informations personnelles (表達個人資訊)\n14\tL3 Donner des informations personnelles (表達個人資訊)\n15\tL3 Donner des informations personnelles (表達個人資訊)\n16  Final exam期末考\n17\t檢討期末考卷\n18  Learn a French song"
+  },
+  {
+   "title": "實施方法",
+   "text": "教師講解，上課過程中，學生會實際發音與練習新學到的表達用法。每週會有固定小考。\nInstruction is conducted through teacher explanations and guided practice. During class, students will actively practice pronunciation and apply newly learned expressions in context. Weekly quizzes are administered to reinforce learning and assess progress."
+  },
+  {
+   "title": "評量方式",
+   "text": "平時成績 30%，期中考成績 30%，期末考成績40%\nClass performance and participation: 30%\nMidterm examination: 30%\nFinal examination: 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1 Alter ego + 1 : méthode de français A1, Catherine Hugot, Paris, 2012, 9782011558107, Hachette\n2 Mon alter ego : méthode de français A1, Catherine Hugot, Paris, 2023, 9782017230618, Hachette"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

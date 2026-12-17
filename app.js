@@ -25,7 +25,6 @@ let selectedTimeSlots = new Set();
 let isTimeFilterActive = false;
 
 const SESSION_TIMEOUT = 604800000; 
-// 移除 syllabus，回歸乾淨欄位
 const COL = { SEM: 0, ID: 1, NAME: 2, TYPE: 4, CATEGORY: 5, CLASS: 6, DEPT: 7, SYS: 8, TEACHER: 9, TIME: 10, ROOM: 11, CREDIT: 12, NOTE: 20 };
 const PERIODS = ["OM", "01", "02", "03", "04", "ON", "05", "06", "07", "08", "OE", "09", "10", "11", "12"];
 const PERIOD_MAP = { "OM": "07:10-08:00", "01": "08:10-09:00", "02": "09:10-10:00", "03": "10:10-11:00", "04": "11:10-12:00", "ON": "12:10-13:20", "05": "13:30-14:20", "06": "14:30-15:20", "07": "15:30-16:20", "08": "16:30-17:20", "OE": "17:30-18:20", "09": "18:30-19:15", "10": "19:15-20:00", "11": "20:10-20:55", "12": "20:55-21:40" };
@@ -601,27 +600,72 @@ function renderTimetableGrid() {
 }
 
 function showCourseDetails(id) {
-  const c = mySchedule.find(x => String(x.id) === String(id)); if(!c) return; const r = c.fullData;
+  const c = mySchedule.find(x => String(x.id) === String(id)); if (!c) return; const r = c.fullData;
+  const id4 = String(r[COL.ID]).padStart(4, '0');
   document.getElementById("modalCourseTitle").innerText = r[COL.NAME];
-  
-  let html = `<tr><th width="30%">學期</th><td>${r[COL.SEM]}</td></tr>
-              <tr><th>代碼</th><td><span class="code-chip">${String(r[COL.ID]).padStart(4,'0')}${copyBtnHtml(String(r[COL.ID]).padStart(4,'0'), '複製課程代碼')}</span></td></tr>
-              <tr><th>教師</th><td>${r[COL.TEACHER]}</td></tr>
-              <tr><th>班級</th><td>${r[COL.CLASS]}</td></tr>
-              <tr><th>選別</th><td>${r[COL.TYPE]}</td></tr>
-              <tr><th>修別</th><td>${r[COL.CATEGORY]}</td></tr>
-              <tr><th>時間</th><td>${r[COL.TIME]}</td></tr>
-              <tr><th>教室</th><td>${r[COL.ROOM]}</td></tr>
-              <tr><th>學分</th><td>${r[COL.CREDIT]}</td></tr>
-              <tr><th>備註</th><td class="text-danger">${r[COL.NOTE] || ""}</td></tr>`;
-  
-  document.getElementById("modalBody").innerHTML = html;
-  const syl = syllabusUrl(r), sys = linkConfig().system;
-  document.getElementById("courseModalFoot").innerHTML =
-    (syl ? `<a class="btn btn-sm btn-primary" href="${escapeHtml(syl)}" target="_blank" rel="noopener"><i class="bi bi-journal-richtext"></i> 查看課程大綱</a>` : '') +
-    (sys ? `<a class="btn btn-sm btn-soft" href="${escapeHtml(sys)}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> 校務系統</a>` : '');
-  document.getElementById("courseModalFoot").hidden = !syl && !sys;
+  const fact = (k, v, cls = '') => `<div class="fact${cls}"><dt>${k}</dt><dd>${v}</dd></div>`;
+  document.getElementById("modalBody").innerHTML =
+    fact('代碼', `<span class="code-chip">${id4}${copyBtnHtml(id4, '複製課程代碼')}</span>`) +
+    fact('教師', escapeHtml(r[COL.TEACHER] || '—')) +
+    fact('學分', escapeHtml(r[COL.CREDIT] ?? '—')) +
+    fact('時間', escapeHtml(r[COL.TIME] || '—')) +
+    fact('教室', escapeHtml(r[COL.ROOM] || '—')) +
+    fact('班級', escapeHtml(r[COL.CLASS] || '—')) +
+    fact('選別', escapeHtml(r[COL.TYPE] || '—')) +
+    fact('修別', escapeHtml(r[COL.CATEGORY] || '—')) +
+    (r[COL.NOTE] ? fact('備註', escapeHtml(r[COL.NOTE]), ' wide is-note') : '');
+
+  const sys = linkConfig().system;
+  const foot = document.getElementById("courseModalFoot");
+  foot.innerHTML = sys ? `<a class="btn btn-sm btn-soft" href="${escapeHtml(sys)}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> 校務系統</a>` : '';
+  foot.hidden = !sys;
+
+  renderSyllabus(r[COL.SEM], id4);
   courseModal.show();
+}
+
+// ===== 課程大綱（由 GitHub Action 定期從 iNTUE 公開課表抓取，存於 data/syllabus/<學期>/<代碼>.json） =====
+const syllabusCache = new Map();
+function loadSyllabus(sem, id4) {
+  const key = `${sem}/${id4}`;
+  if (!syllabusCache.has(key)) {
+    const p = fetch(`data/syllabus/${encodeURIComponent(sem)}/${encodeURIComponent(id4)}.json`, { cache: 'no-cache' })
+      .then(res => res.ok ? res.json() : null).catch(() => null);
+    syllabusCache.set(key, p);
+  }
+  return syllabusCache.get(key);
+}
+const SYL_ICONS = { '教學目標': 'bi-bullseye', '教材大綱': 'bi-list-ol', '實施方法': 'bi-easel', '評量方式': 'bi-clipboard-check', '參考資料': 'bi-book', '課程性質': 'bi-tags', 'SDGs連結': 'bi-globe2', 'UCAN共通職能養成': 'bi-person-gear' };
+const SYL_TAGS = ['課程性質', 'SDGs連結', 'UCAN共通職能養成'];
+const SYL_OPEN = ['教學目標', '評量方式'];
+async function renderSyllabus(rawSem, id4) {
+  const box = document.getElementById('syllabusBox');
+  const sem = String(rawSem || '').replace('-', '');
+  box.dataset.key = `${sem}/${id4}`;
+  box.innerHTML = `<div class="syl-head"><i class="bi bi-journal-richtext"></i> 課程大綱</div>
+    <div class="syl-skel"><span></span><span></span><span></span></div>`;
+  const data = await loadSyllabus(sem, id4);
+  if (box.dataset.key !== `${sem}/${id4}`) return;   // 使用者已切換到別門課
+  if (!data || !(data.sections || []).length && !(data.core || []).length) {
+    box.innerHTML = `<div class="syl-head"><i class="bi bi-journal-richtext"></i> 課程大綱</div>
+      <div class="syl-empty">目前還沒有這門課的大綱。<br>可能是老師尚未上傳，或學校還沒公布本學期課程，資料每天自動更新。</div>`;
+    return;
+  }
+  const baseTitle = t => t.replace(/\s*【.*】\s*$/, '');
+  const tags = (data.sections || []).filter(s => SYL_TAGS.includes(baseTitle(s.title)));
+  const main = (data.sections || []).filter(s => !SYL_TAGS.includes(baseTitle(s.title)));
+  const tagHtml = tags.map(s => `<div class="syl-tagrow"><span class="syl-taglabel">${escapeHtml(baseTitle(s.title))}</span>${
+    s.text.split(/[,，、]\s*/).filter(Boolean).map(t => `<span class="syl-tag">${escapeHtml(t)}</span>`).join('')}</div>`).join('');
+  const core = (data.core || []).length
+    ? `<details class="syl-sec"><summary><i class="bi bi-stars"></i> 課程核心能力<span class="syl-count">${data.core.length}</span></summary><ul class="syl-core">${
+        data.core.map(c => `<li>${escapeHtml(c.competency)}${c.type ? `<small>${escapeHtml(c.type)}</small>` : ''}</li>`).join('')}</ul></details>` : '';
+  const secs = main.map(s => {
+    const t = baseTitle(s.title), extra = s.title.slice(t.length).trim();
+    return `<details class="syl-sec"${SYL_OPEN.includes(t) ? ' open' : ''}><summary><i class="bi ${SYL_ICONS[t] || 'bi-file-text'}"></i> ${escapeHtml(t)}</summary>
+      ${extra ? `<div class="syl-note">${escapeHtml(extra)}</div>` : ''}<div class="syl-text">${escapeHtml(s.text)}</div></details>`;
+  }).join('');
+  box.innerHTML = `<div class="syl-head"><i class="bi bi-journal-richtext"></i> 課程大綱<span class="syl-src">資料來源：iNTUE 公開課表查詢</span></div>
+    ${tagHtml ? `<div class="syl-tags">${tagHtml}</div>` : ''}${secs}${core}`;
 }
 
 // ===== 學分試算（直接顯示在課表上方，隨課表即時更新） =====
@@ -755,16 +799,13 @@ function initSidebarFit() {
 // ===================================================================
 // 學校系統連結（可在後台 Setup 表覆寫，不必改程式）
 //   SchoolSystemUrl：校務系統入口
-//   SyllabusUrl    ：課程大綱網址樣板，可用 {sem} {year} {term} {id} {id4}
 // ===================================================================
 const DEFAULT_LINKS = {
-  system: "https://nsa.ntue.edu.tw/",
-  syllabus: ""
+  system: "https://nsa.ntue.edu.tw/"
 };
 function linkConfig() {
   return {
-    system: String(setupData['SchoolSystemUrl'] || DEFAULT_LINKS.system).trim(),
-    syllabus: String(setupData['SyllabusUrl'] || DEFAULT_LINKS.syllabus).trim()
+    system: String(setupData['SchoolSystemUrl'] || DEFAULT_LINKS.system).trim()
   };
 }
 function applyLinks() {
@@ -772,18 +813,6 @@ function applyLinks() {
   document.querySelectorAll('[data-link="system"]').forEach(a => {
     a.href = system; a.hidden = !system;
   });
-}
-function syllabusUrl(row) {
-  const tpl = linkConfig().syllabus;
-  if (!tpl || !row) return "";
-  const sem = String(row[COL.SEM] || "").replace('-', '');
-  const m = sem.match(/^(\d{2,3})(\d)$/) || [];
-  const id = String(row[COL.ID] || "");
-  return tpl.replace(/\{sem\}/g, encodeURIComponent(sem))
-            .replace(/\{year\}/g, encodeURIComponent(m[1] || ""))
-            .replace(/\{term\}/g, encodeURIComponent(m[2] || ""))
-            .replace(/\{id4\}/g, encodeURIComponent(id.padStart(4, '0')))
-            .replace(/\{id\}/g, encodeURIComponent(id));
 }
 
 // ===================================================================

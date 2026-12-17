@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0145",
+ "name": "設計概論",
+ "enName": "Introduction to Design",
+ "teacher": "盧姝如",
+ "className": "數位一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 個案研討"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "強化學生對設計理論的認識及理解，使學生了解設計進而在設計上求發展。透過多樣的設計基礎概念與定義，了解設計的源由，進而自主的發展更寬廣的設計概念。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "■ 設計基本概念\n■ 新設計概觀念與設計素養\n■ 當代設計\n■ 設計展演參訪\n■ 專題設計\n■ 設計思考\n■ Alessi / Philips / Frog / Droog Design\n■ Sony / Swatch / Nike / Apple / Dyson / Nokia\n■ 美術工藝運動\n■ 工業設計運動之父 ─ 包浩斯\n■ 新藝術Art Nouveau\n■ 裝飾藝術Art Deco\n■ 荷蘭風格派De Stijl\n■ 北歐現代風格Scandianavia Style\n■ 國際風格International Style\n■ 普普藝術Pop Art\n■ 後現代主義風格Postmodernism\n■ 極簡設計\n■ Alchimia / Memphsis\n■ 彈性課程：展覽參觀與心得撰寫 I\n■ 彈性課程：展覽參觀與心得撰寫 II"
+  },
+  {
+   "title": "實施方法",
+   "text": "■課程教學\n■展演參訪\n■個案討論\n■專題報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "■平時成績：50%\n■期中報告：20%\n■期末考試：30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "自編教材\n林崇宏 (2018) . 設計概論. 新設計理論與基礎的思考方法. 台北：全華\n林銘煌 (2018)．設計史與設計思潮．台北： 全華\nTim Brown著，吳莉君譯．(2012)．設計思考改造世界．台北：聯經\n朱和平．(2012)．現代設計史．台北：五南\nJOHN GHRIS JONES著，張建成譯．(1994)．設計方法．台北：六合"
+  }
+ ],
+ "core": [
+  {
+   "competency": "擁有關懷利他且具國際觀的視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養美學賞析與創新思維的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

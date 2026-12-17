@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0826",
+ "name": "生物化學",
+ "enName": "Biochemistry",
+ "teacher": "梅惠卿",
+ "className": "自二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程涵蓋生物體内大、小分子，如醣類、蛋白質、脂肪之生化反應，其內容分為細胞成份之結構與動力學、中間代謝等部分，期使學生對分子結構及其作用機制有基本的認知，進而了解代謝途徑與能量合成的關聯性，對生物的生命現象及調控有一定程度的理解，為生化科技相關專業知識奠定學習基礎。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Protein structure\n2. Methods in protein biochemistry\n3. Protein funtion\n4. Enzymes mechanisms\n5. Glycolysis: a paradigm of metabolic regulation\n6. The citrate cycle\n7. Oxidative phosphorylation\n   Mid-term examination\n8. Carbohydrate structure and function\n9. Carbohydrate metabolism\n10. Lipid structure and function\n11. Lipid metabolism\n12. Amino acid metabolism\n13. Cell signaling system\n   Final-term examination"
+  },
+  {
+   "title": "實施方法",
+   "text": "以課堂講解授課方式、課程相關影片為主。"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課態度   10%\n平時考試及作業   20%\n期中考試   35%\n期末考試   35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Roger L. Miesfeld and Megan M. McEvoy, Biochemistry. 2017\n2. Dean R. Appling, Spencer J. Anthony-Cahill, and Christopher K. Mathews, Biochemistry, Concepts and Connections. 2016"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

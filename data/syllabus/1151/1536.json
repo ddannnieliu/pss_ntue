@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1536",
+ "name": "人力資源理論與實務專題",
+ "enName": "Human Resource Management and Practice",
+ "teacher": "陳仁惠",
+ "className": "文碩班1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG12 負責任的消費與生產"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程主要引導同學暸解人力資源管理與組織行為理論之重要課題，掌握人力資源管理核心架構與整合邏輯，進而引領同學對於現今策略性人力資源管理領域重要研究課題與實務案例有深入理解與思考，以及有效運用現代人力資源管理實務操作。本課程首先講解人力資源管理意涵與理論觀點、管理流程與工作分析，以及人力資源內外部環境特性，其次將分別探討人員招募、甄選、培育及離職管理等課題，再深入探究績效評估、教育訓練、職涯發展等人力資源發展領域，最後則探討組織內部治理及國際化挑戰。本課程亦將引領同學參閱新興人力資源管理熱門研究領域選讀文章，並於課堂中補充本土與跨國企業策略性人力資源管理案例以加強學習效果，以期同學對人力資源管理實務運作有更具體理解。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.指定用書：人力資源管理－理論與實務(四版)，吳秉恩等著，台北：華泰文化，2017年。\n2.參考書籍：\n(1).高階人力資源管理－分享式觀點(初版)，吳秉恩著，台北：華泰文化，2012年。\n(2).人力資源管理的12堂課(四版)，李誠等著，台北：天下文化，2012年。\n3.課程大綱：\n(1).課程介紹－人力資源管理導論\n(2).人力資源管理功能與理論意涵\n(3).人力資源管理之內外在環境分析\n(4).策略性人力資源管理\n(5).企業發展與人力資源規劃\n(6).工作分析與人力招募活動\n(7).人力甄選與測試面談作業\n(8).企業員工訓練與才能發展\n(9).員工績效評估與績效管理\n(10).員工職涯發展與職涯管理\n(11).有效薪資設計與薪資管理\n(12).激勵制度設計與實務運作\n(13).員工福利計畫與服務措施\n(14).企業倫理與職業倫理議題\n(15).企業勞資關係與爭議處理\n(16).人力資源管理之未來發展"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.課堂講授\n2.個案討論\n3.專題報告\n註：本學期將視教學課題內容之需要，適度提供重要期刊文章或專題報導資料給予同學閱讀與討論。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.平時成績（含出、缺席、作業）：30%\n2.期中報告：30%\n3.期末報告：40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Berman S. L., Down, J. and Hill, C. W. L. (2002), “Tacit Knowledge as a Source of Competitive Advantage in the National Basketball Association,” Academy of Management Journal, 45(1), 13-31.\n2. Chang, H., Chi, N. and Chuang, A. (2010), “Exploring the Moderating roles of Perceived Person-Job Fit and Person-Organization Fit on the Relationship between Training Investment and Knowledge Workers’ Turnover Intentions,” Applied Psychology, 59(4), 566-593.\n3. Chi N., Chung, Y. and Tsai, W. (2011), “How Do Happy Leader Enhance Team Success? The Mediating Roles of Transformational Leadership, Group Affective Tone, and Team Processes,” Journal of Applied Social Psychology, 41(6), 1421-1454.\n4. Edmondson A. C., Bohmer, R. M. and Pisano, G. P. (2001), “Disrupted Routines: Team Learning and New Technology Implementation in Hospitals,” Administrative Science Quarterly, 46(4), 685-716.\n5. Gilbert, C. G. (2005), “Unbundling the Structure of Inertia: Resource Versus Routine Rigidity,” Academy of Management Journal, 48(5), 741-763.\n6. Tsai, W. (2002), “Social Structure of “Coopetition” Within a Multiunit Organization: Coordination, Competition, and Intraorganizational Knowledge Sharing,” Organization Science, 13(2), 179-190.\n7. 李俊賢、許惠媚、黃芳銘(2013)，「知覺屈就(高才低就、才非所用)與轉職行為之研究」，人力資源管理學報，第13卷第2期，頁45-72。\n8. 劉莉玲、蔡美賢、林詩偉(2003)，「外派回任人員信任關係與組織公民行為關係之研究」，國防管理學報，第29卷第2期，頁71-95。\n9. 蔡維奇、楊文芬、林正偉(2009)，「面試官行為、企業雇用形象對應徵者工作選擇意圖的影響」，臺大管理論叢，第19卷第2期，頁295-320。\n10. 羅新覺、戚樹誠(2004)，「組織成員的親信原委知覺與親信評價之關係」，人力資源管理學報，第4卷第4期，頁73-84。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "多元文化與社會研究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "企業管理觀念知識與技術能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "企業產業經營模式與市場調查能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

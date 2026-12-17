@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1273",
+ "name": "雲端運算",
+ "enName": "Cloud Computing",
+ "teacher": "劉遠楨",
+ "className": "博士班教傳組博一博二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "了解進階的雲端架構與運算法，為將來應用奠定基礎"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、線上教學網址：https://meet.google.com/xmk-zayd-gjc\n二、授課大綱：\n1.雲端運算概論\n2.Python語言簡介\n3.雲端AI演算法與實作\n4.雲端AI LSTM演算法與實作\n5.論文導讀"
+  },
+  {
+   "title": "實施方法",
+   "text": "上課、討論、實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "討論 80%\n報告 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教師自製教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "課程與教學、教育科技發展的國際觀與本土觀",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "運用研究方法以改善教育問題之能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備學術研究能力",
+   "type": "系級核心能力"
+  }
+ ]
+}

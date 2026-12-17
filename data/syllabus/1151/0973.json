@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0973",
+ "name": "英美經典散文選讀",
+ "enName": "Classic British and American Essays",
+ "teacher": "陳嘉煥",
+ "className": "兒英夜碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程之教學目標有四：（一）培養學生閱讀與分析經典長篇英美散文之能力、（二）提升學生整體英文寫作之能力、（三）開拓學生國際視野，提升學生人文素養、（四）結合學生豐富西洋文學知識、進而培養學生進行雙語教材編譯之能力。\n    本課程所選讀之英文散文將涵蓋十七世紀至廿世紀重要英美散文名家之作品，作品內容包含批評社會亂象、倡議女性教育、疾呼童工問題、諷刺族群歧視、感念偉人離世、以及抒發個人情感等等之著名散文。授課者期待每一位同學在閱讀與研究各篇散文之時，不僅能學習散文名家各種論述技巧與手法，更能對每一篇散文所傳遞的社會關懷有深刻的體認與反思。\n\nThis course is designed to achieve four principal objectives: (1) to cultivate students’ ability to read, interpret, and critically analyze canonical works of extended British and American prose; (2) to strengthen students’ overall proficiency in academic and expository English writing; (3) to broaden students’ international perspectives and enhance their humanistic literacy; and (4) to consolidate students’ knowledge of Western literature while developing their competence in the compilation, adaptation, and translation of bilingual instructional materials.\n\nThe course readings comprise representative works by major British and American prose writers from the seventeenth through the twentieth centuries. The selected texts address a wide range of significant social, cultural, and personal concerns, including critiques of social problems, advocacy of women’s education, condemnation of child labor, satire of racial and ethnic discrimination, commemorative reflections on the deaths of distinguished individuals, and expressions of personal thought and emotion.\n\nThrough sustained reading, close textual analysis, discussion, and critical inquiry, students are expected not only to acquire a comprehensive understanding of the rhetorical strategies, argumentative structures, and stylistic techniques employed by major prose writers, but also to develop a heightened awareness of the historical, ethical, and social concerns embodied in the selected works. The course therefore seeks to integrate literary appreciation, critical thinking, language development, and humanistic reflection within a rigorous academic framework."
+  },
+  {
+   "title": "教材大綱",
+   "text": "捌、教材大綱：\n第1週： Orientation: What is an essay? & Features of an essay.\n第2週： No Class.\n第3週： Jonathan Swift (1667-1745): A Modest Proposal\n第4週： No Class.\n第5週： Jonathan Swift (1667-1745): A Modest Proposal\n第6週： No Class.\n第7週： Mid-Term Examination & Oliver Goldsmith (1730-1774): The Man in Black\n第8週： No Class.\n第9週： Oliver Goldsmith (1730-1774): The Man in Black\n第10週：No Class.\n第11週： Benjamin Franklin: The Ephemera (1778)\n第12週： No Class.\n第13週 :  Virginia Woolf: The Patron and the Crocus (1925)\n第14週：No Class.\n第15週：Final Examination\n第16週：No Class.\n第17週：Supplementary Week: Oral Presentation\n第18週：Supplementary Week: Oral Presentation"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures, Oral Reports."
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率：10%\n小組討論：10%\n口頭報告：10%\n期中考試：35%\n期末報告：35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "夏濟安（1979）。《名家散文選讀》。香港：今日世界。\n簡清國（1972）。《英美散文選粹》。台北：台灣商務。\n20篇: 英美現當代散文(修訂版)(2021)。上海：復旦大學。\nFrancis Bacon etc.（2009）。《 英美散文經典》。陸鈺明、唐根金等譯。上海：學林。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元的國際宏觀視角及研究問題與分析資料之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

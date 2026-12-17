@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1334",
+ "name": "教育心理學(上)",
+ "enName": "Educational Psychology",
+ "teacher": "張郁雯",
+ "className": "教育一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "了解教育歷程的心理學問題\n認識有效教學的原則、理論與方法\n學會運用心理學知識與方法改進教學與學習目標\n學習成為一個有效的學習者"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 導論\n2-3 教學與教育心理學\n4-5 認知的發展\n6-7 人格、社會和情緒的發展\n8 期中考\n9-10 群體差異\n11-12 個別差異與特殊教育需求\n13-15 行為學派的學習觀\n16  期末評量\n17 一分鐘報告總省思與分享 各章預習簡報反思\n18  實作: 兒童分類作業(實地實驗)"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授\n小組討論\n自主學習\n實作報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "本課程的學期成績包含三大部分：\n課堂的參與與作業（40%） :\n注意！！　課堂的參與包含出席率，出席率的計算依學則的規定，缺、曠課累積達該科目紹客總時數１／２者，該學期成績以零分計算\n期中、期末考（各佔30%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "陳慧蓉, 范利霙, 張郁雯 譯 (2026) 教育心理學(11版) :學習者的發展與成長 。紅葉文化。譯自 Eric M. Anderman, Lynley H. Anderman, Jeanne Ellis Ormrod (2024) . Educational Psychology: devloping learners.\n其他參考書目：\nWoolfolk, A. E. (2023).  Educational Psychology. 15th Eds.   Pearson Education\nSlavin, R. E.（2012） 教育心理學：理論與實務  台北：學富\nPo Bronson & Ashley Merryman 著，潘勛譯（2010），《教養大震撼：你知道的太多都是錯的》（Nurture Shock: New Thinking about Children）。台北：雅言文化。\nMargret Donaldson著，漢菊德、陳正乾譯（1997），《兒童心智：從認知發展看教與學的困境》（Children’s Minds）。台北：遠流。\nWilliam Wright著，梁若瑜譯（2002），《本性難移》（Born That Way: Genes, Behavior, Personality）。台北；遠流。\nStanislas Dehaene 原著，王麗娟譯（2000），《數字感：1•2•3哪裡來？》。台北：先覺出版社。\nB.F. Skinner 著，蘇元良譯（1992），《桃源二村》。臺北：張老師文化。\nDaniel L. Schacter 著，李明譯（2002），《記憶七罪》。臺北：大塊文化。\nHoward Gardner 著，莊安祺譯（1998），《7種 IQ》。臺北：時報出版。\nRon Clark著，（2004），《優秀是教出來的》。臺北：雅言文化。\nRafe Esquith著，（2008），卞娜娜、陳怡君、凱恩（2008），《第56號教室的奇蹟》。臺北：高寶。\n\n主要參考網頁：\nCompanion Website for Educational Psychology\nhttp://wps.prenhall.com/ca_ab_woolfolk_edupsych_3/38/9891/2532270.cw/index.html"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育學專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與批判思考解決教育問題能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備教育溝通與互動能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

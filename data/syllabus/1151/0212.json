@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0212",
+ "name": "圖像與學習",
+ "enName": "Images and Learning",
+ "teacher": "蓋允萍",
+ "className": "學習國際碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives\nStudents in this course will be able to\n1.\tUnderstand the social functions of images and visual communication.\n2.\tAnalyze images using the framework of Grammar of Visual Design.\n3.\tRecognize the influence of socio-cultural contexts on image design and interpretation\n4.\tApply the principles of Grammar of Visual Design to image analysis and educational practice"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.\t9/7 Introduction of visual grammar\n2.\t9/14 Language and visual communication (Introduction, p.1-18)\n3.\t9/21 The semiotic landscape (chap 1, p. 19-35)\n4.\t9/28 Holiday\n5.\t10/6 Chap 1 Language and thought in the age of the new literacy+  Chap 2 Narrative representations: introduction + participant (chap 1, p. 35-44+Chap 2 p45-55)\n6.\t10/13 Tuesday - Chap 2 Narrative representation: processes  (p. 55-75)\n7.\t10/19 Chap 3 Conceptual representations: classification (p. 76-82) in-class Assignment 1-find one image which belongs to either Narrative representation or Conceptual representation\n8.\t10/26 Holiday\n9.\t11/2 Chap 3 Conceptual representations: analytical structure (p.83-102)\nin-class Assignment 2-find one image in which the analytical structure is salient\n10.\t11/9 Guest lecture: From GVD Theory to Thesis Research: My Experience of Applying Grammar of Visual Design (Huy Lu)\n11.\t11/16 Chap 3 Conceptual representations: symbolic structures (p.102-112) + Chap 4 Representation and interaction: Image act and gaze (p.113-123)\n12.\t11/23 field trip to NGU experimental school\n13.\t11/30 Chap 4 Representation and interaction: social distance (p.123-148)\nin-class Assignment 3-find one image which has closer social distance than the others\n14.\t12/07 Chap 5 Modality and validity (p.149-171)\n15.\t12/14 Chap 5 Validity configurations + Validity in the digital age (p.171-174)+Chap 6 The meaning of composition: given and new (p.175-190  )\n16.\t12/21 Term report (oral) Self-directed learning\n17.\t12/28 Self-directed learning  (drafting and revise written report)\n18.\t1/4  Self-directed learning  (further complet the written report and then submit to Moodle)"
+  },
+  {
+   "title": "實施方法",
+   "text": "．Presentation-based classroom study on the principles of Grammar of Visual Design.\n．Guided analysis of images from educational, scientific, and media contexts\n．Small-group discussions and presentations\n．Student-led image analysis activities\n．Case studies of visual communication across cultures\n．Self-directed learning and reflection"
+  },
+  {
+   "title": "評量方式",
+   "text": "General Performance: 30％\nPresentation and PowerPoint slide: 30％\nTerm report:40％ (oral presentation 20%, written report 20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Forrest, S. (2017). Forrest, S. (2017). How does it make me feel?: Using visual grammar to interact with picturebooks. Literacy Learning: The Middle Years, 25(1), 41-52.\n*Kress, G., & van Leeuwen, T. (2021). Reading images: The grammar of visual design (3nd ed). New York: Routledge.\nNovak, J. D., & Gowin, D. B. (1984). Concept mapping for meaningful learning. In J. D. Novak & D. B.Gowin (Eds.), Learning How to Learn (pp.15-54). New York: Cambridge University Press.\nGe, Y.-P., Unsworth, L., & Wang, K.-H. (2017). The effect of explicit visual cues in reading biological diagrams. International Journal of Science Education, 39, p.605-626. (SSCI)\nGe, Y.-P., Unsworth, L., Wang, K.-H., & Chang, H.-P. (2018). What images reveal: A comparative study of science images between Australian and Taiwanese junior high school textbooks. Research In Science Education, 48(6), 1409-1431.\nPrain, V., & Tytler, R. (2012). Learning through constructing representations in science: A framework of representational construction affordances International Journal of Science Education, 34(17), 2751-2773.\nUnsworth, L. (2015). Persuasive narratives: Evaluative images in picture books and animated movies. Visual Communication, 14(1), 73-96."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

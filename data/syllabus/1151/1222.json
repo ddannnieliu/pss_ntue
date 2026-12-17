@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1222",
+ "name": "上低音號(主)(四上)",
+ "enName": "Euphonium",
+ "teacher": "李賢哲",
+ "className": "音四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "Musician"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Arban"
+  },
+  {
+   "title": "實施方法",
+   "text": "期末考"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

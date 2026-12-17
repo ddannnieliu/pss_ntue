@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "0300",
+ "name": "個案研究",
+ "enName": "Case Study",
+ "teacher": "林佩璇",
+ "className": "課傳所課程博一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 個案研討, 自主學習, 問題導向, 專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程為質性研究取向的課程, 強調在教育情境下的個案研究。強調田野研究課程, 而非理論的課程。研究旨趣在於如何從日常識性的探究導向更精鍊的質性個案研究。主要內容包括:田野研究, 俗民觀察、研究議題的建構、研究效度、自然類推等。\n教學目標:\n1.\t探討個案研究在教育研究上的認識論及方法論基礎.\n2.\t進行個案研究的程序原則及實施方式.\n3.\t藉由研究對教學及課程有更深的認識並改進教育品質。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 個案研究的特性\n2 質性與量化個案研究\n3. 個案現象解釋與理解\n4. 個案研究的概念結構\n5. 研究問題、研究議題、及研究主題\n7. 進入研究場境\n8. 田野資料的蒐集\n9. 資料分析與編碼\n10. 故事敘說\n11. 研究主張\n12. 個案研究的品質\n13. 報告撰寫"
+  },
+  {
+   "title": "實施方法",
+   "text": "課前配合上課主題指定篇閱讀作業, 課前學生必須完成閱讀摘要。上課時, 分小組進行討論, 以深入探討閱讀的心得以及研究相關議題。\n作業要求:\n本研究為研究方法論的課程, 主要了解個案研究的研究歷程: 作業包含以下的project:\nProject A: 配合研究進行研究日誌。\nProject B: 以1000字以內評述一篇個案研究, 說明你形成的評論標準。\nProject C 觀察一事件, 完成500—1000字觀察報告, 從觀察事件中界定一些重要的研究議題, 提出課堂分組討論。另以一頁以內的篇幅指出六項田野觀察的規則。\nProject D: 撰寫一個個案研究計畫, 包含指明個案、脈絡、形成的問題、資料蒐集的性質及可能的方法。\nProject E: 精鍊研究議題。界定主題問題(topical questions), 指出預見困難(foreshadowed problems), 形成研究議題(research issues) .\nProject F: 進行一個訪談活動, 該訪談要註明: an issue, context; an event; intended questions about (1)a chronology; (2)observations by the interviewee of the event; (3)value judgment of aspects of the event (4) a hypothetical alternative-outcome to the event.\nProject G: 以自己觀察及訪談的資料為基礎,撰寫一個研究小論 (500字內), 另註明該小論的所要描述的議題或主題。\nProject H: 撰寫個案研究計畫"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t上課參與 40%, 請假事先完成, 一學期如缺課1小時, 扣2分, 缺課累9小時, 不列期末成績。\n2.\t平時作業 30%, 課前完成小組閱讀摘要, 並於課前一日上傳完成繳交。\n3.\t期末書面作業30%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "林佩璇(2000)。個案研究及其在教育上的應用。載於中正大學主編。質的研究方法。高雄:麗文。\n周海濤、林永賢、張蘅譯(2009)。個案研究設計與方法 (Yin, R. 2003著)。台北:五南。\nBogan, R., & Biklen, S. K. (1982). Qualitative research for education (2nd ed). MA: Allyn & Bacon.\nDenzin, N. K. & Lincoln, Y. S. (1998). The landscape of qualitative research. Thousand Oaks: Sage.\nGomm, R., Hammersley, M., & Foster, P. (2000 Eds). Case study method. London: Sage.\nJackson, P. W. (Ed.). (1992). Handbook of research on curriculum. New York: Macmillan.\nMerriam, S. B. (2001). Qualitative research and case study applications in education. San Francisco, CA: Jossey-Bass.\nPatton, M. Q. (1990). Qualitative evaluation and research methods. Beverly Hilla, CA: Sage.\nPeshkin, A., & Clesne, C. (1992). Becoming qualitative researchers. N. Y. Longman.\nStake, R. (1995). The art of case study research. Thousand Oaks, CA: Sage.\nStake, R. (2006). Multiple case study analysis. New York: Guilford.\nYin, R. K. (2014)(5TH ed.).Case study research: Design and Method. London: Sage."
+  }
+ ],
+ "core": [
+  {
+   "competency": "關心弱勢群體的教育問題",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "批判分析教育發展現象與議題的能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備學術研究能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "課程與教學、教育科技發展的國際觀與本土觀。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用理論知識以論述課程與教學、傳播科技的能力 。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "運用研究方法以改善教育問題之能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

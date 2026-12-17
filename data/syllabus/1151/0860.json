@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0860",
+ "name": "STEM PLUS 課程的設計與實踐",
+ "enName": "Design and Practice for STEM PLUS Curriculum",
+ "teacher": "何慧瑩",
+ "className": "自碩一、自碩專一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t能了解 STEMplus 課程發展的歷程、範圍與層次\n2.\t能進行Design Thinking 設計思考\n3.     能進行 STEMplus 課程設計"
+  },
+  {
+   "title": "教材大綱",
+   "text": "What is STEM Education？\n STEMplus 主題式課程介紹\n設計思考\n設計思考階段1：分組 STEMplus 課程設計\n設計思考階段2：分組 STEMplus 課程設計\n設計思考階段3：分組 STEMplus 課程設計\nSTEMplus課程發表\n\n第17、18週  教案撰寫與繳交"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授、討論、設計、發表"
+  },
+  {
+   "title": "評量方式",
+   "text": "20%：出席\n80%：STEMplus 課程設計與發表"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Rodger W. Bybee, What Is STEM Education?, 27 AUGUST 2010 VOL 329 SCIENCE.\n2. Elliott Ostler, 21st Century STEM Education: A Tactical Model for Long-Range Success, International Journal of Applied Science and Technology, Vol. 2 No. 1; January 2012.\n3. Rodger W. Bybee, Advancing STEM Education:A 2020 Vision, Technology and Engineering Teacher, 30, Sept. 2010.\n4. Micah Stohlmann, Tamara J. Moore, and Gillian H. Roehrig, Considerations for Teaching Integrated STEM Education, Journal of Pre-College Engineering Education Research 2:1 (2012) 28–34.\n5. 何慧瑩老師撰寫之STEM+跨領域主題式課程設計範例"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備跨領域的學習能力，增加科學教育研究領域的廣度。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

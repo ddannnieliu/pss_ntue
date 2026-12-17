@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0981",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "張俶真",
+ "className": "理2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is designed for students at the intermediate/high intermediate level of English proficiency. The goal in this level is to give students the opportunity to increase their confidence in learning and eliminate their fear of making mistakes in speaking English. Upon completing this course, students should be able to understand the familiar matters regularly encountered in work, school, leisure, etc. They can speak on topics which are familiar or of things that they have a personal interest."
+  },
+  {
+   "title": "教材大綱",
+   "text": "上課進度：(週)\nWeek\tDate (Monday)\tContents\tMemo\n1\t9/07\tIntroduction\n2\t9/14\tUnit 1 – Life Goals Lesson A+B+C\n3\t9/21\tUnit 1 – Lesson D+E\n4\t9/28\tNo class – Holiday\n5\t10/05\tUnit 2 – Heroes and Influences Lesson A+B+C\n6\t10/12\tUnit 2 – Lesson D+E\nCareer Skills 1 – Effective Emailing\n7\t10/19\tUnit 3 – Real or Fake ? Lesson A+B+C\nReview\n8\t10/26\tNo class - Holiday\n9\t11/02\tMIDTERM EXAM – written test\n10\t11/09\tVideo program\nUnit 3 Lesson D+E\n11\t11/16\tUnit 4 – Making Money Lesson A+B+C\tPresentation 1-8\n12\t11/23\tUnit 4 – Lesson D+E\nCareer Skills 2 – Interview Skills\tPresentation 1-8\n13\t11/30\tUnit 5 – Well-Being Lesson A+B+C\tPresentation 1-8\n14\t12/07\tUnit 5 – Lesson D+E\tPresentation 1-8\n15\t12/14\tReview1 – Units 1-5\tPresentation 1-8\n16\t12/21\tFINAL EXAM (written test)\n17\t12/28\tFlex supplement teaching week\n教師彈性補充教學週\nOnline assignment or make-up quizzes\n18\t1/04\n2027\tFlex supplement teaching week\n教師彈性補充教學週\nOnline assignment or make-up quizzes"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture, group discussion, oral presentation"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中考(Midterm)－ 20%        期末考(Final)－ 20%           oral presentation – 20%\n平  時－ 30 %   quizzes, group work, class participation      出席－ 10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Keynote 4 - second edition\nTED talk\non-line video clip"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "semester": "1151",
+ "code": "0480",
+ "name": "西方藝術史(一)",
+ "enName": "History of Western ArtⅠ",
+ "teacher": "倪明萃",
+ "className": "藝設二甲-藝術組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "教學目標",
+   "text": "西洋藝術史是兩個學期的課程。本課程將探討西方藝術及建築的發展與歷史脈絡。上學期內容包括從史前洞穴藝術至中世紀哥德藝術形式之介紹。課程中將討論藝術作品與派別的歷史背景，同時分析作品風格及其反映的時代與文化意義。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第１週\t史前時代 (Pre-historical Art)\n第２週\t兩河流域藝術(Mesopotamia Art)\n第３週\t埃及藝術 (Egyptian Art: The Pre-dynastic Period, The Old Kingdom)\n第４週\t埃及藝術 (Egyptian Art: The Middle Kingdom, The New Kingdom)　\n第５週\t愛琴海藝術(Aegean Art)\n第６週\t希臘藝術 (Greek Art: The Geometric and Orientalizing, Archaic and Early Periods)\n第７週\t希臘藝術 (Greek Art: High Classical, the Late Classical and Hellenistic Period)\n第８週\t伊特拉斯坎藝術(Etruscan Art)\n羅馬藝術 (Roman Art: The Republic Period, Pompeii, the Early Empire)\n第９週\t期中考\n第１０週\t羅馬藝術 (Roman Art: The High Empire, the Late Empire)\n第１１週\t早期基督教藝術，拜占廷藝術(Early Christian and Byzantine Art)\n第１２週\t中世紀早期 (Art of the Germanic Peoples, Hiberno-Saxon, Viking Art)\n第１３週\t中世紀早期 (Carolingian and Ottonian Art)\n第１４週\t仿羅馬式藝術 (Romanesque Architecture)\n第１５週\t仿羅馬式藝術 (Romanesque Sculpture and Painting)\n第１６週\t哥德藝術 (Early and High Gothic Art)\n第１７週\t哥德藝術 (Late Gothic Art, Gothic Art Outside of France)\n第１８週\t期末考"
+  },
+  {
+   "title": "實施方法",
+   "text": "授課 討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、出席與參與討論：15%   二、期中考：40%   三、期末考：45%\n四、extra credit (在每個主題上課結束之後兩個星期內繳交2頁與該主題相關的報告，每個報告最多為5分，extra credit最多為25分)。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定教科書:\n\nE. H. Gombrich 著，雨云譯，《藝術的故事》，台北: 聯經出版事業公司。(909.4 /4424/ 1997)\n\n 參考書目(在圖書館四樓教師指定參考書區)：\n\nPaul Johnson 著，黃中憲等譯，《新．藝術的故事》，木馬文化，2006。( 909/ 1325)\n\nMarilyn Stokstad. Art History. Prentice Hal, 2008. (709 /S874 2008)\n\nHelen Gardner. Gardner’s art through the ages: a concise global history. Wadsworth Cengage Learning, 2009. (709 G227 2009)\n\nHugh Honour & John Fleming著，吳介禎 譯，《 世界藝術史》。台北: 木馬文化，2001。( 909.1 /6024)\n\nSusan Woodford著，  羅通秀 譯， 《希臘與羅馬》，桂冠，2000。\n(909.4 /8442 v.2c.2)\n\nAnnie Shaver-Crandell著，  羅通秀 譯 ， 《 中世紀》，桂冠 ，2000。\n(909.4 /8442 v.3c2)\n\n賴瑞瑩著，《早期基督教藝術》，雄獅美術，2001。(909.403 /5719)\n\nGeorge Zarnecki著，陳平譯，《西方中世紀藝術史 : 建築.雕刻.繪畫.神聖的藝術》，杭州市: 中國美術學院出版社，2006。\n\n網路資料:\nGoogle Arts and Culture: http://www.google.com/culturalinstitute/project/art-project?hl=zh-tw\n\nSmartHistory: https://smarthistory.org/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備藝術教育、藝術史論、策展基礎知識、作品分析能力，以及應用專業知識、解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

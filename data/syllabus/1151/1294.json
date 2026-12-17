@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "1294",
+ "name": "教育財務管理研究",
+ "enName": "Studies of Financial Management on Education",
+ "teacher": "陳秋蓉",
+ "className": "教政碩1+教政碩2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG10 減少不平等, SDG12 負責任的消費與生產, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程目標 (Course Objectives)：\n本課程旨於介紹財務報表之基本觀念、知識與分析方法，期望裨益同學建立良好的財務報表分析能力，以運用於公、私立教育組織之校務行政的實務管理，優化其組織資源運用效率及財務績效，基於上述課程目標，本課程之設計規劃為兩部分，第一部份為會計觀念及基礎工具之介紹，主要內容為財務報表與會計科目之介紹，第二部分為財務報表分析，主要內容為財務比率分析。\n\nThis course is to provide graduate students with a general understanding and learning on the fundamental concepts and techniques of financial statement analysis, and thus help students to employ them to improve efficiency and financial performance in practical school administration.  Two parts of topics will be introduced in this course. The first part is introduction of fundamental topics about financial statements. The second part is practical application of financial statement analysis."
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程內容 (Course Topics)：\n1.\t緒論 (Introduction)\n2.\t會計觀念與基礎工具(Accounting Foundation)\n3.\t財務報表分析 (Financial Statement Analysis))\n4. 第17&18週: 請可愛的同學們回顧2026年～～ 並以美好計畫熱烈迎接2027年！\n(Please look back on 2026 and warmly welcome 2027 with wonderful plan! )"
+  },
+  {
+   "title": "實施方法",
+   "text": "專題授課、討論與課堂報告 （Lecture delivery, discussion and oral presentation.）"
+  },
+  {
+   "title": "評量方式",
+   "text": "評量方式 (Course Evaluation)：\n課堂參與                                         30%\n期末報告   (課堂報告)                   70%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "課程教材 (Required Textbook)：\n謝劍平，財務報表分析，智勝文化出版，第5版，2022年2月。\n\n參考網站 Web Information\n\n台灣證券交易所公開資訊觀測站  http://mops.twse.com.tw/mops/web/index\n\n奇摩理財網  http://tw.money.yahoo.com/\n\n經濟日報 https://money.udn.com/money/index\n\n工商時報 https://ctee.com.tw/\n\n鉅亨網  http://www.cnyes.com/\n\n天下雜誌  http://www.cw.com.tw/\n\n遠見雜誌 https://www.gvm.com.tw/\n\n央視財經網 https://finance.cctv.com/\n\n金融時報 Financial Time  http://www.ft.com/home/uk\n\nFT中文網  http://big5.ftchinese.com/\n\n經濟學人The Economist http://www.economist.com/\n\n英國廣播公司 British Broadcasting Corporation  http://www.bbc.co.uk/\n\nBBC 中文網  http://www.bbc.co.uk/zhongwen/trad/\n\nYouTube  Programs：\n\n      CCTV財經\n\n      Euronews (in english)\n\n      FRANCE 24 English\n\n     DW NEWS\n\nOther Requirement：\n\nPease register your e-mail in “i-Magic e-Learning system of NTUE”to make sure that you will be able to receive all information about this course.\n\n請選修此課程之同學務必於教學魔法師平臺登錄每日聯繫之電郵信箱，以利接收老師之課程公告！"
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育政策與管理領域的專門知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育行政與學校管理的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校經營的分析能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理議題的探究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "社會關懷與終身學習的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "專業態度與倫理實踐的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

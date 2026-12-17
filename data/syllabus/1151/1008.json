@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1008",
+ "name": "西洋戲劇導讀",
+ "enName": "Introduction to Western Drama",
+ "teacher": "陳嘉煥",
+ "className": "兒英二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG16 和平正義與有力的制度"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to give students comprehensive knowledge about the development of Western drama since the fifth century BC.  Students will read not only selected plays but also important works of literary criticism on drama.  Students who finish this course are expected to be able to analyze the plot, characterization, language, theme, and staging of various types of plays insightfully and critically."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week       Work\nWeek 1     Orientation & An Introduction to Western Drama\nWeek 2     Sophocles: Antigone\nWeek 3     Sophocles: Antigone\nWeek 4     Sophocles: Antigone\nWeek 5     Sophocles: Antigone\nWeek 6     Sophocles: Antigone\nWeek 7     Quiz on An Introduction to Western Drama and Antigone\nWeek 8     Anonymous: Everyman\nWeek 9     Anonymous: Everyman\nWeek 10    Anonymous: Everyman\nWeek 11    Quiz on Everyman\nWeek 12    Henrik Ibsen: A Doll’s House\nWeek 13    Henrik Ibsen: A Doll’s House\nWeek 14    Henrik Ibsen: A Doll’s House\nWeek 15    Henrik Ibsen: A Doll’s House\nWeek 16    Quiz on Henrik Ibsen: A Doll’s House\nWeek 17    Supplementary Week: Oral Presentation Group 1 to 6\nWeek 18    Supplementary Week: Oral Presentation Group 7 to 12"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures, Oral Reports"
+  },
+  {
+   "title": "評量方式",
+   "text": "First Quiz: 30 %\nSecond Quiz: 30 %\nThird Quiz: 30 %\nAttendance: 10 %\nBonus Points will be awarded to students who deliver their oral presentations in the supplementary weeks.\nAnyone who fails to attend classes for three or more times without appropriate reasons will get no score for this course."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Sophocles: Antigone. Trans. Robert Bagg.\nIbsen, Henrik. A Doll's House. (劉森堯譯)  Taipei: Bookman, 2006.\nBrockett, Oscar G & Ball, Robert J.. Plays for the Theatre: A Drama Anthology.  9th Ed.  Boston: Wadsworth, Cengage Learning, 2008.\nWeiss, Samuel A..   Drama in the Modern World.  Lexington:  D. C. Heath and Company, 1964.\nWilliams, Raymond.  Modern Tragedy.  Stanford: Stanford UP, 1966.\n胡耀恆。 西方戲劇史。 台北：三民， 2016。\n呂健忠譯注。 情慾舞台 : 西洋戲劇情慾主題精選集。 台北市：暖暖書屋文化出版， 2013。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

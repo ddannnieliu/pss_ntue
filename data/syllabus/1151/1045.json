@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1045",
+ "name": "管弦樂片段之演奏與實務(三)",
+ "enName": "Study in Orchestra Excerpt III",
+ "teacher": "蔡佳融",
+ "className": "音一甲至音四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "Das Orchesterstellen für aller Mitglieder des Orchester der Universität Musik Abteilung."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Mengen Rehearsal und  Proben,\nIn den Verschiedenen Besetzungen des Programms von Semester Akademie-Orchester."
+  },
+  {
+   "title": "實施方法",
+   "text": "Rehearsal und  Proben\nIm Verschiedenen Besetzungen des Programms von Semester Akademie-Orchester. Die Zielgruppe und Vorstellung von Prof. WANG. Die Chef Dirigentin unsere Abteilung."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

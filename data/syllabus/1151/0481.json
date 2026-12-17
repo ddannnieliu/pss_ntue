@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0481",
+ "name": "互動藝術",
+ "enName": "Interactive Art",
+ "teacher": "李炳曄",
+ "className": "藝設二甲-藝術組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程設計結合鑑賞(互動藝術與互動設計概論)與實踐活動(Arduino實作與互動藝術創作)，首先介紹互動藝術之定義與概念，讓學生具備基本的認識。接著介紹新媒體藝術家、互動設計創作者常使用的開放源代碼工具：Arduino電子晶片開發環境，從基本Arduino語法、結構、功能開始，以及相關學習平台(如Instructables、Adafruit等)之介紹，逐步導入電學與電子零件相關概念，並進一步認識電路圖、麵包板、模組化工具之功用，以每週進行一個專題的方式：如彩色LED燈、按鈕設計、互動聲音、馬達控制、感測器應用、家電控制等，帶領學生進行互動藝術創作。\n\nThis course combines appreciation (introduction to Interactive Arts and Design) and practical activities (Arduino implementation and interactive art creation) about Interactive Arts.\n\nThe course starts with the definition and concept of Interactive Art with introductions of excellent artistic projects. It then introduces Arduino, an open source tool commonly used by new media artists and interactive designers. Arduino is an easy-to use electronic device development interface. The course will start with the basic Arduino syntax, structure, and functions, as well as the introduction of related learning platforms (such as Instructables, Adafruit, etc.). It gradually includes the knowledge of electricity and electronic parts, and further understandings of circuit diagrams, breadboards, and modular tools. The students will conduct weekly topic: such as LED lights control, button design, interactive sound, motor control, sensor application, home appliance control, and etc. All of these will lead to a final group exhibition display. This course is expected to enable the students to apply interactive design techniques and concepts in their artistic creation.\n\nMidterm project: Interactive Light Design. Students are required to use Arduino and LEDs to make an interactive light object.\n\nFinal Exhibition: Group Project Display and Video Documentation. Students are required to organize into groups and develop a project from proposals, discussions, programming, and modeling. The final display work will be evaluated and filmed for further development.\n\n期中以Arduino完成之互動LED專題進行成績考核，期末為個人實驗性專題，規定同學至少使用一項課堂上沒介紹過的模組或電子材料來進行開發，從設計提案、討論、程式設計、成型，逐步完成互動藝術作品，最後拍攝紀錄影片、配合旁白說明，作為期末成績考核。本門課期許能讓學生於藝術創作中應用互動設計技術與概念。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "教學內容(16+2週)\n週次\n1\t課程介紹\n2\t互動設計概論：定義與概念\n3\t認識開放源代碼平台：Arduino原理、工具與學習資源\n4\t認識基本電學與電子工具\n5\t認識Arduino語法\n6\tArduino實作：輸入與輸出的概念\n7\tArduino實作：互動LED設計\n8\tArduino實作：基礎感測器連接與信息處理(Serial Port)\n9\t期中考核週：完成互動LED專題(占總成績30%)\n10\tArduino實作：光敏電阻與互動\n11\tArduino實作：聲音表現 (蜂鳴器)\n12\tArduino實作：超音波測距感測\n13\tArduino實作：繼電器與電器控制\n14\tArduino實作：認識馬達與操控\n15\t期末專題：製作與討論\n16\t期末考週：期末專題展示與成績考核(佔總成績40%)\n17  檢討與優化期末作品\n18  期末作品發展與參賽\n\nCourse  Schedule\nWeek\tContent\n1\tCourse Introduction\n2\tIntroduction to Interactive Arts\n3\tIntroduction to Interactive Arts\n4\tArduino Practice：Download and interface\n5\tArduino Practice：Inputs and outputs\n6\tArduino Practice：LEDs\n7\tArduino Practice：buttons\n8\tArduino Practice：Serial Port\n9\tMidterm Project：Interactive Light Design (30%)\n10\tArduino Practice：Photoresistor and interaction\n11\tArduino Practice：Buzzer and sound\n12\tArduino Practice：Ultrasonic sensor and distance detection\n13\tArduino Practice：Relay and electric device control\n14\tArduino Practice：Motors\n15\tFinal Project：Discussion and making\n16\tFinal Project：Exhibition and Evaluation (40%)\n17 Final Project reflection and update\n18 Final Project reflection and update"
+  },
+  {
+   "title": "實施方法",
+   "text": "口頭講授\n視聽教學\n實務演練\n分組討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時：出缺席及課堂表現( 30 ﹪)，每堂課皆會點名，未到者按規定記曠課，常請假者扣平時成績\n期中：互動LED專題( 30 ﹪)\n期末：互動藝術分組創作( 40 ﹪)\n\nParticipation and show-up ( 30 ﹪)\nMidterm: Midterm project ( 30 ﹪)\nFinal exhibition：Interactive work ( 40 ﹪)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "互動設計概論(2010)。作者：葉謹睿。藝術家出版社。ISBN: 9789862820018。\n互動設計概論：創造互動設計無限應用的可能(2018)。作者：李來春、陳圳卿、曹筱玥、林寶蓮。全華圖書。ISBN13：9789864637218。\n最簡單的互動設計Arduino一試就上手(2012)，孫駿榮、吳明展、盧聰勇。ISBN：9789862766064\nArduino最佳入門與應用：打造互動設計輕鬆學(2015)，楊明豐。ISBN：9789863475972\nInteractive Art and Embodiment: The Implicit Body as Performance (2013)，Nathaniel Stern。ISBN：9781780240091\n\n數位資源：\nProcessing. https://processing.org/\nArduino. https://www.arduino.cc/\nInstructable. http://www.instructables.com/\nAdafruit Learning System. https://learn.adafruit.com/category/learn-arduino"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備從新媒體跨域創作中汲取專門知識、跨域整合及創新能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能體認藝術與造形設計領域之多元性，並能由其培養跨領域整合能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

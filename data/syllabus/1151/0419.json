@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0419",
+ "name": "自然科學專業知能",
+ "enName": "Pedagogical content of natural sciences",
+ "teacher": "王辰文,黃棋煌,黃璧祈,鄭秉漢",
+ "className": "雙語教學次專長-自然系B模組專班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "期望透過雙語解說，使學生認識自然科學 (包括物理、化學、生物及地科)，理解重要概念並能學會其英文。熟悉各主題中所常見使用的英文專有名詞與句型。幫助學生日後對小學自然雙語課程教學上的準備工作。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1\t9/7\tGene to Genome\n2\t9/14\tBiotechnology\n3\t9/21\tEvolution\n4\t9/28\t（教師節）\n5\t10/5\t生物期中測驗\n6\t10/12\tSolar system and Earth system: Magnetosphere\n7\t10/19\tEarth system: Lithosphere\n8\t10/26\t(光復節)\n9\t11/2\tEarth system: Atmosphere and Hydrosphere\n10\t11/9\t地科期中測驗\n11\t11/16\tThe Scientific Revolution\n12\t11/23\tConcepts and Applications of Newton’s Laws\n13\t11/30\tA Brief History of the Development of Electromagnetism\n14\t12/7\t物理期末測驗\n15\t12/14\tSolid, Liquid and Gases\n16\t12/21\tAcids and Bases\n17\t12/28\tChemical Reaction\n18\t1/4\t        化學期中測驗"
+  },
+  {
+   "title": "實施方法",
+   "text": "每週課堂：教師講授、個人任務\n各領域測驗：個人紙筆測驗、演示"
+  },
+  {
+   "title": "評量方式",
+   "text": "生物\t25%\t期中測驗（第5週）\n地科\t25%\t期中測驗（第10週）\n物理\t25%\t期末測驗（第14週）\n化學\t25%\t期中測驗 (第18週)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tOwen, C., Pirie, D. & Draper, G. (2011). Earth lab. 3rd ed. Brooks/Cole.\n2.\t王季蘭譯(2015)：觀念地球科學，一至四冊，初版8刷，天下文化。\n3.\tHalliday and Resnick's Principles of Physics, 11/e Global Edition (ISBN: 9781119454014)\n4.\tBiology 14/e 2022 (e-book), Sylvia S. Mader．Michael Windelspecht, 藝軒\n5.\t魏明通: 普通化學，五南\n6.\tZumdahl, Decoste (2017) Chemical Principles (8th edition).  Cengage Learning.\n7.\t自編教材。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備任教領域/群科/科目所需的專門知識與學科教學知能，以進行教學。",
+   "type": "系級核心能力"
+  }
+ ]
+}

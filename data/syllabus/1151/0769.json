@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0769",
+ "name": "生產作業管理專題",
+ "enName": "Production and Operations Management and Practice",
+ "teacher": "張朝清",
+ "className": "東南亞碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "行動研究, 個案研討, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG12 負責任的消費與生產, SDG17 夥伴關係, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "詳見課程資源網站：https://reurl.cc/ovMG35\n- 本課程在幫助學生了解並應用**系統動態與模擬(system dynamics & simulation)**分析方法，透過個案討論與經營情境模擬，了解流程思考(process thinking)、產銷作業決策的學理與分析架構。\n- 掌握「流程」以及「工作流」(workflow)設計及分析法，注重關於「**品質、時間、數量、成本」**等決策要素有關的學理與管理原則，以了解生產與作業決策對於組織發展與企業經營中的影響。\n- 藉由教學個案分析及經營情境模擬實驗設計所作出的解釋和推論，進一步思考功能性決策的發展方向，是如何基於並建立在各項前提與產業情勢的變化之上而隨之調整的重要性。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "詳見課程資源網站：https://reurl.cc/ovMG35\n了解生產與作業管理之主要議題：品質、時間、數量、成本\n了解生產與作業管理之管理原則：Late, Expensive, and Wrong → re-Work\n了解生產與作業管理之分析方法與工具：瓶頸bottle、限制理論TOC、穀倉效應"
+  },
+  {
+   "title": "實施方法",
+   "text": "詳見課程資源網站：https://reurl.cc/ovMG35\n1\t引言：系統動力學的目的與概念\t[BD] 讀第一章。\nCollins, Ross D. 等。 「森林火災管理以避免意外後果：以葡萄牙為例，運用系統動力學進行案例研究。」環境管理雜誌130 (2013): 1-9。\n2\t系統動力學工具（第一部分）：建構模型\t[BD] 閱讀第 3.1-3.4 章，並略讀第 3.5 節。\n3\t系統動力學工具第二部分：問題定義與模型目的；利用因果循環圖建構理論\t[BD] 閱讀第 5 章，並略讀 5.4 節和 5.6 節。\n4\t系統動力學工具第三部分：繪製系統的存量與流量結構\t[BD] 閱讀第 6 章，並略讀 6.2.7-6.2.9、6.3.4 和 6.3.6 節。\n5\t系統動力學工具第四部分：存量和流量的動態變化；將回饋與存量和流量結構連結起來\t[BD] 閱讀第七章。\nJones, Andrew P. 等。 「透過模擬建模和實驗了解糖尿病人群動態。」《美國公共衛生雜誌》 96，第 3 期（2006 年）：488-94。\n6\t系統動力學工具第五部分：理解簡單系統的動力學\t[BD] 略讀第 8.1、8.2.1、8.2.2、8.3 和 8.4 節。\n7\t系統動力學工具第六部分：分析系統與發展穩健策略\t[BD] 第9.1-9.2章\n8\t產業動態和擴散模型\tRSC案例：法爾，華倫。「運用系統動力學打造持久的商業策略。」（PDF）[BD] 9.3-9.4\n9\t成長策略：網路外部性、互補性和路徑依賴性\t[BD] 閱讀第 10 章，並略讀 10.2 節。\n10\t客座講座：馬克派奇——通用汽車及其他領域的系統動力學\tBarabba, Vince 等人。 「創建新商業模式的多方法途徑：通用汽車 OnStar 專案。」Interfaces 32，第 1 期（2002 年）：20-34。\n11\t營運、策略與人力資源政策的互動：以People Express為例\t案例討論準備：施萊辛格，倫納德·A.和黛布拉·惠特斯通。 「人民快運（A）」。哈佛商學院案例483-103，1983年4月。 （2000年10月修訂。）\n12\t從 People Express 汲取的經驗教訓。\n13\tLearning from Beer Distribution Game\n14\tLessons from Fishbanks Simulation\n\tKunc, M. H., & Morecroft, J. D. (2007). Competitive dynamics and gaming simulation: lessons from a fishing industry simulator. Journal of the Operational Research Society, 58(9), 1146-1155.\n\tKunc, M. H., & Morecroft, J. D. (2010). Managerial decision making and firm performance under a resource‐based paradigm. Strategic management journal, 31(11), 1164-1182.\n15\tResearch Proposal Presentation and Discussion\n16\tSterman, J., Oliva, R., Linderman, K., & Bendoly, E. (2015). System dynamics perspectives and modeling opportunities for research in operations management. Journal of Operations Management, 39, 1-5.\n\n第17週彈性教學活動規劃\n以Vensim獨立完成MIT OCW Introduction to System Dynamics 作業 Assignments 1 & 3。\nhttps://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/pages/assignments/\n下載SARS data模擬流行與創新擴散的趨勢與消長。完成後下課前寄至教師信箱。\n\n第18週彈性教學活動規劃\n以Vensim獨立完成MIT OCW Introduction to System Dynamics 作業 Assignments 4。\nhttps://ocw.mit.edu/courses/15-871-introduction-to-system-dynamics-fall-2013/pages/assignments/\n下載VCR data模擬數位新產品接受模式的速度。完成後下課前寄至教師信箱。"
+  },
+  {
+   "title": "評量方式",
+   "text": "詳見課程資源網站：https://reurl.cc/ovMG35\nPaticipation 課堂參與及課堂出席：25%。缺課超過六小時，學期成績小於70分。\nNote-taking 個人上課筆記、個案研討學習歷程暨電腦情境模擬實驗結果：25%\nProject 個人學期專題報告簡報檔：25%\nExercise 彈性週WFH-Q&A簡報檔：25%\n後三者合併成一「個人學期專題報告」於第18週下課前，以E-Mail繳交。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "詳見課程資源網站：https://reurl.cc/ovMG35\n陶在樸，2022. 超圖解系統思考（2版），五南出版社。\n**陶在樸，2016. 系統動力學入門(2版), 台北: 五南出版社。**\n陶在樸，2011. 系統動態學：直擊「第五項修鍊」奧秘, 台北: 五南出版社。\nRepenning, N. P., & Kieffer, D. C. (2025). *There's Got to be a Better Way: How to Deliver Results and Get Rid of the Stuff that Gets in the Way of Real Work*. Basic Venture. 「動態工作設計」"
+  }
+ ],
+ "core": [
+  {
+   "competency": "瞭解產業管理的發展、議題與管理模式",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養適應新學習環境的溝通能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "專業課程之聽說讀寫能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0011",
+ "name": "離散數學",
+ "enName": "Discrete Mathematics",
+ "teacher": "劉宣谷",
+ "className": "數資二數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "教學目標\n1. 運用圖論建立問題模型，分析圖同構、平面性、迴路與著色問題。\n2. 運用排列組合與生成函數解決計數、分配及整數分拆問題。\n3. 建立遞迴關係與初始條件，選擇適當的方法求解並驗證結果。\n4. 自主閱讀相關文獻，摘要核心論點，並以自選例子驗證其中的方法或結論。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "教材為 Alan Tucker《Applied Combinatorics》第 6 版。\n週次\t課程內容\n1\t認識圖模型與圖同構（§1.1–1.2）。\n2\t學習度數、邊計數與平面圖（§1.3–1.4）。\n3\t比較 Euler 迴路與 Hamilton 迴路（§2.1–2.2）。\n4\t學習圖著色及其在排程上的應用（§2.3–2.4）。\n5\t學習加法原理、乘法原理與基本排列組合（§5.1–5.2）。\n6\t練習含重複的排列組合與分配問題（§5.3–5.4）。\n7\t學習二項式恆等式與組合證明（§5.5）。\n8\t第一次期中考（第 5 章）。\n9\t建立普通生成函數並練習擷取係數（§6.1–6.2）。\n10\t運用生成函數處理整數分拆（§6.2–6.3）。\n11\t學習指數生成函數與生成函數求和法（§6.4–6.5）。\n12\t第二次期中考（§6.1–6.4）。\n13\t建立遞迴關係並認識分治法（§7.1–7.2）。\n14\t求解齊次與非齊次線性遞迴（§7.3–7.4）。\n15\t練習用生成函數求解遞迴關係（§7.5）。\n16\t期末考（以第 7 章為主，含 §1.2–1.3）。\n17\t自選一篇與課程相關的文獻閱讀。\n18\t用自選例子驗證文獻中的方法或結論。"
+  },
+  {
+   "title": "實施方法",
+   "text": "以教師課堂講授為主，配合例題說明與解題練習"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 期中考一(30%)\n2. 期中考二(30%)\n3. 期末考(40%)\n4. 點名三次 (學期總成績未達60分時，每次採計1.5分，加到60分為止；學期總成績超過60分者，不採計點名分數)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "A. Tucker, Applied Combinatorics, John Wiley, 1980.\nC. L. Liu, Introduction to Combinatorial Algorithms, Academic Press, 1968.\nA. Nijenhuis and H.S. Wilf, Combinatorial Analysis, John Wiley, 1978.\nE. M. Reinglod, J. Nivergelt and N. Deo, Combinatorial Algorithms, Hall, 1977.\nJ. Riodan, An Introduction to Combinatorial analysis, John Wiley, 1958."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

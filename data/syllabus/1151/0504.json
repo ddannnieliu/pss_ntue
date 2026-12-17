@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0504",
+ "name": "實用工藝",
+ "enName": "Practical Craft Design",
+ "teacher": "王強強",
+ "className": "藝設一乙(雙號)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "本科目目標在協助學生瞭解繪畫和(及)設計的關係；具備敏銳的觀察能力及準確的描繪能力；具備使用不同素描媒材的基礎技巧及表現能力；具備繪畫及設計的基礎表現能力。\n\n主要內容包含：\n(一) 基本繪畫及素描概說、\n(二) 鉛筆素描概說、\n(三) 形體的觀察及描繪、\n(四) 光影明暗的觀察及表現、\n(五) 空間的觀察及表現、\n(六) 構圖概說、\n(七) 精細描繪。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "01課程介紹 Class Introduction\n02基本繪畫及素描概說 Introduction of Basic Drawing\n03-04鉛筆素描概說 Introduction of Pencil (Contour)Sketch\n05-06形體的觀察及描繪 Physical Observation and Basic Drawing\n07光影明暗的觀察及表現 Expression of Light and Shade\n08期中考 Midterm 作品發表Presentation\n9-11\t空間的觀察與表現 Expression of Space\n12構圖概說 Introduction of Composition\n13-15 精細描繪 Sketch Practice\n16 期末考 Final Exam  作品發表Presentation\n17 & 18 彈性授課 (自主學習時段) 個人一對一討論"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授、實務練習"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、平時成績：\n1.作業：20%\n   (A)作業方式：主題性作業、課外作業。\n   (B)作業方向：依照課程進度繳交。\n   (C)作業內容：作業內容依課堂解說，若有特別要求則於作業前予以說明。\n\n2.上課出席率及學習態度：30%\n平時上課進行學生出席率與學習態度考核，培養獨立自主、自動自發的學習精神。\n\n二、期中考成績：25%\n   1.方式：設計作品發表，代替期中考成績。\n   2.範圍：依照上課進度設定主題。\n   3.其他：評分包含作品及所有設計過程的草圖、所蒐集的相關資料和製作心得。\n\n三、期末考成績： 25%\n   1.方式：設計作品發表，代替期末考成績。\n   2.範圍：依照上課進度設定主題。\n   3.其他：評分包含作品及所有設計過程的草圖、所蒐集的相關資料和製作心得。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "沒有"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備從當代藝術創作中汲取專門知識、基礎學理及實踐能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具備手創概念之知識、創作能力及工藝媒材與技法操作能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

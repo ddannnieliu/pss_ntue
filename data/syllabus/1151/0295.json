@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0295",
+ "name": "學習心理學",
+ "enName": "Learning Psychology",
+ "teacher": "蔡欣玶",
+ "className": "課研碩2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "學生完成這門課後，應能：\n1.\t熟悉各種不同學習理論對人類學習的觀點。\n2.\t能將學習理論應用於教學與學習的改善。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "* Learning: Introduction\n* Behaviorism\n* Social Cognitive Theory\n* Information Processing Theory\n* Constructivism\n* Cognitive Learning Processes\n* Motivation\n* Self-Regulation\n* Mindset\n* Other Theories and Issues"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、課堂討論、報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "指定閱讀導讀\n課前預習\n課堂討論\n學期報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Byrnes, J. P.著，游婷雅譯(2001)。 Minds, brains, and learning: Understanding the psychology and educational relevance of neuroscientific research.  紅葉。\nGagne, E. D., Yekovich, C. W., & Yekovich, F. R. (1993). The cognitive psychology of school learning, 2nd Ed. 岳修平譯(2001)。教學心理學：學習的認知基礎。遠流。\nGillani, B. B. (2003). Learning theories and the design of e-learning environments. Lanham, MD: University Press of America.\nGredler, M. E. (2008). Learning and Instruction: Theory into Practice (6th ed). Prentice Hall.\nHergenhahn, B. R., & Olson, M. H. (2009).  An introduction to theories of learning. Pearson/Prentice Hall.\nHowe, M. J. A.著，李素卿譯(2001)。學習心理學 : 教師指南（A teacher's guide to the psychology of learning ）。五南.\nMayer, R. E. (2008).  Learning and instruction (2nd ed). Pearson/Merrill/ Prentice Hall.\nMayer, R. E. & Alexander, P. A. (2017). Handbook of research on learning and instruction. Routledge.\nMayer, R. E.著，林清山譯(1997)。教育心理學：認知取向。\nSchunk, D. H. (2008). Learning theories : An educational perspective. Pearson/Merrill Prentice Hall.\n張春興（2007）。教育心理學：三化取向的理論與實務（第二刷）。東華。\n張新仁（2003）。學習與教學新趨勢。台北：心理。\n鄭麗玉（2006）。認知心理學－理論與應用。五南。\n其他參考資料將於課堂中公佈。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "課程與教學設計的專業知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "關心教育議題並認同教育工作的價值",
+   "type": "系級核心能力"
+  }
+ ]
+}

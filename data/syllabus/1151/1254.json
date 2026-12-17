@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1254",
+ "name": "兒童英語歌謠與韻文教學",
+ "enName": "Teaching Children English Nursery Rhymes and Songs",
+ "teacher": "戴雅茗",
+ "className": "幼教系-大學部、日碩",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "The purpose of this course is to introduce various English songs and rhymes and give insights into the target culture. The course also covers the fundamental instructional skills and procedures for elementary classroom teaching."
+  },
+  {
+   "title": "教材大綱",
+   "text": "(1)\tSongs\n(2)\tChants and Rhymes\n(3)\tTeaching techniques\n(4)\tPracticing activities\n\nTopics: (1) Alphabet songs (2) Finger Rhymes (3) Nursery Rhymes (4) Jazz Chants (5) Holiday songs (6) Songs by topics (7) Songs in stories\n\n課程進度\n9/8\t\tIntroduction\n9/15\tNursery Rhymes (Cultural Background)\n9/22\tNursery Rhymes (Cultural Background)\n9/29\tCounting Songs\n10/6\tChildren’s Songs: Finger plays songs\n10/13 \tChildren’s Songs: Circle time songs\n10/20 \tChildren’s Songs: Action songs\n10/27 \tChildren’s Songs: Theme (Midterm Exam Week)\n11/3\tMidterm Exam (30 songs challenge)\n11/10\tDemonstration (I)\n11/17 \tAlphabet Songs / Phonics Sing-Along Songs\n11/24 \tHoliday Songs\n12/1 \tDisney Movie Songs\n12/8 \tStory with Songs\n12/15 \tSongs for Fun\n12/22\tDemonstration (II) (Final Exam Week)\n12/29 \tAction Story Design\n1/5\t\tAction Story Video (Jan. 12, 2027 Due)"
+  },
+  {
+   "title": "實施方法",
+   "text": "(1)\tLecture for teaching principles\n(2)\tDiscussion for teaching procedures\n(3)\tDemonstration"
+  },
+  {
+   "title": "評量方式",
+   "text": "(1) Attendance          10%\n(2) Assignments         10%\n(3) Demonstration (1)     20%\n(4) Demonstration (2)     20%\n(5) Midterm Exam        20%\n(6) Final Exam           20%\n\n*Demonstration: A group of two will design teaching activities for the assigned songs.\n**Exam: Each individual student will need to sing two songs chosen by the instructor randomly."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "童言童語學英語，文鶴編輯委員會\n英文童謠創意教學 1 &2，張湘君，東西圖書\nWee Sing系列"
+  }
+ ],
+ "core": [
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以規劃素養導向課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備任教領域/群科/科目所需的專門知識與學科教學知能，以進行教學。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用多元教學策略、教學媒材與學習科技，以促進學生有效學習",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

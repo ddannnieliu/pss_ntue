@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1539",
+ "name": "金融科技導論",
+ "enName": "Introduction to FinTech",
+ "teacher": "TAICA聯盟教師",
+ "className": "TAICA(限校內學生修習)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "金融科技(Financial Technology, FinTech)是目前全球金融業與科技業的焦點,它所引發的破壞式創新,正挑戰既有金融服務的供給方式和消費行為。本課程由資工、數學教授群共同開設,旨在釐清 FinTech 本質、相關的創新科技、以及關鍵的趨勢。同時我們也會在課程當中邀請相關學者專家進行演講,並在金融機構(或金融科技新創公司)的協助之下完成期末的AI程式競賽。歡迎想參與或是有志於跨金融與科技領域的同學們,來共同探索此新興領域 - FinTech。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次 日期 - 課程內容\n1. 9, Sep. - Intro to the course\n2. 16, Sep.-  Math for fintech\n3. 23, Sep. - Technical indicators, quantitative trading, backtest, dynamic programming\n4. 30, Sep.- Intro to bitcoin and blockchain\n5. 7, Oct.-  Hash function and elliptic curve digital signature algorithm (ECDSA)\n6. 14, Oct.-  Portfolio optimization\n7. 21, Oct. - Ethereum and OtherBlockchain/Cryptocurrency\n8. 28, Oct. - Performance indices, feature selection for ML\n9. 4, Nov. - Missing data imputation in ML\n10. 11, Nov. - Imbalanced dataset, cost-sensitiveclassification\n11. 18, Nov. - Advanced Functions and Post-Quantum Cryptography for Blockchain\n12. 25, Nov. - Intro to the final project\n13. 2, Dec. - Invited talk by guest speaker\n14. 9, Dec.- Invited talk by guest speaker\n15. 16, Dec.-  AI/ML applications in finance\n16. 23, Dec. - Heads-up for final project"
+  },
+  {
+   "title": "實施方法",
+   "text": "同步遠距上課時間:星期三 9:10~12:10\n是否接受非同步授課:是\n實體期末評量時間:2026 /12/23 9:10~12:10\n遠距上課位置:https://ntucc.webex.com/meet/rogerjang\n課程網頁:http://mirlab.org/jang/courses/fintech"
+  },
+  {
+   "title": "評量方式",
+   "text": "● Percentages\n○ Homework: ~30%\n○ Term project: ~35%\n○ Final exam: ~35%\n● Grade computation\n○ Raw score computation in double precision ==> Rounding to nearest integers ==>Final letter grades\n○ Final grades are based on s\\cores and ranking. The instructors reserve the rights to\n■ Adjust percentage of each categories if necessary\n■ Determine the way to combine scores and ranking\n○ No-change policy: We will not change the final grades once they are sent to the academic affairs office, unless it is due to mistakes on our part.\n○ Grade statistics: Usually we have 25% of A+ and A"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "先修課程要求\n● Percentages\n○ Calculus\n■ Basic differentiation, differentiation to find optimum\n\n○ Linear algebra\n■ Matrix operations, determinant, eigenvalue/eigenvector\n○ Probability\n■ Discrete/continuous random variables\n○ Machine learning\n■ Basic idea of training/test for model construction, preferably with hands-on\nexperience"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "體認資訊科技對於社會、教育、經濟、文化等的影響與責任。",
+   "type": "系級核心能力"
+  }
+ ]
+}

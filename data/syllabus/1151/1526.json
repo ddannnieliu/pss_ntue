@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1526",
+ "name": "情緒發展與教育專題研究",
+ "enName": "Research on Emotional Development and Education",
+ "teacher": "范利霙",
+ "className": "創評日/夜碩(全)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "一.\t培養學生對於情緒發展理論與情緒教育的掌握與理解；\n二.\t培養學生對於閱讀外文文獻及反思批判之能力；\n三.\t了解教學中的情緒發展成分與其機制，並培養學生能以良好的社會人際溝通及輔導方式處理情緒議題；\n四.\t培養學生具備尊重個體情緒上的個別差異的基本知識與態度。\n五.   培養學生具備SEL課程設計能力，將理論轉為一般或特教的實務教學。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程以心理學和教育學等理論知識為基礎，將會由情緒相關之理論基礎開始介紹，接著將使學生了解各發展階段與情緒相關之課題，核心內容涵蓋以下四大面向：\n•\t情緒核心理論：情緒理論的演進，將介紹從傳統生理論至情緒建構論。\n•\t發展歷程解析：理解個體在不同發展階段的情緒調控、自我與社會理解及道德發展之歷程。\n•\t方法論與機制：探討情緒與身心健康的交互作用，以及人際溝通與同理的動態關係。\n•\t社會情緒學習：對接SEL的五大核心，探討個體如何透過後設認知與心理韌性，建構幸福。\n\n第一週課程介紹\n第二週~第三週:\n1.情緒的本質\n•\tEmotions Are Constructed:探討情緒建構論與大腦預測編碼機制（打破傳統情緒基本論，從神經科學角度重構情緒）。\n•\tThe Origin of Feeling:情感的演化與生理基礎（內省覺察、內在感知與早期依附經驗的關係）。\n第四週教師節\n第五週~第七週\n2. 社會情緒與道德發展\n•\tSocial-Emotional Development:社會情緒發展專題（心智理論、自我概念與社會行為的變化）。\n•\tMethodology of Social-Emotional Development:社會情緒研究方法論（從問卷量表到生理行為指標，如眼動、神經造影等在教育研究上的應用）。\n第八週光復節\n第九週~第十三週\n3. 身心健康與互動\n•\tEmotion and Illness:情緒、壓力與身心疾病（探討情緒調節策略失敗與發展性障礙或身心失調的神經心理機制）。\n•\tRelationship and Communication: 人際關係、同理與溝通（從認知與情意科學看人際衝突時的調節與共鳴，對接 SEL 之人際技巧與社會覺知）。\n第十四週~第十六週\n4. SEL、韌性與幸福\n•\tCognitive Remodeling and Self-Management:認知重塑與高階自我管理。從後設認知與執行功能探討個體如何進行理性的情緒自我調控、衝動控制與意志力展現。\n•\tResilience, Well-being, and Responsible Decision-Making:心理韌性、幸福感與負責任的決策。\n第十七週~第十八週\n整合本學期核心概念，開放線上諮詢。期末報告撰寫，並於指定期限內上傳完整期末報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講述及分組討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂出席10%、課程參與及討論30%、平時報告30%、期末報告30%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "•\tDavies, Douglas (2011). Child development: A practitioner’s guide (3E). New York:  Guilford.\n•\tLaura E. Berk 著，陸怡琮等譯。發展心理學：兒童發展(2025)； Exploring Lifespan Development (4/E).台北：雙葉書廊。\n•\tLisa Feldman Barrett (2017). How Emotions Are Made: The Secret Life of the Brain. N.Y.: Houphton Mifflin Harcourt Publish Co.\n•\tRobert J. Sternberg; Karin Sternberg (2016). Cognitive Psychology (Seventh Edition). Cengage Learning.\n•\t王文秀、田秀蘭、廖鳳池(2011)：兒童輔導原理（第三版）。台北：心理出版社。\n•\t梁培勇、張如穎、薛惠琪、李筱蓉、陳韻如、吳文娟、鄭欣宜、許美雲、劉美蓉著(2015)：兒童偏差行為。台北：心理出版社。\n•\t鍾聖校(2000)。情意溝通教學理論：從建構到實踐。台北：五南出版社。\n•\t參考書目亦包含最新的相關期刊論文之文獻。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "團隊協作應用所學於各教育機構、公共教育議題之創新與評鑑改進，及改善弱勢群體學生之學習",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

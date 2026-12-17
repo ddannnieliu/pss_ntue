@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0055",
+ "name": "策展研究",
+ "enName": "Curatorial Studies",
+ "teacher": "呂佩怡",
+ "className": "策展全英碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to provide an understanding of the theory and practice of curating. Through close readings of texts, exhibition visits and introduction to various modes of exhibition-making, the course will examine the complex relationship between exhibitions and the artworks it presents, the institution within which they are located and their multiple and diverse publics. The course will also explore the exhibition as a critical form that responds to social, political and economic exigencies in an increasingly globalised world."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction\n2. Curatorial Concepts\n3. The brief history of exhibition\n4.White Cube/ Black Box/ Yellow Box\n5. National Day\n6. The Curatorial Turn\n7. Guest Talk- Situated Knowledge in curating\n8. Mid-term week\n9. Curating Collections\n10. workshop/ Study Trip\n11. Curating Performativity\n12. Curating in the Post-Nationalist Age\n13. Curating in the Post-Pandemic Time\n14. Guest Talk- Curating Digital\n15. Students' Presentations\n16. Conclusion"
+  },
+  {
+   "title": "實施方法",
+   "text": "lecture, visit, group discussion"
+  },
+  {
+   "title": "評量方式",
+   "text": "Participation 20%\nMid-term writing 30%. An exhibition review or analysis\nPresentation 20%\nFinal Paper 30% A specific topic with critical view, 3000 words"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Reesa Greenberg, Bruce W. Ferguson and Sandy Nairne (eds.) Thinking about\nExhibitions, Routledge, 1996.\nTony Bennett, The Exhibitionary Complex, New Formation no.4 Spring issue, 1998, 73-102\nClaire Bishop, “Performative Exhibitions: The Problem of Open-Endedness”, in Timing: On the Temporal Dimension of Exhibiting, Sternberg Press, 2014\nKate Fowle, “Action Research: Generative Curatorial Practices”, in Curating Research, Open Editions/de Appel, 2015\nAnthony Gardner & Charles Green, Post-North? Documenta11 and the Challenges of the “Global Exhibition“, OnCurating issue 33, 2017\nBoris Groys, \"On the Curatorship\", in Art Power, the MIT Press, 2008\nPaula Marincola (ed.), What Makes a Great Exhibition?, Reaktion Books, 2007.\nHans-Joachim Muller, Hald Szeeman-Exhibition Maker, Hatje Cantz Verlag, 2006.\nHans Ulrich Obrist, A Brief History of Curating, JRP Ringier, 2008.\nPaul O’Neill, “The Curatorial Turn: From Practice to Discourse”, in Issue in Curating Contemporary Art and Performance, Juditt Rugg(ed), 2009\nSimon Soon, “Rethinking Curatorial Colonialism”, in SouthEastAsia Spaces of the Curatorial, Sternberg Press, 2016\nLucy Steeds (ed.), Exhibition (Document of Contemporary Art), Whitechapel Gallery,2014.\nDavid Teh, Obstacles to Exhibition History: Institutions, Curatorship and the Undead Nation-State, in The Curatorial Conundrum: What to Study? What to Research, What to Practice?, The MIT Press, 2016\nUte Meta Bauer, Brigitte Oetker (eds), SouthEastAsia Spaces of the Curatorial, Sternberg Press, 2016.\n\nICI    http://curatorsintl.org/\nBiennial Foundation    http://www.biennialfoundation.org/\nDocumenta     https://www.documenta.de/en/\nTaipei Biennial  https://www.taipeibiennial.org/\nAfterall Exhibition Histories  https://www.afterall.org/books/exhibition.histories/\nONCURATING  http://www.on-curating.org/issues.html\nJournal of Curatorial Studies  https://www.intellectbooks.com/journal-of-curatorial-studies\nCuratography   curatography.org"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能發展當代藝術與策展的思想與理論",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具備當代藝術思潮及藝術評論的深入知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具策展及博物館專業發展與實踐之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能進行當代藝術及博物館學的學術研究",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

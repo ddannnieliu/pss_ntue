@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1316",
+ "name": "新媒體科技研究",
+ "enName": "Research in New Media Technologies",
+ "teacher": "胡秋帆",
+ "className": "傳科碩2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在讓學生建立新媒體科技概念、科技與教育應用。並藉由文獻閱讀，深入了解目前的研究現況與趨勢。具體教學目標如下：\n1.\t認識新媒體科技理論\n2.\t熟悉新媒體科技與發展現況\n3.\t理解新媒體科技研究趨勢\n4.\t具備新媒體科技倫理與素養"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程重點包含：\n1.\t新媒體科技基本概念\n2.\t新媒體科技理論\n3.\tWeb2.0與社群媒體\n4.\t行動科技\n5.\tAR/VR\n6.\t遊戲化學習\n7.\t學習分析\n8.\t人工智慧與生成式AI\n9.\t新媒體科技的倫理、隱私與偏見\n10.\t新媒體科技研究趨勢\n11.\t科技新知分享\n12.\t學術文獻評析"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t講述\n2.\t討論\n3.\t文獻閱讀\n4.\t實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t出席與課堂參與（15%）\n2.\t文獻閱讀報告（15%）\n3.\t課堂活動（10%）\n4.\t期中報告（20%）\n5.\t期末專題（40%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tSSCI, TSSCI文章\n2.\tHolmes, W., Bialik, M., & Fadel, C. (2019). Artificial intelligence in education promises and implications for teaching and learning. Center for Curriculum Redesign.\n3.\t黃國禎、涂芸芳（2024）。生成式AI融入教育的理論、策略與研究設計。台北：華藝。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備當代教育傳播與科技理論之專業知識",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "能與他人協力合作，具備團隊成員溝通協調並完成任務之能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "能解讀新媒體意涵與了解媒體匯流之專業知識",
+   "type": "系級核心能力"
+  }
+ ]
+}

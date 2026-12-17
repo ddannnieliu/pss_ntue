@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "1297",
+ "name": "教育行政獨立研究",
+ "enName": "Independent Study in Educational Administration",
+ "teacher": "劉怡華",
+ "className": "教政碩1+教政碩2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 社會參與課程, 人文關懷課程, 行動研究, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG11 永續城市與社區, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在支持研究生在教育行政領域中釐清個人研究興趣、發展研究主題，並逐步建構具理論基礎與實務關聯的研究計畫。課程將依據學生的研究發展需求，結合自我導向學習、反思對話、個別指導與共同討論，引導學生從領導理論、組織行為、教育變革等教育行政核心議題出發，檢視其在個人研究問題與研究設計中的應用。透過理論閱讀、研究構想討論與實務脈絡分析，本課程協助學生深化研究定位、明確研究價值，並提升其將教育行政知識轉化為研究設計與實務洞察的能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Course Introduction 課程介紹、個人研究探索\nTheories and Models of Educational Leadership and Management 教育領導與管理理論及模式\nOrganizational Behavior in Schools 學校組織行為\nSchool Culture and Climate 學校文化、氣候與組織條件\nEquity-Centered Leadership and Practices 以公平為核心的教育領導與實務\nPower, Politics, and Ethics in Educational Leadership 教育領導中的權力、政治與倫理\nStrategic Human Resource Management in Schools 學校策略性人力資源管理\nChange Management and Organizational Development 變革管理與組織發展\nIndependent work on research project 個人研究計畫之獨立研修\nInnovation and Technology in Educational Administration 教育行政中的創新與科技應用\nCommunication Strategies in School Administration 學校行政中的溝通\nCollaboration and Team Dynamics 團隊協作與動態\nDecision-Making and Problem-Solving in Educational Settings 教育情境中的決策與問題解決\nAssessment, Accountability, and School Effectiveness 評量、績效責任與學校效能\nResearch Dialogues and Presentation Development 研究對話、同儕回饋與發表準備\nPreparing for the Final Presentation 期末研究發表與反思"
+  },
+  {
+   "title": "實施方法",
+   "text": "Whole group discussions\nSmall group discussions\nInteractive dialogues (dialogic interactions)\nOral presentations"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席及參與\n期中研究進度報告\n期末研究進度報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tBolman, L., & Deal, T. E. (2021). Reframing organizations: Artistry, choice, and leadership (7th Ed.). Jossey-Bass.\n2.\tBryk, A. S., & Schneider, B. L. (2002). Trust in schools: A core resource for improvement. Russell Sage Foundation.\n3.\tBy, R. T., Burnes, B., & Hughes, M. (Eds.). (2023). Organizational change, leadership and ethics. Taylor & Francis.\n4.\tBush, T. (2020). Theories of educational leadership and management (5th Ed.). Sage.\n5.\tChance, P. L. (2009). Introduction to educational and organizational behavior: Theory into practice (2nd Ed.). Eye On Education.\n6.\tCollins, J. (2001). Good to great: Why some companies make the leap…and others don’t. HarperBusiness.\n7.\tDeal, T. E., & Peterson, K. D. (2009). Shaping school culture: Pitfalls, paradoxes, and promises (2nd Ed.). Jossey-Bass Publishers.\n8.\tGoleman, D., Boyatzis, R. E., & McKee, A. (2013). Primal leadership: Unleashing the power of emotional intelligence. Harvard Business Review Press.\n9.\tGorton, R. A., Alston, J. A., & Snowden, P. E. (2018). School leadership & administration: Important concepts, case studies, & simulations (10th Ed.). McGraw-Hill Education.\n10.\tHoy, W. K., & Miskel, C. G. (2012). Educational administration: Theory, research, and practice (9th Ed.). McGraw Hill.\n11.\tKouzes, J. M., & Posner, B. Z. (2011). Credibility: How leaders gain and lose It; Why people demand it. (2nd Ed.). Jossey-Bass.\n12.\tLencioni, P. M. (2002). The five dysfunctions of a team: A leadership fable. Jossey-Bass.\n13.\tLunenburg, F. C., Ornstein, A. C. (2021). Educational administration: Concepts and practices (7th Ed.). SAGE Publications, Inc.\n14.\tMorgan, G. (2006). Images of organization. Sage Publications.\n15.\tNorthouse, P. G. (2021). Leadership: Theory and practice. Sage publications.\n16.\tOwens, R. G., & Valesky, T. C. (2021). Organizational behavior in education: Leadership and school reform (12th Ed.). Pearson.\n17.\tShafritz, J. M., Ott, J. S., & Jang, Y. S. (2015). Classics of organization theory (8th Ed.). Wadsworth Publishing.\n18.\tTran, H., & Kelley, C. (2024). Strategic human resources management in schools (PSEL/NELP Leadership Preparation) (1st Ed.). Routledge.\n19.\tWeishaar, M. K., Borsa, J. C., & Weishaar, P. M. (2014). Inclusive educational administration: A case study approach (3rd Ed.). Waveland Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育政策與管理領域的專門知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育行政與學校管理的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校經營的分析能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理議題的探究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "社會關懷與終身學習的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "專業態度與倫理實踐的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

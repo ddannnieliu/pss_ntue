@@ -1,0 +1,72 @@
+{
+ "semester": "1151",
+ "code": "1411",
+ "name": "實用日語",
+ "enName": "Practical Japanese",
+ "teacher": "林欐嫚",
+ "className": "全校大二到大四通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程為日語入門選修課程，以培養學生基礎日語能力及跨文化溝通素養為目標。課程從五十音平假名,片假名的讀寫與發音開始，循序介紹基礎詞彙、句型、文法概念及日常生活會話表達。內容涵蓋自我介紹、日常生活用語、購物、交通、飲食等實用情境，並結合日本歲時節令相關知識與活動，唱誦日文歌曲，增進學生對日本社會與文化之理解。教學方式採講授、口語練習、情境對話、分組活動及多媒體教材輔助，強化聽、說、讀、寫四項基本技能。\n\nThis course is an introductory elective in Japanese language designed to develop students’ fundamental Japanese proficiency and intercultural communication skills. The course begins with the reading, writing, and pronunciation of Hiragana and Katakana, and gradually introduces basic vocabulary, sentence patterns, grammar concepts, and everyday conversational expressions.\n\nCourse content covers practical situations such as self-introduction, daily communication, shopping, transportation, and dining. In addition, students will learn about Japanese seasonal customs and cultural events, and participate in activities such as singing Japanese songs to enhance their understanding of Japanese society and culture.\n\nInstructional methods include lectures, oral practice, situational dialogues, group activities, and multimedia-assisted learning. Through these activities, students will strengthen their four essential language skills: listening, speaking, reading, and writing."
+  },
+  {
+   "title": "教材大綱",
+   "text": "日本語HAI 或大家的日本語初級I  (可以開課後集體購買)\n\n第1課    自我介紹\n第2課  生活用品\n第3課  地點、數字\n第4課  時間、日期\n第5課  交通工具、移動性動詞\n\nLesson 1 Self-Introduction\nLesson 2 Daily Necessities\nLesson 3 Location and Numbers\nLesson 4 Time and Date\nLesson 5 Transportation and Verbs of Movement"
+  },
+  {
+   "title": "實施方法",
+   "text": "單字導讀,文法說明，同學分組口語練習\n教師配合教材進度授課\n搭配影片,歌曲教學\n\nVocabulary introduction, grammar explanation, group oral practice; teacher-led instruction in accordance with textbook progress; supplemented with videos and songs."
+  },
+  {
+   "title": "評量方式",
+   "text": "1.平時30%(課堂參與、平時作業、口語表現)\n2.平假名5%\n3.片假名5%\n4.期中筆試30%\n5.期末筆試30%\n\nClass Participation, Assignments, and Oral Performance – 30%\nHiragana Quiz – 5%\nKatakana Quiz – 5%\nMidterm Written Examination – 30%\nFinal Written Examination – 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "大新書局出版，大家的日本語初級I (改訂版)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "環境與自然科學領域具備1.專業精進與終身學習2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

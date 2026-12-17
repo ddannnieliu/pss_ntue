@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "0213",
+ "name": "多元學習評量",
+ "enName": "Multiple Assessments for Learning",
+ "teacher": "林柏翰",
+ "className": "學習國際碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives: After completing this course, students should be able to:\n1. Understand the basic theory of testing and assessment.\n2. Learn how to construct effective assessments to help students learn.\n3. Choose the appropriate assessment method based on the teaching decision.\n4. Have the knowledge and ability to analyze tests and assessments.\n5. Use assessment results for teaching programs and curriculum developments"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1:\n• Explain syllabus: Talk about the course goal, responsibilities, and objectives.\n• Introduction: History of Testing & Assessment\nWeek 2:\t• Introduction to Learning Assessment: The role of measurement and assessment in teaching\nWeek 3: • National Holiday\nWeek 4:\n• Instructional Goals and Objectives\n• Assessment of teacher responsibility and ethical issues\n• Evaluation classification and noun description\nWeek 5:\t•  National Holiday\nWeek 6:\n• Teaching plan and lecture task description\n• Teacher-written achievement test\n•  Principles for setting up teaching goals\n•  Design a two-way specification table\nWeek 7:\n•  Item-objective consistency, IOC\n•  Item difficulty\n•  Pre-to-post difference index,  PPDI\nWeek 8:\n•  Constructing Objective Test Items: Short Answer Items: Test question compositional skills\n•  Fill-in-the-blank questions, word problems: Test question compositional skills\n•  True-False questions, matching questions: Test questions compositional skills\nWeek 9 (Mid-term):\n•   Constructing Objective Test Items: Multiple-choice Items\n•   Test questions compositional skills\nWeek 10:\n•   Measuring Complex Achievement: The Interpretive Exercise\n•   Test questions compositional skills\nWeek 11:\n•   Measuring Complex Achievement: Essay Question/ Literacy Types of Tests\n•   Test questions compositional skills\nWeek 12:\n•   Performance-based Measurements\n•   Authentic Assessment/ Portfolio Assessment\nWeek 13:  •   Effective evaluation: Reliability and practicality 1\nWeek 14:  •   Effective evaluation: Reliability and practicality 2\nWeek 15:  •\tEffective evaluation: Validity and fairness 1\nWeek 16:  •\t National Holiday\nWeek 17:  •\t National Holiday\nWeek 18 (Final Exam)\n•   Final Project Proposal and Discussion Week\n•   Explanation of assessment scores: types and calculations of scales; basic statistical concepts\n•   t-score and z-score"
+  },
+  {
+   "title": "實施方法",
+   "text": "Instructional Activities:  The primary format of this course will be a mini-lecture, in-class discussion, group/pair work, and audio-visual presentation. Students will be asked to do some in-class assignments. Students are also required to give individual presentations on selected journal articles. Students are required to come up with a small test/measurement/assessment."
+  },
+  {
+   "title": "評量方式",
+   "text": "In-class participation, in-class assignment, and an individual presentation (70 pts): The total points for in-class participation (20 pts), in-class assignment (30 pts), and individual presentation (20%) will be 70 points. In-class participation will be based on your attendance (10 pts) and your actual participation in class (10 pts). There will be some in-class assignments (worksheets), which constitute 30% of your final grade. You will be responsible for teaching some specific topics. The number of lectures will depend on the number of students taking this class. Each of you will likely present at least once this semester. The presentation will be worth 20 points.\n\nMid-Term (0 pts): There will be no midterms. However, we do have student presentations.\n\nFinal Test/Measurement/Assessment Design Report (30 pts): The final exam will be an oral presentation. The total points for this presentation are 20. You need to prepare a small test/measurement/assessment in education. Basically, it’s a share of your testing idea. This will be good practice for developing a test/measurement/assessment and validating it."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Textbooks and reading materials:\n•\tMiller, M. D. & Linn, R. L, & Gronlund, N. E. (2008). Measurement and assessment in teaching (10th ed.). Pearson, Boston\n•\tSee the attachment reference list as well."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0896",
+ "name": "運動心理學",
+ "enName": "Sport Psychology",
+ "teacher": "黃英哲",
+ "className": "體二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、培養理性思維的能力。\n二、明瞭運動心理學的基礎知識：\n   1.瞭解運動心理學的意義與價值。\n   2.瞭解影響運動表現的心理因素。\n   3.瞭解運動參與對心理的影響。\n三、懂得將運動心理學的理論知識實際應用於實際生活中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、歡迎踏入運動心理學大門\n二、回饋、增強與動機\n三、覺醒、焦慮與壓力\n四、運動自信心\n五、目標設定\n六、倦怠和過度訓練\n七、團隊動力學與凝聚力"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授、提問、討論、隨堂檢測"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、知識測驗：80%。\n二、出缺席情況與上課參與討論情況：20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 教師上傳於本校智慧大師網路教學平台上的授課講義。\n2. 季力康、洪聰敏、高三福、張育愷、黃英哲、黃崇儒、廖主民和盧俊宏(譯) (2024)。競技與健身運動心理學(第八版)。臺北市：禾楓。(Weinberg, R. S., & D. Gould, 2019)\n3. Verheijen, R. (2020). The original guide to football coaching theory: The fundamentals how to coach football (Part 1). The Netherlands: Football Coach Evolution."
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動專業學習",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

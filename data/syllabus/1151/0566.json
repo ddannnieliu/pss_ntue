@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0566",
+ "name": "質性研究",
+ "enName": "Qualitative Research",
+ "teacher": "洪士峰",
+ "className": "多元夜碩 一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG11 永續城市與社區, SDG12 負責任的消費與生產, SDG3 良好健康和福祉, SDG5 性別平等, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "社會科學研究的核心議題在於探索，描述與解釋人類的社會生活。任何的社會科學宣稱與研究結論都需透過具有邏輯性與實證性的研究步驟而得以證成。本課程主要討論質性研究實過程（資料收集方法），以及其研究取徑的特性（著重情境脈絡分析與詮釋）。本課程目標為讓修課同學建立對質性研究方法的初步理解，以及探索適合自己研究主題的質性研究。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "主題一：質性研究的基礎\n\n主題二：質性研究設計\n\n主題三：質性研究的理論及取徑\n1.詮釋學與質性研究\n2.紮根理論研究法\n3.象徵互動論\n\n主題四：資料蒐集法\n1.訪談法\n2.紮根理論與延伸個案法\n3.敘事分析\n4.歷史研究法\n5.焦點團體法\n6.行動研究\n\n主題五：.質性研究資料整理與分析"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.上課方式：講述、討論、閱讀、專題講演。\n2.講授為主，輔之以小組討論。修課同學必須按時閱讀各週教材、繳交平常作業、期末報告。"
+  },
+  {
+   "title": "評量方式",
+   "text": "期未報告，50%\n平時作業，40%\n出席與課堂表現，10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "瞿海源、畢恆達、劉長萱、楊國樞主編，2017，《社會及行為科學研究法-質性研究法》。臺北市：東華。\n胡幼慧編（2008）。質性研究：理論、方法及本土女性研究實例 (二版)。高雄市：巨流。\n藍毓仁（譯）（2008）。質性研究方法（原作者：Jane Ritchie and Jane Lewis）。高雄市：巨流。\n謝國雄等（2007）。以身為度、如是我做：田野工作的教與學。臺北市：群學。\n徐宗國（譯）（1997）。質化研究概論（原作者：Anselm Strauss and Juliet Corbin）。高雄市：巨流。\n畢恆達（2020）。教授為什麼沒有告訴我（2020進化版）。臺北市：小畢空間。\n陳美霞、徐畢卿、許甘霖（譯）（2009）。研究的藝術（原作者：Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams）。高雄市：巨流。\n黃克先（譯）（2009）。泰利的街角（原作者：Elliot Liebow）。臺北市：群學。\n李怡慧（譯）（2015）。家庭優勢（原作者：Annette Lareau）。臺北市：群學。\n高穎超（譯）（2016）。茶室交易（原作者：Laud Humphreys）。臺北市：群學。\nGlesne, C. (1999). Becoming Qualitative Researchers: An Introduction. New York : Longman.\nNeuman, W. Lawrence. (2003). Social Research Methods: Qualitative and Quantitative Approaches(5th ed). Allyn and Bacon.\nStrauss, Anselm and Juliet Corbin. (1998). Basics of Qualitative Research: Techniques and Procedures for Developing Grounded Theory (Second edition). Thousand Oaks / CA: Sage."
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.具備區域、族群、階級、文化、性別等相關專業的知識與理論。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "2.具備發現、設計、資料蒐集整理、分析比較、撰寫及解決研究問題的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "4.具備多元文化與社會創新研究的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

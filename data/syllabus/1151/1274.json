@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1274",
+ "name": "網路互動行為分析專題研究",
+ "enName": "Seminar in Web-based Interactive Behavior Analysis",
+ "teacher": "崔夢萍",
+ "className": "博士班教傳組博一博二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.關於本課\t本課程的設計主要深入探討網路科技互動分析方法\n                        與學習之各種影響\n\n2.課程目標\t• 深入探討同儕教導互動行為模式。\n\t\t• 深入探討網路科技互動行為之各種方式與影響。\n\t\t• 研讀網路學習及網路互動行為分析理論基礎。\n\t\t• 探討網路學習行為分析結果之各種層面影響。\n\n3.課程內容\t• 網路互動學習行為類別與分析方法。\n\t       • 網路互動學習行為應用於數位學習。\n\t\t• 網路互動行為之序列分析。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "(內容暫定, 閱讀文獻於開學前再更新)\n1. \t課程簡介\t\t課程簡介\n2. \tCSCL\t\tMeta-analysis Chapter 2、3\n\t邱仁一、崔夢萍(2021)。積木式程式設計之學習成效後設分析。教育學報，49(2)，71-95。\n\tTalan, T. (2021). The effect of computer-supported collaborative learning on academic achievement: A meta-analysis study. International Journal of Education in Mathematics, Science, and Technology (IJEMST), 9(3), 426-448. https://doi.org/10.46328/ijemst.1243\n3. 找出一個本學期文獻分析主題(至少8篇文獻、討論文獻分析資料編碼\n4.  Meta-analysis Chapter 4、6、7、8 (效果值計算)\n\t廖遠光、陳政煥、楊永慈(2020)。行動學習對臺灣學生學業成就影響之後設分析。當代教育研究季刊，28(3)，67-102。\n\tLeung, K. C. (2018). An updated meta-analysis on the effect of peer tutoring on tutors’ achievement. School Psychology International, 1-15.\n5. 討論文獻分析資料編碼、調節變項\n6.\tLearning Analytics(1)\t\tMeta-analysis Chapter 10-14 (固定與隨機效果)\nZheng, L., Zhang, X., & Cui, P. (2020). The role of technology facilitated peer assessment and supporting strategies: a meta-analysis, Assessment & Evaluation in Higher Education, 45(3), 372-386.\n7. Learning Analytics(2)\t\tAlZoubi, D., & Baran, E. (2024). A Closer Look at Instructor Use and Sensemaking Processes of Analytics Dashboards: Past, Present, and Future. The Journal of Learning Analytics, 11 (2), 1-22.\nhttps://doi.org/10.18608/jla.2024.7961\n8. 網路互動學習行為類別與分析方法\t\tYang, A. C., Chen, I. Y., Flanagan, B., & Ogata, H. (2022). How students’ self-assessment behavior affects their online learning performance. Computers and Education: Artificial Intelligence, 3, 100058.\n9.\t期中作業報告與修正(1)\t\t學生報告文獻分析報告(1)\n10.\t期中作業報告與修正(2)\t\t學生修正報告\n11.\tAI and Learning analytics(1)\t\tDarvishi, A., Khosravi, H., Sadiq, S., & Gašević, D. (2022). Incorporating AI and learning analytics to build trustworthy peer assessment systems. British Journal of Educational Technology, 53(4), 844-875.\n12.\tAI and Learning analytics(2)\n13.\t期末作業\t\t期末作業進度報告\n14.\t期末作業\t\t期末報告修正"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、討論、分析"
+  },
+  {
+   "title": "評量方式",
+   "text": "(1)\t指定閱讀導讀及上課討論(30%)\n\t每次上課請由一位同學導讀20分鐘（重要觀點與研究發現），報告者針對文章作相關5-10個問題作為討論方向。\n(2)\t期中報告(35%)：\n\t以網路互動分析為範圍，擬定一研究主題，擬定期末報告數據分析內容(至少需有內容編碼，資料須至少200筆)，並以國內外相關文獻共5篇為參考文獻，不超過8頁，單行間距。\n(3)\t期末報告(35%)：\n\t延續期中作業，網路互動分析為範圍作深入探討，做一個小型內容或量化數據分析，不超過15頁，單行間距，並投稿至研討會論文。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "(1)\tBakeman, R., & Quera, V. (2011). Sequential Analysis and Observational Methods for the Behavioral Sciences. Cambridge University Press.\n(2)\tJournal of Learning Analytics https://www.solaresearch.org/publications/journal/\n(3)\tBritish Journal of Educational Technology (Blackwell, on-line)\n(4)\tComputers and Education (Elsevier, on-line)\n(5)\tComputers in Human Behavior (Elsevier, on-line)\n(6)\tEducational Technology Research and Development\n(7)\tJournal of Computer Assisted Learning (Blackwell Science)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "運用研究方法以改善教育問題之能力",
+   "type": "系級核心能力"
+  }
+ ]
+}

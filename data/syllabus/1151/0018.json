@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0018",
+ "name": "機率論",
+ "enName": "Probability",
+ "teacher": "劉宣谷",
+ "className": "數資三數學組+數資三AI資教組",
+ "sections": [
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "修習本課程後，學生能夠：\n1. 運用計數原理與機率公理，建立隨機試驗的樣本空間與事件，並計算事件發生的機率。\n2. 運用條件機率、全機率公式與貝氏定理分析新資訊對機率的影響，並判斷事件是否獨立。\n3. 依問題情境選用適當的離散或連續機率分配，計算並解釋事件機率、期望值與變異數。\n4. 由聯合分配求得邊際分配與條件分配，判斷隨機變數的獨立性，並以共變異數與相關係數描述變數間的線性關係。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "115 學年度第 1 學期｜機率論教材大綱\n本課程安排 16 週課堂教學與評量、2 週自主學習。\n以 Sheldon Ross 的 A First Course in Probability（第 10 版）為主教材，課堂涵蓋第 1 至 7 章的核心內容，自主學習延伸至第 8 章的極限定理。\n1\t計數原理\t乘法原理、排列與組合、二項式定理\n2\t樣本空間與事件\t隨機試驗、樣本空間、事件運算、互斥事件與等可能模型\n3\t機率公理\t機率公理、補集法則、容斥原理與等可能模型的應用\n4\t條件機率\t條件機率、乘法法則、全機率公式與貝氏定理\n5\t事件的獨立性\t兩事件與多事件的獨立性、互斥與獨立的辨析\n6\t第一次期中評量\n\n7\t離散型隨機變數\t機率質量函數、累積分配函數、期望值與變異數\n8\t常見離散分配\t伯努利、二項、卜瓦松、幾何與超幾何分配，以及各分配的適用情境\n9\t連續型隨機變數入門\t機率密度函數、累積分配函數、區間機率與連續型均勻分配\n10\t第二次期中評量\n\n11\t常見連續分配\t常態分配與標準化、指數分配與無記憶性、連續型隨機變數的期望值與變異數\n12\t隨機變數的轉換\t判定轉換後的取值範圍，利用累積分配函數求新變數的分配\n13\t聯合分配\t離散與連續聯合分配、邊際分配、隨機變數的獨立性\n14\t條件分配與獨立和\t離散與連續條件分配、獨立隨機變數和的分配\n15\t期望值的性質\t期望值的線性、共變異數、相關係數與全期望公式\n16\t期末統整與評量\n17\t自主學習一  \t閱讀切比雪夫不等式與弱大數法則。模擬重複擲硬幣，繪製累積正面比例圖，說明試驗次數增加時比例如何變化。\n18\t自主學習二    從同一非正態分配反覆抽樣，比較不同樣本數下標準化樣本平均的直方圖，繳交圖表與簡短觀察。\n\n評量週次為建議安排。兩次期中的範圍沿用現有試卷，兩週自主學習則安排在第 17、18 週。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lectures\n   1.1 Provide comprehensive explanations of key concepts.\n   1.2  Use visual aids and real-world examples to illustrate topics.\n\n2.  Class Discussions:\n   2.1  Encourage student participation and questions.\n   2.2  Discuss practical applications of probability theory.\n\n3.  Problem-Solving Sessions:\n   3.1  Work through example problems in class.\n   3.2  Assign homework problems for practice.\n\n4.  Exams:\n   - Administer midterm and final exams to evaluate overall progress.\n\n6. **Supplemental Resources:**\n   - Provide additional reading materials and online resources.\n   - Recommend software tools for probability simulations and analysis."
+  },
+  {
+   "title": "評量方式",
+   "text": "第一次期中考 30%\n第二次期中考 30%\n期末考 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Ross, S. M. (2018). A First Course in Probability (10th Edition)-Pearson.  (Textbook)\n\nJaynes, E. T. (2003). Probability theory: The logic of science. Cambridge university press.\nPugachev, V. S. (2014). Probability theory and mathematical statistics for engineers. Elsevier.\nRohatgi, V. K., & Saleh, A. M. E. (2015). An introduction to probability and statistics. John Wiley & Sons.\n\n(教科書尚未確定，以上僅為參考用書)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0601",
+ "name": "硬體描述語言",
+ "enName": "Very High Speed Integrated Circuit Hardware Description Language",
+ "teacher": "吳偉賢",
+ "className": "資三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "教學目標",
+   "text": "學習HDL之概念、撰寫程式並且燒錄至IC中實證功能"
+  },
+  {
+   "title": "教材大綱",
+   "text": "可程式化元件介紹\nHDL語言介紹\nHDL程式寫作\n實驗模組介紹\n程式驗證及燒錄\n主題範例講解及實作\n專題製作"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講解、上機實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "實作成果評量及出席狀況"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "自編教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

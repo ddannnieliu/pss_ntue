@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0038",
+ "name": "研究方法",
+ "enName": "Research Methods",
+ "teacher": "蔡智孝",
+ "className": "數資系AI資教碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "行動研究, 個案研討, 自主學習, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在引導碩士班一年級學生，從學術世界觀出發，經歷文獻探討、理論架構建立、研究設計，最終能獨立產出具學術嚴謹性的研究計畫書。\n具體目標如下：\n1. 掌握核心研究方法論：能辨析並應用量化、質性與混合方法三種主要研究設計架構。\n2. 融合 AI 前沿方法論：理解並評論 AI 方法（如機器學習、深度學習、圖神經網路、GAN 等）在電腦工程、教育數據及社會科學中的應用與潛力。\n3. 具備 AI 協作開發與審查能力 (Vibe Coding)：學習在研究流程中（環境建置、程式編寫、文本分析）正確與 AI 協作，並具備對 AI 生成代碼與圖表的除錯（Debug）與邏輯稽核能力。\n4. 落實研究倫理與批判性思考：深入探討 AI 時代的研究倫理（如知情同意、隱私權、數據擁有權變革），並學會評估與偵測 AI 模型中的演算法偏誤（Algorithmic Bias）與不公平性（Fairness）。\n5. 學術寫作與實務產出：能夠撰寫結構完整（含研究問題、文獻架構、方法規劃）的研究計畫書（Proposal），並進行專業的學術簡報與同儕審查。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第 1 週：課程介紹與研究路徑選擇 (The Selection of a Research Approach)\n第 2 週：文獻探討、引註風格與文獻導讀 (Review of the Literature)\n第 3 週：研究中的理論應用與因果邏輯 (The Use of Theory)\n第 4 週：寫作策略與學術研究倫理 (Writing Strategies & Ethical Considerations)\n第 5 週：緒論撰寫與研究問題建構 (The Introduction & Research Questions)\n第 6 週：量化研究設計基礎 (Quantitative Methods)\n第 7 週：深度學習應用案例與模型評估 (Deep Learning Cases & Evaluation)\n第 8 週：學生報告（一）期中研究計畫書提案 (Project Proposal Presentation)\n第 9 週：期中提案修正與文獻批判反思 (Proposal Refinement & Critical Reflection)\n第 10 週：質性研究設計與人機互動個案 (Qualitative Methods & HCI)\n第 11 週：混合方法程序與資料整合基礎 (Mixed Methods Procedures)\n第 12 週：跨領域 AI 方法之質量融合研究 (Interdisciplinary AI Applications)\n第 13 週：數據倫理、隱私權與偏誤稽核實務 (Data Ethics & Bias Auditing)\n第 14 週：計畫書細部體檢與學術寫作修辭 (Proposal Diagnostics & Rhetoric)\n第 15 週：主權 AI 與學術數據安全 (Emerging Tech & Academic Data Security)\n第 16 週：學生報告（二）期末研究計畫書最終發表 (Project Final Presentation)\n第 17 週. 彈性週次-論文研究探討\n第 18 週. 彈性週次-自主學習與文獻整理"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程強調「研究邏輯」的內化與「思辨能力」的培養，主要實施方法如下：\n1. 研討會式分組導讀 (Seminar Style)：\n採取「教師精講」與「學生導讀」平行並進的形式。學生將分組對 Creswell 的核心架構 與 Kaddoura 的多元案例進行章節導讀與課堂思辨。\n2. AI 輔助閱讀與文獻地圖工作坊：\n在文獻探討週次安排實作。引導學生如何在 AI 輔助摘要的時代下，維持高度的批判性思考，練習在課堂中畫出結構清晰、具因果推論脈絡的「文獻地圖」。\n3. 案例解構與批判分析：\n每週挑選一篇與 AI 應用或資訊教育相關的經典期刊論文，不探討高深的程式碼，而是解構其「問題如何定義、變數如何操作、質量數據如何對齊」，訓練學生的學術鷹架。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與與文獻導讀 (20%)：\n評估學生在課堂討論中的思辨深度、指定章節的導讀質量，以及在同儕審查（Peer Review）活動中的建設性回饋。\n期中研究計畫提案報告 (Oral & Written) (20%)：\n(1) 口頭簡報 (10%)：第 8 週進行，評估研究問題的學術定位與文獻脈絡。\n(2) 書面大綱 (10%)：提交包含初步題目、研究動機、研究問題與文獻地圖的計畫書大綱（5頁以內）。\n期末研究計畫書書面產出 (Written Report) (30%)：\n(1) 標準：撰寫一份結構完整、格式嚴謹的研究計畫書草稿（緒論、文獻探討、研究方法規劃）。\n(2) 核心審查點： 研究問題是否清晰、理論或概念 Lens 應用是否得當、研究方法設計是否具備基礎的信效度防禦。\n期末研究計畫最終發表 (Presentation) (30%)：\n在第 16 週進行正式發表。評分焦點在於「研究架構的一致性（Congruency）」、「學術邏輯流暢度」，以及在答辯過程中，面對評審提問時所展現的批判性驗證能力。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Kaddoura, S. (Ed.). (2023). Handbook of Research on AI Methods and Applications in Computer Engineering. Hershey, PA: Engineering Science Reference. ISBN: 9781668469378.\nCreswell, J. W., & Creswell, J. D. (2023). Research Design: Qualitative, Quantitative, and Mixed Methods Approaches (6th ed.). Thousand Oaks, CA: SAGE Publications. ISBN: 9781071817940."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備人工智慧與資訊教育學科的專業知識及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究和分析人工智慧與資訊教育問題及論文的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備人工智慧、資訊教育與跨領域教學的能力，及人工智慧與資訊教育教材設計、實作能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

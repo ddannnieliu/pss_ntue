@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0959",
+ "name": "第二語言習得",
+ "enName": "Second Language Acquisition",
+ "teacher": "許炳煌",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 認識第二/外語習得的相關理論\n2. 孰悉第二/外語發展與習得的歷程\n3. 掌握影響第二/外語習得的因素\n4. 瞭解第二/外語習得的相關議題\n5. 強化第二/英語教學的能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 導言\n2. 語言與文字\n3. 母語/第一語言習得\n4. 第二語言/外語習得理論\n5. 語言學習的發展和歷程\n6. 輸入及輸出\n7. 語言轉換\n8. 期中考週\n9. 中介語\n10. 語言干擾\n11. 錯誤及石化現象\n12. 教學者影響因素\n13. 學習者差異：背景、年齡、智商、動機、興趣、態度、學習策略\n14. 學校影響因素\n15. 家庭、社會及環境的影響\n16. 多媒體與第二語言/外語習得\n17. 第二語言相關議題搜尋\n18. 第二語言相關議題專題"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 課堂講授\n2. 小組討論及報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出席率\n2. 課堂參與\n3. 平時作業及報告\n4. 期末專題作業"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Brown, D. H. (2000). Principles of language learning & teaching (4th ed.). Longman.\nEllis, R. (1985). Understanding Second Language Acquisition. Oxford University Press.\nKrashen, S. D. (1982). Principles and practice in second language acquisition. Pergamon.\nLightbown, P. M., & Spada, N. (2006). How Languages are Learned. Oxford University Press.\nLightbown, P. M. ( 2000). Classroom SLA and second language teaching. Applied Linguistics, 21, 431-462.\nLong, M. H. (2007). Problems in SLA. Erlbaum.\nRitchie, W. C., & Bhatia, T. K. (2009). The new handbook of second language acquisition.  Brill.\nVanPatten, B., & Benati, A. G. (2010). Key terms in second language acquisition. Continuum."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語專業自我成長之終身學習與研究發展之精神",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

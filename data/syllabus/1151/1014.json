@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1014",
+ "name": "中英翻譯與習作(一)",
+ "enName": "Chinese-English Translation I",
+ "teacher": "陳嘉煥",
+ "className": "兒英三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to give students a basic knowledge of rendering Chinese-English translation of various types of works.  Except for different skills and strategies, important theories of  translation studies will also be introduced to students in this course.  Therefore, students will learn how to apply theories of translation studies to comment on translate texts of different genres appropriately after completing this course."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Date       Works\nWeek 1     Orientation & Terminology of Translation Studies\nWeek 2     Terminology of Translation Studies\nWeek 3     Histories of Translation Studies in the East and the West\nWeek 4     Contemporary translation studies in the UK universities\nWeek 5     John Dryden: The Three Types of Translation\nWeek 6     Roman Jakobson: On Linguistic Aspects of Translation\nWeek 7     John Cunnison Catford: Translation shifts\nWeek 8     Mid-term Exam\nWeek 9     Eugene Albert Nida: Principles of Correspondence\nWeek 10    Hans Josef Vermeer: Skopos and Commission in Translation Action\nWeek 11    Itmar Even-Zohar: The position of Translated Literature within the Literary Polysystem\nWeek 12    Susan Bassnett: The Translation Turn in Cultural Studies\nWeek 13    Susan Bassnett: The Translation Turn in Cultural Studies\nWeek 14    Lawrence Venuti: The Formation of Cultural Identities\nWeek 15    Lawrence Venuti: The Formation of Cultural Identities\nWeek 16    Final Translation Project Due\nWeek 17    Supplementary Week: Individual Discussions on Translation Projects\nWeek 18    Supplementary Week: Individual Discussions on Translation Projects"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures mainly conduct this course.\nStudents are assigned to give oral reports on important theorists of translation studies, while immediate comments will be given by the lecturer right after the presentations.\nBesides, students are expected to join discussions and contribute their feedback in every class."
+  },
+  {
+   "title": "評量方式",
+   "text": "2 Translation Projects: 30%\nMid-term Exam on Translation Terminology: 30%\nFinal Translation Project: 30%\nAttendance and class participation: 10 %\nStudents who fail to attend classes three or more times without good excuses will get no marks for this course."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Bassnett, Susan. Translation Studies. New York: Routledge, 2002.\nVenuti, Lawrence ed.  The Translation Studies Reader.  New York: Routledge, 2004.\n劉宓慶. 當代翻譯理論. 台北: 書林出版社, 1993。\n李德凤等译. 翻译学导论: 理论与实践 / 杰里米.芒迪(Jeremy Munday)著. 北京: 商务印书馆, 2007.\n葉子南. 英漢翻譯理論與實踐. 台北: 書林出版社, 2008。\n陳德鴻, 張南峰編. 西方翻譯理論精選. 香港: 香港城市大學出版社, 2000.\n廖七一等編著. 當代英國翻譯理論. 武漢: 湖北教育出版社, 2000.\n郭建中編著. 當代美國翻譯理論. 武漢: 湖北教育出版社, 1999.\n劉軍平, 覃江華編著.  西方翻譯理論名著選讀.  武漢: 武漢大學, 2012."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語教材研發及課程規劃知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

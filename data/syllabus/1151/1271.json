@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "1271",
+ "name": "會計學",
+ "enName": "Accounting",
+ "teacher": "陳秋蓉",
+ "className": "教經二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG10 減少不平等, SDG12 負責任的消費與生產, SDG2 消除飢餓, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "授課教師：陳秋蓉  Dr. Chiou Rung Chen\n教師聯繫資訊 E-Mail：ccr0720@gmail.com\n\n其他叮嚀 Other Requirement:\n請選修此課程之同學務必於教學魔法師平臺登錄每日聯繫之電郵信箱，以利接收老師之課程公告！\nPlease register your e-mail in “i-Magic e-Learning system of NTUE” to make sure that you will be able to receive all information about this course.\n\nCourse Objectives:\nThis course is to provide students with a general understanding and learning on the fundamental concepts and techniques of Accounting.  By this course, students will understand the financial insides of a business organization, and thus grasp how a business in real world operates.  Moreover, students will learn how to use accounting information and financial statements in real life--comprising applied to personal finance and organizational finance."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Course Topics:\n1.\tUses of Accounting Information and the Financial Statements. (Ch.1)\n2.\tFinancial Reporting and Analysis. (Ch.2)\n3.\tAnalyzing Business Transactions and Measuring Business Income. (Ch.3, 4, 5)\n4.\tInventories. (Ch.6)\n5.\tCash and Receivables. (Ch.8, 9)\n6.\tCurrent Liabilities and Fair Value Accounting. (Ch.11)\n7.\tLong-Term Assets and Long-Term Liabilities. (Ch.10, 14)\n8.\tThe Statement of Cash Flow. (Ch.16)\n9.\tFinancial Performance Evaluation. (Ch.17)\n10. 第17&18週: 請可愛的同學們回顧2026年～～ 並以美好計畫熱烈迎接2027年！\n(Please look back on 2026 and warmly welcome 2027 with wonderful plan! )"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture delivery, discussion and oral presentation."
+  },
+  {
+   "title": "評量方式",
+   "text": "Course Evaluation:\nClass Participation         10%\nHomework         25%\nMid-term Examination      30%\nFinal Examination   35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Required Textbook:\nJohn J. Wild , Winston Kwok , Ken W. Shaw.  Principles of Financial Accounting IFRS.  3rd edition,  Cengage Learning, 2021.   (華泰文化代理)\n\nOther Reference:\n林蕙真、李宗黎，會計學-理論與應用， 華泰文化出版，第 11 版， 2020年。\n\nWeb Information\n經濟日報 https://money.udn.com/money/index\n工商時報 https://ctee.com.tw/\n鉅亨網  http://www.cnyes.com/\n天下雜誌  http://www.cw.com.tw/\n遠見雜誌 https://www.gvm.com.tw/\n央視財經網 https://finance.cctv.com/\n金融時報 Financial Time  http://www.ft.com/home/uk\nFT中文網  http://big5.ftchinese.com/\n經濟學人The Economist http://www.economist.com/\n英國廣播公司 British Broadcasting Corporation  http://www.bbc.co.uk/\nBBC 中文網  http://www.bbc.co.uk/zhongwen/trad/\n\nYouTube  Programs：\n      CCTV財經\n      Euronews (in english)\n      FRANCE 24 English\n      DW NEWS\n\nOther Requirement:\n\nPlease register your e-mail in “i-Magic e-Learning system of NTUE” to make sure that you will be able to receive all information about this course."
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育與管理領域的專門知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "溝通協調與團隊合作的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育創新與實踐的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "社會關懷與終身學習的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

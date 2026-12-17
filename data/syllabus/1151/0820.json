@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0820",
+ "name": "有機化學(一)",
+ "enName": "Organic Chemistry(I)",
+ "teacher": "李昆展",
+ "className": "自二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 人際互動, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.能熟悉有機化合物之命名、種類\n2.能應用常用的有機化學反應與機構\n3.能了解有機化學之合成與分析\n4.能更深入瞭解生活上之有機化學"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Chapter 1  The Basics\nChapter 2  Families of Carbon Compounds\nChapter 4  Nomenclature and Conformations of Alkanes and Cycloalkanes\nChapter 5  Stereochemistry\nChapter 6  Ionic Reactions\nChapter 7  Alkenes and Alkynes I\nChapter 8  Alkenes and Alkynes II\nChapter 10 Radical Reactions\nChapter 11 Alcohols and Ethers\nChapter 12 Alcohols from Carbonyl Compounds"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.課堂講解\n2.資料查尋\n\n*第17週 彈性教學－自主學習統整\n  請同學整理各章節的有機課程相關概念。\n*第18週 彈性教學－自主學習統整\n  請同學思考上課各章節的困難點分析及統整本學期的學習成效。"
+  },
+  {
+   "title": "評量方式",
+   "text": "三次考試各佔30%\n出席狀況及學習態度: 10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. T. W. Graham Solomons, Craig B. Fryhle, Scott A. Snyder \"Fundamentals of Organic Chemistry\"\n2. John McMurry \"Organic Chemistry\"\n\n「遵守智慧財產權觀念，不得非法影印」"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養創造思考、變通與轉化能力，能對科學資料進行分析、歸納與研判，並提升問題解決能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

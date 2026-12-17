@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0856",
+ "name": "高等科學教育專題討論(三)",
+ "enName": "Seminar on Advanced Science Education",
+ "teacher": "林靜雯",
+ "className": "自科博3",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.瞭解國際科學課程改變趨勢\n2.反思國內科學課程改變方向"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.Introduction\n2.A critical examination of the Next Generation Science Standards\n3.Grasp of evidence: Problematizing and expanding the next generation science standards’ conceptualization of evidence\n4.The imperative to move toward a dimension of care in engineering education\n5.Toward a more coherent model for science education than the crosscutting concepts of the next generation science standards: The affordances of styles of reasoning\n6.Beyond “asking questions”: Problematizing as a disciplinary activity\n7.Negotiating the meaning of Next Generation Science Standards in a secondary biology teacher professional learning community\n8.科學教育成果發表觀摩\n9.Designing educational systems to support enactment of the Next Generation Science Standards\n10.Addressing the epistemic elephant in the room: Epistemic agency and the next generation science standards\n11.The challenges of alignment for the Next Generation Science Standards\n12.Conceptual framing and instructional enactment of the Next Generation Science Standards: A synthesis of the contributions to the special issue\n13.科學教育國際研討會\n14.討論與反思\n15-17  Artificial Intelligence for STEM Education Research\n18.期末報告\n\n線上課程連結：https://meet.google.com/wcd-rztq-uyz"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、報告、討論、反思"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.期末報告(30%)：綜合課堂上的閱讀，看看別人，想想自己。針對十二年國教自然領綱可能遇到的問題進行對照與思考。字數不限，但能反映你的思考和學習。\n2.平常成績 (50%)：每人導讀報告兩次，並於綜合討論提出一個問題進行引導討論，建議與台灣的教育環境與課程連結。相關報告的簡報檔以及回饋單，請於該週上課前的週日24：00上傳\n3.參與研討會、撰寫並報告心得反思報告(10%，10%)：選擇科學教育及多元科學教育學門成果發表會或科學教育國際研討會，參與至少半天、撰寫心得報告2000字以上並於課堂上與同學們分享。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "JRST （2018），55（7）：Special Issue: A critical examination of the NGSS.\nNGSS\n十二年國教自然領綱\n課程FB平台\n\tArtificial Intelligence for STEM Education Research: https://link.springer.com/book/10.1007/978-3-032-06565-0"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備完整科學教育的整體認知及研究能力，建立有創意的科學教育研究架構。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備自我提升科學教育學習能力，並進行國際學術交流，與國際科學教育領域接軌。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

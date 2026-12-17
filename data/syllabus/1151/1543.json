@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1543",
+ "name": "智慧人機互動",
+ "enName": "Human-AI Interaction",
+ "teacher": "TAICA聯盟教師,許佳興",
+ "className": "TAICA(限校內學生修習)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "隨著生成式AI與大型語言模型迅速融入設計流程與數位產品開發,互動設計者需具備整合AI技術與人機介面設計的跨域素養。本課程旨在探討人工智慧技術於人機互動設計中的應用,培養學生設計與開發智慧互動系統的核心能力。課程內容涵蓋人機互動及互動設計之基本概念、語意理解與回應機制、以及AI驅動之使用者體驗創新。教學上將透過講述法和工作坊建立基礎觀念,搭配上機實作強化技術操作能力,並以專題導向學習形式,引導學生完成從構思到原型開發/展示之整體設計流程。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次. 日期 課程內容\n1. 9/10 -  Introduction - Human-AI Interaction\n2. 9/17 - Human-Computer Interaction (Input-to-Output)\n3. 9/24  - Artificial Intelligence and Its Application\n4. 10/1  - Human-AI Dialogue\n5. 10/8  - Human Factors in Human-AI Interaction\n6. 10/15  - Data-to-Context\n7. 10/22 - Interaction with Large Multimodal Models (LMM)\n8. 10/29  - Midterm Report and Presentation\n9. 11/5  - Interacting with the Virtual Human\n10. 11/12 -  Heuristic Evaluation for AI Interaction\n11. 11/19  - Final Project Proposal\n12. 11/26 - Application with Model Context Protocol (MCP)\n13. 12/3  - Human-AI Co-Creation\n14. 12/10  - Invited talk by Guest Speaker\n15. 12/17  - Final Project Presentation\n16. 12/24  - Final Project Demonstration 與聯盟學校於12/26(六)共同展示及交流。"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程要求\n本課程建議學生先修習「生成式人工智慧導論」課程,或其他與人工智慧、自然語言處理相關之課程,具備基礎的 AI 概念與應用經驗。此外,應具備基本的多媒體程式設計能力,並熟悉 Unity Editor 的操作與 Unity SDK 的基礎開發技能。若尚未接觸過 Unity,建議可先參考以下入門資源進行預習:\n- Unity 官方教學平台:https://learn.unity.com/\n- OPENEDU 線上課程《互動程式設計 I》:https://www.openedu.tw/course?id=1328\n\n同步遠距上課時間:星期四 (13:10~16:00)\n是否接受非同步授課:是\n實體期末評量時間:與聯盟學校於12/26(六)共同展示及交流。\n遠距上課位置: https://www.youtube.com/@xrlabntut0411\n課程網頁:https://sites.google.com/view/human-ai-interaction"
+  },
+  {
+   "title": "評量方式",
+   "text": "● 作業30%\n● 期中報告20%\n● 期末提案10%\n● 期末報告20%\n● 期末展示20%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

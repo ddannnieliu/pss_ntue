@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0369",
+ "name": "物聯網應用專題研究",
+ "enName": "Independent Studies in Internet of Things Applications",
+ "teacher": "陳治臻",
+ "className": "玩遊一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "將物聯網(IoT)以Arduino與Microchip的微處理機架構讓同學了解IoT的原理與應用，並包含了各種感測器的介紹與通訊模組的介紹，以及透過讓學生研讀近年來最新IoT於醫療發展與應用的論文，讓同學們能夠藉由相關的期刊論文得到最新的資訊與研讀論文的能力。 物聯網在通訊科技與感測技術的有效整合下，其相關應用已跨入人們的生活領域。透過物聯網技術，使得物件被賦予智慧及擁有與其他物件或人溝通的能力。本課程旨在加強物聯網的基礎知識及相關應用技能，期使經由專題研究方式來加強對問題的描述，希冀達成獨立思考、分析問題與偵錯的能力培養。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1:IoT課程介紹\n2:IoT課程介紹 感測器 Paper導讀(I)\n3.IoT課程介紹 感測器Paper導讀(II)\n4.IoT課程介紹 通訊模組 Paper導讀(III)\n5:期中、期末報告主題確認\n6:課程討論(I)\n7:期中報告\n8:課程討論(II)\n9:課程討論(III)\n10:IoT感測器與微處理器之訊號傳輸與處理\n11:IoT無線模組與微處理器之相關連結應用\n12:期末報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.基礎課程介紹\n2.分組報告\n3.論文導讀"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.期中報告 40%\n2.期末報告 40%\n3.平時成績 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Enterprise Internet of Things Handbook: Build end-to-end IoT solutions using popular IoT platforms Kindle Edition, Arvind Ravulavaru (Author)\n2.The IoT Hacker's Handbook: A Practical Guide to Hacking the Internet of Things 1st ed. Aditya Gupta (Author)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與研發的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "擁有研發互動環境與產品的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

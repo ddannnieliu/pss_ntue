@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0027",
+ "name": "人工智慧",
+ "enName": "Artificial Intelligence",
+ "teacher": "蔡智孝",
+ "className": "數資三AI資教組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "透過本課程之教授希望讓學生具備下列專業能力：\n1. 利用Python進行數據處理(蒐集、萃取、清理等)能力。\n2. 熟悉人工智慧重要模型基礎與技術。\n3. 瞭解產業需求並利用人工智慧技術規劃解決方案嘗試落地實踐。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction  課程介紹、課程介紹、人工智慧現況概述\n2. Probability & Statistics  常用機率與統計技巧說明\n3. Python Data Analysis – Part 1  常用資料分析套件教學：NumPy, Pandas\n4. Python Data Analysis – Part 2  如何在 AI 輔助下快速識別數據異常值（Outliers）\n5. Machine Learning – Part 1  迴歸與分類模型\n6. Machine Learning – Part 2  分群與集成學習、機器學習模型的評估指標\n7. Company Visits  企業參訪 或 利用機器學習處理商業大數據，以及生成式 AI 的落地實務\n8. Project Discussion  如何將傳統 ML與現代 LLM結合\n9. Project Proposal  針對想解決的真實問題進行定義，提出技術流水線規劃\n10. Deep Learning – Part 1 從神經網路到 Transformer\n11. Deep Learning – Part 2 大模型與 API 開發\n12. Project Progress Report – 針對前置資料清理、傳統 ML 模型或 API 對接的初步實驗結果進行修正報告\n13. Deep Learning – Part 3 RAG 與 Agent 系統建構\n14. Company Visits 企業參訪 或 聚焦於本地端主權 AI 的佈署、資安隱私、以及自動化工作流的架構\n15. Deep Learning – Part 4 模型評估與佈署延伸\n16. Project Final Report - 期末專題最終報告\n17. 彈性週次-AI Agent風險與防護\n18. 彈性週次-自主學習成果總結與 AI 趨勢探討"
+  },
+  {
+   "title": "實施方法",
+   "text": "專題式學習：\n跨領域應用技術規劃，由教師在課堂上進行先備知識與技能的教授，再進行分組選題與討論。\n1. 課堂講授與分組討論。\n2. 企業參訪與小型專題研討。\n3. 產業導師領域專業技術分享，學生實務實作應用。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 作業與課堂討論、發表(30%)\n2. 期中考：專題整理與提案(30%)\n3. 期末考：專題實作成果報告(40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Aurélien Géron（2024）。精通機器學習｜使用 Scikit-Learn , Keras 與 TensorFlow, 3/e (Hands-On Machine Learning with Scikit-Learn, Keras, and Tensorflow: Concepts, Tools, and Techniques to Build Intelligent Systems, 3/e)。歐萊禮。\n黃義軒, Kavin Na Yang, 吳書亞。(2021)。人工智慧大現場實用篇－35天從入門到完成專案。博碩\n教師自編講義\n\n參考應用平台：\nhttps://www.kaggle.com/\nhttps://experiments.withgoogle.com/collection/ai\nhttps://azure.microsoft.com/zh-tw/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備人工智慧與資訊教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備邏輯分析、程式設計與資訊科技應用能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、國際化的能力及關懷社會之情懷。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

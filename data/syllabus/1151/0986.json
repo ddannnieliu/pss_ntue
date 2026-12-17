@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0986",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "楊恩華",
+ "className": "人文2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "The students will be able to:\n1.\tBe involved in Language Arts program\n2.\tImprove general English Communicative ability\n3.\tUse English to construct and share meaning"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Tentative Weekly Schedule\nPlease Note: The following schedule is subject to change. Additional activities may be assigned.\n\n週次Week\t單元主題\n1\tIntroduction\n2\tGetting Acquainted\n3\tCrime and punishment\n4\tOne day off\n5\tMovie genres\n6\tSurprises and superstitions\n7\tMidterm exam\n8\tOne day off\n9\tMovie\n10\tTechnology\n11\tSpending money\n12\tSpending money\n13\tThe news\n14\tThe news\n15\tAdventure\n16\tFinal Exam\n17.    線上非同步課程 (CNN 10)\n18.    線上非同步課程 (CNBC)"
+  },
+  {
+   "title": "實施方法",
+   "text": "A variety of teacher lead interactive activities (Whole -class, individual, pairs, and groups).\n「本課程提供全英語教學環境。教師並基於專業，依學生學習狀況彈性調整，建構最佳的英語溝通互動情境。」"
+  },
+  {
+   "title": "評量方式",
+   "text": "Assessment/evaluation:\nYour final grade in the course will be based upon the following factors:\nAttendance and class participation                  30%\nAssignments                                                          20%\nMid-term Examination                                        25%\nFinal Examination                                                 25%\nStudents will not be allowed to participate in final examination if they are absent more than 3 times during the semester without a valid excuse approved by the instructor."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Required Text:\nLeo Jones. (2008). Let’s Talk 3 (2nd ed.). NY: Cambridge University Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

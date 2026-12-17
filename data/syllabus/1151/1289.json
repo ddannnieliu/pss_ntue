@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1289",
+ "name": "教育研究法",
+ "enName": "Research Methods in Education",
+ "teacher": "朱子君",
+ "className": "教政碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "第1-16週 主題進度\n1.能瞭解教育研究的特質與限制\n2.能熟悉教育相關文獻的搜集、閱讀 、整理、分析，和批判的方法\n3.能熟悉各種教育研究資料搜集的方法\n4.能完成一初步的研究計劃\n5.能熟悉教育政策與管理研究的趨勢\n6.願意在課後花更多時間鑽研本課程相關資料與實作"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.教育研究的特質與限制 研究主題的考量\n2.教育相關資料庫搜尋\n3.教育政策與管理 相關文獻探討及其撰寫(一)\n4.教育政策與管理 相關文獻探討及其撰寫(二)\n5.教育政策與管理 相關文獻探討及其撰寫(三)\n6.教育政策與管理 相關文獻探討及其撰寫(四)\n7.資料搜集方法(一) 調查研究法及其實作\n8.資料搜集方法(二) 觀察與訪談研究法及其實作\n9.資料搜集方法(三) 德懷術及其實作\n10.資料搜集方法(四) 個案研究及其實作\n11.資料搜集方法(五) AHP ANP 及其實作\n12.教育政策與管理 相關論文評鑑(量化) 與實作\n13.教育政策與管理 相關論文評鑑(質性) 與實作\n14.研究計畫撰寫\n15.教育政策與管理的研究趨勢\n16.研究計畫口頭報告、討論與回饋\n第17、18周 自主學習  修正論文前三章"
+  },
+  {
+   "title": "實施方法",
+   "text": "課前相關資料研讀 講述與討論  實作 評量與回饋 自主學習"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席與討論 10%\n2.課後作業(含相關文獻摘要與心得) 30%\n3.各種資料搜集方法的分組書面與口頭報告 30%\n4.個人研究計劃  30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "楊國樞、文崇一、吳聰賢、李亦園主編(1982) 社會及行為科學研究法(上 下).\n    東華.\nAmerican Psychological Association(2020). Publication Manual of the American Psychological Association: 7th Edition.\nBriggs, A. R. J., Coleman, M., & Morrison, M. (ed.) (2012). Research  methods in educational Leadership and management.  Sage Publications.\nCoe, R., Waring, M., Hedges, J. V., & Arthur, M. (2017 2nd ed.). Research method and methodologies in education.  Sage Publications.\nConrad, C. F., & Serlin, R. C. (2006). The SAGE handbook for research  in education: Engaging ideas and enriching inquiry.  Sage Publications.\nCreswell, J. W., & Creswell, J. D. (2018). Research design: Qualitative, quantitative, and   mixed methods approaches. Sage Publications.\nEllis, A. K., &  Bond, J.B. (2016). Research on Educational Innovations. (5th ed.) Taylor & Francis Group.\nLochmiller, C. R. (ed.) (2018). Complementary Research Methods for Educational Leadership and Policy Studies. palgrave macmillan.\nMcMillan, J. H., & Wergin, J. F. (2002). Understanding and evaluating  educational research.  Pearson Education.\nOuthwaite, W., & Turner, S. P. (2007). The Sage handbook of social  science methodology.  Sage Publications.\nSykes, G., Schneider, B., & Plank, D. N. (2009). Handbook of education policy research.  Routledge Publishers."
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育政策與管理領域的專門知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "專業態度與倫理實踐的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

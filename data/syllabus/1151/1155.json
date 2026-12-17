@@ -1,0 +1,68 @@
+{
+ "semester": "1151",
+ "code": "1155",
+ "name": "低音管(主)(一上)",
+ "enName": "Applied Music Major (Bassoon)",
+ "teacher": "張先惠",
+ "className": "音一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t建立正確的低音管演奏姿勢與吹奏技巧。\n2.\t熟練音階、琶音及技術性練習，以建立穩固基本功。\n3.\t培養對不同時期音樂風格的詮釋能力。\n4.\t指導獨奏、室內樂及樂團曲目，提升表演能力。\n5.     竹片製作以及音色調整"
+  },
+  {
+   "title": "教材大綱",
+   "text": "練習曲目\nLudwig Milde: 25 Studies in Scales and Chords, Op.24\nWeissenborn: Practical Method for the Bassoon\nJancourt: 26 Melodic Studies\n\n獨奏曲目\nTelemann: Sonatas for Bassoon\nHindemith: Bassoon Sonata\nPierné: Solo de Concert, op.35\n或以上同等程度之曲目"
+  },
+  {
+   "title": "實施方法",
+   "text": "一對一個別課指導\n課堂示範與即興討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "依照系上規定之考試範圍評量"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

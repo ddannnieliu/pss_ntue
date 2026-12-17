@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1030",
+ "name": "音樂義大利文(上)",
+ "enName": "Italian Diction",
+ "teacher": "楊雯婷",
+ "className": "音一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "透過義大利文發音、文法之教學及歌詞語韻之朗誦，期有助於學生演唱、欣賞及正確掌握音樂術語運用能力之提昇。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "上學期：\n1.發音練習—母音（vocali）、子音（consonanti）。\n2.音節（sillabe）及重音（accento）。\n3.冠詞（articolo）、名詞（nome）之性別、單複數變化及自身動詞（essere、avere）之各種人稱變化。\n4.形容詞（l’aggetivo）之性別、單複數變化。\n5.義大利歌曲朗誦。\n\n下學期：\n1.規則動詞及不規則動詞（verbo）之原形及變化。\n2.代名詞（pronome）之性別、單複數變化。\n3.介系詞（preposizione）及其縮寫。\n4.過去式（passato prossimo）。\n5.歌詞與樂句之關係。\n6.義大利歌曲集曲名及作曲家之認識。"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂發音講解、示範，文法練習及義大利歌曲歌詞讀譜。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.平時作業。\n2.隨堂測驗。\n3.歌詞朗誦。\n4.期中測驗。\n5.期末測驗。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "U. Bresciani  義大利文發音\nG. Vitale     Manuale di dizione per cantanti\nA. Chiuchiù   In italiano\nB. Mondadori  Sì, parlo in italiano\n義大利歌曲集(上)、(下)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0118",
+ "name": "博物館經營管理專題",
+ "enName": "Museum Management and Practice",
+ "teacher": "林展立,賴志婷",
+ "className": "文碩班1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 個案研討, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程由國立臺北教育大學文化創意產業經營學系林展立教授與桃園市立美術館研究典藏組賴志婷組長共同授課。課程結合學術理論與博物館實務經驗，透過大學教師與現職博物館專業人員協同教學模式，引導學生從博物館治理、觀眾研究、展覽策劃、教育推廣、品牌行銷到永續經營等面向，理解當代博物館的經營管理實務與發展趨勢，並以桃園市立美術館作為重要案例場域，培養學生文化機構經營與實務應用能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週\t9/10\t課程導論：當代博物館的轉型與挑戰\t林展立\n第2週\t9/17\t博物館治理與文化機構經營管理模式\t林展立\n第3週\t9/24\t博物館觀眾研究的理論基礎與發展趨勢\t林展立\n第4週\t10/1\t觀眾研究方法：問卷調查與體驗評估\t林展立\n第5週\t10/8\t觀眾研究方法：觀察法、訪談法與田野調查\t林展立\n第6週\t10/15\t博物館體驗設計與服務設計思維\t林展立\n第7週\t10/22\tAI與數位科技在博物館經營中的應用\t林展立\n第8週\t10/29\t期中專題提案：博物館經營與觀眾研究企劃\t林展立\n第9週\t11/5\t桃園市立美術館的組織架構與營運實務\t賴志婷\n第10週\t11/12\t展覽規劃、策展流程與專案管理\t賴志婷\n第11週\t11/19\t實地參訪1：桃園市兒童美術館   \t賴志婷\n第12週\t11/26\t兒童觀眾研究與開放式展覽設計\t賴志婷\n第13週\t12/3\t博物館品牌經營與文化行銷策略\t賴志婷\n第14週\t12/10\t實地參訪2：橫山書法藝術館      \t賴志婷\n第15週\t12/17\t博物館永續發展與社會影響力實踐\t賴志婷\n第16週\t12/24\t期末成果發表：博物館創新經營方案\t賴志婷\n第17週   12/31      學生繳交成果報告\n第18週   1/7           學生與教師線上討論"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程結合大學教師與博物館專業實務工作者之協同教學模式，以桃園市立美術館為重要案例場域，透過理論講授、案例分析、專題討論及實務經驗分享，引導學生理解博物館與美術館之經營管理議題。課程強調觀眾導向思維與文化機構創新治理，鼓勵學生運用觀眾研究、策展規劃、教育推廣、品牌行銷及數位轉型等觀點分析實際案例，並透過專題研究與成果發表，培養文化機構經營管理與實務應用能力。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與及討論\t20%\n文獻閱讀與案例分析報告\t20%\n期中專題提案\t25%\n期末專題報告與成果發表\t35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Falk, J. H., & Dierking, L. D. (2016). The museum experience revisited. Routledge.\nHooper-Greenhill, E. (2006). Studying visitors. Routledge.\nKotler, N., Kotler, P., & Kotler, W. I. (2008). Museum marketing and strategy: Designing missions, building audiences, generating revenue and resources (2nd ed.). Jossey-Bass.\nMcLean, F. (1997). Marketing the museum. Routledge.\nSimon, N. (2010). The participatory museum. Museum 2.0.\nWeil, S. E. (2002). Making museums matter. Smithsonian Institution Press.\nBlack, G. (2012). Transforming museums in the twenty-first century. Routledge.\nMason, R. (Ed.). (2004). Museum management and curatorship. Routledge.\nFalk, J. H. (2009). Identity and the museum visitor experience. Left Coast Press.\nLord, B., Lord, G. D., & Martin, L. (2012). The manual of museum management (2nd ed.). Rowman & Littlefield."
+  }
+ ],
+ "core": [
+  {
+   "competency": "多元文化與社會研究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "異質空間創造與活化能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "現代傳媒及科技應用創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

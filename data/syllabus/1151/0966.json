@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0966",
+ "name": "論文寫作",
+ "enName": "Academic Dissertation Writing",
+ "teacher": "陳錦芬",
+ "className": "兒英日碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 自主學習, 專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "To help graduate students master the format of academic writing, especially the thesis, which partly but mainly fulfills the requirements of being approved the master degree offered our department. They will learn\n\tHow to narrow down their ideas to a feasible research topic,\n\tHow to follow the APA format accurately\n\tHow to apply computer software to conduct an academic paper with approximate 100 pages skillfully\n\tHow to set up research questions based upon their research background and research purposes\n\tHow to design the framework of the study, how to screen representative research subjects, how to choose appropriate research tools, quantitatively and qualitatively, how to analyze data collected, and above all, how to conduct literature survey from any resources they might access."
+  },
+  {
+   "title": "教材大綱",
+   "text": "In the following syllabus, the skills of writing thesis are described in details for each week and number of pages you have to complete at least. Deadline for each subtopic of thesis writing is Friday of the last week for the section. For example, the learning and practice of the first subtopic is conducted from Week 1 to Week 4 and the deadline for submitting your writing of the first subtopic is the Friday of the 4th week.\n\nI.\tFRAMEWORK of Final Paper\nYour final paper should include Cover page, Table of the Content, List of Tables, List of Figures, Chapter one- three, References, Appendices in order.\n\nII. Content of your paper \t\t\t\t\t\t(Week 1-4)\n1.\tCHAPTER ONE  INTRODUCTION\n \tResearch Background/ Motivation.\n \tResearch Purposes and Research Questions\n \tDefinitions of Special Terms\n\n(9/27- 10/10 帶大五到西雅圖實習)\n(9/30 到圖書館 上資料庫搜索)\n2.\tCHAPTER TWO  LITERATURE SURVEY  (Week 5)\nOutline\n\n3.\tCHAPTER THREE  METHODOLODGE\n \tFramework of the Study\n \tResearch Setting and Participants \t\t\t(Week 5-7)\n \tProcedure of the Study and Timetable \t\t(Week 8)\n \tExperimental Instruction \t\t\t\t\t(Week 9-12)\n\tTeaching Materials\n\tTeaching Procedure\n\tTeaching Activities\n\tLesson Plans\n \tInstruments (Background Questionnaires, Pre-/Posttests, Semi-structured Interviews, Weekly journals, etc.)\t\t\t(Week 13-17)\n \tData Analysis  \t\t\t\t\t\t(Week 18)\n\n4.\tREFERECENS\n5.\tAPPENDICES"
+  },
+  {
+   "title": "實施方法",
+   "text": "group discussion, individual presentation, final written paper"
+  },
+  {
+   "title": "評量方式",
+   "text": "Class participation and hand in homework as scheduled. (80%) and weekly participation in class (20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "American Psychological Association. (2010). Publication Manual of the American Psychological Association, (7th ed.). Washington, DC.\nEmerson, R. (2001). Contemporary field research. Prospect hills, Ill.: Waveland Press.\nFlick, U. (1998). Semi-structured interviewing. Introduction to Qualitative Research. Thousand Oaks, CA: Sage."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元的國際宏觀視角及研究問題與分析資料之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語專業自我成長之終身學習與研究發展之精神",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

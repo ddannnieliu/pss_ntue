@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1299",
+ "name": "教學設計",
+ "enName": "Instructional Design",
+ "teacher": "趙貞怡",
+ "className": "傳科碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.學生能夠瞭解教學設計的歷史、理論、模式、應用及發展趨勢.\n2.學生能夠瞭解不同的學習動機、理論及風格.\n3.學生能夠應用教學設計理論與模式設計並發展數位課程."
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週  課程簡介\n第二週  教學設計的歷史,理論及模式\n第三週  學習動機、理論及風格\n第四週  需求分析與內容專家\n第五週  學習目標與教學策略\n第六週  發展與建置教學與學習手冊\n第七週  教學實施計畫、評鑑方式及評量工具\n第八週  數位課程教學設計\n第九週  期中報告\n第十週   數位課程之互動模式\n第十一週 數位課程開發系統與工具\n第十二週 數位課程中的多媒體素材\n第十三週 數位課程專案管理\n第十四週 遠距教學設計\n第十五週 機器人教學設計\n第十六週 STEAM創客教學設計\n第十七週 科技輔助自主學習教學設計\n第十八週 期末報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t課本各章內容導讀，每人以10分鐘為限\n(可輔以ppt或其他資料)。\n2.教師引導、講解及討論。\n3.同學應專心聆聽報告並積極參與討論。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.課堂出席與表現   15%\n2.平時導讀               20%\n3.期中報告               30%\n4.期末報告               35%\n*最後成績配分比例會依實際運作情形微調."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 教課書\n(1)徐新逸(2023).數位教學設計攻略 A strategic guide to instructional design for e-learning.淡江大學出版中心.\n(2)Marina Arshavskiy(2018). Instructional Design for ELearning: Essential guide for designing successful eLearning courses(2nd). CreateSpace Independent Publishing Platform.\n2. Hyread電子書\n\n(1)高薰芳等合著(2013).數位原生的學習與教學. 高等教育.\n\n(2)張子超、張奕財、張奕華、湯志民、劉世閔、顧大維(2013).數位學習:實務應用. 高等教育.\n\n(3)黃國禎等合著(2014).未來教室、行動與無所不在學習. 高等教育.\n\n(4)宋德震編著(2018).孩子的夢想機器人:使用慧魚fischertechnik STEM及Robo Pro軟體打造智慧生活與家庭機器人. 台科大圖書.\n\n3.參考書\n\n(1). 陳信助、趙貞怡、李佳融、宗靜萍、李佳玲、羅素娟、柴昌維、 趙貞和(2021)。遠距教學理論與實務。五南。\n\n(2)Morrison, G.R., Ross, S.M., Kalman,H.K., & Kemp, J. E. (2019). Designing effective instruction. (8th). John Wiley & Sons\n\n(3)Reiser, R. & Dempsey, J. (2017). Trends and issues in instructional design and technology. Pearson.\n\n(4)Dick,W. , Carey, L ., & Carey, J. (2001). Instructional Design(5th). Longman.\n\n(5)教學設計相關文獻"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備當代教育傳播與科技理論之專業知識",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備教育訓練之專案規劃、設計、發展、運用及評鑑之能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "能與他人協力合作，具備團隊成員溝通協調並完成任務之能力",
+   "type": "系級核心能力"
+  }
+ ]
+}

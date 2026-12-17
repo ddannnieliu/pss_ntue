@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1313",
+ "name": "教育領導專題研究",
+ "enName": "Seminar on Educational Leadership",
+ "teacher": "林曜聖",
+ "className": "教經系博士班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、\t介紹領導相關理論及研究趨勢。\n二、\t分析目前教育行政領導的相關議題與問題。\n三、\t增進教育行政領導與被領導的知能。\n四、\t培養主動探究教育行政領導的興趣與知能。\n五、\t實際進行教育行政領導的相關研究。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "領導理論的發展\n新近領導理論之探討\n西文文獻資料的蒐集與閱讀\n教育行政領導專題（議題與問題）之蒐集與分享\n西方與中國的古典領導概念理論發展\n未來領導的發展趨勢"
+  },
+  {
+   "title": "實施方法",
+   "text": "閱讀與分享：藉由課堂及課後的閱讀，在課堂中彼此分享心得。\n講述與討論：透過引導式的講述，並適時搭配思考問題的討論，增加博士生對教育行政領導理論與實務的論述能力。\n故事分享：由教師及同學蒐集並於課堂中講述領導的相關故事。\n心得報告：分組針對教育行政領導相關議題進行報告。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與：25％\n作業與心得 50％\n期末報告 25％\n其他表現：依實際情形酌予增減分數。\n\n⊙作業與分組報告：\n   文獻蒐集與閱讀與心得報告：針對教育行政領導的相關理論（新近理論）或議題，蒐集資料並於期末撰寫書面報告。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "⊙參考資料：\n林新發、朱子君（2019）。教育領導的新議題。台北：高等教育。\nDufour,R. & Marzano,R.J. (2011). Leaders of learning: How district ,school ,and classroom leaders improve student achievement. Bloomington: Solution Tree Press.（指定本）\n\nKanold,T.D.(2011). The five disciplines of PLC leaders. Bloomington: Solution Tree Press.\n\nOntario Principals’ Council(2009). The principal as professional learning community leader. California: Corwin Press.\n\n圖書館的「電子期刊查詢」的英文相關期刊文獻檢索與閱讀\n（其他資料詳見課堂所發講義及同學所蒐集之資料）"
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育政策與管理知識的探究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校經營的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理議題的分析能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與管理理論的發展能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校管理的創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

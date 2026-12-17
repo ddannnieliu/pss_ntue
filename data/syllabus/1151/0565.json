@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0565",
+ "name": "空間經濟特論",
+ "enName": "Special Topics in Spatial Economy",
+ "teacher": "王安民,黃三麟",
+ "className": "日碩班區發一二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 人文關懷課程, 自主學習, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG13 氣候行動, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "空間經濟學所涉及的範疇非常廣泛，其研究方法與議題亦發展非常快速，本課程範疇將著重於區域經濟學與新經濟地理理論，使其與都市經濟學之範疇有所區隔（都市經濟學是研究各種經濟活動在都市空間的分布、互動以及產生的影響等問題）。\n由於經濟整合(Economic Integration)與經濟全球化(Economic Globalization)是目前產業經濟與區域經濟重要研究之議題，因此本課程將針對「新經濟地理」(New Economic Geography)理論進行深入探討（新經濟地理理論為當代區域經濟學之主流範疇之一），除詳細講授以「規模經濟」與「獨佔性競爭」所建構之基礎模型之外，亦逐步介紹新經濟地理領域中各種重要與新興之議題。\n教學目標設定如下：\n一、理解與熟悉全球化與經濟整合之空間經濟學相關理論與概念\n二、學習空間經濟學基礎模型之應用與擴展\n三、學習計畫評估方法與應用"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週：  導論：全球化、國際貿易與新經濟地理學\n第2週：  基礎理論模型：核心-邊陲模型(I)\n第3週：  基礎理論模型：核心-邊陲模型(II)\n第4週：  基礎理論模型：核心-邊陲模型(III)數學軟體之應用\n第5週：  區域間人口遷移：運輸成本與通勤成本效果\n第6週：  空間之聚集與分散：住宅效果\n第7週：  如何合理看待臺北市的高房價：所得與房租、房價之關係\n第8週：  期中報告(I)\n第9週：  期中報告(II)\n第10週： 都市土地使用分析模型 (I)\n第11週： 都市土地使用分析模型 (II)\n第12週： 土地使用與交通運輸互動分析模型 (I)\n第13週： 土地使用與交通運輸互動分析模型 (II)\n第14週： 公共設施分析模型\n第15週： 計畫評估分析模型 (I)\n第16週： 計畫評估分析模型 (II)\n第17週： 期末報告(I)\n第18週： 期末報告(II)"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授、文獻閱讀、分組討論、分組（或個人）報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率與課堂參與：45%\n課堂作業：25%\n分組（或個人）報告：30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Fujita, M., Krugman P. and Venables A. J. (1999) The Spatial Economy – Cities, Regions, and International Trade, Cambridge: MIT Press.\nFujita, M. and Thisse J.-F. (2002) Economics of Agglomeration, Cambridge: Cambridge University Press.\nHenderson, J. V. and Thisse, J.-F. (Edt.) (2004) Handbook of Regional and Urban Economics, Vol. 4, London: Elsevier.\nArmstrong, Harvey and Jim Taylor (2000) Regional Economics and Policy, Oxford: Blackwell.\nPike, Andy et al. (2006) Local and Regional Development, London: Routledge.\nClark, Gordon L., Feldman, Maryann P. and Gertler, Meric S. (Edt) (2001) The Oxford Handbook of Economic Geography （中譯本：劉衛東等譯，2005，牛津經濟地理學手冊，商務印書館，香港）\nAn-Ming Wang and Chung-Hsin Yang (2013) “The Price Effect on Spatial Structure: Revisiting the New Economic Geography Model,” Spatial Economic Analysis, Volume 8, Issue 4, pp. 519 - 539.\nAn-Ming Wang and Chung-Hsin Yang (2014) “Spatial Agglomeration and Dispersion: Revisiting the Helpman Model,” Hitotsubashi Journal of Economics, Volume 55, Issue 1.\nAn-Ming Wang and Dao-Zhi Zeng (2013) “Agglomeration, Tax, and Local Public Goods,” Hitotsubashi Journal of Economics, Volume 54, Issue 2, pp. 177 - 201.\nAn-Ming Wang (2016) “Agglomeration and Simplified Housing Boom,” Urban Studies, Volume 53, Issue 5, pp. 936 - 956.\nZeng, Dao-Zhi & Zhao, Laixun, 2009. \"Pollution havens and industrial agglomeration,\" Journal of Environmental Economics and Management, Elsevier, vol. 58(2), pages 141-153, September."
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.具備區域發展相關基礎專業理論與獨立研究能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "2.具備在自然、人文、景觀、使用者面向對環境進行科學問題分析並具備整合解決的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

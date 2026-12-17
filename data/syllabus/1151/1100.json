@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1100",
+ "name": "單簧管(二上)",
+ "enName": "Clarinet III",
+ "teacher": "林慶俊",
+ "className": "音碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "Mozart Clarinet Concerto k.622"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Mozart Clarinet Concerto k.622"
+  },
+  {
+   "title": "實施方法",
+   "text": "個別課"
+  },
+  {
+   "title": "評量方式",
+   "text": "術科考試"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Mozart Clarinet Concerto k.622"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

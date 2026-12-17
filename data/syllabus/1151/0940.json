@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0940",
+ "name": "運動處方專題研究",
+ "enName": "Special Topics in Exercise Prescription",
+ "teacher": "陳昀宗",
+ "className": "日體碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.介紹及分享目前最新運動處方的相關知識\n2.提升學生對運動處方的獨立研究能力\n3.應用課堂所學習到的知識，進行運動處方介入的特殊個案研究\n\nThe purposes of this course are\n1) First, to introduce and share the most current knowledge in exercise prescription.\n2) to promote the ability of the independent research on exercise prescription.\n3) to apply that knowledge, the student will have the ability provide exercise prescription for special cases."
+  },
+  {
+   "title": "教材大綱",
+   "text": "陸、教材大綱：\n週次    內容\n01.    體適能課程介紹及上課規定 (導論)\n02.    運動處方的基本原則 (第6章)\n03.    運動前的危險因子篩檢-個案研究(第2、3章及補充教材#3第2章)\n04.    體適能測驗與說明評價結果(個案研究)(第5章及補充教材#3第9章)\n05.    美國運動醫學會-健康體適能評估手冊(第4章及課堂資料)\n06.    心肺適能運動處方(第4章及文獻)\n07.    健康成人漸進式阻力訓練模式(第4章及文獻)\n08.    成人減重及預防復胖的介入策略(第12章與文獻:MSSE33(12),2001)\n09.    青少年與成人運動與健康促進(第7章)\n10.    老年人運動與身體活動(第12章)\n11.    第一及第二型糖尿病病患的運動處方設計(第10章)\n12.    有身體健康狀況成人之運動處方(第9、10、11章)\n13.    小組報告(1)\n14.    小組報告(2)\n15.    小組報告(3)\n16.    期末考\n17.    教師彈性補充教學 (如需要時)\n18.    教師彈性補充教學 (如需要時)"
+  },
+  {
+   "title": "實施方法",
+   "text": "教科書、簡報及影片授課、小組報告與討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "1) 期末報告(30%)\n2) 期中報告 (30%)\n3) 出席率 (20%)\n4) 課堂參與討論 (20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "主要參考資料:\n1.ACSM’s Guideline for Exercise Testing and Prescription, 11th Ed.\n      Wolters Kluwer Health; (2022).  ISBN: 978-1975150198\n2.林嘉志(譯)，ACSM運動測試與運動處方指引(第10版)，力大圖書。\n補充教材:\n1.ACSM’s Resource Manual for Guideline for Exercise Testing and Prescription. 7th Edition\n        Wolters Kluwer Health; 7 edition (2013).   ISBN: 978-1609139568\n2. ACSM’s Exercise management for Persons with Chronic Disease and Disabilities.\n         Human Kinetics, Inc.; 4 edition (2016).      ISBN: 978-1450434140\n3. ACSM’s Health-related Physical Fitness Assessment Manual.\n         LWW; Fifth edition (2017)                                ISBN: 978-1496338808"
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動學術專業精進",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

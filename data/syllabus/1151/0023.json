@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0023",
+ "name": "演算法",
+ "enName": "Algorithm",
+ "teacher": "游函諺",
+ "className": "數資三AI資教組",
+ "sections": [
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知\n1. 了解演算法的基礎概念，並理解時間與空間複雜度的理論基礎。\n2. 掌握經典的演算法設計策略（包含Divide and Conquer, Dynamic Programming, Greedy Algorithms等）。\n3. 認識進階資料結構與圖論（Graph Theory）的原理及其在現實世界中的應用場景。\n二、技能\n1. 具備評估與計算程式效能的能力（如運用漸進符號分析、解遞迴方程式）。\n2. 能針對特定問題，評估並實作最合適的排序、搜尋或最短路徑演算法。\n3. 能夠將複雜的現實問題抽象化，並獨立設計出具備高執行效率的演算法解決方案。\n三、情意\n1. 培養嚴謹的邏輯推理能力與系統化的運算思維。\n2. 體會前人設計經典演算法的邏輯之美，並建立對程式碼效能優化的追求與品味。\n3. 啟發對AI底層運算邏輯的探索熱忱，並培養面對困難運算問題時，持續除錯與迭代解法的耐心。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "陸、教材大綱：\n本課程將依照經典演算法的理論框架進行，涵蓋以下四大核心模組：\n一、演算法基礎與複雜度分析：演算法在運算中的角色、函數成長率（漸進符號分析）、遞迴關係式的解法與演算法效能分析。\n週次\t單元主題\t教學重點與 AI 時代實務應用\nWeek 1\tThe Role of Algorithms in Computing\t演算法與現代運算架構：探討演算法在軟體工程中的核心地位。介紹如何透過自然語言與 AI 協作（如運用 Canvas 介面進行 Vibe Coding）快速建立原型，並學習識讀 AI 產出程式碼背後的演算法邏輯。\nWeek 2\tGrowth of Functions\t漸進符號與效能評估：深入解析 Big-O、Big-Omega、Big-Theta。透過視覺化圖表，展示 O(n log n) 與O(n2) 在面對真實世界龐大數據時的毀滅性差異。\nWeek 3\tRecurrences\t遞迴關係與分治法 (Divide and Conquer)：建立拆解問題的邏輯。學習 Master Theorem，並透過 AI 輔助推導複雜的遞迴方程式，將抽象數學具象化。\nWeek 4\tAnalysis of Algorithms\t演算法效能的真實挑戰：導入真實情境，例如在進行大型建築能源消耗預測等時間序列資料的清洗與特徵工程時，不良的演算法設計如何導致記憶體溢位或運算超時。\n\n二、排序與選擇演算法：堆積排序（Heapsort）、快速排序（Quicksort）、線性時間排序，以及中位數與順序統計量。\n週次\t單元主題\t教學重點與 AI 時代實務應用\nWeek 5\tHeapsort\t優先權佇列 (Priority Queues)：探討 Heap 資料結構。實務應用延伸至 AI 任務排程、作業系統資源分配，以及如何在多代理人 (Multi-Agent) 系統中管理非同步任務的優先順序。\nWeek 6\tQuicksort\t平均與最壞情況分析：深入解析 Quicksort 的分派邏輯。訓練學生在請 AI 生成程式碼時，能主動要求加入隨機化 (Randomized Quicksort) 以避免最壞情況發生。\nWeek 7\tSorting in Linear Time\t打破比較排序的極限：介紹 Counting Sort、Radix Sort 與 Bucket Sort。探討在特定條件下如何以空間換取時間，以及這些方法在處理大規模固定格式日誌 (Logs) 時的優勢。\nWeek 8\tMedians and Order Statistics\t數據分析中的關鍵特徵：線性時間尋找第k小的元素。探討此演算法在機器學習資料前處理中，如何用來快速尋找中位數、濾除極端值 (Outliers)。\nWeek 9\tMid-Term Exam\t理論與識讀測驗：評量範圍包含複雜度分析、遞迴解法與各種排序演算法的適用場景。題型可包含判讀 AI 生成的瑕疵程式碼並進行效能優化。\n\n三、進階演算法設計策略：動態規劃（Dynamic Programming）的核心概念與應用、貪婪演算法（Greedy Algorithms）。\n週次\t經典單元主題\t教學重點與 AI 時代實務應用\nWeek 10\tDynamic Programming (1)\t重疊子問題與記憶化 (Memoization)：拆解 DP 的核心思想（狀態定義與轉移方程式）。從經典的費氏數列與背包問題出發，建立「以空間儲存已計算結果」的觀念。\nWeek 11\tDynamic Programming (2)\t最佳化問題實作：探討 LCS (Longest Common Subsequence) 等進階 DP 應用。將概念延伸至文字比對演算法，以及 AI 語言模型在處理字串相似度時的底層邏輯。\nWeek 12\tGreedy Algorithms\t區域最佳與全局最佳：貪婪法則的選擇性與證明。比較 Greedy 與 DP 的差異，並探討其在資源分配、資料壓縮 (Huffman Coding) 等實務場景的應用。\n\n四、圖論與網路演算法：基礎圖論演算法、最小生成樹（Minimum Spanning Trees）、單點源最短路徑（Single-Source Shortest Paths）及所有節點對最短路徑（All-Pairs Shortest Paths）。\n週次\t經典單元主題\t教學重點與 AI 時代實務應用\nWeek 13\tElementary Graph Algorithms (1)\t圖的表示與遍歷 (BFS/DFS)：建立圖論基礎。介紹狀態機 (State Machine) 概念，以及深度優先與廣度優先搜尋在網頁爬蟲、節點探索中的應用。\nWeek 14\tElementary Graph Algorithms (2)\t拓撲排序與有向無環圖 (DAG)：探討 DAG。將教學重點放在現代自動化工作流（如 API 節點式串接管線）與 AIGC 影音自動化生成管線的底層執行順序與依賴關係管理。\nWeek 15\tMinimum Spanning Trees\t最小生成樹 (Kruskal & Prim)：網路最佳化問題。探討其在網路拓撲設計、叢集分析 (Clustering)，以及降低分散式系統通訊成本上的應用價值。\nWeek 16\tSingle-Source Shortest Paths\t最短路徑演算法 (Dijkstra & Bellman-Ford)：權重圖的處理。延伸探討自主 AI 學習助理或 Agent 系統在面對多重決策樹時，如何評估成本並尋找最佳決策路徑。\nWeek 17\tAll-Pairs Shortest Paths\t全局路徑最佳化 (Floyd-Warshall)：矩陣乘法與圖論的結合。總結圖論在複雜網路結構中的全域分析能力，培養學生宏觀的系統架構視野。\nWeek 18\tFinal Exam\t系統架構與演算法設計：綜合評量 DP、Greedy 與 Graph Algorithms。測驗學生能否針對特定的現實複雜問題（如設計一個自動化決策工作流），選用並組合出正確的演算法模型。"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程將依照教材大綱，擬實施方法如下：\n1. 課堂講授：詳細說明演算法的理論基礎、數學模型證明及時間與空間複雜度分析。\n2. 程式實作練習：配合各週主題指派上機實作作業，確保學生能將抽象的演算法邏輯轉化為實際可執行的程式碼。\n3. 案例探討與互動：探討不同演算法在真實世界場景（如資料庫系統、網路路由、AI 底層運算）的應用差異，並鼓勵學生進行邏輯思辨與討論。"
+  },
+  {
+   "title": "評量方式",
+   "text": "本課程將依照教材大綱，擬評量方式如下：\n1. 平時作業與程式實作：30% （著重於演算法的程式碼實作與效能優化）\n2. 期中考：30%（範圍：基礎分析與排序演算法）\n3. 期末考：30%（範圍：動態規劃、貪婪法則與圖論）\n4. 課堂參與及出席率：10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein. Introduction to Algorithms. MIT Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備邏輯分析、程式設計與資訊科技應用能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備人工智慧與資訊教材設計與教學的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

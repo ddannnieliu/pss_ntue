@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0134",
+ "name": "文化場域觀眾研究",
+ "enName": "Visitor Studies in Cultural Venues and Institutions",
+ "teacher": "林展立,陳春蘭",
+ "className": "文創系EMBA週末假日班碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 個案研討, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程以博物館觀眾研究（Museum Audience Research）為核心，結合學術理論、研究方法與文化場域實務，培養學生運用觀眾研究作為文化機構決策與經營管理工具之能力。課程透過案例分析、研究方法訓練、專家講座及場域實作，引導學生從觀眾需求、體驗歷程、學習成效與參與行為等面向進行分析，進一步提出具體可行之經營與服務改善策略。課程完成後，學生應具備以下能力：\n1. 理解博物館觀眾研究之理論基礎與發展趨勢。\n2. 熟悉問卷調查、觀察法、訪談法等觀眾研究方法。\n3. 能夠蒐集、分析與詮釋觀眾研究資料。\n4. 具備從研究發現中發掘問題與形成策略洞察之能力。\n5. 理解文化機構品牌經營與觀眾發展之關聯性。\n6. 認識文化創意產業與博物館經營相關法律風險議題。\n7. 能夠整合研究成果，提出具實務價值之觀眾經營與服務創新方案。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1堂\t課程開場：博物館觀眾研究的價值(林展立)\n第2堂\t新芳春茶行移地教學：地方文化館的觀眾研究實務(陳思伃館長)\n第3堂\t觀眾研究方法：問卷設計、滿意度、體驗與學習成效評量(林展立)\n第4堂\t資料分析與資訊洞察：如何整理觀察資料並找出痛點(林展立)\n第5堂\t館長視角：文化機構品牌形象建立與觀眾研究策略轉化(陳春蘭)\n第6堂\t國立歷史博物館移地教學：國家博物館的觀眾研究實務 (陳春蘭)\n第7堂\t專家演講：文化創意產業法律風險解析(律師專家)\n第8堂\t期末發表：觀眾研究與文化場域改善提案(陳春蘭)\n第9堂      學生繳交成果報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程採理論與實務並重之教學模式，結合講授、個案研討、分組討論、專家演講、移地教學與成果發表等多元方式進行。教學活動包含：\n1. 課堂講授：建立博物館觀眾研究之理論基礎與研究方法。\n2. 個案分析：探討國內外博物館及文化機構之觀眾經營案例。\n3. 分組討論：針對文化機構觀眾問題進行分析與研究設計。\n4. 專家講座：邀請文化機構主管與專業人士分享實務經驗。\n5. 場域實作：透過移地教學進行觀察與資料蒐集。\n6. AI輔助分析：運用生成式AI協助資料整理、主題分析與策略發想。\n7. 成果發表：以研究成果與策略提案作為學習成果展現。"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、課堂參與及討論（20%）\n二、平時作業（30%）\n三、移地教學研究報告（20%）\n四、期末專題報告與發表（30%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Falk, J. H. (2009). Identity and the museum visitor experience.\nFalk, J. H., & Dierking, L. D. (2016). The museum experience revisited.\nFalk, J. H., & Dierking, L. D. (2018). Learning from museums.\nBlack, G. (2016). The engaging museum.\nSimon, N. (2010). The participatory museum.\nHein, G. E. (1998). Learning in the museum.\nKotler, N., Kotler, P., & Kotler, W. I. (2008). Museum marketing and strategy.\nCreswell, J. W., & Poth, C. N. (2018). Qualitative inquiry and research design.\nPatton, M. Q. (2015). Qualitative research & evaluation methods.\nFowler, F. J. (2014). Survey research methods."
+  }
+ ],
+ "core": [
+  {
+   "competency": "企業管理觀念知識與技術能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

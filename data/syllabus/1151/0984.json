@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0984",
+ "name": "英文(一)",
+ "enName": "English Ⅰ",
+ "teacher": "謝欣芳",
+ "className": "理5",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG12 負責任的消費與生產, SDG13 氣候行動"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "*透過閱讀英文文章/議題文章提升單字量,閱讀能力,句型能力\n*透過小組討論及上台簡報提升口說能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "周次\t課程進度\nW1\tOrientation\nW2\tNews week\nW3\tUnit 1: UFO\nW4\tOFF 教師節\nW5\tPresentation week 1\nW6\tPresentation week 2\nW7\tUnit 2-1 Data and digital Ads\nW8\tOFF 光復節\nW9\t期中考\nW10\tUnit 2-2 Using the body for identification\nW11\tUnit 3-1 A surge in cosmetic surgery\nW12\tPresentation week 3\nW13\tNews week\nW14\tUnit 4-1 Drugs in the Netherlands\nW15\tNews week\nW16\t期未考\nW17\t彈性上課周\nW18\t彈性上課周\n\n教科書: Reading for the real world 2(fourth edition)"
+  },
+  {
+   "title": "實施方法",
+   "text": "授課/ 報告/ 討論/ 作業/ 小考"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中考25%, 期未考25% , 平時成績50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "N/A"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

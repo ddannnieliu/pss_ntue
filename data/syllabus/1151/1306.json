@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1306",
+ "name": "管理哲學專題研究",
+ "enName": "Studies in Management Philosophy",
+ "teacher": "盧俊成",
+ "className": "教經系博士班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 自主學習, 問題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "知識經濟時代的來臨，突顯行政組織管理理論將是學校組織提升競爭力與研究的重要領域；組織理論的規劃與執行將成為重要的資產與核心能力的指標。組織為促進創造性績效的產生，應培養創新的組織環境，建立完整的管理制度以支持創新性活動；也唯有做好組織管理，組織才能確保經營績效的持續創新。本課程針對教育機構、行政組織的管理哲學分為二大單元來探討。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "周次\t主題\t報告者\t日期\t主題\t報告者\n\n一\t課程簡介 [B1：組織--系統學派 ；B2：看未來的管理]\t老師\n\n二\t報告內容：Introduction and Conceptual Framework\tB1-Ch1, 2\n三\t報告內容：Factory System and Human Organization\tB1-Ch3, 4\n\n四\t報告內容：Organization Theory and Emerging Org Forms\tB1-Ch5, 6\n五\t報告內容：Emerging Org Paradigm and Org Transform\tB1-Ch 7, 8\n\n六\t報告內容：Environment and Inter-organizational Dynamics\tB1-Ch9, 10\n七\t報告內容：System thinking & Global Systemic Framework\tB2-Ch1, 2\n\n八\t報告內容：Dynamic Systems and Systems Thinking\tB2-Ch3, 4\n九\t報告內容：Hard and Soft Systems Approaches\tB2-Ch5, 6\n\n十\t報告內容：Cybernetic Approaches & Strategy\tB2-Ch7, 8\n十一\t報告內容：Structure and Procedures as Systemic Tool\tB2-Ch9, 10\n\n十二\t報告內容：Culture and Leadership as Systemic Tool\tB2-Ch11, 12\n十三\t報告內容：Sociotechnical System Design and Dynamics\tB2-Ch13, 14\n\n十四      個人專題報告(一)\n十五      個人專題報告(二)\n\n十六      個人專題報告(三)\n十七      個人專題報告(四)\n\n十八\t期末作業：每個人依其工作稿 (working paper)報告其內容主題，撰寫一篇結合理論架構與研究方法的小論文報告。\t個人工作稿 報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "依主題來閱讀與課堂報告\n\n期中報告與期末報告撰寫與分享"
+  },
+  {
+   "title": "評量方式",
+   "text": "※ 評分原則：課堂摘錄重點之個人報告40%，\n   期末(working paper)作業60%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "B1. Shrode, W. A. & Dan Voich, Jr. (1974) Organization and Management: Basic Systems Concepts [組織系統學派之經典書]\nB2. 杜拉克，Managing in A Time of Great Change [中文版：巨變時代的管理]—講評用\n\nPfeffer, Jeffrey. 1997. New Directions for Organization Theory: Problems and Prospects. Oxford: Oxford University Press.\n\nScott, W. Richard. 1992. Organizations: Rational, Natural, and Open Systems, 3rd Ed., by W. Richard Scott. Englewood Cliffs, NJ: Prentice-Hall.\n\nPfeffer, Jeffrey. 1992. Managing with Power: Politics and Influence in Organizations. Boston, MA: Harvard Business School Press.\n\nScott, W. Richard. 1995. Institutions and Organizations: Attempting a Theoretical Synthesis. Thousand Oaks, CA: Sage Publications.\n\nClegg, Stewart R. 1990. Modern Organizations: Organization Studies in the Postmodern World. London: Sage Publications."
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育政策與管理知識的探究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校經營的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育政策與學校管理的創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

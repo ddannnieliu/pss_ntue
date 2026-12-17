@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0722",
+ "name": "重量訓練",
+ "enName": "Weight Training",
+ "teacher": "林家瑩",
+ "className": "大三體育興趣選項",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.To understand the operation of gym machines\n2.To learn the planning of exercise prescription\n3.To develop the habit of regular exercise"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week  Content\n１  Introduction of Gym Machines and Equipment\n２  Knowing Body Parts and Muscles (Warm-up Activities)\n３  Body Weight Training (Abdominal Breathing)\n４  Body Weight Training (Core, Leg, Chest, Back, Arm)\n５  Resistance Training—Mini Bang\n６  Resistance Training—Resistance Bang\n７  Warm up Fascia—Message Roller\n８  Mid-Term Exam\n９  Weight Training—kettlebell\n１０  Weight Training—Dumbbell\n１１  Weight Training—Cable Machines\n１２  Weight Training—Gym Machines\n１３  Circuit Training—Core, Leg, Chest, Back, Arm\n１４  Circuit Training—Core, Leg, Chest, Back, Arm\n１５  Circuit Training—Core, Leg, Chest, Back, Arm\n１６  Circuit Training—Core, Leg, Chest, Back, Arm\n１７  Final Exam"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lecture: Instruct the tips and drills of weight training movements.\n2. Demonstration: Demonstrate weight training movements by the instructor\n3. Station Drill：Group students based on their ability and practice the movements\n4. Discussion：Discuss the tips of weight training movements"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Attendance (60％)\n2. Body Weight Training—Five Major Muscle Groups (20%) (Mid-Term Exam)\n3. Gym Machines Training—Five Major Muscle Groups (20%) (Final Exam)\n4. Exercise Log (30%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.亞當坎貝爾(2011)。四週練出一身肌。新北市：木馬文化。\n2.布萊德華克(2011)。痠痛拉筋解剖書。臺北市：大雁文化。\n3.DK Publishing(2012)。肌力訓練圖解聖經。臺北市：旗標出版。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

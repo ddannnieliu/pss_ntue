@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "1016",
+ "name": "英語教學觀摩與試教",
+ "enName": "English Language Teaching: Observation and Demonstration",
+ "teacher": "陳湄涵",
+ "className": "兒英四",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is a preparation for CEE students to become familiar with what they will be facing in the near future, the job market. They will have opportunities to visit actual locations and listen to speeches of different situations of what they might be doing after graduation."
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程規劃\n國小參觀\n國小說故事活動"
+  },
+  {
+   "title": "實施方法",
+   "text": "school visits, observations, and reports\nstorytelling and activities"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance 20%\nDiscussion and reports of visits and speeches 60%\nFinal project 20%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

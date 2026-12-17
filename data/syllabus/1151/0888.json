@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0888",
+ "name": "弦樂合奏(三)",
+ "enName": "String Ensemble III",
+ "teacher": "謝宜君",
+ "className": "音一甲至音四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "增進弦樂專業演奏技巧，提升與音樂合作的能力，對於各時期弦樂重要曲目深入認識，並具有國際化弦樂專業知識。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "編排新生座位新生/考試\n每周新譜視譜練習Ariosti：Suite for Strings，No.5\nArensky：Variations on A theme By Tschaikovsky op.35\nBrahms：Lullaby,Op49,No.4\nChopin：７th Mazurka\nDelibes：Flower Duet\nDovrak：Serenade in E op.22\nDovrak：Two Waltzes op.54 No.1 and No.4\nElgar：Elegy op.58\nElgar：Serenade for String Orchestra,Op.20\nFaure：Nocturne(from the incidental music to “Shylock”op.57)\nGounod：Funeral March of a Marionette\nGrieg：Two Melodies op.53\nGrieg：Two Norwegian Airs op.63\nLamb：Ragtime nightingale\nMoszkowski：Seranade op.56 No.2\nMozart：Eine Klein Nachtmusik,KV.525Regar：Weihnachten op.145.No.3\nTchaikovsky：Serenade for Strings,Op.48\nPiazzolla Four Seasons of Buenos Aires"
+  },
+  {
+   "title": "實施方法",
+   "text": "每星期二小時"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席率及上課參與表現70%\n2.期末考試/音樂會30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Ariosti：Suite for Strings，No.5\nArensky：Variations on A theme By Tschaikovsky op.35\nBrahms：Lullaby,Op49,No.4\nChopin：７th Mazurka\nDelibes：Flower Duet\nDovrak：Serenade in E op.22\nDovrak：Two Waltzes op.54 No.1 and No.4\nElgar：Elegy op.58\nElgar：Serenade for String Orchestra,Op.20\nFaure：Nocturne(from the incidental music to “Shylock”op.57)\nGounod：Funeral March of a Marionette\nGrieg：Two Melodies op.53\nGrieg：Two Norwegian Airs op.63\nLamb：Ragtime nightingale\nMoszkowski：Seranade op.56 No.2\nRegar：Weihnachten op.145.No.3\nTchaikovsky：Serenade for Strings,Op.48\nMozart：Eine Klein Nachtmusik, KV.525\nEgar: Introduction danze and Allegro Op. 47\nRespighi: Antiche danze et arie per Liuto, Suite No.3\nSuk: Serenade, Op. 6\nTchaikovsky : Serenade for String Orchestra, Op.48\nTchaikovsky: Romeo and Juliet Overture\nTchaikovsky : Sleep Beauty VivaldiPiazzolla Four Seasons of Buenos Aires"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

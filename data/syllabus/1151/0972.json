@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0972",
+ "name": "認知發展理論與研究",
+ "enName": "Cognitive Development: Theory and Research",
+ "teacher": "許炳煌",
+ "className": "兒英夜碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 認識兒童認知發展理論與知識;\n2. 對兒童學習現象解釋的理論及各種認知行為的重要發展歷程有所了解;\n3. 對於各種認知發展行為進行觀察, 進而剖析;\n4. 了解及剖析兒童認知發展的相關研究以及未來研究方向."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 導論 (兒童認知的重要議題)\n2. 嬰幼兒視知覺發展\n3. 嬰幼兒聽知覺發展\n4. 嬰幼兒大腦發展\n5. 嬰幼兒生理發展\n6. 感官覺整合\n7. 嬰幼兒認知發展特殊案例\n8. 期中考\n9. 皮亞傑認知發展理論\n10. 維果斯基社會環境理論\n11. 訊息處理理論\n12. 兒童語言發展\n13. 兒童記憶發展\n14. 兒童概念發展\n15. 兒童問題解決\n16. 兒童學習技能發展\n17. 兒童認知發展相關研究剖析\n18. 兒童認知發展相關專題"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 課堂授課\n2. 小組討論\n3. 兒童認知發展案例影片賞析\n4. 期中及期末作業"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出席率\n2. 課堂討論\n3. 期中作業\n4. 期末作業"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Chomsky, N. (1972). Language and mind. Harcourt Brace Jovanovich.\nBruce, G. E. (2020). Cognitive psychology: Connecting mind, research, and everyday experience. Cengage.\nLipsitt, L. P., & Reese, H. W. (eds.) (1980). Advances in child development and behavior. Academic Press.\nPiaget, J. (1923). The language and thought of the child. Routledge & Kegean Paul.\nSiegler, R. S., & Alibali, M. W. (2005). Children's thinking. Prentice-Hall.\nWood, D. (1988). How children think and learn. Oxford, UK: Blackwell."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

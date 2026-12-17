@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0974",
+ "name": "英語教材教法",
+ "enName": "English Language Teaching Materials and Methodology",
+ "teacher": "戴雅茗",
+ "className": "兒英夜碩二",
+ "sections": [
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "The purpose of this course is to provide a complete introduction to material development in language teaching. The course offers current theoretical principles and research findings and aims to help students apply these to the realities of exploiting and developing classroom materials."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 教學法            Teaching Methodologies\n2. 教材發展與評估    Material Development & Evaluation\n3. 語言教學方法      Pedagogical issues\n\nCourse Schedule\n9/15\tIntroduction; An Overview of SLA\n9/29\tDebate (1) Audiolingual Method vs. Total Physical Response (G3-G4)\n10/13\tDebate (2) Silent Way vs. Lexical Approach (G7-G9)\n10/27\tDebate (3) Suggestopedia vs. Community Language Learning (Adults)\n11/10\tDebate (4) Communicative Language Teaching vs. Task-based (G5-G6))\nProject (I) Due\n11/24     Debate (5) Whole Language vs. Text-based Approach (G10-G12)\n12/8       Debate (6) Content-based vs. CLIL (G1-G6)\n12/22     Teachers, Learners, Methodologies & Materials\n1/5\t         Individual Work: Project (II)"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture\nDiscussion\nPresentation\nDebate"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂報告        Presentations   30%\n課堂參與        Participation   10%\n期中報告        Project(I)      30%\n期末報告        Project(II)     30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Richards, J. C. & Rogers, T. S. (2001). Approaches and Methods in Language Teaching (2nd ed.).\n\nSelected Papers"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

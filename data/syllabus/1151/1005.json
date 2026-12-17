@@ -1,0 +1,36 @@
+{
+ "semester": "1151",
+ "code": "1005",
+ "name": "語言習得",
+ "enName": "Language Acquisition",
+ "teacher": "陳玟心",
+ "className": "兒英二",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "This course aims to introduce fundamental theories and research in second language acquisition (SLA). The major purpose of the course is to engage students in SLA literature so that they may gain a basic understanding of two phenomena: (1) how second language (L2), foreign language (FL), or English as a second or foreign language (ESL/EFL) learners, including both children and adults, acquire and learn their target languages; and (2) what learners may experience during the process of L2/FL/ESL/EFL learning. As preparation for the discussion of second language acquisition, the course will begin with a brief introduction to prominent features and theories of child first language development. The remainder of the semester will focus on issues related to second language learning and teaching, with particular attention to how SLA research can provide insights into second language teaching practices. To fulfill the course objectives, students are required to take midterm and final examinations and complete a variety of group assignments both in or outside of class."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n1\tIntroduction\n2\tLanguage Learning in Early Childhood (Chapter 1)\n3\tChapter 1 (cont’d)\n4\tSecond Language Learning (Chapter 2)\n5\tChapter 2 (cont’d)\n6\tIndividual Differences in L2 Learning (Chapter 3)\n7\tChapter 3 (cont’d)\n8\tMid-term Exam\n9\tExplaining L2 learning (Chapter 4)\n10\tChapter 4 (cont’d)\n11\tObservation in the L2 Classroom (Chapter 5)\n12\tChapter 5 (cont’d)\n13\tL2 Learning in the Classroom (Chapter 6)\n14\tChapter 6 (cont’d)\n15\tReview\n16\tFinal Exam\n17\tGroup Homework Assignment\n18\tGroup Homework Assignment\n\nSchedule for Weeks 17 and 18\nDuring the Flexible Teaching Weeks (Weeks 17 and 18), students should work with their group members to complete the group homework assignment. Details of the assignment will be explained in class and posted in the Moodle Announcements section.\n\nThis assignment will count as one homework assignment grade, just like the other assignments completed during the semester."
+  },
+  {
+   "title": "實施方法",
+   "text": "․\tLectures\n․\tPair work\n․\tGroup discussions and cooperative activities\n․\tStudent presentations"
+  },
+  {
+   "title": "評量方式",
+   "text": "․\tAttendance: 5%\n․\tClass Participation and Assignments: 22.5%\n․\tGroup Presentation on Assigned Reading: 12.5%\n․\tQuizzes: 10%\n․\tMidterm and Final Exams: 50%\nNote. Deductions for unexcused absences are not capped at 10 points and may reduce the overall course grade to zero."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Lightbown, P. M., & Spada, N. (2021). How languages are learned (5th ed.). Oxford University Press. (ISBN: 9780194406291)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

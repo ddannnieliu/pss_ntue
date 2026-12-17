@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0054",
+ "name": "藝術寫作與評論",
+ "enName": "Art Writing and Criticism",
+ "teacher": "Thanavi Chotpradit",
+ "className": "策展全英碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course introduces students to the practice of art writing and criticism. It covers a variety of writing styles, formats, and approaches—from exhibition reviews to critical essays—and helps students develop the skills needed to articulate their ideas about contemporary art. The course also explores the role of criticism in curating. In addition to conventional forms, the course includes alternative modes of art writing and writing on art, such as zines and other self-published formats."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1: Introduction to Art Writing and Criticism\nOverview of course syllabus and expectations. Getting to know each other and exchanging writing experiences. Defining art writing and criticism, the role of the critic, challenges of writing about contemporary art. Introduction to elements of writing: description, analysis, and interpretation.\nPreparation for Week 2: Select one piece of art writing that you like the most. Be prepared to share it in Week 2. Why did you choose it? What makes it interesting to you? Please also analyze the structure of the writing.\n\nWeek 2: Historical Perspectives on Art Criticism\nThe evolution of art criticism in the 20th century. How have art critics shaped the discourse around modern and contemporary art?\n\nShare your selected art writing.\n\nWeek 3: Writing for Catalogues and Exhibition Texts\nCuratorial writing, the differences between academic criticism and exhibition texts. Writing exhibition wall texts—concise, accessible language for a broad audience.\n\nWeek 4: Writing Exhibition Reviews\nThe art of writing exhibition reviews—observational skills, critical insight, and audience engagement.\nAssignment: Visit the exhibition of your choice and write 800-1,000-word exhibition review. (Score: 10)\n\nWeek 5: Art Criticism and Theory\nThe relationship between theory and criticism—how to incorporate theoretical perspectives into art writing.\n\nWeek 6: The Role of the Art Critic in the Digital Age\nThe impact of digital media on art criticism, the role of the critic in the age of social media and online platforms. How has the democratization of media affected the role of the art critic?\n\nWeek 7: Mid-Term Examination (Score 30)\nTake-home exam: Write a critique of an exhibition review of your choice (800–1,000 words). In your critique, consider the following:\n•\tWhat is the main argument or perspective of the review?\n•\tHow does the reviewer support their claims (evidence, description, analysis)?\n•\tWhat curatorial, artistic, or theoretical ideas are highlighted or overlooked?\n•\tDo you agree or disagree with the reviewer’s position, and why?\n\nWeek 8: Creative Writing\nExploring non-traditional forms of art writing, creative writing, and collective writing. Graphic novels.\n\nWeek 9: Criticism in Curatorial Practice\nThe critic as curator, writing as part of the curatorial process. How can curators use writing to shape the discourse around exhibitions? Proposal, press release, program note, curatorial essay. Case study: 2026 Asian Art Biennial at National Taiwan Museum of Fine Arts, Taichung.\n\nWeek 10: Writing and Self-Publication\nExploring self-publishing as a creative strategy in art writing. Examining how independent formats, such as zines, artists’ books, and DIY publication, can serve as an alternative platform for critical engagement and creative expression.\n\nWeek 11: Consultation Week for Final Project\nStudents propose final projects (critical essays, curatorial texts, or writing in other formats) that engage with contemporary art or exhibition of their choices.\n\nWeek 12: Art writing and censorship\nExamining the impact of censorship on art writing, from state and institutional restrictions to self-censorship and social pressures. Exploring how writers navigate contested spaces, articulate resistance, and reflect on the ethical responsibilities of writing in politically sensitive contexts.\n\nWeek 13: Book Shop Visit: Nos Book (TBC)\n\nWeek 14: Final Project Workshop\nSharing work-in-progress and getting feedback from peers.\n\nWeek 15: Self-Study\n\nWeek 16 Final Project\nSubmit a 2,000-word critical essay, curatorial text, or writing in other formats that engages with contemporary art or exhibition of your choice."
+  },
+  {
+   "title": "實施方法",
+   "text": "Assessment:\n•\tParticipation and Discussions: 20%\n•\tWriting Assignments: 40%\n•\tFinal Project: 40% (2,000-word critical essay, curatorial text, or writing in other formats)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Araya Rasdjarmrearnsook, 2022, I am an Artist (He Said). 1 ed., National Gallery Singapore, https://dx.doi.org/10.1353/book.123209.\nGilda Williams, 2014, How to Write About Contemporary Art (Thames & Hudson).\nHans Ulrich Obrist, 2014, Ways of Curating (Farrar, Straus and Giroux).\nHito Steyerl, 2009, “In Defense of the Poor Image” e-flux Journal, issue 10.\nJames Elkins, 2003, What Happened to Art Criticism? (University of Chicago Press).\nArt Magazines and online platforms for art writings such as Frieze, Artforum, ArtReview, Art & Market, ArtsEquator and sea-through"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備當代藝術思潮及藝術評論的深入知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能正確以專業語文理解及表達，進行作品或展覽分析、問題發掘及研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具創造思考、反省思辨與創新轉化的專業態度與能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "發展學生多元思考能力，培養具跨領域學習知能及人文關懷意識",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0886",
+ "name": "管樂合奏(一)",
+ "enName": "Chamber Music (Wind ) I",
+ "teacher": "林慶俊",
+ "className": "音碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "提升合奏能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "With heart and voice"
+  },
+  {
+   "title": "實施方法",
+   "text": "合奏"
+  },
+  {
+   "title": "評量方式",
+   "text": "音樂會"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "秋山紀夫"
+  }
+ ],
+ "core": [
+  {
+   "competency": "3.團隊合作能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

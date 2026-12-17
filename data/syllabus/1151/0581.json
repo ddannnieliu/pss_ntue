@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0581",
+ "name": "微積分(上)",
+ "enName": "Calculus",
+ "teacher": "王富祥",
+ "className": "資一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "希望能配合同學程度, 在這課程中, 施予正規而適量的數學訓練, 以期同學能暸解此課程在自然科學, 管理科學, 經濟學上的應用及其基本處理技巧與發展前景"
+  },
+  {
+   "title": "教材大綱",
+   "text": "01. 函數\n02. 極限\n03. 連續\n04. 微分\n05. 單變微分應用\n06. 不定積分"
+  },
+  {
+   "title": "實施方法",
+   "text": "以口述與問答方式進行"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課問答 (20 pts); 學習態度 (20 pts); 紙筆測驗 (60 pts)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.  Differential Equations (C.R.Wylie)\n2.  Hand book of Differential Equations (D.Zwillinger)\n3. 微積分與數理分析 (黃芳國. 文京出版)\n4. 微積分 (陳珍漢, 顏國勇. 成大書城)\n5. 七把刀弄懂微積分 (作者：王富祥、游雪玲，出版社：考用)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1319",
+ "name": "教育研究法",
+ "enName": "Research Methods in Education",
+ "teacher": "張哲遠",
+ "className": "教經系校經班碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在培養學生對教育研究法之理解與應用，並協助在職學生將研究能力連結至其工作場域中的教育問題。課程以教育研究法之核心架構為基礎，系統介紹研究問題發展、文獻探討、研究設計與研究方法等重要內容，並透過實作導向的教學安排，引導學生逐步完成一份具實務意義之研究計畫。\n本課程並結合教育雲 Office 365 Copilot與Zotero等數位工具，協助學生提升文獻整理與研究寫作之效率，同時強調批判判讀與研究倫理之重要性，使學生能在科技輔助下建立紮實的研究基礎與應用能力。\n教學目標：\n1.\t理解教育研究的基本概念與方法。\n2.\t能獨立發展研究問題並進行文獻搜尋與分析。\n3.\t掌握研究設計之基本要素，包括變項設定與研究架構建立。\n4.\t熟悉不同研究方法之特性，並能選擇適當方法應用於研究。\n5.\t能完成一份具完整結構之研究計畫並進行口頭報告。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週\t日期\t課程主題\t授課內容\t指定閱讀\t對應作業／任務\n1\t09/13\t課程導入與研究基礎\t課程簡介與評量說明\nChapter 1 教育研究的性質\nChapter 4 研究倫理\n教育雲 Office 365 Copilot 帳號設定與基本操作\t—\t教育部臺灣學術倫理教育資源中心上課證明\n3\t09/27\t研究問題發展\tChapter 2 研究問題\n研究問題發想與界定\n研究貢獻與價值說明\tColquitt & George (2011); Grant & Pollock (2011)\t階段任務1：研究問題構想\n5\t10/11\t文獻搜尋與管理\tChapter 3 文獻探討\n文獻搜尋策略與資料庫使用\nZotero建置與文獻管理實作\nAPA引用格式說明\t林雍智（2023）\t階段任務2：初步文獻整理\n\t\t文獻回顧與理論建構\t文獻整理與批判分析\n理論架構建立\n文獻回顧撰寫方法\tZhang & Shaw (2012)\t階段任務3：文獻回顧段落\n7\t10/25\t光復節放假\n9\t11/08\t變項與研究架構\tChapter 5 變項與假設\n研究架構（模型）設計\n假設發展\tSparrowe & Mayer (2011)\t階段任務4：研究架構\n11\t11/22\t研究設計\tChapter 6 抽樣\nChapter 7 研究工具\nChapter 8 信效度\n研究設計整合與應用\tBono & McNamara (2011)\t階段任務5：研究設計\n13\t12/06\t研究方法選擇\tChapter 13 實驗研究\nChapter 15 相關研究\nChapter 17 調查研究\n方法比較與應用（以理解與選擇為主）\t—\t階段任務6：研究計畫簡報草稿\n15\t12/20\t研究計畫整合與發表\tChapter 25 研究計畫撰寫\n研究計畫口頭報告與回饋\t—\t階段任務7：研究計畫報告\n17\t01/03\t教師彈性補充教學\t獨立研究：個人研究計畫修正與繳交\t—\t階段任務8：最終研究計畫繳交"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t教育研究法核心講授\n(1) 系統性講授教育研究法主要章節內容（研究問題、文獻、設計與方法）\n(2) 強調研究邏輯與概念理解，而非片段記憶\n(3) 將課程內容與學生研究主題相互連結\n2.\t問題導向學習\n(1) 以學生所處之教育現場或工作情境作為研究來源\n(2) 引導學生逐步發展研究問題、研究架構與方法設計\n(3) 強化研究能力在實務場域中的應用\n3.\t科技融入教學\n(1) 於第一週協助學生完成教育雲 Office 365 Copilot帳號設定與操作說明\n(2) 指導學生運用Copilot進行文獻摘要、概念整理與研究發想\n(3) 使用Zotero進行文獻管理與APA引用格式建立\n(4) 強調工具輔助功能，培養學生批判判讀與學術倫理能力\n4.\t階段任務導向學習\n(1) 以完成一份研究計畫為學期核心目標\n(2) 依研究法進程分段完成：\n• 研究問題發展\n• 文獻回顧\n• 研究設計\n• 研究方法\n• 研究計畫整合\n(3) 多數任務於課堂進行，減少課後負擔\n5.\t集中授課與工作坊\n(1) 前段講授理論，後段進行實作與寫作\n(2) 教師提供即時回饋，協助學習修正"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t課程參與發言討論（10%）：含課堂討論、參與度與學習投入情形。\n2.\t維護講義教材著作權切結書（5%）：須於規定期限內上傳至 Moodle 平台，未完成者視同未達課程規範要求。\n3.\t研究計畫口頭報告（15%）：以研究計畫為基礎進行口頭簡報，說明研究問題、文獻基礎與研究設計，培養學生之整合分析與口頭表達能力，並依規定期限上傳簡報檔案至 Moodle 平台。\n4.\t階段性研究任務（15%）：依課程進度分階段完成研究問題、文獻整理、研究架構與研究設計等任務，並配合教學進度於指定週次完成及上傳至 Moodle 平台。\n5.\t研究計畫報告（15%）：書面報告之內容與格式應依指定期刊（如 TSSCI 之《科技管理學刊》、《教育實踐與研究》，或 SSCI 之 Journal of Educational Administration、Technovation）投稿規範撰寫，並須提供 Turnitin 論文原創性比對結果（須符合系上規定），及配合研究倫理相關規範，一併於期限內上傳至 Moodle 平台。\n6.\t教育部臺灣學術倫理教育資源中心上課證明（5%）：須完成線上課程並繳交修課證明，未完成者視為未達課程基本要求。\n7.\t專題演講心得（10%）：至少半頁 A4，針對所上認可之專題演講內容撰寫心得，內容應包含重點整理與反思，並於規定期限內上傳至 Moodle 平台。\n8.\t出席狀況（25%）：依學則第 27 條規定，缺、曠課累積達該科目授課總時數二分之一者，該科學期成績以零分計算。\n所有作業或報告統一於每週五 21:00 前上傳至 Moodle 平台。\n本課程評量以研究計畫之發展歷程為核心，強調階段性任務與最終成果之整合，以提升學生之研究能力。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定教材\n林雍智（2023）。教育學門論文寫作格式指引：APA格式第七版之應用（第二版）。心理。ISBN: 9786267178690\nFraenkel, J. R., Wallen, N. E., & Hyun, H. H.（楊孟麗、謝水南譯）（2021）。教育研究法：研究設計實務（3版）。心理。ISBN: 9789863414612\nFraenkel, J. R., Wallen, N. E., & Hyun, H. H. (2018). How to design and evaluate research in education (10th ed.). McGraw-Hill. ISBN: ‎9781259913839\nBono, J. E., & McNamara, G. (2011). From the editors: Publishing in AMJ—Part 2: Research design. Academy of Management Journal, 54(4), 657–660. https://doi.org/10.5465/amj.2011.64869103\nColquitt, J. A., & George, G. (2011). From the editors: Publishing in AMJ—Part 1: Topic choice. Academy of Management Journal, 54(3), 432–435. https://doi.org/10.5465/amj.2011.61965960\nGrant, A. M., & Pollock, T. G. (2011). From the editors: Publishing in AMJ—Part 3: Setting the hook. Academy of Management Journal, 54(5), 873–879. https://doi.org/10.5465/amj.2011.4000\nSparrowe, R. T., & Mayer, K. J. (2011). From the editors: Publishing in AMJ—Part 4: Grounding hypotheses. Academy of Management Journal, 54(6), 1098–1102. https://doi.org/10.5465/amj.2011.4001\nZhang, Y., & Shaw, J. D. (2012). From the editors: Publishing in AMJ—Part 5: Crafting the methods and results. Academy of Management Journal, 55(1), 8–12. https://doi.org/10.5465/amj.2012.4001\n參考書目\n陳曉萍、鄭伯壎、沈偉、黃敏萍（2024）。組織與管理研究的實證方法（4版）。華泰。ISBN: 9786267395417\nSchwab, D. P. (2013). Research methods for organizational studies (2nd ed.). Psychology Press. https://doi.org/10.4324/9781410611284"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學校經營問題解決與創新能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育行政與管理議題的探究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "專業態度與倫理實踐的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

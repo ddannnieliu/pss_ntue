@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "1176",
+ "name": "展示規劃與設計專題",
+ "enName": "Seminar on Exhibition Planning and Design",
+ "teacher": "林義斌",
+ "className": "文碩班2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在培養學生具備展覽與展示規劃設計之整合實務能力，不限定特定展覽領域，透過企劃、展示設計、行銷與管理四大面向，引導學生以小組方式完成一份完整展覽企劃提案，並於校園空間內實際展出。\n        課程將從展覽主題發想、策展論述、觀眾分析、展示腳本、展場空間配置、視覺識別、互動體驗、專案管理、行銷推廣與成效評估等面向進行系統性訓練。前半段聚焦展覽主題、目標觀眾、內容架構與空間規劃，並於第8週進行展覽規劃期中報告；後半段則進入展示圖文、視覺風格、互動設計、行銷宣傳、時程預算與現場管理。第15週進行校園實際展覽，第16週則根據觀眾回饋、現場觀察與團隊反思進行總結報告。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "單元一\t展覽概念與策展思考\nWeek 1 課程概論：什麼是展覽/展示？\nWeek 2 展覽主題與策展論述\nWeek 3 觀眾研究與使用者經驗\nWeek 4 展覽內容架構與故事線\n\n單元二\t展覽概念與策展思考\nWeek 5 展品、物件與展示媒材\nWeek 6 空間規劃與參觀動線\nWeek 7 展示圖文與資訊設計\nWeek 8 期中分組提案\n\n單元三\t展覽概念與策展思考\nWeek 9 視覺識別與展示氛圍\nWeek 10 互動展示與數位科技\nWeek 11 無障礙、包容性與永續展示\nWeek 12 展覽專案管理\n\n單元四\t展覽概念與策展思考\nWeek 13 教育推廣與公共活動\nWeek 14 展覽行銷與觀眾開發\nWeek 15 成效評估與提案修正\nWeek 16 期末展覽提案與發表"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.講授與案例分析\n2.工作坊或小組討論\n3.提案與同儕評論\n4.期末發表"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出缺席與課堂參與：30%\n2.作業與案例分析：20%\n3.期中分組提案：20%\n4.期末展覽企劃與發表：30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "李如菁（2016）。策展的50個關鍵。釀出版。\n郭一勤（2020）。展覽製造：空間的展示設計。翰蘆。\n紀明仁（2023）。商業展示設計：商展設計師基礎大全（2版）。全華圖書。\nBogle, E. (2013). Museum exhibition planning and design. AltaMira Press.\nBowdin, G. A. J., Allen, J., Harris, R., Jago, L., O’Toole, W., & McDonnell, I. (2023). Events management (4th ed.). Routledge.\nDernie, D. (2006). Exhibition design. Laurence King Publishing.\nHughes, P. (2015). Exhibition design: An introduction (2nd ed.). Laurence King Publishing.\nKogon, K., Blakemore, S., & Wood, J. (2015). Project management for the unofficial project manager. BenBella Books.\nKotler, P., Kartajaya, H., & Setiawan, I. (2021). Marketing 5.0: Technology for humanity. Wiley.\nPine, B. J., II, & Gilmore, J. H. (2011). The experience economy (Updated ed.). Harvard Business Review Press.\nSerrell, B. (2015). Exhibit labels: An interpretive approach (2nd ed.). Rowman & Littlefield."
+  }
+ ],
+ "core": [
+  {
+   "competency": "行銷企劃和設計表現整合能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

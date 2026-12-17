@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1547",
+ "name": "社會情緒發展與學習",
+ "enName": "Social and Emotional Development and Learning",
+ "teacher": "范利霙",
+ "className": "教育二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "一. 培養學生對於社會情緒發展的掌握與理解；\n二. 了解教學中的情緒發展成分與其機制，並培養學生能以良好的社會人際溝通及輔導方式處理情緒議題；\n三. 培養學生具備尊重個體情緒上的個別差異的基本知識與態度。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "上課內容\n1\t課程介紹與說明\n2\t情緒概念的介紹\n3\t中秋節\n4\t自我覺察(self-awareness)\n5     國慶日\n6\t自我覺察的活動設計與體驗\n7\t自我管理(self-management)\n8\t自我管理的活動設計與體驗\n9\t社會覺察(social-awareness)\n10\t社會覺察的活動設計與體驗\n11     目標設定：評估目標與設定長期目標\n12\t人際社交技巧(relationship skills)\n13\t社會覺察與人際社交技巧的活動設計\n14\t做負責任的決定/承擔決定(Responsible Decision-Making)\n15\t做負責任的決定的活動設計與體驗\n16  行憲紀念日\n17  元旦假期\n18  整合本學期核心概念，開放線上諮詢。期末報告撰寫，並於指定期限內上傳完整期末報告\n\n實際課程教學內容請以第一週課程說明為主。"
+  },
+  {
+   "title": "實施方法",
+   "text": "一. 講授法；\n二. 文獻閱讀與討論；\n三. 小組活動與報告；\n四. 班級討論與個人意見發表；\n五. 影片賞析。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂出席 10%、課程參與及討論 20%、作業20%、期中報告20%、期末報告 30%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": " Davies, Douglas (2011). Child development: A practitioner’s guide (3E). New York: Guilford.\n Lisa Feldman Barrett (2017). How Emotions Are Made: The Secret Life of the Brain. N.Y.: Houphton Mifflin Harcourt Publish Co.\n Robert J. Sternberg; Karin Sternberg (2016). Cognitive Psychology (Seventh Edition). Cengage Learning.\n 王文秀、田秀蘭、廖鳳池(2011)：兒童輔導原理（第三版）。台北：心理出版社。\n 梁培勇、張如穎、薛惠琪、李筱蓉、陳韻如、吳文娟、鄭欣宜、許美雲、劉美蓉著(2015)：兒童偏差行為。台北：心理出版社。\n 鍾聖校(2000)。情意溝通教學理論：從建構到實踐。台北：五南出版社。\n 參考書目亦包含最新的相關期刊論文之文獻。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育團隊經營與協作能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備教育溝通與互動能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

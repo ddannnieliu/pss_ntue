@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0001",
+ "name": "線性代數(一)",
+ "enName": "Linear Algebra (I)",
+ "teacher": "陳佩君",
+ "className": "數資一數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知\n能了解矩陣運算方法與理論\n二、技能\n能利用矩陣計算求方程組解\n三、情意\n能明白矩陣運算之幾何意義"
+  },
+  {
+   "title": "教材大綱",
+   "text": "上課進度(預估，以實際進度為準)\n第一週\tIntroduction\n第二週\tGaussian Elimination\n第三週\tVector spaces I\n第四週\tVector spaces II\n第五週\tVector spaces III\n第六週\tLinear transformation I\n第七週\tLinear transformation II\n第八週\t小考\n第九週\t期中考\n第十週\t校慶\n第十一週   Orthogonality I\n第十二週   Orthogonality II\n第十三週   Determinants I\n第十四週   Determinants II\n第十五週   小考\n第十六週   期末考"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授，作業繳交"
+  },
+  {
+   "title": "評量方式",
+   "text": "作業10%，小考20%，期中考35%，期末考35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Gilbert Strang, Linear algebra and its applications , 4th ed, Belmont, CA : Thomson, Brooks/Cole\nW. Keith Nicholson, Linear Algebra with Applications, 7th ed., McGraw Hill\n S. Friedberg,  A. Insel and L. Spence, Linear Algebra, 4h ed., Pearson Education Limited"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "semester": "1151",
+ "code": "0922",
+ "name": "運動傷害防護儀器之運用與見習",
+ "enName": "Athletic Training Principle for Therapeutic ModalitiesAssistive Device in Athletic Training",
+ "teacher": "王翰翔",
+ "className": "體三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "教學目標",
+   "text": "了解運動防護實務中常見與常用之儀器與使用時機"
+  },
+  {
+   "title": "教材大綱",
+   "text": "陸、教材大綱：\n課程導論\n課程導論\n運動傷害防護儀器概述\n儀器選擇原則\n基本操作訓練\n冷療理論\n熱療儀器使用\n物理治療儀器\n運動防護護具\n急救儀器使用\n運動傷害預防儀器\n儀器的維護與保養\n實地見習準備\n實地見習（1）\n實地見習（2）\n分組報告\n模擬情境演練\n專題研究與討論\n案例研究"
+  },
+  {
+   "title": "實施方法",
+   "text": "實施方法：\n本課程將以理論講授和案例分析為主，深入介紹運動傷害防護儀器的種類、選擇原則及基本操作流程。學生將學習冷療、熱療、物理治療儀器等的理論背景和使用情境，並探討急救儀器及運動防護護具的應用原則。課程將通過詳細的案例研究與小組討論，讓學生分析儀器使用中的挑戰與解決方案。實地見習準備將以資料研究和討論的方式進行，幫助學生理解儀器的應用場景及維護保養的重要性。"
+  },
+  {
+   "title": "評量方式",
+   "text": "期末考 70%\n實地見習出席 10%\n平時成績 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Hecox, B., Mehreteab, T. A., Weisberg, J., & Sanko, J. (2008). Integrating physical agents in rehabilitation (2nd ed.). 華騰文化"
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動專業學習",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

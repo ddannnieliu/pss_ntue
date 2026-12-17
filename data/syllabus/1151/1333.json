@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1333",
+ "name": "教學設計研究",
+ "enName": "Studies in Teaching Design",
+ "teacher": "趙貞怡",
+ "className": "課傳所課程科技碩專一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t學生能夠瞭解教學設計的歷史、理論、模式、應用及研究發展趨勢。\n2.\t學生能夠瞭解不同的數位課程互動模式、開發系統與工具及專案管理。\n3.\t學生能夠應用教學設計理論與模式設計並發展數位課程。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次 / 課程主題/ 授課方式/ 備註\n第2週     課程簡介、教學系統設計、數位學習混成學習\t; 面授;  F204教室\n\n第4週     教學設計的歷史與演變、教學設計模式; 非同步;北教大Moodle教學平台\n\n第6週     學習理論、學習風格、學習動機與分析 ; 非同步; 北教大Moodle教學平台\n\n第8週     學習目標、資料收集與分析方法及教學策略; 非同步; 北教大Moodle教學平台  (期末主題繳交)\n\n第10週\t數位課程教學設計、Kirkpatrick評量應用於教學設計研究; 非同步; 北教大Moodle教學平台\n\n第12週\t期中報告; 線上同步; meet.google.com/gha-anyb-jjz\n\n第14週\tASSURE及ARCS在教學設計研究上的應用;非同步; 北教大Moodle教學平台\n\n第16週   期末報告;  面授; F204教室\n\n第18週    ADDIE及蓋聶在教學設計研究上的應用、報告繳交; 非同步\t;北教大Moodle教學平台"
+  },
+  {
+   "title": "實施方法",
+   "text": "此課程為遠距教學課程\n1.線上同步:  meet.google.com/gha-anyb-jjz\n2.線上非同步: 北教大Moodle教學平台 https://md.ntue.edu.tw/\n3.授課教師: 趙貞怡 E-mail：jychao@mail.ntue.edu.tw\n    個人網站:  http://man.ntue.edu.tw/jenyi1031/\n4. 線上office hours(預約制): 每週三晚上 7:30~9:30, meet.google.com/gha-anyb-jjz\n5. 課程助教: 曾語萱       助教E-mail：yusyuan@mail.ntue.edu.tw\n6. 面授教室: F204"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t課堂參與度(15%):  包含1次線上同步及2次面授課堂之出席率。\n2.\t非同步線上測驗評量(15%):  非同步課程會有5~10題測驗。\n3.\t線上討論 (25 %):  線上討論區議題討論 (可以發表自己看法，或者回應一位  同學看法，發表字數至少50字以上)。\n4.    平時作業(5%) :  個人作業,課程內容總覽影片觀看心得等。\n5.    小組期末專題報告(含主題及期中報告) (35%):  小組作業(4-5人一組), 請按照ADDIE(或ASSURE)模式，設計一完整的數位課程教學設計(含主      題、單元內容、教學對象、工作分析、學習科技應用....等至評鑑階段之簡報與報告(每組25分鐘)。\n6.     自評互評(5%): 針對期末專題報告的分工，進行自己及小組成員的付出及表現評分。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 教課書\nMarina Arshavskiy(2018). Instructional Design for ELearning: Essential guide for designing successful eLearning courses(2nd). CreateSpace Independent Publishing Platform.\n2. Hyread電子書\n(1)高薰芳等合著(2013).數位原生的學習與教學. 高等教育.\n(2)張子超、張奕財、張奕華、湯志民、劉世閔、顧大維(2013).數位學習:實務應用. 高等教育.\n(3)黃國禎等合著(2014).未來教室、行動與無所不在學習. 高等教育.\n(4)宋德震編著(2018).孩子的夢想機器人:使用慧魚fischertechnik STEM及Robo Pro軟體打造智慧生活與家庭機器人. 台科大圖書.\n3.參考書\n1.\t陳信助、趙貞怡、李佳融、宗靜萍、李佳玲、羅素娟、柴昌維、 趙貞和(2021)。遠距教學理論與實務。五南。\n2.\tMorrison, G.R., Ross, S.M., Kalman,H.K., & Kemp, J. E. (2019). Designing effective instruction. (8th). John Wiley & Sons\n3.\tReiser, R. & Dempsey, J. (2017). Trends and issues in instructional design and technology. Pearson.\n4.\tDick,W. , Carey, L ., & Carey, J. (2001). Instructional Design(5th). Longman."
+  }
+ ],
+ "core": [
+  {
+   "competency": "與人共同發展課程與教學方案之協調合作能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備當代教育傳播與科技理論之專業知識",
+   "type": "系級核心能力"
+  }
+ ]
+}

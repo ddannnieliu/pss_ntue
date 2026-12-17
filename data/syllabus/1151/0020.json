@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0020",
+ "name": "微分方程",
+ "enName": "Differential Equations",
+ "teacher": "鄭彥修",
+ "className": "數資三數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程主要在介紹常微分方程的基本理論與應用。藉由這門課，我們希望學生學習如何解基本的微分方程式（組），並且能進一步的分析微分方程系統的性質。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程之課程大綱如下：\n1. First order differential equations\n2. Second order linear equations\n3. Higher order linear equations\n4. Laplace transform\n5. Systems of first order linear equations\n\n課程上課進度如下：\n週  次\t\t\t進度\n第一週9/9\t\t\tCh. 1.1: Examples and classification of differential equations\n\t\t\t\t\tCh. 1.2: The existence and uniqueness theorems\n第二週9/16\t\t\tCh. 2.1-2.2: Integrating factors; Separable and exact equations\n第三週9/23\t\t\tCh. 2.4-2.5: Exact equations and integrating factors; Autonomous equations\n第四週9/30\t\t\tCh. 3.1-3.2: Fundamental solutions of linear homogeneous equations\n第五週10/7\t\t\tCh. 3.3-3.4: Complex roots of the characteristic equation; repeated roots\n第六週10/14\t\t\tCh. 3.5: The nonhomogeneous equations; Method of undetermined coefficients\n\t\t\t\t\tCh. 3.6: Variation of parameters\n第七週10/21\t\t\tCh. 4.1-4.2: Higher order linear equations; Homogeneous equations\n第八週10/28\t\t\tCh. 4.3-4.4: The methods of undetermined coefficients; Variation of parameters\n第九週11/4\t\t\t期中考\n第十週11/11\t\t\t運動會\n第十一週11/18\t\tCh. 6.1-6.2: The Laplace transform and solutions of initial value problems\n第十二週11/25\t\tCh. 6.3-6.4: Step functions; Differential equations with discontinuous forcing functions\n第十三週12/2\t\tCh. 6.5-6.6: Impulse functions; The convolution integral\n第十四週12/9\t\tCh. 7.4: Basic theory of systems of first order linear equations\n\t\t\t\t\tCh. 7.5: Homogeneous linear systems with constant coefficients\n第十五週12/16\t\tCh. 7.6: Complex eigenvalues; Ch. 7.8: Repeated eigenvalues\n第十六週12/23\t\tCh. 7.9: Nonhomogeneous linear systems\n第十七週12/30\t\t期末考\n第十八週1/6\t\t\t教師彈性教學"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授與討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率：作業：35%；期中考：30%；期末考：35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Elementary Differential Equations, Global Ed., W.E. Boyce & R.C. DiPrima\n2.自編講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

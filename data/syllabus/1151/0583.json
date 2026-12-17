@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "0583",
+ "name": "應用電子學(一)",
+ "enName": "Applied Electronics (I)",
+ "teacher": "王人正",
+ "className": "資二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 個案研討, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "使同學熟悉電子元件的基本特性，並理解元件特性與電路之間的關係。利用許多設計範例，培養學生電路設計的能力。賦予同學分析電路及估算電壓電流的能力。希望學習本課程之後，學生對電子電路由元件特性直到電路系統能有清楚認識，並且能夠設計及分析實際電路。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次\t教學進度\nWeek 1   課程簡介、基本電子元件\nWeek 2   基本電路觀念與定律\nWeek 3   基本電路觀念與定律\nWeek 4   二極體特性與應用\nWeek 5   二極體特性與應用\nWeek 6   二極體交流電路\nWeek 7   二極體交流電路\nWeek 8   期中考\nWeek 9   從半導體到電晶體\nWeek 10   BJT特性及應用\nWeek 11   BJT特性及應用\nWeek 12   BJT特性及應用\nWeek 13   BJT放大器\nWeek 14   BJT放大器\nWeek 15   BJT放大器\nWeek 16   期末考\nWeek 17   彈性補充教學\nWeek 18   彈性補充教學"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂點名 10%\n期中成績 45%\n期末成績 45%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 基礎電子學 / 高銘盛 著/ 出版社：滄海書局\n2. Microelectronics, 2nd ed. by B. Razavi, 2014, Wiley.\n3. Semiconductor Devices, Physics and Technology, by S. M. Sze, 1985, John Wiley &Sons\n4. Microelectronic Circuits, 7th ed. by Sedra/Smith, 2015, Oxford University Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "尊重學術、工程倫理及智慧財產權。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

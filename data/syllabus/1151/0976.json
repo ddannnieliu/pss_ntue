@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "0976",
+ "name": "英語教學評量",
+ "enName": "English Language Assessment",
+ "teacher": "詹餘靜",
+ "className": "兒英夜碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 人文關懷課程, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "Objectives(教學目標):\nThis course is aimed to familiarize students with the knowledge of assessment and the abilities to apply valid, practical, practical assessments to evaluate students’ English learning results. The focus will be on the following aspects: (1) differences among evaluation, assessment, and testing, (2) traditional assessment vs. alternative assessment, (3) multiple assessments and types of assessment, (4) principles of assessment, (5) ESL testing vs. EFL testing, (6) validity and reliability of testing, (7) vocabulary testing, (8) listening comprehension testing, (9) oral production testing, (10) reading testing, (11) writing testing, (12) item analysis, (13) portfolio assessment, (14) observation assessment, and (15) studies related to different kinds of assessment.\nStudents taking this course are required to read articles on assessment/testing. To achieve this goal, students have to read the assigned textbooks and papers on assessment, orally report the contents, and then discuss in class. In addition, students are required to work in groups or individually to design a pencil-and-paper English test. They are expected to state the problem, design a test of about 40 minutes to test skills of listening, speaking, alphabets, vocabulary, basic writing or reading.\nDue to the special characteristic of this course, the scope of this course will be mainly but not exclusively drawn to EFL assessment at elementary schools, junior high schools and senior high schools."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Outline of the Contents (教材大綱):\n1.\tPurposes of assessment\n2.\tDistinction of assessment, evaluation, and testing\n3.\tMultiple assessments\n4.\tTests of listening, speaking (oral production), reading, and writing\n5.\tPrinciples of designing a testing\n6.\tPortfolio assessment\n7.\tClassroom observation assessment"
+  },
+  {
+   "title": "實施方法",
+   "text": "Instruction type (教學方法):\n1.\tStudents preview the scheduled materials.\n2.\tThe instructor briefly introduces the main points of the topics to be presented.\n3.\tAssigned students orally report the topics while the rest of the students discuss and make comments on the topics.\n4.\tThe instructor guides the students how to design a valid and reliable test.\n\nTentative Schedule\n1. Sep. 17 Meeting 1 Course description and report assignment\n        Testing, Assessment, and Teaching (LA: PCP Ch. 1)\n2. Oct. 01 Meeting 2 (1) Principles of Language Assessment (LA: PCP Ch. 2)\n      (2) Designing Classroom Language Tests (LA: PCP Ch. 3)\n3 Oct. 15 Meeting 3 (3) Standardized Testing (LA: PCP Ch. 4)\n     (4) Beyond Tests: Alternatives in Assessment (LA: PCP Ch. 10);\n4. Oct. 29 Meeting 4 (5) 多元化評量 (國：第二章)\n    (6) Testing Vocabulary (WELT Ch. 5) & 字彙教學與評量 (國：第五章)\n5. Nov. 12 Meeting 5 (7) Tests of Grammar and Usage (WELT Ch. 4) & 句型/文法教學與評量 (國：第六章)\n     (8) Listening Comprehension Tests (WELT Ch. 6) & 聽說教學與評量 (國：第七章)\n6. Nov. 26 Meeting 6 (9) Oral Production Tests (WELT Ch. 7) & 聽說教學與評量 (國：第七章)\n    (10) Testing Reading Comprehension (WELT Ch. 8) & 讀寫教學與評量 (國：第八章)\n7. Dec. 10 Meeting 7 (11) Testing the Writing Skills (WELT Ch. 9) & 讀寫教學與評量(國：第八章)   (12) Criteria and Types of Tests (WELT Ch. 10)\n8. Dec. 23 Meeting 8 (13) Observation in the Classroom (Genesee & Upshur, 1996; Ch. 5);\n    (14) Portfolios and Conferences (Genesee & Upshur, 1996; Ch. 6); Term paper due\n\nOutside Reading\n(A) Implementing the portfolio assessment in the elementary school EFL classroom: An action research (Meiping Yip);\n(B) A study of elementary school ESL and EFL teachers’ beliefs and practices of multiple assessments (Yu-ching Chan)"
+  },
+  {
+   "title": "評量方式",
+   "text": "Grading policy (評分方式):\n1.\tParticipation and discussion (30%)\n2.\tOral presentation and assignments (30%)\n3.\tA term paper (40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Textbooks and References (教科書及參考書目)\n1.\tBrown, H. Douglas (2004). Language assessment: Principles and classroom practices. NY: Pearson Education, Inc.\n2.\tHeaton, J. B. (New Edition) (1988). Writing English language tests. NY: Longman.\n3.\t國民中小學英語評量活動設計及評量指引。教育部 (民90).\n4.\t詹餘靜 (民96)。ESL與EFL國小英語教師多元評量信念與實務探究。台北：文鶴。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫溝通協調及問題解決能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備對英語專業自我成長之終身學習與研究發展之精神。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

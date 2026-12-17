@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1563",
+ "name": "鋼琴(主)(一上)",
+ "enName": "Applied Music Major (Piano)",
+ "teacher": "陳安美",
+ "className": "輔系",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "(1) 啟發學生對音樂的興趣，研究與探討音樂領域的知識。\n(2) 藉由參與不同的音樂展演活動，增廣見聞並與同儕互相討論與交換心得。\n(3) 閱讀與研究音樂相觀書藉與期刊。\n(4) 聆賞與聆聽音樂有聲資料。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一上：\n(1) 二首練習曲，選自徹爾尼或克拉邁（Cramer）\n(2) 巴赫法國組曲、英國組曲、組曲（Partita）、觸技曲、義大利協奏曲，任選一完整組曲（作品）\n(3) 莫札特奏鳴曲一首（全部樂章）\n一下：\n(1) 一首練習曲，選自莫士高夫斯基(Moszkowsky)或克來曼悌(Clementi)巴赫平均律第一冊（任選一組，含前奏曲及賦格）\n(2) 中國作品任選一首\n(3) 海頓奏鳴曲一首（全部樂章）\n\n二上：\n(1) 巴赫平均律第二冊（任選一組，含前奏曲及賦格）\n(2) 貝多芬奏鳴曲一首選自第1-20號（含）（全部樂章）\n二下：\n(1) 李斯特、拉赫瑪尼諾夫、斯克里亞賓 練習曲作品任選一首\n(2) 任選三首不同樂派作品（三首樂曲長度總和至少十五分鐘）"
+  },
+  {
+   "title": "實施方法",
+   "text": "第一至第四週\n指定作業與討論\n\n第五至第八週\n練習與研究\n\n第九至十四週\n觀摩與實習\n\n第十五至十七週\n總複習\n\n第十八週\n期末考與討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時與出席: 40%\n期中評量: 30%\n期末考: 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "(1) Johann Sebastian Bach: The Well-Tempered Clavier II No.24 in Bm, BWV 893\n(2) Joseph Haydn: Sonata in E-flat, Hob.XVI: 52\n(3) Franz Liszt: Un sospiro (Etude de Concert No. 3)\n(4) Sergei Rachmaninoff: Etude in c-sharp minor, Op. 3, No. 2\n(5)Béla Bartók: Sontina\n(6) Domenico Scarlatti: Sonata in Bm, L. 33\n(7) Carl Maria von Weber: Invitation to Dance, Op. 65\n(8) Béla Bartók: Two Romanian Dance, Op. 8a\n(9) Enrique Granados: Valse Poeticos"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

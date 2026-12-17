@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "0878",
+ "name": "音樂教育研究方法論(上)",
+ "enName": "Research Methods in Music Education",
+ "teacher": "許允麗",
+ "className": "音碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知方面：\n  1.能瞭解教育研究的本質。\n  2.能熟悉教育研究基本概念。\n    二、技能方面：\n  1.能按部就班建構科學的教育研究。\n  2.能評鑑各教育研究方法的優、缺點。\n  三、情意方面：\n  1.能樂於進行研究找尋教育問題的答案。\n  2.能樂於與他人分享自己的想法。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、研究的本質\n二、研究課題\n三、文獻探討：讓既有知識參與研究\n四、Research Blueprint I:看見我現在站在哪裡？"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.教師講授。\n2.課堂討論。\n3.個人口頭報告。\n4.相互評鑑各單元指定作業。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.平時討論參與狀況（含課堂互評）：30﹪。\n2.各單元指定作業及報告：50﹪。\n3.出缺席：20﹪"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.王文科、王智弘(2013)。教育研究法。臺北：五南圖書。\n2.吳明清(2004)。教育研究-基本觀念與方法之分析。臺北：五南圖書。\n3.郭生玉(2001)。心理與教育研究法。新北市：精華。\n4.張芳全(2013)。論文就是要這樣寫。臺北：心理。\n5.美國心理學會(American Psychological Association，2011)。美國心理學會出版手冊：論文寫作格式(陳玉鈴、王\n  明傑譯，原出版年：2010)。臺北：雙葉書廊\n6.傑克‧弗蘭克爾、諾曼‧瓦倫(Jack R.Fraenkel & Norman E. Wallen，2004)。教育研究法：規劃與評鑑(卯靜儒等\n  人譯，原出版年：2003)。高雄：麗文文化事業。\n\n參閱期刊：\n1.Journal of research in music education. Reston:Music Educators National Conference.\n2.Research studies in music education. Toowoomba: USQ Press and the Faculty of Arts.\n3.Council for Research in Music Education. Urbana: Council for Research in Music Education, School of Music, University of Illinois."
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.創新思辨能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

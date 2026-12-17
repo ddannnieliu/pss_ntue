@@ -1,0 +1,64 @@
+{
+ "semester": "1151",
+ "code": "1218",
+ "name": "薩克斯風(主)(二上)",
+ "enName": "Saxphone",
+ "teacher": "陳品樺",
+ "className": "音二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 具備音樂專業的知識\n2. 掌握音樂相關的技能\n3. 提升思辨創新的能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "樂曲的創作常與樂器的發明及演進、音樂曲式與風格的轉變，甚至是優秀演奏家的啟發有著密不可分的關係。本門科目的目的，是在於讓學生對於器樂作品有更深入的認知，促進學生對於器樂作品的喜愛，理解音樂理論並具有實際寫作、分析與欣賞作品之能力。"
+  },
+  {
+   "title": "實施方法",
+   "text": "一對一個別教學"
+  },
+  {
+   "title": "評量方式",
+   "text": "術科期末考與平時成績"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Larry Teal: The Art of Saxophone Playing (Summy-Birchard Company)\nJean-marie Londeix: Hello! Mr. Sax, ou Parametres du Saxophone (Alphonse Leduc)\nBruce Ronkin, Robert Frascotti: The Orchestral Saxophonist, v. 1 & v. 2 (Roncorp)\nFranz Wilhelm Ferling (ed. Marcel Mule): 48 études pour tous les saxophones (Alphonse Leduc)\nMarcel Mule: 18 exercices ou etudes, d'apres Berbiguier (Alphonse Leduc)\nSigfrid Karg-Elert: 25 Caprices and an Atonal Sonata: Unaccompanied Saxophone (Southern Music Co.)\nGuy Lacour: 28 etudes sur les modes a transpositions limitees d’Olvier Messiaen pour saxophone (Gerard Billaudot)\nEugène Bozza: Douze Études-Caprices pour Saxophone (Alphonse Leduc)\nJean-marie Londeix: 1962. Les Gammes conjointes et en intervalles (Editions Henry Lemoine)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

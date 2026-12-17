@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0151",
+ "name": "前端工程設計",
+ "enName": "Front-End Engineer Design",
+ "teacher": "俞齊山,陳珮玄",
+ "className": "數位二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "隨著近年來網頁技術的快速發展，網頁設計也從傳統的後台PHP進展到以HTML5+CSS3+Javascript技術為主的前端工程。此外，UI／UX的協同設計也是建立一個好的網頁的重要部分。本課程旨在教導學生使用HTML5+CSS3+Javascript技術進行現代化的網頁設計，課程內容從基本的靜態網頁到動態網頁，再到RWD的響應式跨平台網頁設計。其中也涵蓋了UI／UX的概念建立。期待同學能經由這門課建立前端工程需要的基本技能。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "wk1:課程簡介與起手勢\nwk2:HTML5\nwk3:CSS3 （Flex, Grid)\nwk4:Javascript+jQuery\nwk5:jQuery\nwk6:設計案例(業界專家授課)\nwk7:UI設計(業界專家授課)\nwk8:RWD簡介\nwk9:期中專題DEMO\nwk10:BootStrap＋案例\nwk11:跨平台RWD設計概念(業界專家授課)\nwk12:建立一個有特效的網頁（CSS，GSAP， SVG）\nwk13:Firebase應用\nwk14:UX設計(業界專家授課)\nwk15:期末專題企劃報告(業界專家授課)\nwk16:Javascript進階\nwk17:案例說明(業界專家授課)\nwk18:期末專題DEMO"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂上課操作"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席/平時作業*40%＋期中專題*25%＋期末專題*35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "自訂投影片"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與應用的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合開發與團隊合作素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "擁有設計互動環境與產品的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養美學賞析與創新思維的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

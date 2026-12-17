@@ -1,0 +1,43 @@
+{
+ "semester": "1151",
+ "code": "0113",
+ "name": "研究方法",
+ "enName": "Research Methods",
+ "teacher": "陳智凱",
+ "className": "文碩班1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在透過科學論文寫作、量化策略工具與質量交叉辯證介紹如何進行研究。課程概分兩大架構，第一「科學論文」，透過揭示IMRD國際科學論文之寫作策略，逐步梳理量化工具並進階初探SEM與HLM高階統計，提供量化研究操作藍圖。第二「質量辯證」，針對社會科學中普遍存在的兩種截然不同甚至對立的方法論典範：量化研究和質化研究，透過反覆的反身性思辯，反思質化研究對於量化研究的種種偏見，以及量化研究對於質化研究的諸多不科學批評，經由質化與量化交叉的邏輯推論，體會如何讓研究變得更為貼近社會與科學。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.導論\n2.IMRD\n3.量化脈絡\n4.SEM\n5.HLM\n6.描述推論\n7.因果推論\n8.案例選擇\n9.免於犯錯\n10.增加觀察"
+  },
+  {
+   "title": "實施方法",
+   "text": "透過一連串的提問，挑動同學探究本課程之理論、思想、策略與實務運用。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.課堂參與（60%）\n2.專題簡報（40%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.陳智凱與邱詠婷（2018）。《可以異常，何必正常》，台北，東華。\n2.盛智明等譯（2012）。《好研究如何設計：用量化邏輯做質化研究》，台北，群學。\n3.潘明宏等譯（2009）。《最新社會科學研究方法》，台北，韋伯。\n4.Gary King, Robert O. Keohane, Sidney Verba(1994),Designing Social Inquiry. Princeton University Press.\n5.Frankfort-Nachmias, David Nachmias(2000), Research Methods in the Social Sciences. Worth Publishers.\n6.Robert R. Alford (1998), The Craft of Inquiry: Theories, Methods, Evidence. Oxford University Press."
+  }
+ ],
+ "core": []
+}

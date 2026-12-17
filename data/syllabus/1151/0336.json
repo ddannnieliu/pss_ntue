@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "0336",
+ "name": "休閒治療概論",
+ "enName": "Introduction to therapeutic recreation",
+ "teacher": "林儷蓉",
+ "className": "心諮三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG16 和平正義與有力的制度, SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.瞭解休閒治療的基本概念與操作，並探討與學校教育、輔導實務、心理諮商、心理健康促進結合的可能性。\n2.認識休閒治療的理論與模式，並進一步瞭解不同機制與方式所達成的治療效果。\n3.活用休閒治療實施程序，透過方案操作探索休閒與遊憩活動對人的影響\n4.藉由課程活動，將所學運用在自身的日常生活中，以達到預防勝於治療的目的，也協助學生進行自我了解。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次\t主題\t                課程主要內容\n1\t休閒基礎知識\t        課程介紹\n2\t\t                                休閒的定義、休閒心理學\n3\t\t                                休閒教育、休閒諮商與休閒治療的定義\n4\t休閒治療實施程序\t休閒治療基礎理論與專業倫理、服務範疇\n5\t\t                                休閒治療的前期評估與目標擬定\n6\t\t                                休閒治療方案設計與活動分析\n7\t\t                                休閒治療方案執行技巧\n8\t\t                                休閒治療的效果評量方法\n9\t休閒治療應用技巧\t陸地活動的應用~地板滾球\n10\t\t                                水中活動的應用~水療和水適能\n11\t\t                               綠色活動的應用~綠色運動和森林療癒\n12\t\t                               動物輔助活動的應用~竉物和馬術（專家演講：林怡妤動物輔療師）\n13\t\t                               音樂活動的應用   （專家演講：林歆敏音樂治療師）\n14\t\t                               藝術活動的應用~粉彩畫\n15\t學習成果報告\t       休閒治療方案小組報告（一）\n16\t\t                              休閒治療方案小組報告（二）\n17\t自主學習\t              自行練習於公園進行健走並量測相關生理數值\n18\t\t                              自行練習於游泳池中行走並量測相關生理數值"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 理論講授\n2. 實作體驗"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t平時成績：10 %，包含：學習態度與課室表現 (出席、發言、服務等)\n2.\t隨堂作業：20%，隨機課堂練習與自主學習作業\n3.\t小組讀書報告：35%，分組進行各種休閒治療應用技巧的文獻報告\n4.\t小組期末報告：35%，各小組針對某一特定對象或族群設計方案，並進行口頭報告及書面資料撰寫，可針對方案內容進行簡單示範"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定用書：\n1.\tAnderson, L., & Heyne, L. A. (2021). Therapeutic recreation: A strengths approach. Sagamore-Venture.\n2.\tDattilo, J., & McKenney, A. (2016). Facilitation techniques in therapeutic recreation. Sagamore-Venture.\n3.\tKleiber, D.A., Walker, G.J., & Mannel, R.C. (2019). A Social Psychology of Leisure, 3th ed. State College, PA: Venture Publishing, Inc.\n參考用書：\n1.\t林儷蓉(譯) (2014)。休閒治療。於張少熙總校閱，休閒遊憩概論 (第10章2-21頁)。台北市：禾楓。[Daly, F. & Kunstler, R. (2012). Therapeutic Recreation. In H. Kinetics (Ed.), Introduction to Recreation and Leisure (2th ed., pp. 197-216). US: Human Kinetics.]\n2.\t劉吉川、張樑治、周學雯、林儷蓉、顏怡音、林錦鈴 (2014)。休閒心理學。新北市：國立空中大學。\n3.\t張瓊懿(譯) (2019)。心流: 高手都在研究的最優體驗心理學。新北市：遠足文化事業股份有限公司\n4.\tCarter, M., & Van Andel, (2019). Therapeutic recreation: a practical approach, 5th edition. IL: Waveland Press, Inc.\n5.\tTherapeutic Recreation Journal\n6.\tAmerican Journal of Therapeutic Recreation"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備自我了解、獨立思考、人際協調的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備人文關懷與多元文化的視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備學校輔導專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "實踐助人與諮商專業處遇能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

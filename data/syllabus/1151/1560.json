@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "1560",
+ "name": "聲樂(主)(一上)",
+ "enName": "Applied Music Major (Voice)",
+ "teacher": "溫穎傑",
+ "className": "音一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "提升學生演唱水平與聲音訓練"
+  },
+  {
+   "title": "教材大綱",
+   "text": "國內外歌唱教材"
+  },
+  {
+   "title": "實施方法",
+   "text": "老師講述,學生習唱"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

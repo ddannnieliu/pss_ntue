@@ -1,0 +1,56 @@
+{
+ "semester": "1151",
+ "code": "1423",
+ "name": "法學緒論",
+ "enName": "Introduction to Law",
+ "teacher": "黃清德",
+ "className": "全校大一通識課程品德思考與社會領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 個案研討, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG13 氣候行動, SDG16 和平正義與有力的制度, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "Teaching Objectives\n(一)法律基本概念:權利、義務、責任、構成要件、法律效果、法律解釋方法等等。\n(二)重要基本法律:憲法、民法、刑法、行政法初步介紹。\n(三)實務案例搭配介紹。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Course Outline\n週別 教學單元 教學內容\nWeek Teaching Unit Teaching Content\n1\t法律基本概念\t權利義務構成要件法律效果制裁\n2\t法律基本概念\t構成要件法律效果制裁\n3\t法律基本概念\t法規範法位階\n4\t法的發展與主要法系\t發展當代主要法系台灣法治現代化\n\n5\t法與其他社會生活領域\t法與政治、經濟、道德、宗教、科技\n6\t法律的淵源與種類\t法律的淵源與法律的種類\n7\t法律的效力\t效力的意義時的效力\n8\t法律的效力\t人的效力地的效力\n9\t法律的適用\t行政機關適用法律的原則司法機關適用法律的原則\n10\t法律的適用\t行政機關適用法律的原則司法機關適用法律的原則\n11\t法律的適用\t法律適用的方法法律的解釋、具體化、補充\n12\t憲法\t人民權利義務、國家機關、基本國策\n13\t行政法\t法律原則、行為法、作用法、救濟法\n14\t民法\t總則、債、物權、親屬、繼承簡介\n15\t民法\t總則、債、物權、親屬、繼承簡介\n16\t刑法\t犯罪、刑罰、保安處分簡介\n17\t個案研究\n18\t個案研究\n1.Basic Concepts of Law Elements constituting rights and obligations, legal\neffects, sanctions\n2.Basic Concepts of Law Elements constituting rights and obligations, legal\neffects, sanctions\n3.Basic Concepts of Law Legal norms, hierarchy of laws\n4.Development of Law and Major Legal Systems Development of\ncontemporary major legal systems, modernization of rule of law in Taiwan\n5.Law and Other Social Fields Law and politics, economics, ethics, religion,\ntechnology\n\n6.Origins and Types of Law Origins of law, types of law\n7.Legal Effectiveness Meaning of effectiveness, temporal effectiveness\n8.Legal Effectiveness Personal effectiveness, territorial effectiveness\n9.Application of Law Principles of law application by administrative\n10.Application of Law Principles of law application by administrative\nagencies, principles of law application by judicial authorities\n11.Application of Law Methods of law application, interpretation,\nspecification, supplementation of law\n12.Constitution Rights and obligations of people, state organs, basic\nnational policies\n13.Administrative Law Principles of law, acts, actions, remedies\n14.Civil Law General principles, debts, property rights, family, inheritance\noverview\n15.Civil Law General principles, debts, property rights, family, inheritance\noverview\n16.Criminal Law Crime, punishment, security measures overview\n17.Case Study\n18.Case Study"
+  },
+  {
+   "title": "實施方法",
+   "text": "Implementation Methods:\n1 授課教師授課\n2 時事案例分析\n3 國家考題解析\n1.Lectures by the Instructor\n2.Analysis of Current Affairs Cases\n3.Analysis of National Exam Questions"
+  },
+  {
+   "title": "評量方式",
+   "text": "Assessment Methods\n(一)要求學習者有基本法律概念,以因應執法需要。\n(二)評分標準:期中考30%、期末考40%、平時成績30%。\n(三)A4三張報告及一次詳答測驗,擇優計分。\n1.Require learners to have basic legal concepts to meet enforcement needs.\n2.Grading criteria: Mid-term exam 30%, Final exam 40%, Regular\nperformance 30%.\n3.Three A4 report and one detailed quiz, graded on a selective basis."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Reference Materials [Please respect intellectual property rights and do not\nillegally photocopy]\n指定教材：王海南等，法學入門，元照出版社。\n自行彙編講義、課堂補充資料。\nAssigned Textbook: Wang Hainan et al., Introduction to Law, Yuan-Zhao\nPublishing.\nSelf-compiled handouts and supplementary classroom materials."
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "0580",
+ "name": "數位邏輯設計",
+ "enName": "Digital Logic Design",
+ "teacher": "吳偉賢",
+ "className": "資一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "教學目標",
+   "text": "學習數位邏輯理論及實務"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.數字系統及編碼\n2.布林代數及邏輯閘\n3.化簡\n4.組合邏輯電路\n5.序向邏輯電路\n6.計算機組織與結構初探"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講解"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中期末考，出席狀況(達4次未到課將無法及格)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Digital Design 6th ed., Morris Mano, 滄海書局代理"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

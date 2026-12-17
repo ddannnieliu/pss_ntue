@@ -1,0 +1,44 @@
+{
+ "semester": "1151",
+ "code": "1469",
+ "name": "天然災害與環境變遷",
+ "enName": "Natural Hazards and Environment Changes",
+ "teacher": "蔡元芳",
+ "className": "全校大一通識課程環境與自然科學領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG13 氣候行動"
+  },
+  {
+   "title": "教學目標",
+   "text": "世界各國及台灣近年來飽受各類天然災害之苦，主要包括地震、颱風、洪水、土石流、旱災、地層下陷、火山爆發、海嘯、崩塌及地滑等。如何瞭解災害之成因及因應之道，遂為目前極為重要之課題，而本通識課程主要教授內容即包括此些天然災害發生原因、災害歷史、災害防治方法及所造成之環境變遷等相關議題進行探討，希望給予學生環境永續利用之基本概念，進而在利用自然資源之外對於環境亦能加以有效管理，亦期望能提供學生一些重要之防災概念及技術，並引發其研究之興趣。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.天然災害概述\n2.天然災害與環境變遷概述\n3.地震災害及其防災概念\n4.颱風災害及其防災概念\n5.洪水災害及其防災概念\n6.土石流災害及其防災概念\n7.崩塌災害及其防災概念\n8.乾旱災害及其防災概念\n9.地層下陷及其防治概念\n10.火山爆發及其防災概念\n11.海嘯災害及其防災概念\n12.複合式天然災害及其防災概念"
+  },
+  {
+   "title": "實施方法",
+   "text": "自備教材PPT上課"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.平時出席表現:50%\n2.分組口頭報告表現:50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.林俊全(2005)，台灣的天然災害，遠足文化。\n2.丁育群 (2000)，國外建築物震害經驗、教訓及防災應用研究，內政部建築研究所。\n3.工業技術研究院能源與資源研究所 (2000) 九二一震災系列調查(二)-崩塌地調查與治理規劃，行政院農委會。\n4.中華工程顧問公司 (1999)，九二一集集大地震專輯。\n5.陳正哲 (1999)，臺灣震災重建史，台北市： 南天書局。\n6.黃榮村 (2000)，災後重建的政策性議題，理論與政策。\n7.謝正倫 (2000)，九二一震災系列調查(二)-土石流危險溪流調查計畫，行政院農委會。\n8.Comerio, M.C. (1998) Disaster Hits Home- New Policy for Urban Housing Recovery, Berkeley: University of California press.\n9.Cross, J.A., (2000) Hazards courses in North American geography programs,\n10.Cutter,S.L.,（1993）Living with Risk﹕The Geography of Technological Hazards. New York﹕ Edward Arnold.\n11.Hewitt,K.（1997）Regions as Risk﹕A geographical Introduction to Disasters. Essex﹕Longman.\n12.Palm,R. and Hodgson,M.E. (1992) After a California Earthquake : Attitude and Behavior Change , Chicago: University of Chicago Press.\n13.Saarinen,T.F. ed.al., (1984) Environmental Perception and Behavior: An Inventory and Prospect , Research Paper No. 209, Department of Geography, University Chicago .\n14.White,G.F. et.al. (1974) Natural Hazard Research Concepts, Methods, and Policy Implications, in G.F. White(ed). Natural Hazards: Local, National, Global, pp. 3-16, New York: Oxford Univ. Press.\n15.詹錢登(2000)，土石流概論，科技圖書有限公司。\n16.蔡元芳、謝正倫、蔡懷寬(2002)，土石流危險範圍之劃定，力學期刊，第十八卷，第二期，第91-102頁。\n17.Tsai Yuan-Fan and Chjeng-Lun Shieh, (1997) “Experimental and Numerical Studies on the Morphological Similarity of Debris-Flow Fans,” Journal of the Chinese Institute of Engineers, Vol. 20, No. 6, pp 629- 642.(SCI&EI)\n18.防災科技教育計畫-大學生天然災害教材(2004-2006)，教育部顧問室。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "環境與自然科學領域具備1.專業精進與終身學習2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

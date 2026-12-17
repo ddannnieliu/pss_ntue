@@ -1,0 +1,52 @@
+{
+ "semester": "1151",
+ "code": "1392",
+ "name": "西洋文學賞析",
+ "enName": "An Introduction to Western Literature",
+ "teacher": "陳嘉煥",
+ "className": "全校大二到大四通識課程文史哲領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG16 和平正義與有力的制度"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to give students a general picture of western literature by introducing them to masterpieces of different genres and epochs.  Therefore, works to be taught in this class comprise significant literary works of great minds from the ancient world to the modern era.  Students are required to read samples of Greek tragedy, Renaissance sonnet, drama, fiction, and poetry."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Date         Work\nWeek 1     Medea\nWeek 2    Medea\nWeek 3    Medea\nWeek 4    Medea\nWeek 5    Medea\nWeek 6    Chaucer: The Wife of Bath’s Tale\nWeek 7    Chaucer: The Wife of Bath’s Tale\nWeek 8    Mid-term Exam\nWeek 9    An Introduction to Sonnet\nWeek 10   Petrarch’s Sonnet 90 & Shakespeare’s Sonnet\nWeek 11   An Introduction to Lyric Poems; Herrick: To the Virgins, to Make Much of Time\nWeek 12   Marvell: To His Coy Mistress\nWeek 13   Faulkner: A Rose for Emily\nWeek 14   Faulkner: A Rose for Emily\nWeek 15   Faulkner: A Rose for Emily\nWeek 16   Final Exam\nWeek 17   Supplementary Week: Oral Report on Selected Works\nWeek 18   Supplementary Week: Oral Report on Selected Works"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures, Oral Reports, Discussion"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance: 10 %\nMid-term Examination: 45 %\nFinal Examination: 45 %\nBonus points will be given to students who participate in the discussions actively."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Kirszner, Laurie G and Stephen R. Mandell.  Portable Literature.  6th ed.  Boston: Wadsworth, 2007.\nLawall, Sarah eds.  The Norton Anthology of Western Literature, vol.1.  8th ed.  New York: Norton, 2006."
+  }
+ ],
+ "core": [
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

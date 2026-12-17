@@ -800,3 +800,45 @@ body { background: var(--card-bg); }
 .dd-semester.has-value .dd-btn { color: var(--text-main); background: #fff; border-color: var(--border-strong); }
 .dd-semester.open .dd-btn { border-color: var(--primary-color); }
 .sched-when .nw { white-space: nowrap; }
+
+/* 課程資訊＋課程大綱（v4.5） */
+.course-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; margin: 0; background: var(--border-color); border-bottom: 1px solid var(--border-color); }
+.course-facts .fact { background: #fff; padding: 10px 14px; min-width: 0; }
+.course-facts .fact.wide { grid-column: 1 / -1; }
+.course-facts dt { font-size: 0.7rem; font-weight: 700; color: var(--text-faint); margin-bottom: 2px; }
+.course-facts dd { margin: 0; font-size: 0.9rem; font-weight: 600; color: var(--text-main); overflow-wrap: anywhere; }
+.course-facts .is-note dd { color: var(--bad-fg); font-weight: 500; }
+.syl { padding: 16px 18px 18px; }
+.syl-head { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.95rem; margin-bottom: 10px; }
+.syl-head > .bi { color: var(--primary-color); }
+.syl-src { margin-left: auto; font-size: 0.7rem; font-weight: 500; color: var(--text-faint); }
+.syl-skel { display: grid; gap: 8px; }
+.syl-skel span { height: 44px; border-radius: var(--radius-md); background: linear-gradient(90deg, var(--surface-2) 25%, #eef0f4 50%, var(--surface-2) 75%); background-size: 200% 100%; animation: shimmer 1.2s infinite linear; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+.syl-empty { font-size: 0.85rem; color: var(--text-muted); background: var(--surface-2); border: 1px dashed var(--border-strong); border-radius: var(--radius-md); padding: 14px 16px; line-height: 1.7; }
+.syl-tags { display: grid; gap: 6px; margin-bottom: 12px; }
+.syl-tagrow { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.syl-taglabel { font-size: 0.72rem; font-weight: 700; color: var(--text-muted); margin-right: 2px; min-width: 64px; }
+.syl-tag { font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--primary-soft); color: var(--req-fg); }
+.syl-sec { border: 1px solid var(--border-color); border-radius: var(--radius-md); background: #fff; margin-bottom: 8px; overflow: hidden; }
+.syl-sec > summary { list-style: none; cursor: pointer; padding: 11px 14px; font-weight: 700; font-size: 0.88rem; display: flex; align-items: center; gap: 8px; user-select: none; transition: background-color .15s; }
+.syl-sec > summary::-webkit-details-marker { display: none; }
+.syl-sec > summary::after { content: '\F282'; font-family: 'bootstrap-icons'; margin-left: auto; color: var(--text-faint); transition: transform .25s var(--ease-out, ease); }
+.syl-sec[open] > summary::after { transform: rotate(180deg); }
+.syl-sec > summary:hover { background: var(--surface-2); }
+.syl-sec > summary:focus-visible { outline: 2px solid var(--primary-color); outline-offset: -2px; }
+.syl-sec > summary .bi { color: var(--primary-color); }
+.syl-count { font-size: 0.7rem; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); color: var(--text-muted); }
+.syl-text { padding: 0 14px 14px 36px; font-size: 0.86rem; line-height: 1.75; color: var(--text-main); white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 4; }
+.syl-note { padding: 0 14px 6px 36px; font-size: 0.72rem; color: var(--bad-fg); font-weight: 600; }
+.syl-core { margin: 0; padding: 0 14px 12px 36px; list-style: none; }
+.syl-core li { font-size: 0.86rem; padding: 6px 0; border-top: 1px solid var(--border-color); display: flex; justify-content: space-between; gap: 12px; }
+.syl-core li:first-child { border-top: 0; }
+.syl-core small { color: var(--text-faint); white-space: nowrap; font-size: 0.72rem; }
+@media (max-width: 575.98px) {
+  .course-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .syl { padding: 14px 12px; }
+  .syl-text, .syl-core, .syl-note { padding-left: 14px; }
+  .syl-src { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .syl-skel span { animation: none; } }

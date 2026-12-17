@@ -1,0 +1,60 @@
+{
+ "semester": "1151",
+ "code": "1591",
+ "name": "聲樂(主)(四下)",
+ "enName": "Applied Music Major (Voice)",
+ "teacher": "吳霏映",
+ "className": "音四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1、促進學生對歌唱發音原理之基本認知\n2、增進演唱歌曲之知識\n3、不同風格歌曲之認識\n4、認知國內外民歌、藝術歌曲、歌劇及神劇\n二、技能\n1、培養學生呼吸、發音歌唱之能力與技巧\n2、培養歌唱咬字清晰之能力\n3、培養演唱歌曲之能力\n4、提昇歌唱藝術化之詮釋與表現之能力\n5、維護嗓音健康之能力\n\n三、情意\n1、激發歌唱學習的興趣\n2、培養欣賞與感受之能力\n3、增進身心的陶冶與享"
+  },
+  {
+   "title": "教材大綱",
+   "text": "基本歌唱技巧之訓練\n1、呼吸方法之練習\n2、共鳴發音之練習\n3、咬字方法之練習\n4、背譜歌唱之練習\n5、樂曲詮釋之練習\n\n二、聲樂曲目與學習教材\n1、Concon  OP.9，OP.10\n2、Panofka Op.85\n3、義大利歌曲集\n4、中外藝術歌曲\n5、德國藝術歌曲 Mozart、 Schubert、Schumann、Brahms 等之作品\n6、歌劇  W.A.Mozart、 Donizetti 、 Bellini 、Bizet、Puccini、Verdi等之作品\n7、神劇  Bach、Händel、Haydn 及Meldelsom等之作品\n8、法國藝術歌曲 Faure、Debussy 、 Ravel等之作品\n\n三、不同風格歌曲之認識與練習\n1、民 歌 『 含中、外民歌 』\n2、中國藝術歌曲\n3、台灣藝術歌曲\n4、義大利藝術歌曲\n5、德國藝術歌曲\n6、法國藝術歌曲\n7、西洋歌劇 ＆ 神劇\n\n四、提昇歌唱藝術化之詮釋與表現\n1、抒情歌曲的表現\n2、活撥愉快歌曲的表現\n3、傷感歌曲的表現\n4、激情歌曲的表現\n\n五、促進心靈精神上的陶冶與享受\n1、抒解平日上的緊張\n2、個人情緒上的抒發\n3、增進彼此間的友誼\n4、培養個人的涵養與氣質\n\n六、歌唱嗓音傷害之認知與保健\n1、嗓音問題的重要性\n2、嗓音問題發生之因素\n3、嗓音問題之預防與保健"
+  },
+  {
+   "title": "實施方法",
+   "text": "依據學生能力選取適當之發聲練習曲目，增強其正確發聲之能力\n2、依據學生之發聲技巧選擇適當之歌曲練習，並加討論糾正\n3、端視學生學習進度與學習之需要，選取適當之補充教材（曲目）練習並加討論及講評\n4、期末需與鋼琴伴奏針對術科考試曲子合伴奏詮釋所有曲目"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時考核：採用個人評量，端視學習進度與學習態度\n2、平時作業：指派作業習唱之評量（熟練舊歌及背譜練習）\n3、期末考核：期末術科畢業獨唱音樂會50分鐘"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1、葉雅歌（民68）：歌唱發音的科學基礎。台北市，天同出版社。\n2、湯雪耕（1992）：怎樣練習歌唱。人民音樂出版社。\n3、Sundberg,J（1987）The Science of the singing voice,IL:Northern Illinois university Press.\n4、Sundberg,J（1977）..The acoustics of the singing voice,Scientific American,March\n5、Proctor, Donald F（1980）: Breathing speech ,and Song, NewYork, Springer-Verglah Wien\n6、Sataloff,Robert T,M. D.（1984）:Vocal Problems:Not Always Hoarseness.The ATS  Bulletin,41（2）1"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

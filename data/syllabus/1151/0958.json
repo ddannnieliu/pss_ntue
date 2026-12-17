@@ -1,0 +1,48 @@
+{
+ "semester": "1151",
+ "code": "0958",
+ "name": "教育研究法",
+ "enName": "Research Methods in Education",
+ "teacher": "張文嘉",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. This is an English as a medium of instruction (EMI) course\n2. The course aims to enhance students’ research abilities in the education field. Student will understand SDGs-related educational issues (SDGs 4: Quality Education) and how to conduct educational research, such as identifying research topics, designing research, understanding different research approaches and techniques.\n3. Students will develop critical thinking skills and digital literacies through interpreting and critiquing literature, using reliable sources and evidence, and sharing research findings.\n4. Students will gain a deeper understanding of educational research through lectures, discussions, hands-on writing activities, and pair work."
+  },
+  {
+   "title": "教材大綱",
+   "text": "References:\n1. Creswell, J.W. (2003). Research design. Qualitative, quantitative and mixed methods approaches. Thousand Oaks, CA: Sage.\n2. Weissberg R. & Buker, S. (2007). Writing up research. Prentice Hall.\n3. Hilary, G. D. (2020). Science research writing for non-native speakers of English.\nImperial College Press.\n4. Hacker, D., & Sommers, N. (2020). Rules for writers with writing about literature\nwith 2020 APA update. Macmillan Higher Education.\n5. Online references"
+  },
+  {
+   "title": "實施方法",
+   "text": "1\tCourse overview and experience sharing\n2\tEducational research and methodology\n3\tSDGs and education: identifying research topics/ Research ethics / Reference searching and APA formatting\n4\tQuantitative and qualitative research\n5\tSurvey research\n6\tExperimental research\n7\tGroup presentation 1: Survey designs and analysis\n8\tCase study\n9\tContent analysis\n10\tGroup presentation 2: Interview designs and analysis\n11\tExam: Quantitative and qualitative research\n12\tAction research & Observation\n13\tOne-on-one individual online meeting (optional)\n14\tFinal research paper (SDGs 4: Quality Education): oral presentation and peer feedback-1\n15\tFinal research paper (SDGs 4: Quality Education): oral presentation and peer feedback-2\n16\tFinal research paper submission\n17\tSelf-directed study\n18\tSelf-directed study"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance & Participation\t10%\nResearch designs and analysis (group)   \t30%\nExam (Quantitative and qualitative research)\t25%\nFinal research paper\t35%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫溝通協調及問題解決能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元的國際宏觀視角及研究問題與分析資料之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
