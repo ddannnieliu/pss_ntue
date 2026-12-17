@@ -1,0 +1,7 @@
+{
+  "name": "pss-ntue-scripts",
+  "private": true,
+  "type": "module",
+  "scripts": { "syllabus": "node scrape-syllabus.mjs" },
+  "dependencies": { "cheerio": "^1.0.0", "undici": "^7.0.0" }
+}

@@ -1,0 +1,54 @@
+name: 更新課程大綱
+
+on:
+  schedule:
+    # 每天台灣時間 04:23（UTC 20:23），避開學校系統尖峰
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+    inputs:
+      semesters:
+        description: '要抓的學期，逗號分隔（例：1151,1152）。留空＝iNTUE 預設學期＋下一學期'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: syllabus
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/package-lock.json
+
+      - name: 安裝相依套件
+        working-directory: scripts
+        run: npm ci
+
+      - name: 抓取課程大綱
+        working-directory: scripts
+        env:
+          SEMESTERS: ${{ github.event.inputs.semesters }}
+        run: node scrape-syllabus.mjs
+
+      - name: 提交更新
+        run: |
+          git add data/syllabus
+          if git diff --cached --quiet; then
+            echo "大綱沒有變動"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update course syllabi ($(git diff --cached --name-only | grep -c '\.json$') files)"
+          git pull --rebase --autostash && git push
