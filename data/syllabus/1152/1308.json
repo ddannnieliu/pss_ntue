@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1308",
+ "name": "英文(二)",
+ "enName": "English Ⅱ",
+ "teacher": "陳彥衡",
+ "className": "教育4",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to motivate students into self-learning and leverage language learners to apply their knowledge in daily lives. Discussing and analyzing the novel will allow students to integrate listening, speaking, reading, and writing skills. The novel also broadens learners' cultural perspectives and concepts over various topics. Scenarios will help students build confidence when there are opportunities to express themselves in English."
+  },
+  {
+   "title": "教材大綱",
+   "text": "week 01 (2/16): Course Introduction\nweek 02 (2/23): Chapters 1 and 2\nweek 03 (3/2): Chapters 3 and 4\nweek 04 (3/9): Chapters 5 and 6\nweek 05 (3/16): Chapters 7 and 8\nweek 06 (3/23): Chapters 9 and 10\nweek 07 (3/30): Chapters 11 and 12\nweek 08 (4/6): X (holiday)\nweek 09 (4/13): Chapters 13 and 14\nweek 10 (4/20): Chapters 15 and 16\nweek 11 (4/27): Chapters 17 and 18\nweek 12 (5/4): Chapters 19 and 20\nweek 13 (5/11): Chapters 21 and 22\nweek 14 (5/18): Chapters 23 and 24\nweek 15 (5/25): Chapters 25 and 26\nweek 16 (6/1): FINAL\nweek 17 (6/8): Wrap-up\nweek 18 (6/15): Extended discussion"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures will be given throughout the course.\nPair work and group discussion will take place during plot discussion and analysis.\nScenarios will be applied to give students opportunities to communicate orally."
+  },
+  {
+   "title": "評量方式",
+   "text": "Participation: 40%\nHomework: 30%\nAssignments: 10%\nFinal: 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Because of Winn-Dixie by Kate DiCamillo [ISBN: 9780763680862]"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

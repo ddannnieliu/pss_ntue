@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0910",
+ "name": "自閉症",
+ "enName": "Autism",
+ "teacher": "蔡曉薇",
+ "className": "特一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 瞭解自閉症的發展史、定義、類別與成因\n2. 認識自閉症者的鑑定評量與程序\n3. 瞭解自閉症者各階段的發展需求\n4. 認識自閉症者的課程與教學\n5. 瞭解教育、社福與司法系統對於自閉症者的支持"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第 1 週：課堂架構介紹與導論；自閉症之定義\n第 2 週：自閉症的類別、成因與共病\n第 3 週：自閉症者的發展與特質\n第 4 週：鑑定與評量\n第 5 週：公假；紀錄片\n第 6 週：自閉症研討會（記錄參訪觀察）\n第 7 週：Autism Focused Intervention Resources & Modules (AFIRM)\n第 8 週：感覺與動作介入法（報告 1：Ayres Sensory Integration®）\n第 9 週：自閉症學生的行為介入（報告 2：Antecedent-Based Interventions）\n第 10 週：自閉症學生的行為介入（報告 3：Modeling／Prompting／Reinforcement）\n第 11 週：應用行為分析（報告 4：Discrete Trial Training）\n第 12 週：溝通訓練（一）（報告 5：Augmentative & Alternative Communication）\n第 13 週：溝通訓練（二）（報告 6：Technology-Aided Instruction & Intervention (TAII)）\n第 14 週：社交技巧訓練（報告 7：Social Skills Training）\n第 15 週：Naturalistic Interventions (NI)（報告 8：Parent-Implemented Intervention）\n第 16 週：輔助性教學模式（報告 9：Exercise & Movement (EXM)）\n第 17 週：期末考試\n第 18 週：報告統整"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授\n分組報告\n考試"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席與課堂參與：10%\n研討會參訪觀察紀錄：20%\n介入策略專題報告：30%\n期末考試：30%\n報告統整：10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Ingersoll, B.、Dvortcsak, A. (2020)。教導自閉症幼兒社會溝通能力: 教練手冊(第二版)(Teaching social communication to children with autism and other developmental delays (second edition): the project impact guide to coaching parents)（姜忠信、陳孟筳、倪子洛、江淑蓉、陳思臻、蔡曉薇與呂幸芳譯）。台北: 洪葉文化。（原著出版年：2019）\n楊宗仁、江家榮、張雯婷譯（2003）。自閉症者家長實戰手冊－危機處理指南。台北：心理。\n楊宗仁譯（2004）。亞斯伯格症者實用教學策略－教師指南。台北：心理。\n黃嫈珺譯 (2007)。人際發展活動手冊-少年、青少年與成人版。臺北：智園出版社。\n黃金源主編（2008）。自閉症兒童的治療與教育。台北：心理。\n楊蕢芬(2005)：自閉症學生之教育。台北：心理。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "特殊教育專業知能及態度",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "1391",
+ "name": "中英翻譯與習作(二)",
+ "enName": "Chinese-English Translation II",
+ "teacher": "陳嘉煥",
+ "className": "兒英三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "行動研究, 個案研討, 自主學習, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This advance course aims to give students more solid knowledge of rendering Chinese-English translation of various types of works.  In addition to different skills and strategies learned in the previous semesters, more critical translation theories studies will be introduced to students this semester.  Therefore, students will learn how to apply theories of translation studies to comment on translate texts of different genres appropriately after completing this course."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Date       Work\nWeek 1:    Orientation and Review of Translation Terminology\nWeek 2:    Translation Studies in UK and USA\nWeek 3:    Translation Studies in Taiwan\nWeek 4:    Case Analysis of Jolin Tsai’s The English Roses\nWeek 5:    Case Analysis of Jolin Tsai’s The English Roses: Too Good To Be True\nWeek 6:    Case Analysis of His Son’s Big Doll in English\nWeek 7:    Case Analysis of His Son’s Big Doll in English\nWeek 8:    Case Analysis of Harry Potter in Chinese\nWeek 9:    Mid-term Exam\nWeek 10:   Case Analysis of English-Chinese News Translation\nWeek 11:   Case Analysis of Chinese-English News Translation\nWeek 12:   English-Chinese Translation of Children Literature\nWeek 13:   Chinese-English Translation of Children Literature\nWeek 14:   English-Chinese Translation of Business Document\nWeek 15:   Chinese-English Translation of Business Document\nWeek 16:   Submission of Final Assignment"
+  },
+  {
+   "title": "實施方法",
+   "text": "This course is mainly conducted by lectures.  Students are assigned to give oral reports on important theorists of translation studies.\nBesides, students are expected to join discussions actively and contribute their feedbacks in every class."
+  },
+  {
+   "title": "評量方式",
+   "text": "2 homework: 20 %\nMid-term assignment: 30 %\nFinal assignment: 30 %\nOral presentation: 10 %\nAttendance and class participation: 10 %\nExtra Points\nAnyone who fails to attend classes for three or more times without good reasons will get no marks for this course."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Bassnett, Susan. Translation Studies. New York: Routledge, 2002.\nVenuti, Lawrence ed.  The Translation Studies Reader.  New York: Routledge, 2004.\n劉宓慶. 當代翻譯理論. 台北: 書林出版社, 1993。\n李德凤等译. 翻译学导论: 理论与实践 / 杰里米.芒迪(Jeremy Munday)著. 北京: 商务印书馆, 2007.\n葉子南. 英漢翻譯理論與實踐. 台北: 書林出版社, 2008。\n陳德鴻, 張南峰編. 西方翻譯理論精選. 香港: 香港城市大學出版社, 2000.\n廖七一等編著. 當代英國翻譯理論. 武漢: 湖北教育出版社, 2000.\n郭建中編著. 當代美國翻譯理論. 武漢: 湖北教育出版社, 1999.\n林為正譯. 翻譯研究(Translation Studies). 台北: 五南, 2016.\n廖柏森等編著. 英中筆譯1：基礎翻譯理論與技巧. 台北:眾文, 2013.\n廖柏森等編著. 英中筆譯2：各類文體翻譯實務. 台北:眾文, 2013.\n廖柏森等編著.中英筆譯：翻譯技巧與文體應用. 台北:眾文, 2018."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語教材研發及課程規劃知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備知識整合並運用跨域創新思維解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

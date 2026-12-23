@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0047",
+ "name": "數學教育專題研究",
+ "enName": "Studies on Mathematics Education",
+ "teacher": "陳玟樺",
+ "className": "數教在職一二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives\n- Explore key theories and contemporary issues in mathematics education.\n- Develop critical thinking and academic research skills.\n- Formulate research questions and develop independent research interests."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Course Outline\n- Theoretical foundations of mathematics education.\n- Contemporary research trends and issues.\n- Research methodologies and critical literature reviews.\n- Research proposal development and presentation."
+  },
+  {
+   "title": "實施方法",
+   "text": "Teaching and Learning Methods\n- Independent reading and critical reflection.\n- Seminar discussions and collaborative inquiry.\n- Individual and group presentations.\n- Individual consultations with the instructor as needed.\n* Weeks 17–18: Individual Reflections\n- The final two weeks are primarily devoted to individual reflections, allowing students to consolidate and share their learning throughout the course. Individual consultations with the instructor are available by appointment as needed."
+  },
+  {
+   "title": "評量方式",
+   "text": "Assessment\nThe following covers Weeks 1–18.\n1.\tRegular attendance (Individual): 30%\n2.\tTasks and final report (including defense and Q & A): 70%\n** Everyone is responsible for being aware of his/her attendance status in class and making responsible decisions about attending all classes regularly. The student should monitor his/her attendance and obtain, and make-up class work missed due to absences. Everyone should be responsible for his/her study."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Chen's handout.\n(請遵守智慧財產權，不得非法影印)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學學科與數學教育學科的專業知識及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力、創新的態度與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備職場相關數學及數學教育問題解決能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

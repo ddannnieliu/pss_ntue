@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1508",
+ "name": "資訊科技融入教學研究",
+ "enName": "Studies in Integration of Information Technology in Teaching",
+ "teacher": "崔夢萍",
+ "className": "課傳所課程科技碩專一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.關於本課\t本課程主要深入探討資訊科技融入教學與網路教學\n                        對教學與學習之各種影響\n2.課程目標\t• 能深入瞭解資訊科技融入教學之理論基礎與實務應用。\n\t\t       • 探討資訊科技融入教學對學生學習各種層面之影響。\n\t               • 探討資訊科技融入教學模式，發展研究基礎。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "閱讀文獻及授課內容將於開學前再次更新\n1. 課程簡介 視聽館二樓 F207電腦教室\n    資訊科技融入教學定義、資訊科技融入教學相關理論基礎\n2.  Digital story telling (K-12 學習類別與學習平台)\n3.   電腦支援協作學習Computer supported cooperative learning、同儕教導\n4.   AI輔助數位遊戲式學習 Digital game-based learning(1)\n5.   AI輔助AR/VR/Robotic Education\n6.   AI 融入教學(1)\n7.   AI 融入教學(2)\n8.  期末報告/課程回顧"
+  },
+  {
+   "title": "實施方法",
+   "text": "討論、講述、實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "開學前更新\n1.\t課堂參與度(15%)\n2.\t小組報告 (25%)：小組預先將閱讀文獻製作成PPT，同學再進行討論。\n3.\t實作作業(25%)： 實作作業。\n4.    期末專題報告(35): 以上課主題為範圍，設定一教學主題與教材設計，蒐集相同資訊融入教學模式之論文（至少三篇），給予評論與分析，並據此主題設計資訊科技融入教學活動並於課堂實施，並進行學習成效評估，將實施結果進行分析報告。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "將於開學前更新內容\n1. 盧秀琴、方慧娟(2017)。「昆蟲學特論」課程培育國小在職教師的科技學科教學知識(TPACK)。科學教育學刊，25(1)，75-96。\n2. Wati, I. F., & Yuniawatika. (2020). Digital game-based learning as a solution to fun learning challenges during the Covid-19 pandemic. Advances in Social Science, Education and Humanities Research, 508, 202-210. 10.2991/assehr.k.201214.237.\n3. 林秋斌、蘇怡慈、李美萱(2012)。電腦輔助合作學習於分數概念教學之研究。數位學習科技期，4(1)，1-15。\n4. Tsuei, M. (2012). Using synchronous peer tutoring system to promote elementary students’ learning in mathematics, 58,1171-1182.\n5. 黃淑賢、陳炯憲、施如齡(2019)。運用數位說故事於偏鄉國小在地文化課程之行動研究。數位學習科技期刊，11，51-75。\n6. Liu, Q, Yu, S., Chen, W., Wang, Q., & Xu, S. (2021). The effects of an augmented reality based magnetic experimental tool on students’ knowledge improvement and cognitive load. Journal of computer assisted learning, 37, 645-656.\n7. Olmo-Munoz, J., Cozar-Gutierrez, R., & Gonzalez-Calero, J. A. (2020). Computational thinking through unplugged activities in early years of primary education. Computers & Education, 150, 1-19。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "課程與教學方案的反思與創新知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備教學設計能力、執行設計與製作各類型教材所需之技術",
+   "type": "系級核心能力"
+  }
+ ]
+}

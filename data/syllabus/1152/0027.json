@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0027",
+ "name": "數位學習系統",
+ "enName": "Digital Learning System",
+ "teacher": "待聘(數資)",
+ "className": "數資三四AI資教組",
+ "sections": [
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知\n1.\t了解數位學習系統的類型、功能與發展趨勢，以及人工智慧於數位學習中的應用。\n2.\t理解數位學習系統的評估原則與使用倫理。\n二、技能\n1.\t具備比較、選用及評估數位學習系統的能力。\n2.\t具備整合數位資源與人工智慧工具，設計及實作數位學習單元，並依據學習資料與回饋改善設計的能力。\n三、情意\n1.\t培養主動探究、批判思考、合作共創與持續學習的態度。\n2.\t建立以學習者為中心及負責任使用科技的觀念。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次\t教學內容\n第1週\t課程介紹與數位學習之發展趨勢\n第2週\t教學設計與多媒體學習原則\n第3週\t混成學習、翻轉教學與科技輔助自主學習\n第4週\t線上學習平台之類型、特色與比較分析\n第5週\t學習管理系統之功能與教學應用實作\n第6週\t適性學習與個人化學習支持\n第7週\t互動與遊戲化學習活動設計\n第8週\t形成性評量、即時回饋與學習活動整合\n第9週\t期中分組報告：系統分析與教學應用規劃\n第10週\t生成式人工智慧輔助數位教材設計與實作\n第11週\t生成式人工智慧輔助評量與回饋設計\n第12週\tAI學習夥伴、人機協作與學習鷹架\n第13週\t學習資料與學習歷程之分析及應用實作\n第14週\t數位學習系統之評估方法與案例研討\n第15週\t數位學習與人工智慧之使用倫理及資料隱私\n第16週\t數位學習專題整合、試用與修正\n第17週\t期末專題報告（一）：成果展示、問答與同儕回饋\n第18週\t期末專題報告（二）：成果評量與學習反思"
+  },
+  {
+   "title": "實施方法",
+   "text": "一、講授與討論\n二、體驗與實作\n三、合作學習與同儕回饋"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、課堂參與與討論(10%)\n二、出缺席狀況(10%)\n三、平時實作作業(20%)\n四、期中分組報告(25%)\n五、期末專題(35%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Mayer, R. E. (2020). Multimedia learning (3rd ed.). Cambridge University Press.\n2.Hwang, G. J. (2014). Definition, framework and research issues of smart learning environments-A context-aware ubiquitous learning perspective. Smart Learning Environments, 1, Article 4. https://doi.org/10.1186/s40561-014-0004-5\n3.Hwang, G. J., Xie, H., Wah, B. W., & Gašević, D. (2020). Vision, challenges, roles and research issues of Artificial Intelligence in Education. Computers and Education: Artificial Intelligence, 1, Article 100001. https://doi.org/10.1016/j.caeai.2020.100001\n4.教師自編教材及數位學習、生成式人工智慧教育應用之相關研究文獻"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備人工智慧與資訊教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備邏輯分析、程式設計與資訊科技應用能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備人工智慧與資訊教材設計與教學的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備團隊合作與創新的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、國際化的能力及關懷社會之情懷。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

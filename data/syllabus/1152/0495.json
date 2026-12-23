@@ -1,0 +1,72 @@
+{
+ "semester": "1152",
+ "code": "0495",
+ "name": "單簧管(主)(一下)",
+ "enName": "Clarinet",
+ "teacher": "林慶俊",
+ "className": "音一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "增進單簧管演奏能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "C. Rose 40 Studies"
+  },
+  {
+   "title": "實施方法",
+   "text": "個別課"
+  },
+  {
+   "title": "評量方式",
+   "text": "術科考試"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Weber: clarinet concerto"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

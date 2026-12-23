@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1099",
+ "name": "植物形態學",
+ "enName": "Plant Morphology",
+ "teacher": "蕭世輝",
+ "className": "自一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG14 水下生命, SDG15 陸域生命"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "認知:幫助學生能了解植物之分類、形態、生活史與其在生物界之演化位置及在生態系中的角色。\n技能:使學生習得在野外採集植物標本的方法，熟習實驗室中顯微鏡、解剖顯微鏡之操作。\n情意:使學生藉由了解各種植物在演化及態學上的位置，體會生命彼此間環環相扣的關係，因此而能產生對生命之尊重與關懷。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1 Introduction\n2-6 Alage(Cyanophyta、Prochlorophyta、Chlorachniophyta、Chlorophyta、Chlorophyta、Euglenophyta、Chrysophyta, Xanthophyta, Bacillariophyta、Phaeophyta、Haptophyta、Dinophyta、Cryptophyta、Rhodophyta)\n7 Evolutionary trends within the algae\n8 期中考\n9 Bryophyta(Marchantiopsida、Anthocerotopsida、Bryopsida)\n10-15 Tracheophyta(Lycopodiopsida、Equisetopsida、Eusporangiate、Leptosporatngiate、Gymnosperms、Angiosperms)\n16 期末考\n17 01-07週課程延伸主題自我學習探索\n18 09-15週課程延伸主題自我學習探索"
+  },
+  {
+   "title": "實施方法",
+   "text": "藉由課堂講義、ppt、影片等方式口頭授課與小組實作進行教學\n*17-18週課程時間分配\n1.實驗課前準備與課程時間延長\n2.課後布置相關延伸自我探索主題，請同學探索並完成學習"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席與課堂態度(包含課程主題自我學習探索)20%\n實驗報告(包含課程主題自我學習探索)20%\n期中考(包含課程主題自我學習探索)30%\n期末考(包含課程主題自我學習探索)30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.自編教材\n2.Peter R. Bell and Alan R. Hemsley. 2000. Green Plants: The Origin and Diversity, Second Edition. Cambridge University Press, UK.\n3.N.A. Campbell, J.B. Reece, L.A. Urry, M.L. Cain, S.A. Wasserman, P.V. Minorsky and R.B. Jackson. 2014. Biology (10th edition), New York.\n4.柳芝蓮，2000。台灣海藻彩色圖鑑，行政院農業委員會。台北。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

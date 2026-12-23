@@ -1,0 +1,92 @@
+{
+ "semester": "1152",
+ "code": "0420",
+ "name": "管樂合奏(二)",
+ "enName": "Chamber Music (Wind ) II",
+ "teacher": "林慶俊",
+ "className": "音碩一、二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "增進室內樂演奏能力"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Hindemith/ woodwind quartet"
+  },
+  {
+   "title": "實施方法",
+   "text": "分組上課"
+  },
+  {
+   "title": "評量方式",
+   "text": "術科期末音樂會"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Tomasi/ wind quartet"
+  }
+ ],
+ "core": [
+  {
+   "competency": "2.美感鑑賞能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "3.團隊合作能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "6.多元文化理解能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "8.跨域整合能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "9.專業知識能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與他人合作展演音樂藝術之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂藝術獨立展演、創作專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備音樂教學研發之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

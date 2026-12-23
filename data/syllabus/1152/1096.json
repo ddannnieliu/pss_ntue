@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1096",
+ "name": "微積分(二)",
+ "enName": "Calculus (II)",
+ "teacher": "何慧瑩",
+ "className": "自一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 能運用微分與積分在自然科學領域中\n2. 能以小組討論的方式推論出基本的計算方式"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Ch 7 Technique of Integration\nCh 8  Arc Length and Surface Area\nCh 9  Parametric Functions and Polar Coordinates\nCh 10 Taylor Series and its Application\nCh 11 Vector functions\nCh 12 Partial Derivative\nCh 13 Multiple Integral\n\n17、18週  考卷講解、自主學習微分方程"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、解題、討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "兩次考試各佔 60% 與 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "請同學切勿非法影印書籍、勿非法下載，以免觸犯著作權法\n\n教科書\nJames Stewart, Essential Calculus, Metric Version, Cengage, Printed in Taiwan, 2018.(滄海書局代理)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

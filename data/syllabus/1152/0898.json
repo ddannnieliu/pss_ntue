@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0898",
+ "name": "質性研究",
+ "enName": "Qualitative Research Methods",
+ "teacher": "蔡敏玲",
+ "className": "夜-幼碩專班一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "行動研究, 自主學習, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG12 負責任的消費與生產, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "學習瞭解人世中之人事的質性方式。具體而言，分述如下：\n１﹒瞭解質性研究的基本特色、歷史發展與終極關懷。\n２﹒初步認識並體驗質性研究之實務。\n３﹒熟悉國內質性研究並思考其實質意義。\n４﹒透過各類文本瞭解對人世的各種詮釋取向。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "【教師mail：minling0501@mail.ntue.edu.tw；課程相關資訊公告於教學平台—智慧大師】\n\n1. 質性研究課程介紹與初步協商/我和質性研究：質性研究者的形成\n2. 研究倫理\n3. 真實與研究典範\n4. 質性研究的主要目標/質性研究在二十世紀的發展簡史\n5. 民族誌研究:「深寫」(thick description)/參與觀察\n6. 研究者的角色\n7. 訪談\n8. 敘說/敘事探究\n9. 資料分析-整體原則\n10.敘說分析的取向I和 II\n11.敘說分析的取向III和IV\n12.書寫與書寫研究報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.課前閱讀\n2.課堂討論\n3. 進行微型質性研究並分享"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.自評(10%參考分數）\n2.小型觀察(30%)\n3.分析作業2(10%)\n4.主題式口頭報告(20%)\n5.期末報告或期末考試(30%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Denzin, N. K., & Lincoln, Y. S. (1994 or 2005). Introduction: The discipline and practice of\n       qualitative research. In N. K. Denzin & Y. S. Lincoln (Eds.), Handbook of qualitative\n       research (pp. 1 - 45). Thousand Oaks, CA: Sage.\n\n2. Guba, E.G. & Lincoln, Y. S. (1994). Competing paradigms in qualitative research. In N. K.\n       Denzin & Y. S. Lincoln (Eds.), Handbook of qualitative\n       research (pp. 105 - 117). Thousand Oaks, CA: Sage.\n\n3. 張娟芬(2010). 殺戮的艱難.  台北:行人\n\n4. 郭佩宜和王宏仁(主編) (2006). 田野的技藝: 自我, 研究與知識建構.  台北:巨流.\n\n5. Behar, R. (1996/2010). 傷心人類學。黃珮玲、黃恩霖譯。台北：群學。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "應用與轉化專業知識，以規劃與評估專業方案。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "進行獨立或合作性研究。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "信守專業與學術倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

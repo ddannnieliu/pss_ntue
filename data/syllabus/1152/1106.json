@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1106",
+ "name": "生理學(二)",
+ "enName": "Physiology (II)",
+ "teacher": "蕭世輝",
+ "className": "自二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "教學目標：\n經由課程教授與討論中，讓學生了解人體從細胞、組織、器官、系統等從小到大的各構造與功能，並藉由探討人體生理運作與觀察記錄，瞭解人體身心運作和部分生理臨床疾病的成因等。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "01 Introduction to physiologyII\n02-05 Cardiovascular Physiology\n06-07  Muscle\n08 期中考週\n09 Experiment\n10-11 The Endocrine System\n12 Experiment\n13-14 Immune system\n15 Experiment\n16 期末考週\n17 01-07週課程延伸主題自我學習探索\n18 09-15週課程延伸主題自我學習探索"
+  },
+  {
+   "title": "實施方法",
+   "text": "投影片與影片進行課堂口述教學，內容包括重要概念與實作學習\n*17-18週課程時間分配\n1.實驗課前準備與課程時間延長\n2.課後布置相關延伸自我探索主題，請同學探索並完成學習"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席與學習態度(包含課程主題自我學習探索) 30%\n實驗報告(包含課程主題自我學習探索) 20%\n期中考試(包含課程主題自我學習探索) 25%\n期末考試(包含課程主題自我學習探索)  25%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "S. I. Fox. 2024. 人體生理學(16/e). 朱勉生 等人譯。 台北。\nS. I. Fox. 2025. Human Physiology(17/e). Taipei.\nE.P. Widmaier, H. Raff and K.T. Strang. 2023. Vander's Human Physiology(16/e). Taipei."
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

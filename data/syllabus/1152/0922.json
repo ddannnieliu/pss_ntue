@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "0922",
+ "name": "課程與教學研究專題討論",
+ "enName": "Seminar in Curriculum and Instruction Studies",
+ "teacher": "王俊斌,林佩璇",
+ "className": "課傳所課程博二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在引導博士班學生聚焦個人之博士論文方向，並著手進行博士論文計畫之撰寫；其次，熟悉學術論文之投稿、發表方式。課程將內容從主題選訂、文獻閱讀與評析、論文架構規劃、正式投稿等，協助學生能產出與博論主題相關之期刊論文。\n1.發展博士論文之研究方向，並聚焦研究主題\n2.藉由分析學術論文結構，研究研究計畫\n3.由博士論文研究方向發展可投稿學術期刊之單篇論文"
+  },
+  {
+   "title": "教材大綱",
+   "text": "(一)\t課程教學研究的方法論\n1.\t課程研究發展趨向\n2.\t教學研究發展趨向\n3.\t實踐研究取向\n(二) 課程教學研究計畫\n1.\t確立專題方向\n2.\t擬定題目\n3.\t文獻評析\n4.\t文獻組織與詮釋\n5.\t研究方法論\n6.\t專題研究計畫\n7.\tAPA 論文格式\n\n第1週（2/18）：課程說明\n第2週（2/25）：教學研究發展趨勢\n第3週（3/4）：課程研究發展趨勢\n第4週（3/11）：課程教學行動研究\n第5週（3/18）：研究背景描述\n第6週（3/25）：文獻檢索\n第7週（4/1）：研究摘要\n第8週（4/8）：研究評析\n第9週（4/15）：文獻組織\n第10週（4/22）：研究方法論\n第11週（4/29）：研究方法論\n第12週（5/6）：研究方法論\n第13週（5/13）：觀摩博士學位論文口考心得\n第14週（5/20）：專題計畫構想\n第15週（5/27）：計畫初稿報告 / 互評\n第16週（6/3）：計畫初稿報告 / 互評\n第17週（6/10）：研究計畫修改\n第18週（6/17）：研究計畫繳交"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂完成以下學習及作業任務\n1.\t論文評論\n2.\t文獻閱讀與評析\n3.\t構思研究計畫"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t平時表現：課堂參與、意見貢獻 (20%)\n2.\t平時作業：依課堂要求繳交作業；參與一場博士論文/計畫口試，並提交觀察報告一篇 (40%)\n3.\t期末作業：以一研討會或期刊為標的，根據撰寫格式，寫成可投稿之文章。(40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Bradbury, H. (2015) The SAGE Handbook of Action Research(3 rd. ed.)\nGitomer, D. H. & Bell, C. A. (2016). Handbook of Research on Teaching (5th ed). American Educational Research Association\nJackson, P. W. (1992). Handbook of Research on Curriculum: A Project of the American Educational Research Association\nPinar, W. (2013). International Handbook of Curriculum Research( 2nd ed.). Routledge.\nTashakkori, A.& Teddlie, C. (2010). SAGE Handbook of Mixed Methods in Social & Behavioral Research（2nd ed.）i\nMalewski, E. (2010). Curriculum studies Handbook: The next Moment. New York: Routledge.\nRichard, V. (2001).(Ed.), Handbook of Research on Teaching (4th ed.). American Educational Research Association.\nZeichner, K. Z., & Noffke, S. E. (2001). Practitioner Research. In V. Richard (Ed.), Handbook of research on teaching (4th ed., 298-332). American Educational Research Association."
+  }
+ ],
+ "core": [
+  {
+   "competency": "關心弱勢群體的教育問題",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "批判分析教育發展現象與議題的能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備學術研究能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "課程與教學、教育科技發展的國際觀與本土觀。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用理論知識以論述課程與教學、傳播科技的能力 。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "運用研究方法以改善教育問題之能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

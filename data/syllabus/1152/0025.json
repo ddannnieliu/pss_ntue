@@ -1,0 +1,64 @@
+{
+ "semester": "1152",
+ "code": "0025",
+ "name": "STEAM專題探究",
+ "enName": "Inquiry and Practice in STEAM Education",
+ "teacher": "王昱晟,蔡智孝",
+ "className": "數資三AI資教組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t探討並比較各種科技系統與雲端平台在學習分析實務上的功能。\n2.\t能整合各類資訊科技或應用軟體於學習分析專題實務之開發與設計。\n3.\t運用科技系統的策略與方法，完成教學實驗數據之紀錄與分析。\n4.\t透過團隊分工合作進行學習分析專題之探究、分析與實作。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程採用 CDIO (Conceive, Design, Implement, Operate) 工程教育模式與 PBL (Project-Based Learning) 結合。\n1. STEAM 與 AI 教育的解構\n2. 專題發想與設計思考回顧與報告\n3. 技術可行性評估報告\n4. 快速原型開發 (Rapid Prototyping) - I\n5. 快速原型開發 (Rapid Prototyping) - II\n6. 教學轉化 (Pedagogical Transformation) - TPACK (Technological Pedagogical Content Knowledge) 架構應用\n7. 迭代開發 - 穩定性測試\n8. 期中報告\n9. 同儕互評與可用性測試 (Usability Testing)\n10. 資訊應用服務創新競賽-歷年得獎作品拆解\n11. 系統架構與前後端串接\n12. UI/UX 優化與視覺包裝\n13. 系統整合測試\n14. 實地驗證 (Field Validation)與評估\n15. 競賽文件撰寫-技術文件、系統架構圖、創新說明書\n16. 簡報演練 (Pitch Deck Refinement)\n17. 彈性週次-自主學習產品化\n17. 彈性週次-自主學習競賽規劃"
+  },
+  {
+   "title": "實施方法",
+   "text": "文獻蒐集與討論、問題解決教學、合作學習、專題實作與發表"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出席或額外加分10%\n2. 課堂討論參與20%\n3. 技術完成度 (Tech Check)30%\n4. 競賽文件與包裝 (Package)30%\n5. 簡報邏輯與口條10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "技術競賽參考：\n1. Kaggle (學習資料處理與模型競賽標準).\n2. Devpost (全球 Hackathon 作品庫，激發靈感).\n工具與框架：\n1. Streamlit / Gradio：快速搭建 AI Web App 展示介面的神器。\n2. LangChain：如果做 LLM 相關應用，這是必備框架。\n3. Hugging Face Spaces：部署 Demo 的好地方。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備人工智慧與資訊教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備邏輯分析、程式設計與資訊科技應用能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備團隊合作與創新的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

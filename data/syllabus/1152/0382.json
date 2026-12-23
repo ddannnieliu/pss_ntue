@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0382",
+ "name": "展演實務",
+ "enName": "Exhibition Practice",
+ "teacher": "呂佩怡,陳湘汶",
+ "className": "策展全英碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course focuses on the multifaceted understanding of the process of exhibition-making. It guides students to comprehend the complex problematics a curator encounters on both conceptual and practical levels—from developing individualized working methods and constructing spatial narratives to managing technical production, budgeting, and institutional collaboration.\nIn the beginning of the semester, diverse exhibition-making cases across different fields and institutional frameworks will be examined. Students will be encouraged to explore the forms of exhibitions or public activities they wish to present, articulating their own curatorial concepts. As projects take shape, students will conduct artist studio visits, investigate potential exhibition venues, and map out operational support systems. The primary outcome of this course is the drafting and professional defense of a comprehensive exhibition proposal."
+  },
+  {
+   "title": "教材大綱",
+   "text": "W1\tFeb 19\tCourse Introduction\nW2\tFeb 26\tThe Curatorial Turn & Institutional Typologies\nW3\tMar 05\tCuratorial Case Study / Guest Speaker 1\nW4\tMar 12\tExhibition Display & Spatial Narrative\nW5\tMar 19\tCuratorial Discussion 1: Conceptual Ideation\nW6\tMar 26\tCuratorial Discussion 2: Case Studies & Artists\nW7\tApr 02\tWriting an Exhibition Proposal: Concepts & Layouts\nW8\tApr 09\tWriting an Exhibition Proposal: Technical Support & Budgeting\nW9\tApr 16\tMidterm Week: Proposal Draft Submission\nW10\tApr 23\tStudio Visits & Artist Interviews\nW11\tApr 30\tGuest Speaker 2: Teamwork & Project Divisions\nW12\tMay 07\tPotential Exhibition Site Visit\nW13\tMay 14\tCuratorial Discussion 3: Finalizing the Proposal\nW14\tMay 21\tCuratorial Discussion 3: Finalizing the Proposal\nW15\tMay 28\tBasic Tools & Equipment in Exhibition-Making\nW16\tJun 04\tFinal Presentation"
+  },
+  {
+   "title": "實施方法",
+   "text": "Exhibition-making\nVisit artist studio/ gallery/ art musuem\nCollective Practice"
+  },
+  {
+   "title": "評量方式",
+   "text": "Participation 50%\nProposal       30%\nFinal Presentation. 20%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具策展及博物館專業發展與實踐之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "發展學生多元思考能力，培養具跨領域學習知能及人文關懷意識",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

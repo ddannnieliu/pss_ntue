@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0165",
+ "name": "計算機組織",
+ "enName": "Computer Organization",
+ "teacher": "許佳興",
+ "className": "資二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG4 優質教育, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "教導最新的電腦及其子系統設計的基本觀念，利用簡單範例幫助學生瞭解觀念，卻不為細節所困惑。進而以複雜度漸增的範例為主軸，藉由實例的說明，協助學生瞭解上課內容所涵蓋的所有觀念。這學期大致上要學習下列相關主題:\n1) 使用有限狀態機方法，說明CPU執行一連串運算以進行擷取、解碼及執行指令的方法。\n2) 完整的電腦設計：包括記憶體階層、I/0程序、中斷、直接記憶體存取、以及先進平行處理的結構觀點。\n3) 整合的開放設計問題，讓學生明瞭設計程序。\n4) 真實世界的組件及系統的範例，如：Windows電腦中的Itanium微處理機的快取及虛擬記憶體管理、以及常用的IEEE 754浮點標準及通用序列匯流排標準。\n5) 「實際觀點」的補充說明，協助學生瞭解系統設計的原因及應用實際系統的方法。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "One: Computer Abstractions and Technology\nTwo: Instructions: Language of the Computer\nThree: Arithmetic for Computers\nFour: Assessing and Understanding Performance\nFive: The Processor: Datapath and Control\nSix: Enhancing Performance with Pipelining\nSeven: Large and Fast: Exploiting Memory Hierarchy"
+  },
+  {
+   "title": "實施方法",
+   "text": "(1) 課堂講授\n(2) 互動討論\n(3) 評量檢核"
+  },
+  {
+   "title": "評量方式",
+   "text": "(期中考+期末考):80%\n平時成績: 20% (出席與缺席狀況與作業練習合併考慮計算)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教科書:\n書名\t：Computer Organization & Design, The Hardware/Software Interface 6th edition (or the newest edition)\n出版社\t：Morgan Kaufmann\n作者\t：David Patternson and John Hennessy\n\n參考書:\n書名\t：計算機組織與設計\n出版社\t：東華書局\n作者\t：David Patternson and John Hennessy\n譯者\t：鍾崇斌等\n\n書名\t：Fundamentals of Logic Design\n作者\t：Charles H. Roth, Jr\n書名\t：Computer Architechture, A Quantitative Approach\n作者\t：John Hennesy and David Patterson"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

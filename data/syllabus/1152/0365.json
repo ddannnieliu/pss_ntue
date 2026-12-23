@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0365",
+ "name": "使用者經驗研究",
+ "enName": "Research in User Experience",
+ "teacher": "許一珍",
+ "className": "玩遊二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG12 負責任的消費與生產, SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "使用者研究的方法多達數十種，涵蓋質化探索（如田野調查、日記研究、脈絡訪查、深度訪談）與量化驗證（如問卷調查、實驗設計、易用性指標分析）等混合研究取向。本課程從碩士班學術研究與策略設計的雙重視角出發，探討如何在滿足使用者真實需求的同時達成產品與品牌策略目標，並進一步剖析生成式 AI 時代下使用者經驗研究（UXR）的方法演進、AI 輔助研究工作流及其方法論限制。\n課堂將深入探討易用性工程（Usability）、品牌識別（Brand Identity）、資訊架構（Information Architecture）、互動設計（Interaction Design）、心智模型與使用者體驗量表等核心議題。修課學生須獨立完成一件具實證基礎的使用者經驗研究專案（含研究設計、數據收集與量表評測），作為參與國內外設計競賽與投稿學術研討會、期刊論文之成果。\n\n※ 選修本課程須先修習過「遊戲化專案研究」課程。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次\t課程主題與內容\n第一週\t課程介紹與當代 UX 研究趨勢導論（含 AI 時代下的研究者角色與學術倫理）\n第二週\t使用者研究總論：質化、量化與混合研究法（Mixed Methods）設計\n第三週\t可用性心理學與認知負荷理論（Cognitive Load & Mental Processing）\n第四週\t線框圖與互動原型（Prototyping）、視覺與資訊架構設計原則\n第五週\t人物誌（Persona）建構、資料驗證與 AI 合成使用者（Synthetic Users）的反思\n第六週\t研究方法（一）：質化研究（深度訪談、田野調查、日記研究與 AI 輔助編碼分析）\n第七週\t研究方法（二）：量化研究與實驗設計（問卷設計、A/B 測試與任務導向易用性測試）\n第八週\t期中報告（研究計畫提案：研究問題、文獻探討與研究方法設計）\n第九週\t心智模型（Mental Models）與概念模型設計\n第十週\t使用者旅程地圖（Customer Journey Map）與服務藍圖\n第十一週\t使用者體驗量表與指標：TAM、SUS、QUIS（延伸補充 UEQ、NASA-TLX 等當代量表）\n第十二週\t體驗願景（Experience Vision）與設計策略制定\n第十三週\t人本設計（Human-Centered Design）、包容性與無障礙體驗研究\n第十四週\t問題解決型設計法與設計批判（Design Critique）\n第十五週\t結構化劇本（Structured Scenario）與跨裝置互動情境推演\n第十六週\t期末報告（獨立研究專案發表、數據驗證結果與研討會／期刊投稿回饋）\n第十七週\t彈性教學（線上非同步）：課程統整作品製作（一）。 學生應用生成式 AI，統整本學期課程所學與研究實證成果，進行研究論文／專案報告之主題深化、文獻與數據交叉整理及架構規劃，完成統整性作品之初步製作。\n第十八週\t彈性教學（線上非同步）：課程統整作品製作（二）。 學生延續第 17 週進度，應用生成式 AI 完成同一件統整性作品之論述修訂、圖表視覺化潤飾與定稿（須併附研究原始數據查核與 AI 協作歷程說明），並於指定期限前將作品上傳至課程雲端繳交，作為期末學習成果評量依據。\n\n※ 課程內容與進度將視教學進程及修課學生研究需求進行調整。"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授、課堂操作、有聲及影像資料欣賞、課堂討論、課外參觀各項展覽或演出、海外實地研究"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席（20%）\n期中報告（20%）\n期末報告（30%）\n平常表現（30%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "使用者經驗的要素：跨屏時代的使用者導向設計（第二版）（The Elements of User Experience, 2nd Edition），作者：Jesse James Garrett，譯者：吳秉勳，出版社：碁峰。\nUX從新手開始：使用者體驗的100堂必修課（UX for Beginners），作者：Joel Marsh，譯者：楊仁和，出版社：歐萊禮。\nThe Practitioner’s Guide to User Experience Design，作者：General Assembly (COR) / Luke Miller，原文出版社：Grand Central Pub。\nQuantifying the User Experience: Practical Statistics for User Research（第二版），作者：Jeff Sauro、James R. Lewis，出版社：Morgan Kaufmann。\nJust Enough Research（第二版），作者：Erika Hall，出版社：A Book Apart。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與研發的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

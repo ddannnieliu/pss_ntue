@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1231",
+ "name": "生命教育引導研究",
+ "enName": "Guided Research of Life Education",
+ "teacher": "張郁雯",
+ "className": "生命夜碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "找到自己的可能的研究論文領域\n確認研究取向和研究法\n組織建構文獻探討架構\n完成論文前三章 （draft）"
+  },
+  {
+   "title": "教材大綱",
+   "text": "學生依照約定時間完成既定進度\n探討可能的研究主題\n了解找尋文獻的相關工具\n用主題找相關的文獻\n分組討論文獻撰寫與研究方法的問題\n各週安排個別指導到期末"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授\n論文寫作\n個別討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "個別討論\n論文分段寫作\n論文前三章"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\t潘中道、胡龍騰、蘇文賢（2014）。研究方法－步驟化學習指南（二版更新版）。台北市：學富。(原著： “Research methodology” by Kumar, R.) http://www.books.com.tw/products/0010650348?loc=P_007_020\n2.\tAPA 格式第七版。\n3.\t謝金青（2011）。社會科學研究法—論文寫作之理論與實務。新北市：威仕曼文化。\n4.\t吳德邦、馬秀蘭（2012）。如何撰寫文獻探討－給社會暨行為科學學生指南。臺北市：心理。（原著：“Writing literature reviews：a guide for students of the social and behavioral sciences” by Jose L.Galvan）"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備生命教育 專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備生命關懷與批判思考解決生命教育問題能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備生命教育專業責任與倫理精神",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

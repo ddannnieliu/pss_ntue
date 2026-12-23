@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0650",
+ "name": "電影閱讀",
+ "enName": "Cinematic Art Criticism",
+ "teacher": "蕭美玲",
+ "className": "藝設一甲-藝術組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "從世界經典電影到亞洲電影界的介紹，藉以開啟世界之窗， 探討生命、歷史、社會、政治...等,當代社會之重要議題。同時透過影片解析，認識電影藝術的形式、內容及美學風格。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次 / 課程內容\n1《心中的小星星》導演：阿米爾罕（Amir Khan）164mins\n2《悲情城市》 City of Sadness 侯孝賢 1989台灣 125mins\n3《悲情城市》 City of Sadness 侯孝賢 1989台灣 125mins\n4《大國民 》Citizen Kane Orson Welles 1941 美國 120mins\n5《令人討厭的松子的一生》2006 中島哲也 日本 130mins\n6《永恒的一天》（Eternity and a Day）安哲羅普洛斯  希臘1998 137mins\n7《後窗 》Rear Window Alfred Hitchcock 希區考克 1954 美國 115mins\n8《城市之光》City Lights 卓别林 美國1931  87mins\n9《羅生門》 Rashomon 黑澤明Akira Kurosawa 1950 日本 88mins\n10《後窗 》Rear Window Alfred Hitchcock 希區考克 1954 美國 115mins\n11《潛水鐘與蝴蝶》（The Diving Bell and the Butterfly ）\n12《秋刀魚之味》小津安二郎Yasujiro Ozu 1953 日本2 小時 13 分\n12《四百擊》 The 400 Blows François Truffaut 1959 楚浮 法國 93 mins\n13《薩爾加多的凝視》The Salt of the Earth溫德斯 法國2014 110mins\n14《犧牲》(offret) 安德烈·塔爾科夫斯基 蘇俄 1986  149mins\n15《我們的此時彼刻 》 紀錄片 楊力洲\n16《愛情萬歲》 Vive L'Amour 蔡明亮 1994 台灣 120mins"
+  },
+  {
+   "title": "實施方法",
+   "text": "■視聽教學■課堂提問■參觀影展■口頭講授"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時出席討論40%    期末書面報告60%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "電影藝術：形式與風格 作者： David Bordwell、Kristin Thompson譯者：曾偉禎\n書名：電影小史作者：LOUIS GIANNETTI/著譯者：焦雄屏出版社：遠流ISBN：9573255405"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備藝術教育、藝術史論、策展基礎知識、作品分析能力，以及應用專業知識、解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

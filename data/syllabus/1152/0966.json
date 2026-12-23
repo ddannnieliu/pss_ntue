@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0966",
+ "name": "文化心理學",
+ "enName": "Cultural Psychology",
+ "teacher": "李則儀",
+ "className": "心諮三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程以「文化心理學」（Cultural Psychology）為核心，探討文化如何形塑人類的認知、情緒及社會行為，並透過全英語授課（EMI）與跨國協作學習（COIL），培養學生的文化理解、跨領域合作及社會責任意識。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程與波多黎各姐妹校Sagrado University合作一個小計畫，學生共同討論出期末報告內容，於課堂上以英語口頭報告。學生應具備基本英文聽說讀寫能力，以利溝通進行。\n請預留2027年3月5日及2027年4月30日(皆為週五)20:00-21:00與姐妹校連線討論時間。\n\nCourse Format: English as a Medium of Instruction (EMI)\nInternational Collaboration: COIL with Sagrado University, Puerto Rico\n---\n02/19_Week_1_Introduction to Cultural Psychology _Introduction to cultural psychology; how culture and psychological processes mutually shape one another.\n02/26_Week_2_Culture and Self: Individualism, collectivism, self-construal, and cultural identity.\n03/05_Week_3_Culture and Cognition:_Cultural differences in perception, thinking, attribution, and decision-making.\n03/12_Week_4_Culture and Emotion:_Emotional expression, emotion regulation, and cultural norms.\n03/19_Week_5_Culture and Social Relationships:_Family relationships, interpersonal interactions, social support, and group identity.\n03/26_Week_6_Culture and Mental Health:_Cultural perspectives on mental health, help-seeking behaviours, and healthcare practices.\n04/02_Week_7_Culture, Stress, and Coping:_Cultural differences in stress responses, coping strategies, and psychological support.\n04/09_Week_8_Midterm Assignment (No In-Person Session)_Independent case analysis applying cultural psychology theories to cross-cultural psychological phenomena.\n04/16_Week_9_Community Psychology and Resilience _Community resilience, psychological responses to disasters, and preparation for interdisciplinary collaboration.\n04/23_Week_10_COIL Week 1: Intercultural Exchange: _Icebreaking, sharing cultural backgrounds and disaster experiences, and establishing psychological safety.\n04/30_Week_11_COIL Week 2: Cross-Cultural Perspectives _Comparing disaster experiences, cultural values, coping strategies, and community support systems in Taiwan and Puerto Rico.\n05/07_Week_12_COIL Week 3: Interdisciplinary Collaboration _Psychology and nursing students collaboratively develop a Community Support Guide for post-disaster recovery.\n05/14_Week_13_COIL Week 4: International Project Presentation _Joint presentations, intercultural feedback, and discussion of practical applications.\n05/21_Week_14_ Final Oral Presentations I _Student presentations integrating cultural psychology theories, cross-cultural experiences, and community resilience.\n05/18_Week_15_ Final Oral Presentations II_Continued presentations, peer feedback, and reflection on interdisciplinary and intercultural learning.\n05/25_Week_16_Final Assignment Submission (No In-Person Session)\n06/11_Week_17_Feedback from peers and instructor\n06/18_Week_18_Reflection"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture\nTeam work (project)\nIndividual reports/reflection"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance 20%\nTeam work (COIL international collaboration project) 40%\nIndividual reports/reflection 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Slides\nPapers"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備心理學基礎知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備自我了解、獨立思考、人際協調的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備人文關懷與多元文化的視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

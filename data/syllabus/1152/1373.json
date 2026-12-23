@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "1373",
+ "name": "英語語音學",
+ "enName": "Introduction to English Phonetics",
+ "teacher": "林盈妤",
+ "className": "兒英一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 問題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This EMI (English as a Medium of Instruction) course focuses on the fundamental theories in English Phonetics. The goals are (1) to provide an introduction to the core areas of English Phonetics theories and (2) to help students advance phonetic skills in English pronunciations and teaching methods. The students will also advance their research and teaching abilities through the learning of English phonetics and acquire how phonetic theories and approaches are applied in language acquisition and education studies. Through the lectures, discussions, pronunciation exercises, read-aloud activities, library workshops, independent study, and presentations, our students will practice on phonetic skills, develop their research proposal gradually, and present their final project based on useful analytic approaches and resources in English phonetics."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1 Introduction: Course Syllabus\nWeek 2 Introductory concepts in English Phonetics\nWeek 3 Articulation and Acoustics\nWeek 4 Speech production\nWeek 5 Manners of articulation\nWeek 6 Phonology and Phonetic transcription; Group activity\nWeek 7 The consonants of English\nWeek 8 Rules for English consonant allophones\nWeek 9 Midterm review: progress presentation\nWeek 10 English vowels, transcription, and phonetic dictionaries\nWeek 11 American and British vowels\nWeek 12 Rules for English vowel allophones\nWeek 12 English words and sentences; Group activity\nWeek 13 Stress\nWeek 13 Intonation; Group discussion\nWeek 14 Target tones\nWeek 15 Performance Exercises\nWeek 16 Linguistic Phonetics; Final Project: Group activity\nWeek 17 Independent study\nWeek 18 Final Project submission"
+  },
+  {
+   "title": "實施方法",
+   "text": "Through the lectures, discussions, pronunciation exercises, group activities, workshops, independent study, and presentations, the graduate students will practice on English phonetic skills, develop their proposal gradually, and present their final project based on useful analytic approaches and resources in English phonetics."
+  },
+  {
+   "title": "評量方式",
+   "text": "Class Participation (30%): Attendance and in-class participation and discussion\nMid-term review (20%)\nFinal Project presentation (30%)\nFinal Research Paper (20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Ladefoged, Peter & Keith Johnson. 2011. A Course in Phonetics. 6th ed. International Student Edition. Boston: Wadsworth Cengage Learning.\n\nCelce-Murcia, Marianne, Donna Brinton, and Janet Goodwin. Teaching Pronunciation: A Reference for Teachers of English to Speakers of Other Languages. Cambridge: Cambridge University Press, 1996.\n\nSUGGESTED READINGS:\nLanguage Files. 12th Edition. Ohio State University Press\n\nFromkin, Victoria et al. (2010). Linguistics: An Introduction to Linguistic Theory. Blackwell Publishing.\n\nPHONETIC DICTIONARIES:\nJones, Daniel, James Hartman, Jane Setter, and Peter Roach. English Pronouncing Dictionary. 17th ed. Cambridge: Cambridge University Press, 2006.\n\nWells, John. Longman Pronunciation Dictionary.3rd ed. Harlow: Pearson ESL, 2008.\n\n(Other materials will be announced in class.)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語教材研發及課程規劃知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備教師人文素養與教育服務之熱忱",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備知識整合並運用跨域創新思維解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1208",
+ "name": "學習評量",
+ "enName": "Learning Assessment",
+ "teacher": "張郁雯",
+ "className": "教育三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "學會依教學決策選擇及發展適當的評量方式\n能實施、計分並解釋各種評量方式的結果\n學會發展有效的成績考核程序\n能運用評量結果於教學計畫、課程的發展或瞭解個別學生"
+  },
+  {
+   "title": "教材大綱",
+   "text": "評量導論\n影響課室評量的脈絡因素\n學習標準與標的\n評量的品質 （信度、效度；公平。。。）\n雙向細目表與命題\n生成式AI 人機協作實作評量\n科技與形成性評量\n非認知評量\n進展監控評量"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述\n實作\n課堂報告與討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂報告與討論30％\n實作作業40％\n期中評量30％"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "王文中等（2008）教育測驗與評量。台北：五南。\n王振世譯（2009）教育測驗與評量（九版）。 台北：雙葉\nMcmillan, J. (2017). Classroom Assessment: Principles and Practice that Enhance Student Learning and Motivation. Pearson.\nChappuis, J. (2020). Classroom Assessment for Student Learning: Doing It Right - Using It Well (3nd Edition). Pearson Education, Inc.\nPopham, W. J. (2020). Classroom Assessment: What Teachers Need to Know (9th Edition). Pearson Education, Inc."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育學專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備教育溝通與互動能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

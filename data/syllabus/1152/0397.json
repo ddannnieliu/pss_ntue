@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0397",
+ "name": "創新教學趨勢",
+ "enName": "Seminar of Innovative Instruction",
+ "teacher": "王維元,何慧瑩,吳佳娣,吳盈瑩,林柏翰,林盈妤,張育萍,張義杰,陳玟樺,陳建志,陳嘉煥,陳劍涵,劉怡華,劉遠楨,簡雅臻",
+ "className": "學習國際碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Format:\nThe course will be taught by 14 professors from various departments of NTUE. Different concepts and fields of research will be introduced.\n\nCourse Objectives:\nTo open students' perspectives on learning and instructional research conducted in Taiwan and globally.\nTo broaden students' views on various research topics related to learning and instruction\nTo strengthen the social bonds between the students and professors through in-depth discussions"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tPotential Topics (The topic might change to the most up-to-date research of the instructors)\n1\tIntroduce the course and instructors\n2\tProsody and Reading\n3\tK-12 Nanotechnology Education\n4      Global Project-based Learning\n5\tAI in Education\n6\tLeading, Learning, & Leveraging Intentional Change: The Role of Social Networks\n7\tMetaphors We Live by: How to teach and communicate with metaphors\n8\tHands-on Practice: AI agents\n9\tCooperative learning and its strategies\n10\tCompetence-based Curriculum Design\n11\tIntercultural competence\n12\tComputer-based Simulation Learning and Teaching\n13\tImages and Stereotypes of foreigners in Taiwan's Elementary School English textbooks\n14\tSocial development and health of Children\n15\tContent and Language Integrated Learning in Taiwan (CLIL)\n16\tIntegration of emerging new technologies into education.\n17\tRural Education in Taiwan's Academic Research\n18\tUse games/activities to consolidate our learning\n\n*** Course Outline: The schedule may be subject to change depending on actual progress ***"
+  },
+  {
+   "title": "實施方法",
+   "text": "The primary format of this course will be mini-lecture, in-class discussion, group/pair work, and audio-visual presentation. Homework or quizzes might be given homework depending on the instructor. Students are required to attend the lectures."
+  },
+  {
+   "title": "評量方式",
+   "text": "Homework or quizzes may be assigned depending on the instructor for the particular week.\n\nStudents are required to attend the lectures.\n\nAssessments included: 1. Weekly attendance, 2. Participation, 3. Discussion, 4. Homework, 5. Quiz, and 6. In-class Activities/worksheet.\n\nGrades: Assessment is conducted by each professor  (score from 0 to 100).  Students’ final scores will be the average score from the scores provided by the professors."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "To be announced by different instructors. Please respect the intellectual property rights and do not do illegally photocopy."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

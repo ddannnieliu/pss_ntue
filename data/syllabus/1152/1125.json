@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1125",
+ "name": "大氣科學導論",
+ "enName": "Introduction to Meteorology",
+ "teacher": "賴昭成",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG13 氣候行動, SDG4 優質教育, SDG6 潔淨水與衛生"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程主要簡介大氣科學領域的基礎內容與研究課題，並加入全球氣候變遷與永續發展之課題與實習，以期學生在課程中能對地球的大氣層與未來變化有一定程度的理解。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.\t課程介紹: 地球大氣的由來\n2.\t大氣輻射\n3.\t雲物理機制\n4.\t大氣環流\n5.\t大氣觀測\n6.\t大氣化學與空氣汙染\n7.\t氣候異常\n8.\t地球系統與全球氣候變遷\n9.     實習課程(永續議題實習)\n10.\t彈性課程(視進度安排戶外考察)\n\n第17週 檢討考卷\n第18週 自主學習: 閱讀指定書刊或影片"
+  },
+  {
+   "title": "實施方法",
+   "text": "口頭講述配合投影片, 學生將參與課堂討論，進行互動, 並在課程最後進行永續生活相關的實習活動"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中考 30%\n期末考 30%\n課堂參與(包含演講心得報告與實習課程) 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Ahrens, C. Donald (2024) Essentials of meteorology: an invitation to the atmosphere Belmont, CA: Wadsworth Pub. Co. 4th. Ed\nAhrens, C. Donald/ Henson, Robert (2023) Meteorology Today: An Introduction to Weather, Climate, and the Environment, 9th ed., Brooks/Cole Thomson Learning.\nIPCC assessment Report website: https://www.ipcc.ch/assessment-report/ar6/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備科學素養與跨領域的思維，遵守專業倫理，培養跨領域的學習能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

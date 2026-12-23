@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1305",
+ "name": "英文(二)",
+ "enName": "English Ⅱ",
+ "teacher": "陳嘉煥",
+ "className": "教育1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to help intermediate-level students practice and sharpen their English reading skills through extensive reading practices.  Students are expected to achieve the CEFR B2 level upon completing this course and all practice."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1: Orientation and collection of textbook\nWeek 2: Unit 4 How Should Companies Be Using Our Data?\nWeek 3: Unit 4 How Should Companies Be Using Our Data?\nWeek 4: Unit 4 How Should Companies be Using Our Data?\nWeek 5: Unit 5 What Makes a Place Worth Preserving?\nWeek 6: Unit 5 What Makes a Place Worth Preserving?\nWeek 7: Unit 5 What Makes a Place Worth Preserving?\nWeek 8: Mid-term Examination\nWeek 9: Unit 6 Why Do People Take Risks?\nWeek 10: Unit 6 Why Do People Take Risks?\nWeek 11: Unit 6 Why Do People Take Risks?\nWeek 12: Unit 7 How Can a Company Do Good for Others?\nWeek 13: Unit 7 How Can a Company Do Good for Others?\nWeek 14: 12: Unit 7 How Can a Company Do Good for Others?\nWeek 15: Handouts\nWeek 16: Final Examination\nWeek 17: Review of all English reading skills for intermediate-level students\nWeek 18: Submission of bonus writings"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures\nIn-Class Discussion\nWriting Assignment"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance: 10%\nFirst Quiz: 30%\nSecond Quiz: 30%\nThird Quiz: 30%\nBonus points for students who complete writing tasks in the textbook"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Ward, Colin S and Gramer, Margot F.  Q: Skills for Success, Reading and Writing. Oxford: OUP, 2025."
+  }
+ ],
+ "core": [
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "環境與自然科學領域具備1.專業精進與終身學習2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

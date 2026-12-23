@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1112",
+ "name": "科學史",
+ "enName": "History of Science",
+ "teacher": "鄭子善",
+ "className": "自二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 個案研討, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 認識國小自然領域各主題的評量內容\n2. 探究國小自然科學涉及的專業知能\n3. 培養參與者俱備自然科學領域的專業知能"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次/科學史個案/科學學習概念(SC)/科學本質觀(NOS)主題/備註\n1. 苯酮尿症探討；SC:體染色體的先天性顯性遺傳疾病；NOS:科學是發現或發明。NOS前測，SC前後測、對科學的態度(TSA)前測。\n2. 成骨不全探討；SC:體染色體的先天性隱性遺傳疾病；NOS:科學是發現或發明。SC前後測。\n3. 血友病探討；SC:性聯遺傳；NOS:科學社群的互動。SC前後測。\n4. 抑癌基因理論和致癌基因理論；SC:細胞週期；NOS:科學理論的不可共量性。SC前後測。\n5. 電影賞析:伽利略對話錄；SC:衛星、行星與恆星；NOS:不可共量性。日心說和地心說之爭辯 https://youtu.be/SyvYOK1a4YY?si=OcL26YiUSjDJ6Eid\n6. 科普書籍:伽利略的女兒；SC:何謂科學；S；NOS:典範轉移。SC前後測。\n7. 科普書籍:安妮的盒子；SC:演化論；NOC:科學理論的競爭(拉馬克的用進廢退與達爾文的適者生存)。SC前後測。\n8. E=MC2演說音檔和科學暫時性的探討；SC:相對論；NOS:愛因斯坦對科學觀與宗教觀。SC前後測。\n9. 科普書籍:法拉弟的故事；SC:法拉第定律；NOS:科學社群的互動。SC前後測。\n10.科普書籍:安培；SC:安培定律；NOS:科學家形象。SC前後測。\n11.科普書籍:拉瓦錫；SC:氧化與還原；NOS:科學社群的互動。SC前後測。\n12.科普書籍:週期表與音譜；SC:週期表；NOS:科學社群的互動。SC前後測。\n13.科普書籍::門德烈夫和填字遊戲；SC:週期表；NOS:待討論。SC前後測。\n14.電影賞析:居禮夫人--放射永恆居禮夫人和鐳的發現；SC:放射性元素；NOS:科學的性別角色。SC前後測。\n15.科普書籍:玉米田裡的先知；SC:基因；NOS:科學的性別角色。SC前後測。\n16.期末考週:繳交書面報告，教學成果探討；後測:科學本質觀(NOS)、對科學的態度(TSA)後測。\n17.彈性週:尋找科學史例與設計教學\n18.彈性週:分享科學史例"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t共同筆記：報告者將其負責報告單元內容，整理成可供大家分享的筆記。\n2.\t教師講述。\n3.     課堂發表與報告：每位報告者，針對指定的科學史例進行教學設計與個案分享，投影片內容請控制在10-15頁內。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 週測成績。（50﹪）\n2. 個人報告內容。（35﹪）\n3. 課堂出缺席、現場參與和討論。（15﹪）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 安野光雅著，張柏翔譯 (2011) : 地動說。上誼文化，臺北。\n2.  Amiel, J. (2007). Creation. Lionsgate, NY, USA.\n3.  Atkins, R. W. (2001). The Periodic Kingdom: A Journey into the Land of the Chemical elements (Science Master Series). Basic Books, NY, USA.\n4.  Keynes, R. (2001). Annie’s Box: Charles Darwin, His Daughter and Human Evolution. Fourth Estate Ltd, NY, USA.\n5.  Sobel, D. (2001). Galileo Daughter: A History Memoir of Science, Faith and Love. Penguin Books, NY, USA.\n6. 小學至大學相關自然課程教科書\n7. 歷年教甄教檢考題、歷屆自然專業知能考題"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備科學素養與跨領域的思維，遵守專業倫理，培養跨領域的學習能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

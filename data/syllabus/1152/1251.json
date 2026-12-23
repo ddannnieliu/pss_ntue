@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "1251",
+ "name": "財務管理",
+ "enName": "Financial Management",
+ "teacher": "陳秋蓉",
+ "className": "教經二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 社會參與課程, 個案研討, 自主學習, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG10 減少不平等, SDG11 永續城市與社區, SDG12 負責任的消費與生產, SDG16 和平正義與有力的制度, SDG3 良好健康和福祉, SDG4 優質教育, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives:\nThis course is to provide students with a general understanding and learning on the fundamental concepts and techniques of financial management.  The role of financial management and the international financial marketplace, including financial markets, financial institutions, and financial instruments (financial assets) will be introduced.  In addition, the fundamental concepts and techniques of financial management, such as analysis of financial statements, time value of money, risk and return, and determinants of valuation will be comprised in this course.  After introducing the fundamentals of finance, this course will further instruct students in how to apply these principles to dealing with corporate finance management, and consequently, topics such as capital investment management (capital budgeting), capital structure, dividend policy, short-term assets and financing management (working capital management) will be introduced.  Finally, this course will instruct students in employing software EXCEL to analyze real-data."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Course Topics:\nPart 1:  Introduction.\n1.  The Role and Objective of Financial Management. （Ch.1）\n2.  The International Financial Marketplace. （Ch.2）\n3.  Evaluation of Financial Performance. （Ch.3,4）\n\nPart 2:  Determinants of Valuation.\n4.  The Time Value of Money. （Ch.5）\n5.  Analysis of Risk and Return. （Ch.8）\n6.  Fixed-Income Securities: Characteristics and Valuation. （Ch.9）\n7.  Common Stock Characteristics, Valuation & Issuance. （Ch.10）\n\nPart 3:  The Capital Investment Decision.\n8.  Cost of Capital  （Ch.11）\n9.  Capital Budgeting and Cash Flow Analysis. （Ch.12~13）\n\nPart 4:  The Capital Structure and Dividend Policy.\n10.  Capital Structure. （Ch.15）\n11.  Dividend Policy. （Ch.16）\n\nPart 5:  Working Capital Management.\n12.\t Working Capital Policy and Short-Term Financing. （Ch.17）\n\nPart 6:  Please look back on this semester and warmly plan for a wonderful summer vocation and the next semester! (2027/6/9&16)"
+  },
+  {
+   "title": "實施方法",
+   "text": "Course Method：\nLecture note delivery, case study, discussion and paper presentation."
+  },
+  {
+   "title": "評量方式",
+   "text": "Course Evaluation:\nClass Participation                 20%\nHomework                               35%\nTerm Paper                              45%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Required Textbook:\nEugene F. Brigham and Joel F. Houston. Essentials of Financial Management. 4th edition, Cengage Learning 2018.  (華泰代理)\n\nOther Reference:\n謝劍平，財務管理─新觀念與本土化，智勝文化出版，第8版，2023年9月。\n\n參考網站 Web Information\n\n台灣證券交易所公開資訊觀測站  http://mops.twse.com.tw/mops/web/index\n\n奇摩理財網  http://tw.money.yahoo.com/\n\n經濟日報 https://money.udn.com/money/index\n\n工商時報 https://ctee.com.tw/\n\n鉅亨網  http://www.cnyes.com/\n\n天下雜誌  http://www.cw.com.tw/\n\n遠見雜誌 https://www.gvm.com.tw/\n\n央視財經網 https://finance.cctv.com/\n\n金融時報 Financial Time  http://www.ft.com/home/uk\n\nFT中文網  http://big5.ftchinese.com/\n\n經濟學人The Economist http://www.economist.com/\n\n英國廣播公司 British Broadcasting Corporation  http://www.bbc.co.uk/\n\nBBC 中文網  http://www.bbc.co.uk/zhongwen/trad/\n\nYouTube  Programs：\n\n      CCTV財經\n\n      Euronews (in english)\n\n      FRANCE 24 English\n\n     DW NEWS\n\nOther Requirement：\n\nPease register your e-mail in “Moodle teaching platform of NTUE”to make sure that you will be able to receive all information about this course.\n\n請選修此課程之同學務必於Moodle teaching platform of NTUE平臺登錄每日聯繫之電郵信箱，以利接收老師之課程公告！"
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育與管理領域的專門知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "溝通協調與團隊合作的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育創新與實踐的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "社會關懷與終身學習的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1127",
+ "name": "儀器分析",
+ "enName": "Principles of Instrumental Analysis",
+ "teacher": "李昆展",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.熟悉化學研究使用的方法與技術。\n2.化學儀器的操作能有基本的了解。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "01 Introduction of Principle of Instrumental Analysis\n02 Electromagnetic radiation and Optical Spectroscopy\n03 UV-Visible\n04 Atomic Spectroscopy and Emission Spectroscopy\n05 IR and Raman Spectroscopy\n06 Molecular Fluorescence, Phosphorescence, and Chemiluminescence\n07 Nuclear Magnetic Resonance Spectroscopy\n08 X-Ray Spectroscopy\n09 Mass Spectrometry\n10 An Introduction to Electroanalytical\n11 Potentiometric Methods; Coulometric Methods\n12 Voltammetry; Thermal Methods\n13 An Introduction to Chromatographic Separations\n14 Gas Chromatography\n15 High-Performance Liquid Chromatography"
+  },
+  {
+   "title": "實施方法",
+   "text": "主要以講述式方式進行，並讓學生進行課堂練習。\n讓學生實際練習儀器的操作。\n\n*第17週 彈性教學－自主學習統整\n  請同學總整各章節的儀器分析課程相關概念。\n*第18週 彈性教學－自主學習統整\n  請同學依據本學期實驗課程統整本學期的實驗成效及困難點學習方式。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.實驗及報告：70%\n2.期末考試：20%\n3.出席情況及上課表現：10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Douglas A. Skoog, F. James Holler and Stanley R. Crouch.  Principles of Instrumental Analysis; 7th ed."
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養創造思考、變通與轉化能力，能對科學資料進行分析、歸納與研判，並提升問題解決能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

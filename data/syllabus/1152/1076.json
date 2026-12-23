@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1076",
+ "name": "運動生物力學",
+ "enName": "Biomechanic of Sports",
+ "teacher": "翁梓林",
+ "className": "體二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1\t明瞭運動生物力學的基礎知識。\n1.1\t瞭解運動生物力學的內涵與價值。\n1.2\t瞭解影響運動表現的運動生物力學參數。\n1.3\t上肢與下肢之生物力學分析。\n2\t懂得將運動生物力學的理論知識實際應用於實際運動生活中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1\t啟迪大門\n2\t運動生物力學之基礎\n3\t肌動學之神經肌肉系統\n4\t動力鍊之介紹\n5\t上肢關節之生物力學\n6\t下肢關節之生物力學\n7\t各關節之生物力學\n8\t軀幹之生物力學\n9\tThe Force-Motion Relation~描述運動\n10\tThe Force-Motion Relation~力量\n11\tThe Force-Motion Relation~肌肉骨骼系統力量\n12\t運動生物力學在健身運動訓練應用"
+  },
+  {
+   "title": "實施方法",
+   "text": "討論,分組操作,分組報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1紙筆考試：75%\n2筆記：10%\n3出缺席情況與上課參與討論情況：15%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1\t黃紹仁、陳帝佑、涂瑞洪、彭賢德、卓世鏞、洪得明、陳重佑、林威秀和吳鴻文(譯) (2014)。運動生物力學理論與應用(第二版)。臺北市：華格那。\n2\tEnoka, R, M. (2001). Neuromechanics of human movement (third edition). Human Kinetics.\n3\t授課教師載於本校智慧大師網路教學平台上的授課講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動專業學習",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動觀摩與參與",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動跨域學習",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

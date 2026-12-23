@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "0170",
+ "name": "演算法",
+ "enName": "Algorithm",
+ "teacher": "陳鈺方",
+ "className": "資二甲",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "培養學生運用數學方法評估演算法效率，以及針對不同問題設計適當演算法的能力。課程內容涵蓋演算法複雜度分析、分治法、貪婪法、動態規劃、搜尋與剪枝策略、攤銷分析，以及計算複雜度與 NP-Complete 問題等主題。透過經典演算法及應用案例的探討，使學生建立演算法設計的系統性思維，並具備分析與解決計算問題的能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "**Course Outline**\n\n1. Fundamentals of Algorithm Design and Analysis\n2. Mathematical Foundations for Algorithm Analysis\n3. Asymptotic Notation and Complexity Analysis\n4. Algorithmic Design Paradigms\n   - Divide-and-Conquer Algorithms\n   - Greedy Algorithms\n   - Dynamic Programming\n   - Tree-Based Search and Backtracking\n   - Pruning Techniques and Search Optimization\n5. Advanced Topics in Algorithm Analysis\n   - Amortized Complexity Analysis\n   - Approximation Algorithms\n6. Computational Complexity and NP-Completeness\n\n週別\t當 週 授 課 內 容\n1\t        Introduction to Algorithm Design and Analysis\n2\t        Algorithm Analysis Methods\n3\t        Growth of Functions\n4\t        Divide-and-Conquer\n5\t        Divide-and-Conquer\n6\t        Analysis of Sorts\n7\t        Greedy Method\n8\t        Greedy Method\n9\t        期中考\n10\t        Dynamic Programming\n11\t        Tree Search Strategies\n12\t        Tree Search Strategies\n13\t        Prune and Search\n14\t        Amortized Analysis\n15\t        NP-Completeness\n16\t        期末考\n17\t        彈性教學\n18\t        彈性教學\n依實際上課進度，調整上課內容"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中考試 35%\n期末考試 35%\n平時成績（含作業與程式）30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Introduction to Algorithms by Cormen, Leiserson, Rivest, and Stein, 4th Edition,2022,MIT Press,(selected chapters)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

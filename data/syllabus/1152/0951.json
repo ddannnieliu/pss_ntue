@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0951",
+ "name": "生理心理學",
+ "enName": "Physiological Psychology",
+ "teacher": "李則儀",
+ "className": "心諮一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "傳統生理心理學較著重神經細胞、神經傳導物質、感覺系統及行為的生理基礎；神經心理學則更著重腦部結構、認知功能、腦部損傷與臨床表現之間的關係。課堂結束後，希望學生有基礎生理心理學的相關知識與能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Module 1：神經科學基礎(第 1–4 週)\n神經細胞、神經傳導、腦部解剖與研究方法\nModule 2：感覺、知覺與行為(第 5–7 週)\n外界訊息如何進入大腦，以及大腦如何產生行動\nModule 3：高階認知功能(第 9–12 週)\n學習、記憶、注意力、執行功能、語言與社會認知\nModule 4：情緒與生理調節(第 13–14 週)\n情緒、動機、壓力、睡眠與身心調節\nModule 5：臨床神經心理學與整合(第 15 週)\n神經心理衡鑑、疾病與認知功能、臨床案例整合\n---\n02/18_Week_01_生理心理學與神經心理學導論 Introduction to Physiological Psychology and Neuropsycholog心智與大腦的關係、心腦問題、功能定位與分散式處理、神經心理學發展、腦與行為的關係\n02/25_Week_02_神經細胞與神經傳導 Neurons and Neural Communication神經元、神經膠細胞、靜止膜電位、動作電位、突觸傳遞、興奮與抑制、神經傳導物質、精神藥物作用原理\n03/04_Week_03_神經系統的組織與腦部解剖 Neuroanatomy and Organization of the Nervous System中樞及周邊神經系統、自律神經系統、大腦皮質、皮質下結構、腦幹、小腦、白質連結與腦部網絡\n03/11_Week_04_神經科學與神經心理學研究方法 Research Methods in Neuroscience and Neuropsychology腦損傷研究、神經心理測驗、CT、MRI、fMRI、PET、EEG、ERP、TMS，以及研究結果的解釋與限制\n03/18_Week_05_感覺與知覺（一）：視覺系統 Sensation and Perception I: Vision感覺轉導、視覺傳導路徑、初級視覺皮質、背側與腹側路徑、視覺失認症、臉孔辨識障礙\n03/25_Week_06_感覺與知覺（二）：其他感覺與多感官整合 Sensation and Perception II: Multisensory Processing聽覺、體感覺、痛覺、嗅覺、味覺、內感受覺、多感官整合、身體知覺\n04/01_Week_07_動作控制與行為產生 Motor Control and Action運動皮質、基底核、小腦、動作計畫與執行、動作學習、帕金森氏症、失用症\n04/08_Week_08_繳交期中作業：腦部結構與功能之整合分析\n04/15_Week_09_學習、記憶與神經可塑性 Learning, Memory and Neuroplasticity長期增益作用（LTP）、海馬迴、陳述性與非陳述性記憶、記憶鞏固、失憶症、神經可塑性\n04/22_Week_10_注意力與意識 Attention and Consciousness選擇性注意力、持續性注意力、注意力網絡、喚醒程度、意識與覺察、半側空間忽略、ADHD\n04/29_Week_11_執行功能與決策 Executive Function and Decision-Making前額葉皮質、工作記憶、抑制控制、認知彈性、計畫能力、獎賞決策、額葉功能障礙\n05/06_Week_12_語言與社會認知 Language and Social Cognition大腦半球側化、語言處理網絡、失語症、臉孔與情緒辨識、心智理論、同理心、社會訊息處理\n05/13_Week_13_情緒、動機與獎賞 Emotion, Motivation and Reward杏仁核、前額葉、情緒調節網絡、多巴胺與獎賞系統、強化學習、成癮、憂鬱與焦慮的神經機制\n05/20_Week_14_睡眠、壓力與生理恆定 Sleep, Stress and Homeostasis下視丘、內分泌系統、HPA axis、自律神經、晝夜節律、睡眠階段、壓力對認知與情緒的影響\n05/27_Week_15_臨床神經心理學與腦部疾病 Clinical Neuropsychology and Brain Disorders神經心理衡鑑、腦傷、中風、失智症、精神疾病之認知功能、神經功能復原及臨床案例整合\n06/03_Week_16_繳交期末作業：神經心理學個案分析報告\n06/10_Week_17_回饋與反思Feedback and Reflection\n06/17_Week_18_整合與總結Final integration"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.課堂講解\n2.筆試(期中考及期末考)"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率20%\n期中考40%\n期末考40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教師自編講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備心理學基礎知識",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

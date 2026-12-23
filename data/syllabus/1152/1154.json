@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1154",
+ "name": "運動行銷學研究",
+ "enName": "Studies in Sports Marketing",
+ "teacher": "楊啓文",
+ "className": "夜體碩專一、二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t瞭解運動行銷學基本觀念、理論及策略\n2.\t透過行銷理論的運用，學習擬定行銷企畫案"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次 日期\t教   學   與   作   業   進   度\t備註(地點)\n１\t\t課程介紹\n２\t\t資料收集方法與運動產業簡介\n３\t\t運動行銷的內涵\n４\t\t運動行銷組合 (Product, Price)\n５\t\t運動行銷組合 (Place, Promotion)\n６\t\t情況分析、SWOT分析、波特五力分析\n７\t\t運動行銷組合個案報告(一)\n８\t\t運動行銷組合個案報告(二)\n９\t\t產業觀摩\n１０\t\t消費者行為分析、市場區隔、目標市場定位\n１１\t\t行銷目標(Goals and Objectives)與行銷策略\n１２\t\t整合行銷傳播專題報告\n１３\t\t品牌策略專題報告\n１４\t\t贊助專題報告\n１５\t\t產業觀摩\n16\t\t運動行銷計劃口頭報告(1)\n１７\t\t運動行銷計劃口頭報告(2)\n１８\t\t觀念總整理與釐清"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t專題(客座)演講與討論\n2.\t視聽教學\n3.\t產業觀摩\n4.\t實務演練"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t課堂參與(20%)\n2.\t運動行銷組合個案報告(20%)\n3.\t運動行銷專題報告(20%)\n4.\t運動行銷計劃口頭報告(40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "黃金柱 (2002) 。體育運動策略性行銷。臺北縣：師大書苑。\n張逸民 (譯) (2010) 。行銷學 (第九版)。臺北市：華泰文化。(Armstrong, G., & Kotler, P., 2009 )\n駱少康 (譯) (2012) 。行銷管理學 (第十四版)。臺北市：東華書局。(Keller, K., 2012)\n蘇維彬 (2007) 。運動產業概論。臺北縣：揚智文化。\n楊啟文 (2016)。運動行銷管理。載於陳鴻雁 (主編)，現代運動管理學 (頁6-1-6-28)。臺中市：華格那。\nHoward, D. R., & Crompton, J. L. (2004). Financing sport (2nd ed.). Morgantown, WV: Fitness Information Technology.\nIrwin, R. L., Sutton, W. A., & McCarthy, L. M. (2008). Sport promotion and sales management (2nd ed.). Champaign, IL: Human Kinetics.\nMullin, B. J., Hardy, S., & Sutton, W. A. (2007). Sport marketing (3rd ed.). Champaign, IL: Human Kinetics.\nStorlar, D. K. (2005). Developing successful sport marketing plans (2nd ed.). Morgantown, WV: Fitness Information Technology."
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動學術專業精進",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動專業實踐",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

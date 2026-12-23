@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0172",
+ "name": "作業系統",
+ "enName": "Operating System",
+ "teacher": "陳永昇",
+ "className": "資三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "The course is designed to help students understand the concepts and knowledge related to the operation of operating systems. An operating system is software used to manage the resources of an entire computer system. It acts as the \"housekeeper\" of the computer, enabling the system's resources to perform at their best while providing an environment for program execution to meet various user needs.  The main functions of an operating system include process management, memory management, storage management, I/O management, protection, and security. Additionally, the course will include practical learning, such as operating a Linux system and understanding simple examples of socket programming. This will help students gain hands-on knowledge of how an operating system manages a computer system and facilitates inter-process communication over a network."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Topics：\n1.Introduction\n2.Operating-System Structures\n3.Processes\n4.Threads\n5.CPU Scheduling\n6.Process Synchronization\n7.Deadlocks\n8.Main Memory\n9.Virtual Memory\n10. Midterm Exam\n11.File-System\n12.Mass-Storage Systems\n13.I/O Systems\n14.Protection and security\n15.LAB 1. Linux commands\n16.LAB 2. Shell programming\n17.LAB 3. Socket Programming\n18. Final Exam"
+  },
+  {
+   "title": "實施方法",
+   "text": "Classroom Explanation and Hands-On Practice (Bilingual Teaching, English and Chinese)"
+  },
+  {
+   "title": "評量方式",
+   "text": "Midterm Exam (30%)\nFinal Exam (30%)\nRegular Assignments, Class Participation, and Lab Practice (40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Abraham Silberschatz, Peter Raer Galvin, Greg Gagne, Operating System Concepts, 10/e\n2. 鳥哥的Linux私房菜，https://linux.vbird.org/\n3. Linux 指令大全：工程師活用命令列技巧的常備工具書 (The Linux Command Line, 2nd Edition: A Complete Introduction, William Shotts 著), 邱世華 譯,博碩文化\n4. TCP Socket Programming 學習筆記, http://zake7749.github.io/2015/03/17/SocketProgramming/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

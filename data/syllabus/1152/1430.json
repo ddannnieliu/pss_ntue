@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "1430",
+ "name": "初階韓文(二)",
+ "enName": "Elementary Korean (II)",
+ "teacher": "吳忠信",
+ "className": "全校大二到大四通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG4 優質教育, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.學習韓語發音五項規則.\n2.韓語基本句型SOV.\n3.基本助詞與語尾.\n4.韓語基本會話.\n.\n1.Learn the five rules of Korean pronunciation.\n2.Basic Korean sentence patterns SOV.\n3.Basic particles and endings.\n4.Basic conversation in Korean."
+  },
+  {
+   "title": "教材大綱",
+   "text": "(1)注意事項:\n先學習韓語基本音節組合的發音之後, 慢慢學習韓語格助詞與語尾的功能。韓語是膠著語並非如漢語(獨立語)，所以必須先了解韓語系統本身的話階等級，再學習將基本句子中的要素排列組合。\n.\n(1) Notes:\nAfter learning the pronunciation of basic Korean syllable combinations, you will gradually learn the functions of Korean case particles and endings. Korean is an Agglutinative language, not an Independent language like Chinese, so you must first understand the speech levels of the Korean system itself, and then learn to arrange and combine the elements in basic sentences.\n.\n(2)教材內容\n<1>音韻規則\n<2>韓語單字構造\n<3>語尾\n<4>助詞類\n.\n(2)Textbook content\n<1>Phonetic rules\n<2>Korean character structure\n<3>Endings\n<4>Particle\n.\n第一周: 複習韓語終聲規則\n第二周: 複習韓語音韻規則\n第三周: 第一課: 語幹、語尾、語根\n第四周: 第二課: 格式體\n第五周: 第三課: 是蘋果嗎?\n第六周: 第四課: 這個是蘋果?\n第七周: 第五課: 這個是什麼?\n第八周: 期中考\n第九周: 第六課: 上徹先生去嗎?\n第十周: 第七課: 天氣冷嗎?\n第十一周: 第八課: 吃甚麼?\n第十二周: 第九課:上徹先生吃什麼?\n第十三周: 第十課:我們是學生\n第十四周: 第十一課: 上徹先生去嗎?\n第十五周: 自我介紹\n第十六周: 期末考\n第十七周: 總複習\n第十八周: 總複習\n.\nWeek 1: Review Korean final tone rules\nWeek 2: Review Korean phonetic rules\nWeek 3: Lesson 1: Stem, ending and root\nWeek 4: Lesson 2: Format\nWeek 5: Lesson 3: Is it an Apple?\nWeek 6: Lesson 4: Is this an apple?\nWeek 7: Lesson 5: What is this?\nWeek 8: Midterm exam\nWeek 9: Lesson 6: Is Mr.Shàng chè going?\nWeek 10: Lesson 7: Is it cold?\nWeek 11: Lesson 8: What to eat?\nWeek 12: Lesson 9: What does Mr.Shàng chè eat?\nWeek 13: Lesson 10: We are students\nWeek 14: Lesson 11: Is Mr.Shàng chè going?\nWeek 15: Introduce yourself\nWeek 16: Final exam\nWeek 17: General Review\nWeek 18: General Review"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.先講解韓語音節之間的五種發音規則\n2.認識韓語單字本身的系統來源與其意義\n3.學習最基本的韓語終結語尾\n4.學習韓語助詞的語法功能\n5.將單字、助詞、語尾，按照與順排列，學習基本韓語句型。\n.\n1. First explain the five pronunciation rules between Korean syllables\n2. Understand the systematic origin and meaning of Korean words themselves\n3. Learn the most basic Korean endings\n4. Learn the grammatical functions of Korean particles\n5. Arrange the words, particles, and endings in alphabetical order to learn basic Korean sentence patterns."
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席率20%  (缺課/1次 扣10%)\n2.課堂參與率10% (每學期至少參與一次練習)\n3.期中考30% (口頭考試，若補考時，最高80%分)\n4.期末考40% (紙筆考試，若補考時，最高80%分)\n.\n1. Attendance rate 20% (10% deduction for absence/1 time)\n2. Class participation rate 10% (participate in at least one exercise per semester)\n3. Midterm exam 30% (Oral exam, if you take a make-up exam, the maximum score is 80%)\n4. Final exam 40% (paper-based exam, if you take a make-up exam, the maximum score is 80%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.自製教材\n2.市面書籍\n(1)書名:我的韓語第一步\n(2)作者:吳忠信\n(3)出版社:瑞蘭國際出版社"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

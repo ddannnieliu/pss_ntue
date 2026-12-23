@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1390",
+ "name": "口語訓練",
+ "enName": "English Oral Training",
+ "teacher": "簡雅臻",
+ "className": "兒英三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Title: Oral Training Through Collaborative Online International Learning (COIL) Project: Education Systems and Cultural Representations\n\nLearning Outcomes:\nBy participating in this project, students in mixed international groups will:\nCompare and discuss how aspects of education systems are dealt with in different cultures and systems.\nReflect on cultural representations of teaching and learning.\nReflect on their development of intercultural competences.\n\nProject Outcomes:\nCompletion of a lesson analysis task and a comparison task.\nPresentation and discussion of newly gained insights with peers.\nIndividual reflection on cultural representations in education systems and intercultural competencies."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Project Schedule:\n\nSession 1: Introduction and Kick-Off\n\nObjectives:\n\nIntroduction to the project goals and structure.\n\nFormation of mixed international groups.\n\nActivities:\n\nParticipate in the Zoom kick-off session.\n\nExplore and familiarize yourself with the Discord workspace.\n\nGroup introductions and initial discussions.\n\nDeliverables:\n\nJoin Discord and post a self-introduction in the designated channel.\n\nSchedule group meetings for the week.\n\nSession 2: Understanding Education Systems\n\nObjectives:\n\nGain an overview of different education systems.\n\nIdentify initial points of comparison.\n\nActivities:\n\nShare brief summaries of local education systems on Discord.\n\nDiscuss key differences and similarities with group members.\n\nDeliverables:\n\nSubmit a summary of your education system in the shared document.\n\nSession 3: Lesson Analysis Task\n\nObjectives:\n\nAnalyze a lesson from your local education system.\n\nCompare it with the examples provided by other group members.\n\nActivities:\n\nDiscuss key features of lessons from different education systems in Discord.\n\nIdentify similarities, differences, and cultural influences.\n\nDeliverables:\n\nSubmit a brief analysis of one lesson.\n\nPost comparative insights in the group discussion thread on Discord.\n\nSession 4: Exploring Cultural Representations\n\nObjectives:\n\nReflect on cultural assumptions in teaching and learning.\n\nExplore how culture shapes educational practices.\n\nActivities:\n\nEngage in group discussions on Discord about cultural representations.\n\nShare examples of cultural influences on education in your country.\n\nDeliverables:\n\nPost reflections on cultural representations in the group thread.\n\nSession 5: Comparison Task\n\nObjectives:\n\nCollaborate to create a comparison of education systems.\n\nPrepare for group presentations.\n\nActivities:\n\nDraft a group document summarizing findings.\n\nReview and revise the comparison collaboratively.\n\nDeliverables:\n\nSubmit a draft of the comparison document.\n\nSession 6: Presentation Preparation\n\nObjectives:\n\nFinalize group presentations.\n\nPractice delivery with group members.\n\nActivities:\n\nUse Zoom or Discord to rehearse presentations.\n\nProvide peer feedback on content and delivery.\n\nDeliverables:\n\nSubmit the final presentation slides.\n\nSession 7: Presentation and Discussion\n\nObjectives:\n\nShare and discuss newly gained insights.\n\nProvide constructive feedback to peers.\n\nActivities:\n\nDeliver group presentations during the Zoom session.\n\nParticipate in a facilitated discussion on cultural representations.\n\nDeliverables:\n\nFinalize and present the comparison task.\n\nSession 8: Individual Reflection\n\nObjectives:\n\nReflect on personal development of intercultural competencies.\n\nProvide feedback on the project experience.\n\nActivities:\n\nWrite an individual reflection on the project outcomes and learning process.\n\nShare reflections on Discord if comfortable.\n\nDeliverables:\n\nSubmit a 500-word individual reflection.\n\nNotes:\n\nAll deliverables should be submitted via Discord unless specified otherwise.\n\nParticipation in the Zoom sessions is mandatory; recordings will be provided for review.\n\nRespect cultural differences and foster an inclusive, collaborative environment throughout the project."
+  },
+  {
+   "title": "實施方法",
+   "text": "Tools\nDiscord for documentation (and, if wished, for individual group meetings): https://discord.com/channels/1121367076972544132/1121372982498050058\nZoom for Kick-off session, presentation sessions and, if wished, for individual group meetings):"
+  },
+  {
+   "title": "評量方式",
+   "text": "Assessment and Grading:\nLesson Analysis Task: 20%\nComparison Task: 25%\nGroup Presentation: 25%\nIndividual Reflection: 10%\n\nParticipation in Discussions and Meetings: 20%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

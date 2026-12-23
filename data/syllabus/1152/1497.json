@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1497",
+ "name": "科學導論",
+ "enName": "Introductary Science",
+ "teacher": "張自立,黃璧祈",
+ "className": "全校大二到大四通識課程環境與自然科學領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "期望透過雙語解說，使學生認識自然科學 (包括物理、化學、生物及地科)，理解重要概念並能學會探索自然科學，瞭解其與人類生活的密切性。熟悉各自然科學主題中所常見使用的概念與原理。幫助學生對自然科學課程上的認識。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "協同教學（1-9週或10-18週）\n1.\t第10 週  了解科學本質和科學發展歷程\n2.\t第11 週   熟悉科學重要概念與科學方法技能\n3.\t第12 週   提升對科學世界的興趣與關注\n4.     第13 週   探索自然科學與環境生態，瞭解其與人類生活的密切性\n5.     第14 週   生物與物理面向的探討\n6.     第15 週   環境與地球科學概念的探討\n7.     第16--18 週   期末分組報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "每週課堂：教師講授、個人任務\n各領域測驗：個人紙筆測驗、演示"
+  },
+  {
+   "title": "評量方式",
+   "text": "生物 \t50%\t期中報告（第1-8週）\n物理\t50%\t期末報告（第9-16週）\n每週上課均隨堂點名，★請勿使用教務系統上傳請假單"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tPlummer, C. C., Carlson, D. H., & McGeary, D. (2013). Physical geology. 14th ed. Mcgraw-Hill.\n2.\tSkinner, B., & Murck, B. (2011). The blue planet. 3rd ed. Wiley.\n3.\tOwen, C., Pirie, D. & Draper, G. (2011). Earth lab. 3rd ed. Brooks/Cole.\n4.\t王季蘭譯(2015)：觀念地球科學，一至四冊，初版8刷，天下文化。\n5.\tHalliday and Resnick's Principles of Physics, 11/e Global Edition (ISBN: 9781119454014)\n6.\tBiology: A Global Approach 12/E Campbell 9781292341637\n7.\t魏明通: 普通化學，五南\n8.\tZumdahl, Decoste (2017) Chemical Principles (8th edition).  Cengage Learning.\n9.\t自編教材。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "環境與自然科學領域具備1.專業精進與終身學習2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

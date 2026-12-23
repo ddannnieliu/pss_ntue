@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0380",
+ "name": "研究方法與論文寫作",
+ "enName": "Research Methods and Thesis Writing",
+ "teacher": "Thanavi Chotpradit",
+ "className": "策展全英碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is designed to equip students with essential research skills for writing a thesis. Emphasis will be placed on both research methodologies and the writing process, supporting students in developing well-structured, evidence-based arguments for their theses. Throughout the course, students will be encouraged to engage with the writing process through feedback, peer review, and self-reflection. The course includes a study trip to further enrich students’ understanding of research methods such as ethnographic research and fieldwork."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1: Introduction to the Course\nOverview of the syllabus and expectations. Introduction to research, thesis writing, and the thesis structure (Introduction, Literature Review, Methodology, Argument Development, Conclusion).  Students share their experiences and challenges with academic writing and research. Discuss the specific difficulties of writing and navigating the research process for the first time.\n\nAssignment: Students select a research topic of interest and prepare a brief outline (250-300 words) explaining why they chose it and its relevance to curatorial and critical studies. Submit before Week 3. (No score).\n\nWeek 2: Research & Curatorial Project\nThe role of research in curatorial project. Students who are currently working on the curatorial projects as graduation thesis will share their work-in-progress.\n\nWeek 3: Research Foundations & Topic Selection\nUnderstanding research in curatorial and critical studies. Identifying and refining research topics. Turning research ideas into research questions.\n\nGroup Discussion: Students present their selected topics from Week 1 and receive feedback from peers and the instructor to refine their topics.\n\nWeek 4: Research Methods I: Literature Review, Citations, Footnotes, Referencing and Ethical Issues\nConducting literature review: purpose, scope, and structure. Searching for and evaluating academic sources (books, articles, archives). Proper citation styles (e.g., Chicago, MLA, APA). Footnotes, bibliography, and creating citation consistency. Addressing ethics in research, rights and responsibility.\n\nWorkshop: Develop a preliminary list of sources for their topics.\n\nWeek 5: Research Methods II: Methodology\nIntroduction to different research methodologies such as archival research, ethnographic research and fieldwork. How to select the appropriate methodology for your research question.\n\nWeek 6: Writing a Strong Argument\nDeveloping a clear, coherent argument. The role of critical thinking in shaping the thesis. How to support arguments with evidence and examples.\n\nActivity: Break down an academic article into its argument structure.\n\nWeek 7: Mid-Term Examination\n\nWeek 8: Structure of the Thesis: Introduction & Literature Review\nWriting the introduction: framing the research question and objectives. Crafting the literature review: how to summarize and critique existing research.\n\nAssignment: Combine Week 3-6 to make a draft of introduction and literature review for their own research. Submit 2 days before Week 9.\n\nWeek 9: Writing Methodology\nCrafting the methodology section (previously discussed on Week 5): how to explain your research approach.\n\nAssignment: Add methodology section to the draft from Week 8. Submit 2 days before Week 10. (Score: 20)\n\nWeek 10: Consultation Week\nOne-on-one consultations on the drafts with the instructor. Discuss individual research progress and writing challenges. Personalized feedback on drafts (Introduction, Literature Review, Methodology).\n\nWeek 11: Argument Development\nExpanding the central argument and developing key sections. How to maintain a coherent structure throughout the thesis.\n\nGroup discussion: Students share drafts from Week 10 and receive peer feedback.\n\nWeek 12: Writing the Conclusion & Finalizing the Argument\nHow to write a strong conclusion. Ensuring all arguments are fully developed and supported.\nDrafting the conclusion in the context of the entire thesis.\n\nWeek 13: Research Proposal Draft Workshop\nHow to approach revision based on peer and instructor feedback. Students will bring in a full draft (or substantial portion) of their thesis for peer review.\n\nGroup Discussion: Focus on clarity, argument structure, and the overall thesis flow.\n\nWeek 14: Revising the Research Proposal\nStrategies for revising and improving drafts. Common mistakes in thesis writing and how to avoid them. Peer-to-peer review of revisions and advice on final edits.\n\nWeek 15: Study Trip\n\nWeek 16: Final Presentation (Score: 40) and Submission (Score: 40)\nStudents present their research findings and writing process.\nFinal submission: Students submit their completed thesis proposals (3,000-4,000 words). The final submission will be one week after the final presentation."
+  },
+  {
+   "title": "實施方法",
+   "text": "Assessment:\n•\tParticipation and Discussions: 20%\n•\tFinal Presentation: 40%\n•\tFinal Submission: 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Reading List\nCottrell, S. (2019). The Study Skills Handbook. Palgrave.\nKara, H. (2020). Creative Research Methods: A Practical Guide (2nd Edition). Sage.\nDiana Ridley (2012) The Literature Review: A Step-by-Step Guide for Students. Sage.\n\nLiteratures related to each student’s research interests."
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能發展當代藝術與策展的思想與理論",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具備當代藝術思潮及藝術評論的深入知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具策展及博物館專業發展與實踐之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能進行當代藝術及博物館學的學術研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能正確以專業語文理解及表達，進行作品或展覽分析、問題發掘及研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具創造思考、反省思辨與創新轉化的專業態度與能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

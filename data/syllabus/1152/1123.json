@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1123",
+ "name": "遺傳學",
+ "enName": "Genetics",
+ "teacher": "梅惠卿",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "闡述孟德爾遺傳學、多重因子影遺傳現象、基因連鎖及圖譜的原理，並介紹分子遺傳學中染色體結構及數量變異造成的影響，期使學生了解生物遺傳過程、遺傳物質作用及表現方式，進而體認遺傳學與日常生活、農業、醫藥等各領域應用上的相關性。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Overview of Genetics\n2. Mendelian Inheritance\n3. Chromosome Transmission During Cell Division and Sexual Reproduction\n4. Extensions of Mendelian Inheritance\n5. Non-Mendelian Inheritance\n6. Genetic Linkage and Mapping in Eukaryotes\n7. Genetic Transfer and Mapping in Bacteria and Bacteriophages\n8. Variation in Chromosome Structure and Number\n9. Molecular Structure of DNA and RNA\n10. Chromosome Organization and Molecular Structure\n11. Experiment: chromosome extraction\n12. Experiment:   PCR\n13. 期末統整、檢討課程"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授\n實驗操作"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.Attendance and attitude 10%\n2.quiz 10 %\n3. Assignments 10 %\n3.Mid-term examination 35%\n4.Final-term examination 35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Robert J. Brooker, Genetics, analysis and principles 6th ed. 2018\n2. William S. Klug et al., Essentials of Genetics, 9th ed. 2017"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

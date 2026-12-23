@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1107",
+ "name": "物理數學(二)",
+ "enName": "Physical Mathematics(II)",
+ "teacher": "鄭宏文",
+ "className": "自二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "物理數學基本概念的理解與應用"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.\t線性代數導論：coordinate transformations\n2.\t線性代數導論：determinates and matrices\n3.\t線性代數導論：orthogonal matrices\n4.\t線性代數導論：eigenvalues and eigenewuations\n5.\t線性代數導論：Hermitian matrices and unitary matrices\n6.\t線性代數導論：applications of matrices in physics\n7.\t向量分析導論：scalar, vector, tenso\n8.\t向量分析導論：differentiation of vectors\n9.\t向量分析導論：gradient, divergence, curl\n10.\t向量分析導論：Integraations of vectors\n11.\t向量分析導論：Gauss theorem, Stoke’s theorem, Green’s theorem\n12.\t向量分析導論：curvilinear coordinates"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述教學、習題講解"
+  },
+  {
+   "title": "評量方式",
+   "text": "成績計算：期中考、期末考、隨堂作業、小考、出席率、回家作業"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "自編講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "培養創造思考、變通與轉化能力，能對科學資料進行分析、歸納與研判，並提升問題解決能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

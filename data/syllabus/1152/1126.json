@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "1126",
+ "name": "物理專題研究",
+ "enName": "Topic in Physics",
+ "teacher": "黃棋煌",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 媒體識讀或資訊判讀, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG12 負責任的消費與生產, SDG4 優質教育, SDG7 可負擔的潔淨能源, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程以「做中學」的論文寫作工作坊形式進行，帶領大學部學生由讀懂一篇物理／材料領域 SCI 期刊論文開始，逐步建立文獻檢索、閱讀、圖表製作、綜整寫作與投稿的完整能力，學期末每位學生完成一篇可投稿之 Review Paper 初稿。具體學習目標如下：\n1.\t認識 SCI 期刊論文的類型（Research Article、Communication／Letter、Review）與 IMRaD 架構，理解各章節的寫作用意與作者想傳達的訊息。\n2.\t能使用 Web of Science、Scopus、Google Scholar 等資料庫與 Zotero 文獻管理軟體，系統性檢索、篩選並管理文獻。\n3.\t能以結構化方法閱讀期刊論文，萃取研究問題、方法、關鍵數據與結論，並建立文獻比較矩陣。\n4.\t認識材料分析常用儀器（XRD、SEM／EDS、TEM、XPS、AFM、Raman、UV-Vis 等）的原理、用途與貴儀中心預約流程，能判讀與正確標示顯微影像。\n5.\t能依期刊規範，以 Excel、Origin 或 AI 工具製作圖表，包含多分圖 (a)(b)(c) 編碼、三線表格式、圖說與表題撰寫，並了解圖片版權與重製授權。\n6.\t能選定具可行性的 Review 主題，理解「製程－結構－性質－性能」的實驗設計邏輯，並規劃 Review Paper 章節與小標題。\n7.\t能適當且合乎學術倫理地運用 AI 工具（如 SciSpace、ChatGPT、Claude）輔助文獻整理與英文編修，並清楚揭露 AI 使用情形。\n8.\t能依主題選擇合適的投稿期刊，撰寫 Cover Letter，了解投稿系統、審稿流程與回覆審查意見的方法。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次\t單元主題\t教學內容\t課堂實作（繳交檔案）\nW1\t課程導論：認識 SCI 期刊\t課程目標與評量說明；SCI／SCIE、JCR、Impact Factor、期刊分區（Q1–Q4）；論文類型（Research Article、Communication、Review、Perspective）；物理材料期刊的典型架構（Title、Abstract、Introduction、Experimental、Results and Discussion、Conclusion、References）；分配 3–4 人互審小組。\t實作 1：論文架構拆解圖。拿一篇指定的材料物理論文，標出各章節與每段的功能。\n\nW2\t期刊搜尋與文獻管理\tWeb of Science、Scopus、Google Scholar、ScienceDirect 與校內圖書館電子資源；關鍵字與布林邏輯（AND／OR／NOT、引號、萬用字元）；依被引次數、年份、文章類型篩選；Zotero 安裝、匯入、分類與引用格式；AI 檢索工具簡介（SciSpace、Connected Papers、ResearchRabbit）。\t實作 2：檢索紀錄表＋Zotero 文獻庫。以自己感興趣的關鍵字檢索並匯入至少 30 篇文獻。\n\nW3\t如何閱讀期刊論文\t三遍閱讀法（Keshav）；先讀 Title、Abstract、Figures、Conclusion 再讀全文；辨識研究問題、創新點、關鍵數據與限制；專業英文字彙與句型累積。\t實作 3：論文閱讀筆記單（一頁）。完成 2 篇論文的結構化摘要。\n\nW4\t章節書寫要點（一）：Title、Abstract、Introduction\tTitle 的關鍵字設計；Abstract 五句結構（背景、問題、方法、結果、意義）；Introduction 的漏斗式結構與 CARS 模型（建立領域、指出缺口、提出本研究）；作者在每一段想說服讀者什麼。\t實作 4：Abstract 拆句標註與仿寫。將一篇 Abstract 拆成 5 個功能句並以自己的話重寫。\n\nW5\t章節書寫要點（二）：Experimental、Results and Discussion、Conclusion、References\tExperimental 的可重複性原則（材料來源、參數、儀器型號）；Results and Discussion 的「主張－證據－推論」寫法；Conclusion 與 Abstract 的差異；致謝、資料可得性聲明與參考文獻格式（ACS、APS、Elsevier 數字制）。\t實作 5：Results and Discussion 段落解剖。在一段討論中標出主張、證據（對應哪張圖）與推論。\n\nW6\t研究主題選擇與實驗設計\t好的 Review 主題：範圍夠窄、近 5 年有足量研究（約 50–150 篇）、尚無近期同主題 Review；用 Scopus「Analyze results」看研究趨勢；材料科學四面體「製程－結構－性質－性能」；自變因、應變因、控制變因與對照組；從文獻推回實驗設計。\t實作 6：選題提案單。主題、3 個關鍵字組合、近 5 年文獻量、既有 Review 清單、預期章節。\n\nW7\t材料分析儀器與影像來源\tXRD、SEM／EDS、TEM／HRTEM／SAED、XPS、AFM、Raman、UV-Vis、PL 的原理與「回答什麼問題」；樣品準備（導電鍍膜、TEM 試片）；貴儀中心預約流程、委託單填寫、收費與時程。\t實作 7：儀器－問題對照表＋模擬委託單。為自己主題的代表性材料選擇需要的分析並說明理由。\n\nW8\t影像判讀與實作（取代期中考）\tSEM／TEM 影像的必要元素（比例尺、加速電壓、倍率、標註箭頭）；以 ImageJ／Fiji 量測粒徑與晶格間距並統計；（若可安排）參訪校內或鄰近貴儀中心。\t實作 8：影像量測報告。量測一張 SEM 與一張 HRTEM 影像，做粒徑分布直方圖並寫圖說。\n\nW9\t期刊圖的製作：Origin、Excel、AI\t期刊圖規範：字型（Arial／Helvetica）、字級、線寬、解析度 300–600 dpi、TIFF／PDF 向量格式、色盲友善配色；Origin 繪製 XRD、I–V、光譜疊圖與雙 Y 軸；多分圖組合與 (a)(b)(c) 編碼；AI（ChatGPT 資料分析、Python）輔助繪圖與核對；Review 中使用他人圖片的版權與 RightsLink 授權、CC BY 標註寫法。\t實作 9：組合圖 Figure 1(a)–(d)。以教師提供的原始數據完成四分圖與完整圖說。\n\nW10\t期刊表格的製作\t三線表格式；表題在表上、圖說在圖下；單位、有效位數、上標註腳；Review 常見的「材料－製程－性能－文獻」比較表；以 Excel 整理後轉入 Word；AI 從論文萃取數據的方法與逐筆核對。\t實作 10：文獻性能比較表。至少整理 15 篇文獻的關鍵參數成三線表。\n\nW11\tReview Paper 架構與章節規劃\tReview 類型（Narrative、Systematic、Mini-review、Perspective）；標準章節：Abstract、Introduction、基本原理或機制、依材料／製程／應用分類的主體章節、Challenges and Perspectives、Conclusions；小標題的三層編號；篇幅建議（見下方補充教材）。\t實作 11：詳細大綱。三層標題大綱＋各小節對應文獻編號（期中里程碑，至少 40 篇已讀文獻）。\n\nW12\t文獻綜整寫作\t「綜整」與「摘要」的差別；以文獻矩陣找出共識、矛盾與缺口；段落主題句；改寫與引用、避免抄襲（Turnitin 相似度）；學術英文常用句型。\t實作 12：撰寫一個主體小節（800–1,000 字），含至少 1 張圖或表。\n\nW13\tIntroduction、Perspectives、Conclusion 與 Abstract\tReview 的 Introduction 要說明「為什麼現在需要這篇 Review」；Challenges and Perspectives 是作者觀點的核心；Conclusion 與 Abstract 最後寫；Graphical Abstract 與 Highlights。\t實作 13：Introduction 初稿＋Graphical Abstract 草圖。\n\nW14\tAI 工具輔助編修初稿\tSciSpace（Chat with PDF、Literature Review、Paraphraser）、ChatGPT／Claude、Grammarly、DeepL 的適用時機；提示詞設計；AI 幻覺與假引用的查核；期刊 AI 使用政策（AI 不可列為作者、須於文中揭露）。\t實作 14：AI 編修前後對照＋AI 使用紀錄表（工具、提示詞、採納與否、人工核對結果）。\n\nW15\t選擇投稿期刊、投稿流程與同儕審查\t依 Scope、近年刊登 Review、IF／分區、APC、審稿時間選刊；Elsevier Journal Finder、Springer Nature Journal Suggester、Wiley Journal Finder；掠奪性期刊辨識（Think. Check. Submit.）；Cover Letter、Highlights、Suggested Reviewers；Editorial Manager、ScholarOne、MDPI SuSy 投稿系統；第 2 節進行小組互審。\t實作 15：候選期刊評估表（3 本）＋Cover Letter＋同儕審查意見表。\n\nW16\t期末成果：Review Paper 初稿繳交\t繳交完整初稿；每人 5 分鐘成果簡報（主題、架構、一張關鍵圖、主要觀點）；教師與同儕即時回饋。\t期末初稿（含圖表、參考文獻、AI 使用聲明）＋簡報檔。\n\nW17\t彈性週（非同步）：回覆審查意見與修稿\t線上閱讀教師批改意見；學習 Response to Reviewers 的逐點回覆格式；依意見修訂初稿。\tResponse Letter＋修訂稿（自主學習，加分或補交機會）。\n\nW18\t彈性週（非同步）：投稿準備包與學習反思\t依目標期刊 Guide for Authors 調整格式；整理投稿所需全部檔案；撰寫學期學習反思。\t投稿準備包（稿件、圖檔、Cover Letter、Highlights）＋學習反思。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t講授與範文示範：每週第 1 節以投影片及真實 SCI 論文範例講解，教師現場示範檢索、閱讀標註、Origin 繪圖與 AI 工具操作。\n2.\t課堂實作工作坊：每週第 2 節於電腦教室完成當週實作，教師與助教巡堂個別指導，當堂上傳實作檔案至數位學習平台。\n3.\t鷹架式寫作任務：15 份實作依序累積為 Review Paper 的各個零件（文獻庫、比較表、圖、大綱、章節），降低一次寫完整篇論文的負擔。\n4.\t小組同儕互審：3–4 人一組，第 6、11、15 週交換選題、大綱與初稿，以評分表互相給予修改建議。\n5.\t個別諮詢：第 6、11 週為選題與大綱檢核點，教師與每位學生進行 5 分鐘面談確認方向。\n6.\t儀器參訪或線上導覽：視情況安排校內實驗室或貴儀中心參訪，或以中心官方影片進行線上導覽。\n7.\t彈性週非同步學習：第 17、18 週透過數位學習平台繳交修訂稿、Response Letter 與學習反思。"
+  },
+  {
+   "title": "評量方式",
+   "text": "評量項目\t比例\t說明\n課堂實作檔案\t60%\t實作 1–15，取最佳 12 份計分，每份 5%；須於當週課後 3 天內上傳，逾期扣分\n期末 Review Paper 初稿\t30%\t第 16 週繳交，依下方評分規準評分\n期末成果簡報與同儕互審\t10%\t第 16 週 5 分鐘簡報（5%），第 15 週同儕審查意見表品質（5%）\n\n期末初稿評分規準（30 分）\n面向\t配分\t評分重點\n架構完整\t6\t具 Abstract、Introduction、主體章節、Challenges and Perspectives、Conclusions，標題層次清楚\n文獻綜整深度\t8\t能比較、歸納不同研究，而非逐篇摘要；文獻 60 篇以上且近 5 年為主\n圖表品質\t6\t符合期刊規範，分圖編碼、圖說與表題完整，引用圖片標示出處\n學術寫作與引用\t6\t英文清楚、引用格式一致、相似度比對合格、附 AI 使用聲明\n觀點與展望\t4\t能提出有根據的挑戰與未來研究方向\n第 17、18 週繳交修訂稿與投稿準備包者，可依修訂品質調整期末初稿分數（最多加 5 分）。教師得視學生實際學習狀況，彈性調整各項比例。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "參考資料\n1.\t參考書籍\no\tBarbara Gastel & Robert A. Day, How to Write and Publish a Scientific Paper, Cambridge University Press.\no\tJoshua Schimel, Writing Science: How to Write Papers That Get Cited and Proposals That Get Funded, Oxford University Press, 2012.\no\tJohn M. Swales & Christine B. Feak, Academic Writing for Graduate Students, 3rd ed., University of Michigan Press, 2012.\n2.\t期刊文章\no\tS. Keshav, “How to Read a Paper,” ACM SIGCOMM Computer Communication Review, 37(3), 2007.\no\tM. Pautasso, “Ten Simple Rules for Writing a Literature Review,” PLoS Computational Biology, 9(7), e1003149, 2013.\no\tN. P. Rougier, M. Droettboom & P. E. Bourne, “Ten Simple Rules for Better Figures,” PLoS Computational Biology, 10(9), e1003833, 2014.\n3.\t網路資源\no\tElsevier Researcher Academy（論文寫作與投稿線上課程）\no\tWeb of Science、Scopus、Google Scholar；Zotero 文獻管理軟體\no\tElsevier Journal Finder、Springer Nature Journal Suggester、Wiley Journal Finder\no\tThink. Check. Submit.（掠奪性期刊辨識）\no\tSciSpace、Connected Papers、ResearchRabbit、ImageJ／Fiji、OriginLab 教學資源\no\t國科會補助之貴重儀器中心網站（如臺大、清大、成大貴儀中心）"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備與國際接軌之語文能力並藉由各種國際交流機會，拓展國際觀視野。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養創造思考、變通與轉化能力，能對科學資料進行分析、歸納與研判，並提升問題解決能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備科學素養與跨領域的思維，遵守專業倫理，培養跨領域的學習能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

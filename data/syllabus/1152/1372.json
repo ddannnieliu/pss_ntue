@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1372",
+ "name": "西洋文學概論：中世紀至文藝復興時期",
+ "enName": "Introduction to Western Literature: From the Middle Ages to the Renaissance",
+ "teacher": "陳嘉煥",
+ "className": "兒英一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "The goals of this course include: 1. helping students to be familiar with masterpieces of western literature accomplished between the Middle Ages and the Renaissance; 2. helping students to build up a solid knowledge of western literature against their historical backgrounds; 3. initiating students to build up their capability of appreciating the beauty of English languages via reading English texts of great minds.  As students read works on different social issues of the past, they are encouraged to apply their modern and multiple perspectives to analyze and discuss those issues in their oral presentations and then come up with their knowledge and understanding after they share their thoughts with the lecturer and their classmates in oral presentations."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Date      Work\nWeek 1    Orientation\nWeek 2    Literary History: Middle Ages to Renaissance\nWeek 3    The New Testament\nWeek 4    The New Testament\nWeek 5    Anonymous: Everyman\nWeek 6    Anonymous: Everyman\nWeek 7    Anonymous: Everyman\nWeek 8    Anonymous: Everyman\nWeek 9    Mid-term Examination\nWeek 10   Christopher Marlowe: “The Passionate Shepherd to His Love”; Sir Walter Raleigh: “The\n               Nymph’s Reply to the Shepherd”\nWeek 11    Shakespeare: Shall I Compare Thee to a Summar's Day\nWeek 12   John Donne: \"No Man Is an Island\", “The Relic”, “The Flea”\nWeek 13   Milton: Paradise Lost\nWeek 14   Milton: Paradise Lost\nWeek 15   Milton: Paradise Lost\nWeek 16   Final Examination\nWeek 17   Film Watching\nWeek 18   Review of Independent Study"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures, Oral Presentations and Class Discussions"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance and Class Discussions: 10 %\nOral Presentation: 20%\nMid-term Exam: 35%\nFinal Exam: 35 %\nStudents who miss classes for more than three times without acceptable excuses or reasons may not get any point at the end of the course."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Raffel, Burton trans. Beowulf.  New York: Penguin, 2016."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備教師人文素養與教育服務之熱忱",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

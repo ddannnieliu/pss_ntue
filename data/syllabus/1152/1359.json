@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1359",
+ "name": "創新設計",
+ "enName": "Innovative Design",
+ "teacher": "陳淳迪",
+ "className": "藝設碩二（產設組）",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "提升學生設計實務能力\n促進對於未來設計的想像"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.課程介紹\n2.創新設計案例\n3作業一討論\n4.作業一討論\n5.作業一發展\n6.作業一發展\n7.作業一構想發表\n8. 作業二資料討論\n9.作業二構想發表\n10.作業二構想發表\n11.作業二 期中發表\n12.作業二具體化討論\n13.作業二具體化討論\n14.作業一期末發表\n15.期末發表\n16.作業繳交\n17.補救教學活動\n18.補救教學活動"
+  },
+  {
+   "title": "實施方法",
+   "text": "講堂\n設計討論\n專題發展\n發表"
+  },
+  {
+   "title": "評量方式",
+   "text": "作業一 50%\n作業二 50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "設計思考改造世界 Change by Design: How design thinking transforms organizations and inspires innovation\nTim Brown 譯者： 吳莉君, 陳依亭"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備產品創新設計之研究與實踐能力，並具產品設計之問題解決與研究組織能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1283",
+ "name": "生成式AI應用系統與工程",
+ "enName": "Generative AI Application Systems and Engineering",
+ "teacher": "TAICA聯盟教師",
+ "className": "TAICA(限校內學生修習)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "修課學生預期能達成:\n● 理解生成式 AI 應用系統的整體架構,包括前端、後端、LLM 層、Agent 工作流與資料流。\n● 熟悉SDLC在生成式AI專案中的實務流程,能撰寫系統需求與高階架構設計。\n●能運用 Web架構、AWS平台、資料庫與向量檢索技術,可建構具RAG能力的應用系統。\n● 了解並整合 MLOps/LLMOps toolchain,包括 CI/CD、模型部署、評估與觀測。\n● 掌握 Agent workflow、MCP、ADK 與 agent-to-agent 等概念,並透過 callbacks 實作安全與審計邏輯。\n● 理解 token 經濟學、多輪對話設計與幻覺減少策略,並融入系統設計中。\n● 能設計與實作基本的 LLM 資安防護,包括 prompt injection 防禦與 response auditing。\n● 完成一項可展示的生成式 AI 應用系統期末專題。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 2/24 課程介紹、修課要求與評分方式:\n● 生成式AI應用系統典型架構:前端、後端、LLM 層、Agent workflow、資料流、系統觀測機制等介紹。\nHW 1:前端 streaming Chat/建議介面React/Next.js +SSE/WebSocket,實作 LLM 互動介面\n2. 3/3 SDLC、需求分析與系統架構設計概念:\n● SDLC 在生成式 AI 專案中的應用。\n● 撰寫 System Requirement、Use Case\n● Microservice、高階架構圖規劃、服務邊界與模組切分\n3. 3/10前端 Web 技術與生成式介面設計:\n● Next.js / React / Tailwind\n● gen-AI UI patterns\n● SSE/WebSocket streaming\nHW 2:Streaming LLM Chat UI 實作\n4. 3/17後端架構、微服務設計與 LLM Proxy Gateway:\n● API Server:FastAPI / Node.js\n● REST / WebSocket / SSE 實作\n● Microservice 架構核心\n● GenAI 微服務拆分\n● LLM Gateway核心微服務:Routing、Token Logging\n5. 3/24 事件驅動資料流架構:\n● ETL / background tasks\n● Airflow DAG、Task、Scheduler\n● Kafka → Airflow → Iceberg 的典型資料處理流程\n● Iceberg Data Lake\n● Microservice 與 Background Worker 整合\nHW 3:Kafka ETL Pipeline 實作\n6. 3/31 CI/CD、MLOps、LLMOps:\n● GitHub Actions/GitLab CI\n● Docker化、環境建置\n● MLflow/promptfoo\n● 模型行為監控、Regression Test\n● Microservice deployment pipeline\n7. 4/7 (成大校慶活動日)-停課一次\n8. 4/14 AWS 開發與部署、AWS Kiro介紹:\n● AWS EC2 / ECS / Lambda\n● IAM、S3、RDS\n● Kiro 架構\n● 成本估算與auto scaling\n● CDN/Cache\n9. 4/21資料庫系統與向量資料庫:\n● Embedding、HNSW、Retrieval\n● RAG pipeline:chunking、index、rerank\n● Retrieval microservice\nHW 4:RAG\n10. 4/28 模型微調、Local LLM、行為檢測:\n● Fine-tuning\n● vLLM、Ollama 本地部署\n● promptfoo / eval harness 進行模型行為檢測\n● Model Service as Microservice\n11. 5/5 分散式 AI Infra 與工作流程:\n● Ray tasks、actors\n● Ray Serve + scaling\n● 多檔案、多任務平行LLM pipeline\n● Ray Worker microservice\nHW 5:Ray-based 生成式工作流實作\n12. 5/12 Agent Workflow、MCP、ADK、Agent-to-Agent 協作:\n● Agent 架構:Planner、Tool、Critic\n● MCP:工具抽象層與資源管理\n● ADK / Vertex AI Agent Builder\n● agent-to-agent workflow\n13. 5/19 ADK Callbacks與Sanitize/Policy Check/Audit Middleware:\n● ADK Agent生命周期與callback流程\n● 使用ADK callbacks做安全防護與審計\nHW 6: LLM Security Layer\n14. 5/26 Other LLM Security、Jailbreak、與Response Auditing:\n● Prompt Injection\n● Jailbreak 防禦\n● ADK-based Policy Engine\n● API key 保護與最小權限原則\n15. 6/2 Observability:\n● LLM UX/error recovery\n● 延遲優化、Queue\n● logs / metrics / distributed tracing\n● token 成本/效能指標\n● Online A/B testing\n16. 6/9 (端午節放假)\n17. 6/16 Project Demo\n18 .6/23 (Optional) Supplementary Materials"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程概述\n本課程以「生成式 AI 應用系統」開發為核心,帶領學生從需求分析、系統設計,到實作與部署,完成一個生成式 AI Web服務。\n內容涵蓋軟體工程SDLC、前後端技術、資料流程與工作流、開源CI/CD與MLOps/LLMOps工具、AWS 雲端環境、分散式 AI Infra、LLM 微調與 local LLM 評測、Agent 工作流與\nMCP/ADK/agent-to-agent架構、LiteLLM/OpenRouter 等模型代理工具,以及 token 經濟學、Prompt 優化、多輪對話設計、幻覺減少與 LLM 資安議題。\n學生將透過至少六次程式作業與期末專題,實作一個具完整工程思維的生成式AI應用系統。\n對學生修課的課程要求\n● 具備基本程式設計能力。\n● 具備基本Web 技術(HTML/CSS/JS)與GitHub使用經驗。\n● 對雲端服務有初步認識者佳(不為必要條件)。"
+  },
+  {
+   "title": "評量方式",
+   "text": "● HW 1-6:10% each HW\n● Final Project:40%\n○ Ranking based on 系統架構圖(含微服務拆分、Agent workflow)、服務流程圖與 API 設計、Demo Presentation and Slides、GitHub Source and Technical Report\n\n【停修申請】TAICA課程統一於學期第10週至第11週（4 / 19 至 4/29）辦理期中停修申請(NTU COOL線上申請)；本校受理停修課程時，亦須辦理紙本停修申請(5/10-5/21)。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "● 講義、程式碼示例、AWS 教材\n● MCP、LLMOps、Ray 等官方文件"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

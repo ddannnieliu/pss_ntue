@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1130",
+ "name": "生物海洋學概論",
+ "enName": "Fundamental Biological Oceanography",
+ "teacher": "賴昭成",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG13 氣候行動, SDG14 水下生命, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程將作為研究生之入門或大學部之進階課程。介紹海洋生態系統中，各種生物、化學、與物理等機制之交互作用，重點將放在海洋學上。其目的是為了讓學生能對生物海洋科學有廣泛的認知，並作為其研究的基礎知識。課程內容包含海洋中各種尺度之下生物學的效應，物理與化學機制，以及生地化循環模式，從生物個體的活動 (如：代謝作用) 到生態系統動態過程 (如：時間序列研究，衛星遙測)的介紹。\n強烈建議：須有基礎海洋學或生態學等先備知識再選修"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.\t課程介紹: 生物海洋學與背景\n2.\t初級生產力與浮游植物\n3.\t浮游動物\n4.\t底棲生物\n5.\t微生物環與微生物生態學\n6.\t海洋食物網\n7.\t能量傳遞與物質循環\n8.\t漁業海洋學\n9.\t海岸生態系統\n10.\t河口生態系統\n11.\t大洋生態系統\n12.\t生物海洋與全球環境變遷\n13.\t彈性課程(視進度安排野外考察)\n\n第17週 檢討考卷\n第18週 校外考察或自主學習"
+  },
+  {
+   "title": "實施方法",
+   "text": "口頭講述配合投影片, 學生將參與課堂討論，並進行小組的期末報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "期中考 25%\n期末考 25%\n課堂報告與期末書面報告 40%\n校外參訪心得報告10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Paul R. Pinet. (2019) Invitation to Oceanography 8ed . 598 pp. Jones & Bartlett Learning.\nCarol Lalli, Timothy Parsons. (1997) Biological Oceanography: An Introduction. Elsevier 320 pp.\nCharles B. Miller, Patricia A. Wheeler (2012) Biological Oceanography. John Wiley & Sons. 512 pp."
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備科學素養與跨領域的思維，遵守專業倫理，培養跨領域的學習能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

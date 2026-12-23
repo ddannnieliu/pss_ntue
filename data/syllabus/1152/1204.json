@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1204",
+ "name": "教育史哲畢業專題(二)",
+ "enName": "Graduation Project on Educational History/Philosophy II",
+ "teacher": "陳慧蓉",
+ "className": "教育三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在協助同學聚焦地找到自己畢業專題的研究方向，在一個學期的共學歷程中同學彼此提供建議，在助人中成長，並由任課老師給予論文撰寫上的建議。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 課程說明\n2. 說明研究目的, 問題, 與文獻分析之進展與修訂情形\n3. 說明研究工具之構想與參考文獻\n4. 說明研究對象之構思和研究目的與問題之關聯性\n5. 研究倫理之內涵與重要性\n6.  說明工具專家效度進行情形\n7. 說明研究對象聯絡情形以及修訂情形\n8. 小組報告與回饋(一)\n9. 進行資料收集 (施測與訪談)\n10. 資料分析之初步結果\n11. 資料之三角檢證情形\n12. 小組討論與回饋(二)\n13. 資料分析之重要結果與文獻回應\n14. 研究結論與建議\n15. 小組討論與回饋(三)\n16. 上台報告\n17. 全班畢業專題發表準備\n18. 全班畢業專題正式發表與校外專家評論人給予建議"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 提供研究歷程應注意事項，同學以群組方式討論論文並相互回饋\n2. 期末發表全論文(word)\n3. 研究計畫報告（每人上台報告）"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時成績(出缺席、參與討論情形、每次報告) 45%、期末報告55%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tAPA 格式第七版。American Psychological Association. (2020). Publication manual of the American Psychological Association (7th ed.). Washington, DC: Author.\n2.\t楊孟麗、謝水南譯（2021）。教育研究法：研究設計與實務(第三版)。台北市：心理。（原著：Fraenkel, J. R., Wallen, N. E., & Hyun, H. H.(2018). How to design and evaluate research in education. McGraw-Hill Education）\n3.\t胡龍騰、黃瑋瑩、潘中道譯（2014）。研究方法：步驟化學習指南。台北市：學富。(原著：Kumar, R. (2000). Research methodology: A step-by-step guide for beginners. Sage)\n4.\t周春塘(2023)。撰寫論文的第一本書。台北市:五南。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育學專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與批判思考解決教育問題能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備教育溝通與互動能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

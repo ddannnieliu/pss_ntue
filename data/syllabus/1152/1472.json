@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1472",
+ "name": "人工智慧基礎程式設計",
+ "enName": "Basic Programming for Artificial Intelligence",
+ "teacher": "劉遠楨",
+ "className": "全校大二到大四通識課程數位科技與傳播領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "了解進階的人工智慧，為將來應用奠定基礎"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.人工智慧概論\n2.Python語言簡介\n3.4.KNN演算法實作\n5.Decision Tree演算法實作\n6.Vibe Coding於日常生活的應用\n7.AI Agent於日常生活的應用"
+  },
+  {
+   "title": "實施方法",
+   "text": "上課、討論、實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課參與度 20%\n期中考試 40%\n專題製作 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教師自製教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

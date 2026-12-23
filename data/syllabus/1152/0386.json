@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0386",
+ "name": "展覽史",
+ "enName": "Exhibition Histories",
+ "teacher": "呂佩怡",
+ "className": "策展全英碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "The course \"Exhibition Histories\" aims to reread the landmark exhibitions in the past and to learn the lesson for the future exhibition-making both in theory and practice."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week-1.  introduction\nWeek-2.  How to understand \"Exhibition Histories\"?\nWeek-3.  Art Becoming Public\nWeek-4.  World Art/ Global Art\nWeek-5.  Visit Asia Art Archive Taipei Office\nweek-6.  Documenta and its archive\nWeek-7.  Making Art Global\nWeek-8.  Mid-term week\nWeek-9.  Artist-to-Artist: Independent Art Festivals in Chiang Mai 1992–98\nweek-10.  Making Space: Independent Artist Initiatives in Taiwan since 1988\nWeek-11.  Guest Talk\nWeek-12.  How to Pin Down Smoke: ruangrupa since 2000.\nWeek-13.  Cultural Anthropophagy: The 24th Bienal de São Paulo 1998\nWeek-14  Japan Study Trip-Tokyo and Yokoyama\nWeek-15  Presentation\nWeek-16  Final paper submission"
+  },
+  {
+   "title": "實施方法",
+   "text": "lecture\nVisit"
+  },
+  {
+   "title": "評量方式",
+   "text": "Participation  40%\nmid-term paper  30%\nfinal paper with the presentation  30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Afterall's Exhibition Histories Series.\nhttps://www.afterall.org/books/exhibition.histories/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能發展當代藝術與策展的思想與理論",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具備當代藝術思潮及藝術評論的深入知識",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

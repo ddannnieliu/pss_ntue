@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1087",
+ "name": "籃球(二)",
+ "enName": "Basketball Ⅱ",
+ "teacher": "翁梓林",
+ "className": "體一男",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "人際互動, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知\n\n能說出籃球技能策略之應用\n\n二、技能\n\n能正確執行籃球技能之策略\n\n三、情意\n培養對籃球運動樂趣，並主動積極練習"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、運球(上籃)~非慣用手\n\n二、運球、傳接球與投籃綜合練習\n\n三、三種脅迫預備動作策略應用\n\n四、低位中鋒(Low Post)之策略應用\n\n五、空手移位(Move Without the ball)策略應用\n\n六、單擋掩護(Setting Screen)策略之應用\n\n七、擋切策略(Pick and Roll)之應用\n\n八、運球迂迴策略(Dribble Weave)之應用\n\n九、快攻(Fast Break)策略應用\n\n十、團隊進攻(Team Offense)策略之應用\n\n十一、團隊防守(Team Defense)策略之應用。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.示範講解：說明籃球技能策略之應用\n\n2.討論：分組討論。\n\n3.觀賞影帶"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席狀況\n\n2期中考試\n\n3.期末考試"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Wissel，H.(1994). Basketball: Steps to success.Champion，IL: Human Kinetics.\n\n2.Krause，J. V. (1991). Basketball skill & drills. Leisure press：Champaign，lllinois.\n\n3.Summitt，P. H. & Jennings，D. (1991) . Basketball. Wm.C. Brown.\n\n4.Mikes，J. (1987). Basketball fundamentals. Leisure press：Champaign，lllinois."
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動專業學習",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動觀摩與參與",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動專業實踐",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

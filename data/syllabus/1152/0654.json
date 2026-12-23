@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0654",
+ "name": "西方藝術史(二)",
+ "enName": "History of Western ArtⅡ",
+ "teacher": "倪明萃",
+ "className": "藝設二甲-藝術組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "西方藝術史(二)的課程將探討中世紀晚期到19世紀西方藝術及建築的發展與歷史脈絡。課程中將討論藝術作品與派別的歷史背景，同時分析作品風格及其反映的時代與文化意義。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第１週\t仿羅馬式藝術\n第２週\t哥德時期藝術\n第３週\t義大利哥德晚期藝術\n第４週\t十五世紀北歐與西班牙藝術\n第５週\t十五世紀義大利藝術: 文藝復興早期\n第６週\t十六世紀義大利藝術: 文藝復興盛期\n第７週\t十六世紀義大利藝術:矯飾主義\n第８週\t十六世紀北歐與西班牙藝術\n第９週\t期中考\n第１０週\t巴洛克藝術\n第１１週\t十八世紀藝術: 晚期巴洛克\n第１２週\t十八世紀藝術:洛可可藝術\n第１３週\t十九世紀藝術: 浪漫主義\n第１４週\t十九世紀藝術:寫實主義\n第１５週\t十九世紀藝術:對寫實主義繪畫的反動\n第１６週\t 十九世紀晚期:雕塑藝術\n第１７週\t十九世紀晚期:建築\n第１８週\t期末考"
+  },
+  {
+   "title": "實施方法",
+   "text": "授課、討論、參觀展覽"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、出席與參與討論：15%\n二、期中考：40%\n三、期末考：45%\n四、extra credit (在每個主題上課結束之後一個星期內繳交2-4頁與該主題相關的小報告，每個報告的分數最高為5分，extra credit最高為20分)。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Paul Johnson 著，黃中憲等譯，《新．藝術的故事》，木馬文化，2006。(圖書館四樓教授指定參考書區，索書號:  909/1325)\n\nHugh Honour & John Fleming著，吳介禎 譯，《世界藝術史》，台北: 木馬文化，2001。( 909.1 /6024)\n\nGeorge Zarnecki著，陳平譯，《西方中世紀藝術史 : 建築.雕刻.繪畫.神聖的藝術》，杭州市: 中國美術學院出版社，2006。(909.403 5244 2006)\n\n Gerard Legrand著 ， 董強 譯，《西洋視覺藝術史 : 浪漫主義藝術》，閣林國際，2012。(909.407 4443)\n\nPierre  Cabanne 著， 董強 譯，《西洋視覺藝術史 : 古典主義與巴洛克藝術》， 閣林國際，2012。(909.405 2157)\n\nNicole Tuffellic著 ，董強 譯，《西洋視覺藝術史 : 19世紀藝術》，閣林國際，2012。(909.407 8852)\n\nGerard Legrand 著， 董強 譯，《西洋視覺藝術史 : 文藝復興藝術》，閣林國際，2012。(909.4039 4443)\n\nGardner, Helen. Gardner’s art through the ages: a concise global history. Wadsworth Cengage Learning, 2009. (709 G227 2009)\n\nStokstad, Marilyn. Art History. Prentice Hall, 2008. (709 /S874 2008)\n\nHartt, Frederick & David G. Wilkins. History of Italian Renaissance art : painting, sculpture, architecture.  Upper Saddle River, N.J. : Pearson Prentice Hall, 2007. (709.4509024 H335 2007)\n\nNash, Susie. Northern Renaissance art.  NY: Oxford University Press, 2008.(709.024 N253 2008)\n\nFacos, Michelle. An introduction to nineteenth century art. NY:Routledge Press, 2011. (704.9425 P462 2006)\n\n*Google Arts and Culture: http://www.googleartproject.com/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備藝術教育、藝術史論、策展基礎知識、作品分析能力，以及應用專業知識、解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

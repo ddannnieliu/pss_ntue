@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1469",
+ "name": "人工智慧基礎程式設計",
+ "enName": "Basic Programming for Artificial Intelligence",
+ "teacher": "郭嘉雯",
+ "className": "全校大二到大四通識課程數位科技與傳播領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程將介紹人工智慧原理與應用於日常生活相關之實務\n1.了解人工智慧的原理並能應用於日常生活\n2.能建立正確的人工智慧知識並妥善應用於日常生活中\n\nThis course aims to provide an understanding of the principles of artificial intelligence (AI) and their practical applications in daily life.\n1.Understand the principles of artificial intelligence and apply them to daily life.\n2.Develop proper understanding of artificial intelligence and use it in your daily life."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.課程簡介\n2.安裝環境與Python簡介\n3.Python套件與應用\n4.Python基本語法\n5.Python條件式\n6.Python 迴圈\n7.Python 副程式\n8.Python 模組\n9.期中考\n10.人工智慧原理\n11.人工智慧與倫理\n12.人工智慧與智慧財產權\n13.生成式人工智慧原理與應用\n14.ChatGPT、Gemini簡介\n15.Vibe Coding、AI Agent\n16.生成式人工智慧在程式設計應用\n17.生成式人工智慧於日常生活的應用\n18.期末考\n\n1.Course Description\n2.Introduction to the Installation Environment and Python\n3.Python Kits and Applications\n4.Basic Python Syntax\n5.Python Conditional\n6. Python Loops\n7. Python Subroutine\n8. Python Module\n9. Midterm Exam\n10. Principles of Artificial Intelligence\n11. Artificial Intelligence and Ethics\n12. Artificial Intelligence and Intellectual Property Rights\n13. Principles and Applications of Generative AI\n14. Introduction to ChatGPT and Gemini\n15. Vibe Coding、AI Agent\n16. Application of Generative AI in Programming\n17. Application of Generative AI in Everyday Life\n18. Final Exam"
+  },
+  {
+   "title": "實施方法",
+   "text": "討論、實作\nDiscussion, Implementation\n\nEmail：chiawen28@gmail.com"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與(50%)、實作作品(期中+期末：50%)\nClassroom participation (50%), practical work (50%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教師自編教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

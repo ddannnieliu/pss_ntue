@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1475",
+ "name": "人工智慧科技與素養",
+ "enName": "Artificial Intelligence Technology and Literacy",
+ "teacher": "張雅文",
+ "className": "全校大二到大四通識課程數位科技與傳播領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在引導學生理解人工智慧的發展趨勢、應用邏輯及其對教育、產業、文化與社會的影響，培養學生適切運用辨別式與生成式人工智慧工具進行資訊處理、人機協作、創意實作與問題解決的能力；同時發展其思辨與系統分析能力，使其能辨識 AI 的限制、風險與偏誤，並從多元觀點分析人工智慧對個人、組織與社會所造成的影響。課程亦重視教育倫理、法治觀念與責任意識的建立，期使學生理解學習者權利、隱私保護、法律規範與責任歸屬，進而結合全球視野與社會需求，展現跨域創新、專題實作與成果表達能力，成為具備 AI 素養、公民責任與具備全球視野的現代公民。\n本課程在知識、技能與情意面向目標如下：\n（一）知識目標\n1.\t理解人工智慧的發展趨勢、基本概念與應用邏輯。\n2.\t認識辨別式人工智慧與生成式人工智慧的差異、用途與限制。\n3.\t了解人工智慧在教育、產業、文化、社會治理及未來社會中的跨域應用與影響。\n4.\t認識人工智慧相關的倫理議題、法律規範與責任歸屬。\n（二）技能目標\n1.\t能適切運用人工智慧工具進行資訊處理、人機協作與問題解決。\n2.\t能進行提示語設計，運用生成式 AI 進行文字、影像或創意作品產出。\n3.\t能運用批判思考、資訊查證與系統分析方法，評估 AI 輸出結果及其影響。\n4.\t能進行案例分析、專題企劃、創新實作與成果表達。\n（三）情意目標\n1.\t培養以人本、審慎且負責任的態度使用人工智慧。\n2.\t重視學習者權利、隱私保護、公平正義與法治觀念。\n3.\t建立對人工智慧倫理風險與社會責任的敏感度。\n4.\t發展全球視野、公民責任、合作精神與終身學習態度。\nThis course aims to guide students to understand the development trends and application logic of artificial intelligence, as well as its impacts on education, industry, culture, and society. It also seeks to cultivate students’ ability to appropriately use discriminative and generative AI tools for information processing, human–AI collaboration, creative practice, and problem solving. At the same time, the course develops students’ critical thinking and systems analysis skills, enabling them to identify the limitations, risks, and biases of AI and to analyze its impacts on individuals, organizations, and society from multiple perspectives. The course also emphasizes the cultivation of educational ethics, legal awareness, and a sense of responsibility, so that students can understand learners’ rights, privacy protection, legal regulations, and responsibility attribution. Ultimately, students are expected to integrate global perspectives with social needs, demonstrate interdisciplinary innovation, project-based practice, and presentation skills, and become modern citizens equipped with AI literacy, civic responsibility, and a global outlook.\nThe course objectives in the domains of knowledge, skills, and attitudes are as follows:\nI. Knowledge Objectives\n1.\tUnderstand the development trends, basic concepts, and application logic of artificial intelligence.\n2.\tRecognize the differences, uses, and limitations of discriminative AI and generative AI.\n3.\tUnderstand the interdisciplinary applications and impacts of AI in education, industry, culture, social governance, and future society.\n4.\tRecognize ethical issues, legal regulations, and responsibility attribution related to artificial intelligence.\nII. Skill Objectives\n1.\tAppropriately use AI tools for information processing, human–AI collaboration, and problem solving.\n2.\tDesign effective prompts and use generative AI to produce texts, images, or creative works.\n3.\tApply critical thinking, information verification, and systems analysis methods to evaluate AI outputs and their impacts.\n4.\tConduct case analysis, project planning, innovative practice, and outcome presentation.\nIII. Affective Objectives\n1.\tDevelop a human-centered, cautious, and responsible attitude toward the use of artificial intelligence.\n2.\tValue learners’ rights, privacy protection, fairness, justice, and legal awareness.\n3.\tBuild sensitivity to the ethical risks and social responsibilities associated with artificial intelligence.\n4.\tFoster a global perspective, civic responsibility, collaborative spirit, and an attitude of lifelong learning."
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一單元人工智慧的發展趨勢與跨域應用（第 1–3 週）\n\n第 1 週 人工智慧的全球趨勢與社會衝擊\n\n第 2 週 辨別式人工智慧的基礎概念與應用\n\n第 3 週 人工智慧的跨領域應用\n\n第二單元人工智慧的問題解決、人機協作與生活應用（第 4–7 週）\n\n第 4 週 運用 AI 解決日常生活問題的流程\n\n第 5 週 人機協作的概念與實作\n\n第 6 週 人工智慧與學習者權利\n\n第 7 週 深度學習在日常生活的應用情境\n\n第三單元生成式人工智慧的創作應用與創新實踐（第 8–10 週）\n\n第 8 週 AI 在文字、影像與創意上的應用\n\n第 9 週 人機溝通與指令設計原則\n\n第 10 週 AI 創新小專題：從構想到初步作品\n\n第四單元人工智慧的批判思考、系統分析與公共議題思辨（第 11–13 週）\n\n第 11 週 人工智慧與批判思考\n\n第 12 週 人工智慧與系統化思考\n\n第 13 週 科技公共議題的思辨與討論\n\n第五單元人工智慧的教育倫理、法規、社會責任與未來實踐（第 14–18 週）\n\n第 14 週 人工智慧在教育中的專業倫理\n\n第 15 週 人工智慧法律規範與國內外發展\n\n第 16 週 人工智慧與社會影響：科技與人類的未來\n\n第 17 週 期末專題成果發表\n\n第 18 週 課程總結、反思與未來展望\n\nUnit 1. Trends in AI Development and Interdisciplinary Applications\nWeeks 1–3\nWeek 1. Global Trends and Social Impacts of Artificial Intelligence\nWeek 2. Basic Concepts and Applications of Discriminative AI\nWeek 3. Interdisciplinary Applications of Artificial Intelligence\nUnit 2. AI Problem Solving, Human–AI Collaboration, and Everyday Applications\nWeeks 4–7\nWeek 4. The Process of Using AI to Solve Everyday Problems\nWeek 5. Concepts and Practice of Human–AI Collaboration\nWeek 6. Artificial Intelligence and Learners’ Rights\nWeek 7. Everyday Applications of Deep Learning\nUnit 3. Creative Applications and Innovative Practice of Generative AI\nWeeks 8–10\nWeek 8. Applications of AI in Text, Images, and Creativity\nWeek 9. Principles of Human–AI Communication and Prompt Design\nUnit 4. Critical Thinking, Systems Analysis, and Public Issue Deliberation in AI\nWeeks 11–13\nWeek 11. Artificial Intelligence and Critical Thinking\nWeek 12. Artificial Intelligence and Systems Thinking\nWeek 13. Reflection and Discussion on Public Issues in Technology\nUnit 5. Educational Ethics, Legal Regulations, Social Responsibility, and Future Practice of AI\nWeeks 14–18\nWeek 14. Professional Ethics of Artificial Intelligence in Education\nWeek 15. Legal Regulations and Domestic and International Developments in Artificial Intelligence\nWeek 16. Artificial Intelligence and Social Impact: The Future of Technology and Humanity\nWeek 17. Final Project Presentation\nWeek 18. Course Summary, Reflection, and Future Outlook"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程採多元教學法，以提升學生之知識理解、實務應用與思辨反思能力：\n1.\t概念講授與提問：由老師進行學科概念的建構，並適時地提問，建立AI基礎概念、理論架構與國際趨勢理解。\n2.\t案例分析：透過真實案例理解AI應用情境、效益與風險。\n3.\tAI工具實作：引導學生操作AI與相關平台，挑選適合的AI工具，瞭解AI的功能與限制。\n4.\t資訊查證與批判討論：培養學生辨識錯誤資訊、查核來源與反思AI輸出內容的能力。\n5.\t分組合作學習：藉由討論、共創與互評培養團隊合作與溝通表達能力。\n6.\t專題導向學習：以問題導向與應用設計方式，提升學生跨域整合與問題解決能力。\n7.\t反思寫作：透過學習札記與期末反思，深化學生對AI倫理、公民責任與自我學習歷程的理解。\nThis course adopts a variety of teaching methods to enhance students’ understanding of knowledge, practical application, and capacity for critical reflection:\n1.\tConcept Instruction and Guided Questioning:\nThe instructor introduces and structures key disciplinary concepts while using timely questioning to help students build a foundational understanding of AI concepts, theoretical frameworks, and international trends.\n2.\tCase Analysis:\nStudents examine authentic cases to understand the contexts, benefits, and risks of AI applications.\n3.\tHands-on Practice with AI Tools:\nGuide students in operating AI tools and related platforms, selecting appropriate AI tools, and understanding their functions and limitations.\n4.\tInformation Verification and Critical Discussion:\nThis approach cultivates students’ ability to identify misinformation, verify sources, and reflect critically on AI-generated outputs.\n5.\tCollaborative Group Learning:\nThrough discussion, co-creation, and peer evaluation, students develop teamwork and communication skills.\n6.\tProject-Based Learning:\nUsing problem-oriented inquiry and application design, students strengthen their interdisciplinary integration and problem-solving abilities.\n7.\tReflective Writing:\nThrough learning journals and final reflections, students deepen their understanding of AI ethics, civic responsibility, and their own learning processes."
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t出席與課堂參與Attendance and Class Participation：20%\n2.\tAI工具實作任務Hands-on AI Tool Practice Tasks：20%\n3.\t平時報告Regular Reports：30%\n4.\t期末專題報告Final Project Report：30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Coeckelbergh, M. (2020). AI ethics. The MIT Press. https://doi.org/10.7551/mitpress/12549.001.0001\nErtel, W. (2025). Introduction to artificial intelligence (N. T. Black, Trans.; 3rd ed.). Springer. https://doi.org/10.1007/978-3-658-43102-0\nMeadows, D. H. (2008). Thinking in systems: A primer (D. Wright, Ed.). Chelsea Green Publishing."
+  }
+ ],
+ "core": [
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

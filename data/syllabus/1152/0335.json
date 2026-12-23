@@ -1,0 +1,64 @@
+{
+ "semester": "1152",
+ "code": "0335",
+ "name": "色彩學",
+ "enName": "Color Theory",
+ "teacher": "待聘(數位玩遊)",
+ "className": "數位一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 行動研究, 個案研討, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG17 夥伴關係, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程旨在建立學生完整的色彩學理論基礎與實務應用能力，從色彩原理、色彩體系、視覺感知、色彩對比與配色原理等基礎知識出發，進一步探討色彩心理、文化象徵、配色原理，以及色彩於繪畫、品牌行銷、印刷及空間環境等領域之應用。此外，本課程透過聽覺、味覺等跨感官體驗，引導學生探索色彩與其他感官知覺之間的聯繫，拓展色彩認知與創意表達的可能性；並藉由城市色彩意象之觀察、調查、分析與發表，培養學生從環境脈絡、地域文化及生活經驗理解色彩的能力。課程整合色彩理論、視覺感知、文化觀察與設計應用，建立具備色彩感知、分析判讀、設計應用、研究調查與創意思考之綜合能力，並將色彩知識靈活運用於未來專業領域及日常生活之中。\nThis course aims to establish students’ comprehensive theoretical foundation and practical competencies in color theory and its applications. Beginning with fundamental concepts such as color principles, color systems, visual perception, color contrast, and color harmony, the course further explores color psychology, cultural symbolism, and the application of color in painting, branding and marketing, printing, spatial and environmental design, and urban visual identity.\nIn addition, through cross-sensory experiences involving auditory and gustatory perception, students are encouraged to explore connections between color and other sensory modalities, thereby expanding their understanding of color perception and the possibilities for creative expression. Through the observation, investigation, analysis, and presentation of urban color imagery, students will also develop the ability to interpret color in relation to environmental contexts, regional cultures, and everyday life experiences.\nBy integrating color theory, visual perception, cultural observation, and design applications, this course seeks to cultivate students’ comprehensive abilities in color perception, analytical interpretation, design application, research and investigation, and creative thinking. Ultimately, students will be able to apply their knowledge of color flexibly and effectively to their future professional fields as well as to everyday life."
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週：課程導論與色彩基礎認識 Course Introduction and Fundamentals of Color\n第2週：光與色彩的形成 Light and the Formation of Color\n第3週：色彩三屬性-色相、彩度與明度 The Three Attributes of Color\n第4週：色相環與混色原理 The Color Wheel and Principles of Color Mixing\n第5週：加法與減法混色 RGB and CMYK\n第6週：配色基本原理 Fundamental Principles of Color Harmony and Color Schemes\n第7週：色彩心理及象徵 Color Psychology and Symbolism\n第8週：繪畫中的色彩 Color in Painting and Artistic Expression\n第9週：期中評量 Midterm Assessment\n第10週：色彩管理與印刷應用 Color Management and Printing Applications\n第11週：文化與色彩 Culture and Color\n第12週：品牌與行銷色彩策略 Color Strategies in Branding and Marketing\n第13週：空間與環境色彩 Color in Spatial and Environmental Design\n第14週：感官知覺與色彩意象-聽覺 Sensory and Color Imagery: Auditory Perception\n第15週：感官知覺與色彩意象-味覺 Sensory and Color Imagery: Gustatory Perception\n第16週：城市色彩意象分析與調查 I  Urban Color Imagery Analysis I\n第17週：城市色彩意象分析與調查 II  Urban Color Imagery Analysis II\n第18週：期末發表與評量 Final Presentation and Assessment"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授與理論說明：透過課堂講授，建立學生對色彩原理、色彩系統、視覺知覺、色彩心理、配色原理及色彩管理等基礎知識之理解。\n案例分析與課堂討論：以繪畫、品牌、印刷及空間環境等實際案例進行分析與討論，引導學生將色彩理論與實務應用相互連結。\n實務操作與體驗學習：透過色彩觀察、配色練習、色彩分析及跨感官體驗等課程活動，培養學生之色彩感知、辨識與應用能力。\n跨感官學習：藉由聽覺、味覺等感官經驗，引導學生探索色彩與其他感官知覺、情緒及意象之間的關係，培養跨領域聯想與創意思考能力。\n田野調查與實地觀察：透過城市及環境色彩之實地觀察與調查，進行色彩資料蒐集、影像紀錄、分類與分析，培養學生之研究與環境觀察能力。\n成果發表與同儕交流：透過期末成果報告與口頭發表，培養學生整理研究成果、視覺化呈現、口語表達及回應問題之能力。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與及出席 15%\n平時作業與色彩練習 20%\n期中發表 30%\n期末發表 35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "David Hornung (2020), Color: A Workshop for Artists and Designers (Third Edition), Laurence King.\nSean Adams & Jessica Helfand (2017), The Designer’s Dictionary of Color, Harry N. Abrams.\nJosef Albers & Nicholas Fox Weber (2013) Interaction of Color, Yale University Press.\n祝詩揚, 宋文雯, 宋立民(2025)，色彩學全解（應用篇）：從科學理論到藝術靈感，掌握配色與色彩管理的關鍵技巧，沐燁文化。\n楊弦(2022)，設計色彩，崧燁文化。\n戴孟宗現(2015)，現代色彩學：色彩理論、感知與應用，全華圖書。\nLeatrice Eiseman, Keith Recker (2011)，PANTONE色彩聖經，漫遊者出版。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "擁有關懷利他且具國際觀的視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數位科技知識與應用的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合開發與團隊合作素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "擁有設計互動環境與產品的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養美學賞析與創新思維的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

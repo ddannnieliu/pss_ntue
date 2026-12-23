@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0177",
+ "name": "工程數學",
+ "enName": "Engineering Mathematics",
+ "teacher": "王富祥",
+ "className": "資三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "希望能配合同學程度，在這三學分的課程中，施予正規而適量的數學訓練，以期同學能暸解此課程在科學上的應用及其基本處理技巧與發展前景。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第  1  週  微分方程緒論：微分方程式的稱謂、O.D.E 的產生方式、O.D.E 的解分類、解的存在與唯一。\n第 2-3 週  可變數分離化O.D.E解法：可變數分離、齊次、直線、線性變數、積變數 O.D.E。\n第 4-5 週  可恰當(正合)化O.D.E解法：恰當(正合) O.D.E、積分因子 O.D.E。\n第 6-7 週  一階可線性化O.D.E解法：一階線性 O.D.E、Bernoulli O.D.E、 Ricatti O.D.E。\n第8-10週  可一階化特殊O.D.E解法：可降階、 可分解一階高次、 可簡約一階高次、Clairaut O.D.E。\n第11-12週 高階線性O.D.E解法：高階線性 O.D.E簡介、常係數 n 階線性齊次 O.D.E、Euler-Cauchy 等維線性齊次 O.D.E、二階變係數線性 O.D.E 之參數解、未定係數法、 反算子法、 參數變動法。\n第13-15週 Laplace變換： Laplace變換簡介、 Laplace變換的基本公式、 特殊函數、 周期函數、 Convolution之Laplace變換。\n第16-18週 Laplace變換之應用：求解 O.D.E及積分方程、 求算定積分值。"
+  },
+  {
+   "title": "實施方法",
+   "text": "以口述與問答方式進行"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課問答 (35 pts); 學習態度 (30 pts); 紙筆測驗 (35 pts)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Differential Equations (By: C.R.Wylie)\n2.0Hand book of Differential Equations (By: D.Zwillinger)\n3.工程數學的降魔十一掌(作者：王富祥、游雪玲，出版社：考用)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

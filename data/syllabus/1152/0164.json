@@ -1,0 +1,40 @@
+{
+ "semester": "1152",
+ "code": "0164",
+ "name": "離散數學",
+ "enName": "Discrete Mathematics",
+ "teacher": "吳偉賢",
+ "className": "資一甲",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "瞭解資訊工程基本理論"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.Fundamentals of Logic\n2.Set Theory\n3.Properties of Integers\n4.Relations and Functions\n5.Finite State Machines\n6.Introduction to Graph Theory\n7.Trees"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講解"
+  },
+  {
+   "title": "評量方式",
+   "text": "2次期中及期末100%\n曠課一次扣學期總分3-5分，曠課超過4次（含）將無法及格"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Discrete and Combinatorial Mathematics - An Applied Introduction （fifth edition）, By Ralph P. Grimaldi, 東華書局代理"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

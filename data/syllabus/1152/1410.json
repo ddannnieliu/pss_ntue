@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "1410",
+ "name": "立法理論與實務",
+ "enName": "Practice and Theory about Law-Making",
+ "teacher": "許慧儀",
+ "className": "全校大二到大四通識課程品德思考與社會領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 個案研討, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG11 永續城市與社區, SDG16 和平正義與有力的制度, SDG4 優質教育, SDG5 性別平等, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決, 創新, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "討論立法理論與實務運作之變化，分析目前立法實務中，國會實務、行政部門運作、社會參與、團體遊說等相關程序。\nDiscuss changes in legislative theory and practical operations, and analyze current legislative practices, congressional practices, executive branch operations, social participation, group lobbying and other related procedures.\n\n1.了解國會生態及體制Understand the ecology and system of Congress\n2.建構同學國家法律生成及預算審議之觀念Construct students’ concepts of national legal formation and budget review\n3.觀察時事與國會之關係Observe the relationship between current events and Congress\n4.學習國家法治教育基本技能Learn the basic skills of national legal education\n5.了解國會運作與公民參與Understand the operations of Congress and citizen participation"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程大綱 (＊＊本課程大綱保留滾動調整空間)\nCourse Outline: (*This course outline is subject to adjustments as needed)\n\n1.\t課程簡介與評量標準\n2.\t認識立法院\n3.\t立法委員的選舉制度\n4.\t立法委員的角色及日常\n5.\t立法院的組織架構及功能\n6.\t立法委員的權限及任務\n7.\t立法院常設委員會-1\n8.\t立法院常設委員會-2\n9.\t立法院特種委員會\n10.\t如何質詢（總質詢、委員會質詢、預決算質詢）\n11.\t如何審法案？\n12.\t如何審預算？\n13.\t如何召開公聽會和記者會？\n14.\t什麼是黨團協商？\n15.\t精選重要法規立法脈絡介紹\n16.\t重要國家國會運作介紹\n17.\t彈性教學週\n18.\t彈性教學週\n\n1.Course Introduction and Assessment Criteria\n2.Understanding the Legislative Yuan\n3.Election System for Legislative Yuan Members\n4.Roles and Daily Activities of Legislative Yuan Members\n5.Organizational Structure and Functions of the Legislative Yuan\n6.Powers and Duties of Legislative Yuan Members\n7.Legislative Yuan Standing Committee-1\n8.Legislative Yuan Standing Committee-2\n9.Legislative Yuan Special Committee\n10.How to Interrogate\n11.How to Review Bills\n12.How to Review Budgets\n13.How to Interpellate\n14.What is consult Among Political Parties\n15.Introduction to the legislative context of important laws and regulations\n16.Introduction to the operation of parliaments in important countries\n17.Flexible teaching week\n18.Flexible teaching week"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t課堂授課Classroom teaching\n2.\t課堂討論與提問Class discussions and questions\n3.\t小組分析與報告Team Analysis and Reporting"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.第一週請務必出席課程。課程出席率評量以「課堂點名」為唯一方式，『請勿使用教務系統上傳請假單』。\n2.若經常性無法來上課的同學，建議請勿選修此課；第一週請務必出席瞭解修課須知。\n3.修課基本需求：無論任何假，出席課程需學則規定，學則規定：未達點名出席率1/2者0分。\n4.評分方式：\n(1) 課堂表現 50%：出席、提問與回答、平時測驗\n(2)報告 50%：小組報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Attendance in the first week is mandatory. Attendance assessment will be based solely on \"classroom roll call.\" Please refrain from using the administrative system to submit leave requests.\n2.Students who are frequently unable to attend classes are advised not to choose this course. Please attend the first week's class to understand course requirements.\n3.Basic course requirements: Regardless of any excuses, attendance in class is necessary according to the rules. The attendance requirement is as follows: Failure to achieve 50% attendance will result in a grade of 0.\n4.Reports account for 50%; attendance records ,tests and class participation account for the remaining 50%, totaling 100%."
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "環境與自然科學領域具備1.專業精進與終身學習2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

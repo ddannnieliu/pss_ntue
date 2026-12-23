@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0281",
+ "name": "數位攝影與影像處理",
+ "enName": "Digital Photography and Image Processing",
+ "teacher": "蔡富湞",
+ "className": "文一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG12 負責任的消費與生產, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、\t認知：學生能瞭解數位攝影的原理與技巧，並能具體地說明影像處理的原則和運用時機；導入AIGC的概念教學，培養學生正確使用生成式AI技術的觀念。\n二、\t情意：學生能正確地選用合適的影像紀錄與生成技術，並具有欣賞和評析各種影像的能力，建構美學與藝術素養。\n三、\t技能：培養學生具有使用數位影像設計的操作能力，學會使用AIGC進行創意性影像生成、編修與合成等技巧，將影像處理與編輯技術應用於個人創作設計或報告中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1 \t課程內容概述 - 相機to手機攝影發展 - 快速影像處理\nWeek 2\t影像處理基礎 (1) - 數位影像原理(點矩陣) - Adobe Photoshop介面、工作區與快速鍵功能\nWeek 3\t影像處理基礎 (2) - 基礎選取、功能說明與操作\nWeek 4\t影像處理基礎 (3) - 圖層基礎、影像變形\nWeek 5 \t影像處理基礎 (4) - 影像基本調整編修、圖層混合應用\nWeek 6\t影像處理進階 (1) - 影像色彩調整、進階選取 (selection)\nWeek 7 \t影像處理進階 (2) - 繪圖填色、編輯與調整\nWeek 8\t影像處理進階 (3) - 圖層 (layer)、通道 (channel)、遮色片 (mask)\nWeek 9\t期中作業 - 文創商品設計提案\nWeek 10 \t影像處理進階 (4) - 路徑 (path) / 無縫圖樣式(Seamless Pattern)\nWeek 11 \tAIGC概念與應用 (1) - 生成式AI概念與技術介紹\nWeek 12\tAIGC概念與應用 (2) - 生成式AI模型功能與操作\nWeek 13 \tAIGC概念與應用 (3) - 生成式AI設計與實作應用\nWeek 14\t影像處理應用 (1) - 文字樣式與圖文編排設計\nWeek 15\t影像處理應用 (2) - 影像合成 (composition)、濾鏡效果與液化調校、馬賽克/蒙太奇效果\nWeek 16 \t影像處理應用 (3) -色調分離/高反差與普普 (POP Arts) 藝術風\nWeek 17\t影像處理應用 (4) -動畫 (gif) 效果與定格動畫 (stop motion)\nWeek 18\t期末作業：文創商品設計競賽提案"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程教授\n設計專題研究\n實作設計產出"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席與課堂作業30%\n期中作業35%\n期末作業35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Andrew Faulkner & Conrad Chavez (2019). 跟Adobe徹底研究Photoshop CC. 台北市：深石數位科技。\n江玟樺（2013）。輕鬆學！Photoshop CS6從新手到高手。臺北市：上奇資訊。\n杜雨（2023）。AI生成時代 : 從ChatGPT到繪圖、音樂、影片，利用智能創作自我加值、簡化工作，成為未來關鍵人才。台北市：高寶國際。\n施威銘研究室（2023）。AI繪圖夢工場。台北市：旗標科技股份有限公司。\n洪錦魁（2023）。ChatGPT4 與Bing Chat創新體驗文字/繪圖/音樂/動畫/影片的AI世界。台北市：深智數位股份有限公司。\n洪錦魁（2023）。ChatGPT領軍 : DALL-E2+Midjourney+D-ID+Synthesia : 邁向AI文字、圖像、影片之路。台北市：深智數位科技。\n胡為君（譯）（2011）。透視數位攝影技巧 Live!版 Vol.1。（原作者：Scott Kelby）。 臺北市：碁峰圖書。\n胡為君（譯）（2011）。透視數位攝影技巧 Live!版 Vol.2。（原作者：Scott Kelby）。 臺北市：碁峰圖書。\n陳勤（2011）。這樣拍更好看-專業攝影師的取景構圖秘技大公開。臺北市：碁峰圖 書。\n黃國禎、涂芸芳、金玲、楊梅伶、白璃、邱敏棋（2023）。未來藝世界：AI繪圖新旅程。台北市：斑馬線文庫有限公司。\n楊比比（2011）。Photoshop CS5 完美呈現頂尖數位攝影師密技大公開！（原作者：Scott Kelby）。臺北市：碁峯資訊。\n楊比比（2013）。席捲攝影界之超人氣Photoshop影像編修。台北市：碁峯資訊。\n楠田諭史（2021）。創意百分百！Photoshop 超人氣編修與創意合成技法。台北市：旗標科技股份有限公司。\n裴雲哲、李輝聲、曹尚祐（2012）。學會影像處理必修的72堂Photoshop講座。新北市：博碩文化。\n蔡宜坦、施威銘研究室（2023）。ChatGPT4萬用手冊。台北市：旗標科技股份有公司。\n鄭苑鳳（2022）。設計好好玩！Photoshop + Illustrator基礎入門。台北市：博碩出版。\nDavis, H. (2009). The Photoshop Darkroom: Creative Digital Post-Processing. London, U.K.: Routledge.\nHarold Davis & Phyllis Davis (2011). The Photoshop Darkroom 2: Creative Digital Transformations. London, U.K.: Routledge. Berkeley, CA : Apress.\nJennifer Harder (2022). \tAccurate layer selections using Photoshop’s selection tools : use Photoshop and Illustrator to refine your artwork.\nJennifer Harder (2023). Perspective warps and distorts with Adobe tools. Volume 1, Putting a new twist on Photoshop. Berkeley, CA : Apress.\nKevin Wilson (2023). Introduction to photoshop : an essential guide for absolute beginners. Berkeley, CA : Apress."
+  }
+ ],
+ "core": [
+  {
+   "competency": "行銷企劃和設計表現整合能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

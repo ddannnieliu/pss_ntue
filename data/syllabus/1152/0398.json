@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0398",
+ "name": "學術論文寫作",
+ "enName": "Academic Paper Writing",
+ "teacher": "林柏翰",
+ "className": "學習國際碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives: Writing is a basic literacy. After successfully completing this course, you will be able to:\n    • Understand the basic academic writing types and styles\n    • Write up paragraphs for different types of academic writings\n    • Recognize logical mistakes and ensure logical flow between the paragraphs\n    • Avoid plagiarism and know how to re-write or summarize previous results\n    • Gain confidence in reading and writing academic writing"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1\t• Explain the syllabus. Introducing the concept of computer-assisted learning and its goal\nWeek 2\t• What are the 5 types of academic writing?\nThe four main types of academic writing are descriptive, narrative, analytical, persuasive, and critical. Each of these types of writing has specific language features and purposes.\n        1. Descriptive reading & writing practice\n        2. Narrative reading & writing practice\nWeek 3\t• What are the 5 types of academic writing?\nThe four main types of academic writing are descriptive, analytical, persuasive, and critical. Each of these types of writing has specific language features and purposes.\n        1. Analytical reading & writing practice\n        2. Persuasive reading & writing practice\nWeek 4\t• Scientific research paper and its structure\n        1. Abstracts\n        2. Research Questions\n        3. Common mistakes in writings\n        • Audience, Purpose and Strategy, Organization, Style, Flow, Presentation, Positioning\nWeek 5\t• How to select a thesis topic?\n        1. Systemic review\n        2. Finding relevant papers\n        3. Reading papers\n        4. Note making\nWeek 6\t• Writing general-specific texts\n        1. Sentence definitions\n        2. Extended definitions\n        3. Generalization\n        4. Contrastive Definitions\n        5. Comparative Definitions\nWeek 7 • Holiday\nWeek 8\t• Introduction: Problem, process, and solution\n        • Significance of a study\n        • Purpose and research questions\n        1. The structure of problem-solution texts\n        2. Problem statements\n        3. Introducing solutions\nWeek 9\t• Literature Review Section\n        • Notes on Plagiarism\n        • What is plagiarism? How can I avoid it?\n        1. Paraphrasing\n        2. Synonyms\n        3. Identify the source\n        4. Summary phrases\n        5. Comparative Summaries\nWeek 10\t• Introducing APA format\n        1. Citation and Quotation\n        2. Reference\nWeek 11\t• Individual Section  (Mid-term)\nWeek 12\n\t• Method Section\n        1. Structure and disclose information\n        2. Qualitative research method\n        3. Quantitative research method writing\n        4. What are basic elements in both approaches\nWeek 13\t• Result Section\n        1. Qualitative research method\n        2. Quantitative research method writing\n        3. What are basic elements in both approaches4\nWeek 14\t• Discussion and Conclusion\n        1. Qualitative research method\n        2. Quantitative research method writing\n        3. Highlights and interpretation\n        4. Drawing conclusion\nWeek 15\t• Organization, reviewing and proofreading\n        1. Strength of Claim\n        2. Logical flow of paragraphs\n        3. Language focus\n        4. Highlighting Statements\n        5. Organization\n        6. Closing statement\nWeek 16\t• Use of graphs, figure, & tables\n        1. APA format\n        2. Choice of graphs\n        3. Presentation of data\nWeek 17\t• Group Section (question and answer in a group)\nWeek 18\t• Final Project Demonstration (Final Exam)"
+  },
+  {
+   "title": "實施方法",
+   "text": "The primary format of this course will be mini-lectures, in-class discussions, group/pair works, and audio-visual presentations. Students will be given homework to complete almost every week. Students are also required to write up a mini-thesis paper at the end."
+  },
+  {
+   "title": "評量方式",
+   "text": "Grades:\nHomework Assignments (30 pts): The total point for the homework is 30 points. We will be doing a few mini-projects this semester. This included projects such as (1) writing sentences, (2) citation and quotation, (3) logical mistake recognition, (4) proofreading and re-writing, and (5) paragraph writing etc. There will be 6 to 8 homework assignments given this semester.\n\nIn-Class Participation and Presentation (40 pts): The total points for in-class participation (20 pts) and presentation (20 pts) are 40 points. In-class participation will be based on your attendance (10 pts) and your actual participation in the discussion (10 pts). Students are responsible for presenting an article selected by the instructor. The presentation will last about 30 minutes, followed by a 15-minute discussion.\n\nFinal Project (30 pts): The final exam will be mini-thesis writing. The total point for this presentation is 30 points."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Textbooks:\n • Bailey, S. (2011). Academic writing: A handbook for international students (2nd ed.). London: Routledge.\n • Irvin, L. Lennie (2010). What is “Academic” Writing? In C. Lowe & P. Zemliansky (Ed.),  Writing Spaces:\n   Readings on Writing, Vol. 1. USA, Indiana: Parlor Press (Adobe ebook)."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

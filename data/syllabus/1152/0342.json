@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0342",
+ "name": "影像藝術論",
+ "enName": "Introduction of Imaging Art",
+ "teacher": "李至軒",
+ "className": "數位二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 媒體識讀或資訊判讀, 人文關懷課程, 行動研究, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG12 負責任的消費與生產, SDG15 陸域生命, SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等, SDG7 可負擔的潔淨能源, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程以Resolume Arena投影映射與VJ設計為核心，融入Photoshop製作與Adobe Firefly生成內容，第7-8週期中發表、第16-17週期末發表，安排3次請假（第3、9、13週），並且利用兩個週末進行校外補課（台北美術館），培養學生光雕實務能力。\n軟體方面將運用Adobe photoshop與Adobe Firefly與Resolume VJ Software (arena)進行教學"
+  },
+  {
+   "title": "教材大綱",
+   "text": "軟體方面將運用Adobe photoshop與Adobe Firefly與Resolume VJ Software (arena)進行穿插式教學\n第1週：Resolume安裝與介面\n介紹Resolume Arena下載、硬體需求與Composition介面，載入媒體並測試Layer播放。 作業：設定基本Deck並輸出影片。\n​第2週：媒體管理與基本效果\n學習Clip組織、Group分層與Effects如Blur、Glitch，練習BPM同步轉場。 作業：建5層媒體組合序列。\n​第3週：老師請假1\n​第4週：第3週補課+輸出設定\n補請假內容+MIDI控制器映射與Output解析，測試多螢幕配置。 作業：MIDI控制簡單表演。\n​第5週：Photoshop遮罩製作\nPhotoshop建立精準Mask PNG，投影白光拍照描邊，匯入Resolume Layer Mask。 作業：製作建築物遮罩檔案。\n​第6週：MIDI控制跟Mask應用\n​第7週：期中發表準備\n小組整合前6週技巧，練習Slice映射與Mask應用，模擬表演流程。\n##本週末校外參訪(補課1)\n​第8週：期中發表\n各組展示基礎光雕原型，評審重點在遮罩精度與效果層次，反饋優化。\n​第9週：老師請假2\n​第10週：輸入映射\nInput Mapping Slice、Transform於幾何物件，測試Subdivision。 作業：映射簡單雕塑模型。\n​第11週：Adobe Firefly生成內容\nFirefly AI產生光雕視覺如Mood Boards、重塑樣式，匯入Resolume並映射。 作業：AI生成5個Firefly Clip並優化。\n##本週末校外參訪(補課2)\n​第12週：Firefly應用\n體驗Art-Net DMX與互動投影，分析Firefly應用。 作業：報告融入AI內容管線。\n​第13週：老師請假3\n​第14週：進階投影\nAdvanced Output、Cheat Slices與多表面映射如移動裝置。 作業：建複雜建築投影專案。\n​第15週：VJ表演工作流與優化\nGroup大型Composition、Effect Chain客製與效能調校，整合MIDI/DMX控制。 作業：設計1小時表演Deck。\n​第16週：期末專案準備與發表1\n小組開發完整光雕表演，現場硬體測試與Photoshop/Firefly整合演示。\n​第17週：期末發表2(彈性補充教學週 補課3)\n最終評審完整專案如互動光雕秀，分享部署指南與創意反思。"
+  },
+  {
+   "title": "實施方法",
+   "text": "第 1 週：課程導論，什麼是影像藝術\n第 2 週：攝影與影像的歷史\n第 3 週：影像理論，包括觀看、再現與符號\n第 4 週：Photoshop 工作坊與影像構成\n第 5 週：色彩、光線與視覺語言\n第 6 週：Photoshop 工作坊與拼貼、合成的概念\n第 7 週：影像與敘事、主題發展\n第 8 週：Photoshop 工作坊與期中專案評圖\n第 9 週：期中發表（完成一個設計專案）\n第 10 週：期中檢討與錄像藝術\n第 11 週：數位影像與網路文化\n第 12 週：AI 生成影像與 Nano Banana 3 工作坊，討論作者性與倫理\n第 13 週：動態影像、VJ 與現場視覺，搭配 Resolume Arena 工作坊\n第 14 週：裝置、空間與展示形式\n第 15 週：期末提案與概念討論\n第 16 週：期末發表（完成一個影像設計專案）\n第 17 週：作品測試、修正與發表後修改或非同步遠距或外拍\n第 18 週：作品測試、修正與發表後修改或非同步遠距或外拍"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率：30%\n期中報告：35%\n期末報告：35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "《影像藝術史》（作者：Michael Archer）\n《藝術的故事》（作者：E.H. Gombrich）\n《藝術的視覺文化》（作者：Michael Hatt, Charlotte Klonk）\n《藝術與敘事》（作者：David Herman）\n《藝術市場：理論、歷史、機制》（作者：Julian Stallabrass）\nResolume官方Training（Projection Mapping章節）、Photoshop Mask影片、Firefly預設集教程，每週模板與美術館參訪表。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與應用的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合開發與團隊合作素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "擁有設計互動環境與產品的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養美學賞析與創新思維的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

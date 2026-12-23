@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "1165",
+ "name": "英語語言學理論與研究",
+ "enName": "English Linguistics: Theory and Research",
+ "teacher": "林盈妤",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This EMI (English as Medium of Instruction) course focuses on the fundamental theories in Linguistics. The goals of this course are (1) to provide an introduction to the core areas of linguistics theories and (2) to help students develop linguistic analysis from linguistic data in English and other world languages."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1  Introduction to Linguistics\nWeek 2  What is Language?\nWeek 3  Morphology: morphological processes\nWeek 4  Group 1 (Overview) presentation\nWeek 5  Syntax (Part I) + Group 2  (Morphology) presentation\nWeek 6  Syntax (Part II) (Linguistics Workshop)\nWeek 7  Semantics: lexical and compositional semantics\nWeek 8  Group 3 (Syntax) + Group 4 (Semantics) presentation\nWeek 9  Midterm Progress review (Online assessment)\nWeek 10 Pragmatics: conversation rules, speech acts and politeness\nWeek 11 Semantics and Pragmatics (Linguistics Workshop)\nWeek 12 Group 5 (Pragmatics)\nWeek 13 Language and Culture\nWeek 14 Group 6 (Language and Culture)\nWeek 15 Invited talk/seminar\nWeek 16 Final Review\nWeek 17 Independent Study\nWeek 18 Final Project Submission"
+  },
+  {
+   "title": "實施方法",
+   "text": "The students will advance their research and teaching abilities through the learning of linguistics and acquire how linguistic approaches are applied in language acquisition and education studies through lectures, group presentations, discussion, and independent study."
+  },
+  {
+   "title": "評量方式",
+   "text": "Grading:\nClass Participation (30%): Attendance and in-class participation and discussion\nGroup presentation (30%)\nMidterm Review (20%)\nFinal review (20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Learning resources:\nPRIMARY READING:\nLanguage Files. 12th Edition. Ohio State University Press\n\nSUGGESTED READINGS:\nAkmajian, Adrian et al. (2010). Linguistics: An Introduction to Language and Communication. Cambridge: MIT Press.\n\nFromkin, Victoria et al. (2010). Linguistics: An Introduction to Linguistic Theory. Blackwell Publishing.\n\nO’Grady, William et al. (2009). Contemporary Linguistics. Boston: Bedford/ St.Martins."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫溝通協調及問題解決能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元的國際宏觀視角及研究問題與分析資料之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語專業自我成長之終身學習與研究發展之精神",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

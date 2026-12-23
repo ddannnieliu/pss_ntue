@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0817",
+ "name": "自閉症學生教學策略",
+ "enName": "Intervention for Students with Autism",
+ "teacher": "陳佩玉",
+ "className": "特三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.了解國內外自閉症介入研究及實務現況\n2.提升自閉症實證本位介入策略的應用"
+  },
+  {
+   "title": "教材大綱",
+   "text": "教學綱要\n1\t課程介紹與分組\n2\t自閉症的實證本位介入策略\n3\t前事本位介入策略\n4\t個案練習一\n5\t同儕中介策略\n6\t個案練習二\n7     社會性故事／充電卡\n8\t個案練習三\n9\t自我管理\n10   個案練習四\n11\t影片示範\n12\t個案練習五\n13\t功能性溝通訓練\n14    個案練習六\n15    期末報告個案需求分析與策略實作"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、小組合作學習、文獻導讀、討論、實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席與上課參與討論:15%\n文獻導讀: 15%\n個案練習:30%\n期末報告:40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 顏瑞隆、張正芬(2012): 從生態系統理論談自閉症學生的學校適應。特殊教育季刊，124，11-19。\n2. 張正芬（2008）：社會性故事（social story）的應用。載於張正芬(主編)，與一顆星星相遇---如何利用社會性故事教導特殊學生（2008）(頁1-6)。台北市，台北市東區特殊教育資源中心。\n3. 周怡君、黃雅祺、王淑娟（2009）：社會性故事主導之包裹式策略—對國小高年級自閉症兒童離座行為之處理成效研究。特殊教育與輔助科技，4，20-26。\n4. 楊世華譯（2013）：社會性技巧訓練手冊：給自閉症或亞斯伯格症兒童的158個社會性故事。台北:心理。\n5. Matson, J. L., & LoVullo, S, V. (2009). Trends and topics in autism spectrum disorders research. Research in Autism Spectrum Disorders,3, 252-257.\n6. Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., ... & Savage, M. N. (2021). Evidence-based practices for children, youth, and young adults with autism: Third generation review. Journal of autism and developmental disorders, 1-20.\n7. Bellini, Peters, Benner, & Hopf (2007). A Meta-Analysis of School-Based Social Skills Interventions for Children With Autism Spectrum Disorders. Remedial and Special Education,28, 153-162.\n\n**其他參考資料將於課堂上補充."
+  }
+ ],
+ "core": [
+  {
+   "competency": "特殊教育專業知能及態度",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備學習新資訊和運用新技能的能力及態度(含外語)",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0093",
+ "name": "治學方法與論文寫作（四）",
+ "enName": "Methodology and Thesis Writing Ⅳ",
+ "teacher": "吳億偉",
+ "className": "語創系3年級",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 行動研究, 個案研討, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程設計為四個學期，其目標為完成一篇研究論文，範圍為現當代文學與跨文化研究。從完成一篇論文的過程中，思考為何研究、如何研究、怎麼發現表達與修整論點，最終接受批評，理解如何以學術的觀點來審視自身的研究議題，並嘗試與相關理論進行對話。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程導論：為什麼要做研究  (實際上課內容開學仍會做調整）\n思索三【題】：題目、問題、難題\n上窮碧落下黃泉：原始資料與文獻回顧\n提出觀點；好的論證與觀點\n支持觀點：理由與證據、承認與回應\n準備草稿：規劃與修改論文的組織架構與論證\n撰寫草稿：導論結論與格式規範\n修改草稿：文體風格"
+  },
+  {
+   "title": "實施方法",
+   "text": "課前閱讀筆記、教師講授、課堂練習、討論報告、實地參訪\n本課堂研究選擇主題，須與授課老師專長有關"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂出席：15% (依出席比例給成績，無故缺席者達三次則扣學期總成績)\n課堂參與：40%\n期末紙本報告：45%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Booth, W. C., Colomb, G. G., & Williams, J. M. (2008). The craft of research (3rd ed.). University of Chicago Press.\nMullaney, T. S., & Rea, C. G. (2022). Where research begins : choosing a research project that matters to you (and the world). The University of Chicago Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備文學及文化思想專業知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備語文跨域創新應用之素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備宏觀思考與獨立思辨精神",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

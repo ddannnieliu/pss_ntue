@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0348",
+ "name": "數位廣告設計",
+ "enName": "Digital Advertising Design",
+ "teacher": "李至軒",
+ "className": "數位二數位三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 媒體識讀或資訊判讀, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG12 負責任的消費與生產, SDG17 夥伴關係, SDG4 優質教育, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "(本課程不是軟體教學課程)\n解讀廣告簡報（brief），釐清目標受眾、品牌定位與傳播目的。\n發展具有洞察與差異化的廣告創意概念。\n運用腳本、分鏡與視覺風格，把概念轉化為 15 至 30 秒的數位廣告。\n理解社群、短影音與線上平台的版面、節奏與規格差異。\n以基礎動態設計手法強化廣告訊息，而非炫技。\n進行提案簡報、同儕評圖與作品修正，並以專業態度說明設計決策。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "單元一（第 1–4 週）：廣告基礎與創意思考。涵蓋廣告概論、品牌與目標受眾、創意概念發展、腳本與分鏡。\n單元二（第 5–9 週）：視覺語言與動態入門。涵蓋視覺風格、版面與字體、節奏與時間設計、聲音與音樂，並完成期中廣告。\n單元三（第 10–18 週）：平台策略與進階製作。涵蓋社群與短影音廣告、品牌一致性、整合行銷、測試與修正，並完成期末廣告。\n(本課程不是軟體教學課程)"
+  },
+  {
+   "title": "實施方法",
+   "text": "第 1 週：課程導論，介紹期中與期末作業\n第 2 週：品牌與目標受眾\n第 3 週：創意概念發展\n第 4 週：腳本與分鏡\n第 5 週：After Effects 工作坊（一）與視覺風格\n第 6 週：字體、版面與動態設計\n第 7 週：聲音、音樂與剪輯節奏\n第 8 週：After Effects 工作坊（二）與期中評圖\n第 9 週：期中發表（完成一支廣告）\n第 10 週：期中檢討與平台策略\n第 11 週：整合行銷與廣告活動\n第 12 週：期末提案\n第 13 週：After Effects 工作坊（三）與製作輔導\n第 14 週：腳本修正與製作時程\n第 15 週：製作與工作室輔導\n第 16 週：期末發表（完成一支廣告）\n第 17 週：外拍取材與修正或非同步遠距或彈性補充教學\n第 18 週：外拍取材與修正或非同步遠距或彈性補充教學"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與與每週練習：20%\n創意提案與腳本分鏡：20%\n期中廣告（第 9 週）：30%\n期末廣告（第 18 週）：30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Hey Whipple, Squeeze This: The Classic Guide to Creating Great Advertising（第 6 版）\n作者：Luke Sullivan（序：Anselmo Ramos）\n出版社：Wiley，2022 年 2 月，416 頁\nISBN：978-1-119-81969-1\n\nAdvertising by Design: Generating and Designing Creative Ideas Across Media（第 4 版）\n作者：Robin Landa\n出版社：Wiley，2021 年 6 月，288 頁\nISBN：978-1-119-69149-5\n\nCreating Motion Graphics with After Effects: Essential and Advanced Techniques\n作者：Chris Meyer、Trish Meyer\n出版社：Taylor & Francis（CRC Press），768 頁\nISBN：978-1-138-45295-4\n\nCreative Motion Mastery with Adobe After Effects\n作者：Vishu Aggarwal\n出版社：Packt Publishing，2024 年 2 月，332 頁\nISBN：978-1-80461-088-6"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與應用的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合開發與團隊合作素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "擁有設計互動環境與產品的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養美學賞析與創新思維的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

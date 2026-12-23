@@ -1,0 +1,36 @@
+{
+ "semester": "1152",
+ "code": "1166",
+ "name": "教育統計",
+ "enName": "Educational Statistics",
+ "teacher": "何東憲",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "This course aims to familiarize students with how to apply statistics to language education research and how to interpret statistical results."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Required Textbooks:\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994). Applied statistics for the behavioral sciences. Boston, MA: Houghton Mifflin Company.\n王保進(民91)。視窗版 SPSS與行為科學研究。\n\nRequired Readings:\nFirst Topic: Introduction/Basic Concepts\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994) (pp. 12-84).\n\nSecond Topic: Normal Distributions & Correlations\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994) (pp. 85-128).\n王保進(民91)。視窗版 SPSS與行為科學研究 (Chapter 7: SPSS相關係數)。\nSkaalvik, E. M. (1997). Self-enhancing and self-defeating ego orientation: Relations with task and avoidance orientation, achievement, self-perceptions, and anxiety. Journal of Educational Psychology, 89 (1), 71-81.\n\nThird/Fourth Topics: Sampling Distributions, Procedures, & Hypothesis Testing; Sample Size; One-Sample T-tests & Two-Sample T-tests\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994) (pp. 145-164).\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994) (pp. 165-205)\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994) (pp. 228-261)\n王保進(民91)。視窗版 SPSS與行為科學研究 (Chapter 9: SPSS與平均數差異檢定)。\nMin, H. T. (2001). Word awareness of young foreign language learners. Selected Papers from the Tenth International Symposium on English Teaching (pp. 132-145).\n\nFifth Topic: One-Way ANOVA & Post Hoc\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994) (pp. 316-354)\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994) (pp. 355-366)\n王保進(民91)。視窗版 SPSS與行為科學研究 (Chapter 9: SPSS與平均數差異檢定)。\nKe, Y. S. T. (2002). Second language syllable structure influence on Taiwanese beginning EFL learners. Selected Papers from the Eleventh International Symposium on English Teaching (pp. 377-386).\n\nSixth Topic: Two-Way ANOVA\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994) (pp. 383-422).\n王保進(民91)。視窗版 SPSS與行為科學研究 (Chapter 9: SPSS與平均數差異檢定)。\nHsieh, L. T. (2001). Teaching English pronunciation at the elementary school: An experimental study. Selected Papers from the Proceedings of the Eighteenth Conference on English Teaching and Learning in the Republic of China (pp. 98-112).\nSeventh Topic: Regressions & Multiple -Regressions\nHinkle, D. E., Wiersma, W., & Jurs, S. G. (1994) (pp. 423-472).\n王保進(民91)。視窗版 SPSS與行為科學研究 (Chapter 10: SPSS與迴歸分析)。\nKuo, Y. (2002). The effects of age on Taiwanese EFL learners’ long-term English proficiency. Selected Papers from the Eleventh International Symposium on English Teaching (pp. 423-431).\nSkaalvik, E. M. (1997). Self-enhancing and self-defeating ego orientation: Relations with task and avoidance orientation, achievement, self-perceptions, and anxiety. Journal of Educational Psychology, 89 (1), 71-81.\n\nEighth Topic: χ2, Construct Validity, Reliability & Validity of Scales (Factor Analysis)\n王保進(民91)。視窗版 SPSS與行為科學研究 (Chapter 8: SPSS與卡方檢定)。\n王保進(民91)。視窗版 SPSS與行為科學研究 (Chapter 8: SPSS與測驗效度、信度、及項目分析)。\nHsu, Y. C. G. (2001). A pilot study on young Chinese EFL learners’ request strategies. Selected Papers from the Tenth International Symposium on English Teaching (pp. 417-428).\nSkaalvik, E. M. (1997). Self-enhancing and self-defeating ego orientation: Relations with task and avoidance orientation, achievement, self-perceptions, and anxiety. Journal of Educational Psychology, 89 (1), 71-81.\nChang, S. (2001). Students’ reasons and motivation for learning English. Selected Papers from the Proceedings of the Eighteenth Conference on English Teaching and Learning in the Republic of China (pp. 12-27).\nCFA Reading Materials"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lecture\n2. Group Discussion\n3. Hands-on Exercises on Performing Statistics Software\nNote: Please bring your Windows laptops to class!"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Final: 60%\n2. Group Assignments: 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "See handouts!"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫溝通協調及問題解決能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

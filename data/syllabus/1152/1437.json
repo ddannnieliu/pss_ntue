@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "1437",
+ "name": "美學導論",
+ "enName": "Introduction to Aesthetics",
+ "teacher": "羅月美",
+ "className": "全校大一通識課程文史哲領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 人文關懷課程, 自主學習, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG11 永續城市與社區, SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "這門美學課之所以斬新是它從古典探討的美(Beauty)透過十八世紀的美學(aesthetics)進入到人工智慧的美學(AI-aesthetics)。你可以想像如果你發現一件你非常欣賞的藝術品，或是一本讓你深深感動的小說，其實是人工智慧的演算法的產物，而不是人類靈感的作品。你的審美判斷是否就因此改變嗎？所謂的「aesthetics」(「美學」)一詞在希臘文裡的意思是指「感知學」。它指的是我們感官知覺到的東西所引起的愉悅之感，進而探討它所形成的一門學問。美學(aesthetica)這門學科是德國理性主義哲學家包姆加登(A. Baumgarten, 1714-1762)所建立的，在他之後的西方美學有很博大精深的發展，而在他之前的古希臘人很早就對美學問題有細緻和深入的考察，例如希臘哲學家柏拉圖探討「美本身」(Beauty Itself)具有很大的特色，其他像畢達哥拉斯學派和原子論學派的美學觀點對後代美學也有很大的影響。人工智慧美學在藝術領域的出現引發了許多與人工智慧生成作品的作者身份和藝術意圖相關的哲學問題是我們不能忽略的。本課程目標是介紹幾位代表性的美學家，讓學生透過希臘哲學家柏拉圖對美的詮釋以及十八世紀時康德的美學內涵來透視人工智慧美學的特色以及它所引起的哲學問題。\nThe reason why this aesthetics course is new is because it moves from the classical discussion of Beauty through eighteenth-century aesthetics to the aesthetics of artificial intelligence (AI-aesthetics). Imagine that you find a piece of art that you admire very much, or a novel that deeply moves you, and that it is actually the product of AI-algorithms rather than a work of human inspiration. Has your aesthetic judgment changed as a result? The term “aesthetics” in Greek means “perception”. It refers to the sense of pleasure caused by things perceived by our senses, and then explores a science formed by it. The discipline of aesthetics was established by the German rationalist philosopher A. Baumgarten (1714-1762). After him, Western aesthetics developed very profoundly, following on from the profound development brought to aesthetics by the ancient Greeks. There have long been detailed, in-depth examinations of aesthetic issues. For example, the Greek philosopher Plato’s discussion of “Beauty Itself” is very distinctive. The aesthetic views of other schools, such as the Pythagoreans and the Atomists, have had a profound influence on the aesthetics of future generations. The emergence of artificial intelligence aesthetics in the field of art has raised many philosophical questions related to the authorship and artistic intention of artificial intelligence-generated works that we cannot ignore. The goal of this course is to introduce several representative aestheticians and allow students to understand the characteristics of artificial intelligence aesthetics and the philosophical issues it raises through the Greek philosopher Plato’s interpretation of beauty and the aesthetic connotation of Immanuel Kant (1724-1804) in the 18th century."
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週 一般簡介: 導論\n第二週 甚麼是美學與人工智慧美學? (媒體識讀)\n第三週 希臘早期美學觀:畢德哥拉斯：比例與度量的關係\n第四週 柏拉圖論美(一) :美的概念：閱讀柏拉圖的《大希比亞斯篇》(1)\n第五週 柏拉圖論美(一) :美的概念：閱讀柏拉圖的《大希比亞斯篇》(2)\n第六週 柏拉圖論美(一) :美的概念：閱讀柏拉圖的《大希比亞斯篇》(3)\n第七週 柏拉圖論美(二)：創作與靈感：閱讀柏拉圖的《伊安篇》\n第八週 柏拉圖論美(三)：美與愛：閱讀柏拉圖的《饗宴篇》(1)\n第九週 期中考週\n第十週 柏拉圖論美(三)：美與愛：閱讀柏拉圖的《饗宴篇》(2)\n第十一週 柏拉圖論美(三)：美與愛：閱讀柏拉圖的《饗宴篇》(3)\n第十二週 普羅丁美學\n第十三週 康德美學(一) : 美的分析\n第十四週 康德美學(二) : 美的分析\n第十五週 美學與人工智慧(一) (資訊判讀)\n第十六週 與人工智慧(二) (資訊判讀)\n第十七週 美學與人工智慧(三) (資訊判讀)\n第十八週 美學學與人工智慧(四) (資訊判讀)\nThe First Week : General Introduction\nThe Second Week : What is Aesthetics and AI-Aesthetics?\n(Media Literacy)\nThe Third Week : Early Greek Aesthetics: Pythagoras on\nproportion and measurement\nThe Fourth Week:　Plato on Beauty,\nthe Concept of Beauty\nReading Plato's Greater Hippias (1)\nThe Fifth Week: Plato on Beauty,\nthe Concept of Beauty\nReading Plato's Greater Hippias (2)\nThe Sixth Week : Plato on Beauty,\nthe Concept of Beauty\nReading Plato's Greater Hippias (3)\nThe Seventh Week : Plato on Beauty,\nComposition and Inspiration\nReading Plato's Ion\nThe Eighth Week : Plato on Beauty,\nBeauty and Love\nReading Plato's Symposium (1)\nThe Nineth Week : Mid-term Exam\nThe Tenth Week : Plato on Beauty,\nBeauty and Love\nReading Plato's Symposium (2)\nThe Eleventh Week : Plato on Beauty,\nBeauty and Love\nThe Twelfths Week : Plotinus on Beauty\nReading Plato's Symposium (3)\nThe Thirteenth Week : Kant on Aesthetics (1)\nThe Fourteenth Week : Kant on Aesthetics (2)\nThe Fifteenth Week : AI-Aesthetics (1)\n(Information Literacy)\nThe Sixteenth Week : AI-Aesthetics (2)\n(Information Literacy)\nThe Seventeenth Week: AI-Aesthetics (3)\n(Information Literacy)\nThe Eighteenth Week: AI-Aesthetics (4)\n(Information Literacy)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 教師授課\n2. 課堂問答\n3. 小組討論\n4. 小組作業\n1. Teacher Lecture\n2. Q&A in the classroom\n3. Groups discussion\n4. Groups homework"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出席 10%\n2. 期中作業 30%\n3. 小組影片 20%\n4. 期末作業 40%\n1. Attendance 10%\n2. Mid-term Exam 30%\n3. Final Exam 40%\n4. Group video 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "必讀書籍\nPlato. Ion, Harvard University Press, 1925\nPlato. Greater Hippias, Harvard University Press, 1926\nPlato. Symposium, Harvard University Press, 1925\nImmanuel Kant. Critique of Judgement, Oxford University Press, 2007.\n參考書籍\n1. Daniel Herwitz. Aesthetics: Key Concepts in Philosophy, Continuum International Publishing Group, 2008.\n2.Yip-Mei Loh ed.The Philosophy of Early Christianity in the Era of Digitalisation. Yip-Mei Loh edit-ed, Cambridge: Cambridge Scholars Publishing, 2021.\n3. Aris, Sharareh; Aeini, Borhan;Nosrati, Shaghayegh. ‘A Digital Aesthetics? Artificial Intelligence and the Future of the Art’ in Journal of Cyberspace Studies, 7(2), 219-236.\n4. 康德著，《批判力批判》，鄧曉芒譯，臺北：聯經出版公司，2020.\n5. 朱光潛著，《西方美學史》，臺北：五南出版社，2018。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

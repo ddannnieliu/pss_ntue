@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0016",
+ "name": "資料結構",
+ "enName": "Data Structure",
+ "teacher": "蔡智孝",
+ "className": "數資二AI資教組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程著重於介紹電腦程式中處理非數值資料時常用的資料儲存方式。課程內容會由基本之佇列(Queue)與堆疊(Stack)等結構，介紹到進階之樹形(Tree)與圖線(Graph)等結構，另外也會說明如何快速搜尋或節省記憶儲存空間等方法，並介紹其建構方法與對應處理之各種演算方法。另外會介紹如何分析其效率，以建立同學面對問題時的解決方法之能力。\n課程學習目標為：\n1. 建立與應用非數值資料之計算與處理程式設計能力；\n2. 瞭解電腦程式中基本資料結構之建立，與相關演算法之特點與應用；\n3. 建立分析演算法與程式效能之基本能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "教師聯絡方式：\n篤行樓Y825室、\n分機：55825、\nE-mail：chtsai.ntue@mail.ntue.edu.tw\n\n1. Introduction　課程說明、資料結構與演算法介紹、課程使用教材與平台操作介紹。\n2. Algorithm Analysis　空間與時間複雜度、P及NP問題。\n3. Recursion　遞迴演算法、遞迴演算法最佳化。\n4. Arrays　一維到多維陣列、動態陣列、特殊矩陣等。\n5. Linked Lists – Part1　單一鏈結串列、環形鏈結串列等。\n6. Linked Lists – Part2　雙向鏈結串列、排序技巧等。\n7. Stacks and Queues　堆疊、佇列、雙向佇列。\n8. Trees – Part1　樹的定義、二元樹、遍歷樹(Traversal)等。\n9. 期中考　\n10. Trees – Part2　二元樹搜尋、平衡搜尋樹、平衡樹、紅黑樹等。\n11. Sorting　各類搜尋演算法。\n12. Text Processing    模式匹配演算法、動態規劃程式設計。\n13. Graphs – Part1　圖形定義、遍歷圖形、BFS、DFS等。\n14. Graphs – Part2　最短路徑演算法、最小生成樹等。\n15. Hash Tables　雜湊演算法。\n16. 期末考\n17. 彈性週次-自主學習Leetcode解題技巧\n18. 彈性週次-自主學習Leetcode解題技巧"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講述與實作示範\n分組討論與解題實作\n線上解題平台介紹與評分"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 作業與隨堂討論 50%\n2. 期中考：基礎觀念 20%\n3. 期末考：應用進階 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Fundamentals of Data Structures in C (2nd Edition), Ellis Horowitz, Sartaj Sahni, Susan Anderson-Freed, Silicon Press (c) 2008.\n2. Data Structures and Algorithms in Java (6th Edition), Michael T. Goodrich, Roberto Tamassia, John Wiley & Sons, Inc. 2014.\n3. 佘步雲譯（2018）。資料結構與演算法：使用 JAVA, 6/e (Data Structures and Algorithms in Java, 6/e)。全華。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備邏輯分析、程式設計與資訊科技應用能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

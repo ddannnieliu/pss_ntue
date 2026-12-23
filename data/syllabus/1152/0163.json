@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0163",
+ "name": "物件導向程式設計",
+ "enName": "Object Oriented Programming",
+ "teacher": "楊景元",
+ "className": "資一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG12 負責任的消費與生產, SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "延續 C++ 基礎，介紹物件導向的封裝、繼承與多型，再以 Python 入門銜接人工智慧課程，培養以物件思維設計程式之能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 保護你的資料：類別與封裝 Class\n2. 物件的建立與結束：建構子與解構子\n3. 會自己長大的容器：vector 與物件的組合\n4. 沿用既有類別：繼承 Inheritance\n5. 一個介面，多種行為：多型 Polymorphism\n6. 讓自訂型別像 int 一樣好用：運算子多載與 static\n7. 期中複習報告\n8. 期中測驗\n9. Python 基礎：變數、輸入輸出與流程控制\n10. 串列與元組：Python 的 vector\n11. 字典與字串：整理文字與巢狀資料\n12. 函式與模組\n13. Python 的類別與物件\n14. 繼承、多型與運算子多載（Python 版）\n15. 期末複習報告\n16. 期末測驗\n17. 補充教材分享\n18. 補充教材分享"
+  },
+  {
+   "title": "實施方法",
+   "text": "教室面授、上機實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 課堂實作 30%\n2. 期中測驗 30%\n3. 期末測驗 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 自編教材（投影片與課堂實作，學期初公布於 Moodle）\n2. Gaddis, T. Starting Out with C++: From Control Structures through Objects (10th ed., Global Edition). Pearson.\n3. Stroustrup, B. (2024). Programming: Principles and Practice Using C++ (3rd ed.). Addison-Wesley.\n4. Matthes, E. (2023). Python Crash Course (3rd ed.). No Starch Press.（繁中譯本：《Python 程式設計的樂趣》第三版，碁峰）\n5. Downey, A. B. (2024). Think Python (3rd ed.). O'Reilly."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "尊重學術、工程倫理及智慧財產權。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

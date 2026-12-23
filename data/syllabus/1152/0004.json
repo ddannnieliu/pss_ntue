@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0004",
+ "name": "數學教育概論",
+ "enName": "Introduction to Mathematics Education",
+ "teacher": "陳玟樺",
+ "className": "數資一數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Description\n    This course offers freshmen a fundamental understanding of the nature of mathematics and its role in education. It emphasizes the philosophical and historical aspects of mathematics as a discipline, focusing on its capacity to foster critical thinking and problem-solving skills. Through engaging discussions and reflective analyses, students will gain insights into the innate beauty and logical structure of mathematics, as well as its significance in shaping mathematics thinking in educational contexts."
+  },
+  {
+   "title": "教材大綱",
+   "text": "The following covers Weeks 1–18.\n1.\tUnderstand the foundational nature and philosophy of mathematics.\n2.\tExplore historical influences on mathematics education.\n3.\tAppreciate mathematics for developing reasoning skills.\n4.\tReflect on mathematics' influence in society and education."
+  },
+  {
+   "title": "實施方法",
+   "text": "Weeks 1–16: Core Course Topics\n- The nature and philosophical foundations of mathematics.\n- The historical development of mathematics and its influence on mathematics education.\n- The beauty and logical structure of mathematics, with an emphasis on critical thinking, reasoning, and problem-solving.\n- The role and significance of mathematics in society and education.\nWeeks 17–18: Individual Reflections and Group Presentations\n- The final two weeks are primarily devoted to individual reflections and group presentations, allowing students to consolidate and share their learning throughout the course. Individual consultations with the instructor are available by appointment as needed.\n*Through independent thinking, literature review, interactive discussion, group collaboration, seminars, etc.\n*若有線上會議，連結如下: https://meet.google.com/fkn-gpvw-isc"
+  },
+  {
+   "title": "評量方式",
+   "text": "The following covers Weeks 1–18.\n1.\tRegular attendance (Individual): 20%\n2.\tTasks: 40%\n3.\tFinal Report (including defense and Q & A): 40%\n** Everyone is responsible for being aware of his/her attendance status in class and making responsible decisions about attending all classes regularly. The student should monitor his/her attendance and obtain, and make-up class work missed due to absences. Everyone should be responsible for his/her study."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Hiebert, J., & Lefevre, P. (1986). Conceptual and procedural knowledge in mathematics: An introductory analysis. In J. Hiebert (Ed.), Conceptual and procedural knowledge: The case of mathematics (pp. 1-27). Hillsdale, NJ: Erlbaum.\n2. Chen's handout."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

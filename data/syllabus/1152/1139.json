@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1139",
+ "name": "科學教育評量",
+ "enName": "Assessment of Science Education",
+ "teacher": "林靜雯",
+ "className": "自碩一、自碩專一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.科學教育研究之評量工具認識及討論。\n2.認識並研討科學教育的評量及評量設計。\n3.編製教學及研究用測驗。\n4.分析與診斷測驗結果。\n5.診斷與進行補救教學。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1\tIntroduction\n2\tYour conception of assessment\n3\tAssessment of, as, for learning\n        Group report: the conceptions of assessment in 12-year compulsory education curriculum guideline\n        Locate your teaching belief of assessment\n4\tSome designing skills of assessment\n5\tValidity and reliability\n6\tPerformance assessment-principles\n7\tPerformance assessment-practice\n8\tPerformance assessment-peer review & revision\n9\tMAAI\n10\tModeling practice assessment-principles\n11\tModeling practice assessment-practice\n12\tModeling practice assessment-peer review & revision\n13\tTwo/ three tier assessment-principles\n14\tTwo/ three tier assessment -practice\n15\tTwo/ three tier assessment- peer review & revision\n16\tSome other strategies of assessment in the classroom I\n17\tSome other strategies of assessment in the classroom II\n18\tReflections-Do you change your assessment conceptions?"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、報告、小組合作、討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.報告30%：A.個人報告-平時評量+每人從75種評量策略中挑選一種報告\n          B.小組文獻報告\n          C.課綱報告\n2.佈題實作及回饋：A. Two/Three tier assessment 20%\n                B. modeling assessment 20%\n                C.學生實際施測情形 20%\n3.期末反思報告：記錄個人初始評量方式、信念，課程學習過程（文獻閱讀、實作出題、學生測驗結果等等），期末評量信念 10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "\tEarl, L. M. (2012). Assessment as learning: Using classroom assessment to maximize student learning. Corwin Press.\n\tRemesal, A. (2011). Primary and secondary teachers’ conceptions of assessment: A qualitative study. Teaching and Teacher Education, 27, 472-482.\n\tKeeley, O. & Tobey, C. R. (2011). Mathematics Formative Assessment: 75 Practical Strategies for Linking Assessment, Instruction, and Learning.\n\t張志康、邱美虹(2009)。建模能力指標的發展與應用-以電化學為例。科學教育學刊17(4)，319-342。\n\t林靜雯、余阮清(2017)。臺灣四年級與八年級學生於TIMSS 2011試題中建模能力之比較。科學教育學刊，25(4)，331-354。\n\tTreagust DF (1988). Development and use of diagnostic tests to evaluate students’ misconceptions in science. International Journal of Science Education, 10(2), 159-169.\n\tTsui CY, & Treagust DF (2010). Evaluating secondary students’ scientific reasoning in genetics using a two-tier diagnostic instrument. International Journal of Science Education, 32(8), 1073-1098.\n\t林靜雯(2017)。從Science formative assessment: 75 practical strategies for linking assessment, instruction, and learning一書激盪教師多元評量策略。台灣化學教育，20。\n\t九年一貫自然與生活科技\n\t十二年國教自然領域課綱\n\thttps://syllabus.bostes.nsw.edu.au\nselected classroom assessment materials as signiﬁcantly representative pieces of material of their everyday practices,\n\t教師自編講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備進階之科教概念，設計建立適當研究方法並增加探究與實作的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "運用適當的資料處理方法，對於科學教育數據進行有意義的分析與推論的能力，進而提升寫作表達及獨立研究的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0355",
+ "name": "創意設計思考",
+ "enName": "Creative Design Thinking",
+ "teacher": "待聘(數位玩遊)",
+ "className": "數位三數位四",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 人文關懷課程, 行動研究, 個案研討, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG11 永續城市與社區, SDG4 優質教育, SDG5 性別平等, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程旨在培養「以人為本」的設計思考與問題解決能力，透過 Design Thinking 五大流程：同理Empathize、定義Define、創意發想Ideate、原型製作Prototype與測試Test，引導從議題觀察與使用者研究出發，進行核心問題分析、創意發想、原型開發及使用者測試。課程結合設計思考操作工具，包含同理心地圖Empathy Map、隨行觀察Shadowing、Why-How Laddering、2x2 矩陣、Brainstorming腦力激盪、KJ 法等，並結合AI 人工智慧輔助洞察、創意發想與原型製作等方法，培養學生運用數位科技拓展創意、分析與判斷設計方案的能力。透過小組專題實作與成果發表，強化學生的團隊合作、溝通表達、設計整合與專案執行能力，使學生能將創意概念轉化為具體的設計原型，並透過使用者回饋進行測試與最佳化。最終建立從「發現問題、理解使用者、定義問題、產生創意、製作原型、測試驗證到設計調整」的完整設計思考能力，並具備運用創意與AI輔助工具解決真實問題及提出創新設計方案。\nThis course aims to develop students’ human-centered design thinking and problem-solving abilities through the five stages of Design Thinking: Empathize, Define, Ideate, Prototype, and Test. Students will begin with issue observation and user research, and progress through core problem analysis, creative ideation, prototype development, and user testing.\nThe course integrates a variety of practical Design Thinking tools and methods, including Empathy Maps, Shadowing, Why-How Laddering, 2×2 Matrix, Brainstorming, and the KJ Method. It also incorporates AI-assisted approaches to user insight generation, creative ideation, and prototype development, enabling students to leverage digital technologies to expand creative possibilities and strengthen their ability to analyze, evaluate, and make informed design decisions.\nThrough collaborative group projects and final presentations, students will develop teamwork, communication, design integration, and project execution skills. They will learn to transform creative concepts into tangible design prototypes and refine their solutions through user feedback, testing, and iterative optimization.\nThe course aims to equip students with a comprehensive Design Thinking process, from identifying problems, understanding users, defining problems, generating ideas, developing prototypes, and testing solutions to refining and iterating designs, and to develop their ability to apply creativity and AI-assisted tools to address real-world problems and propose innovative design solutions."
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週：課程導論-什麼是設計思考？Course Introduction- What Is Design Thinking?\n第2週：設計思考核心概念與五大流程 Core Concepts and the Five Stages of Design Thinking\n第3週：小組議題觀察與討論 Group Topic Exploration, Observation, and Discussion\n第4週：Empathize同理與使用者觀察 Empathy and User Observation\n第5週：Empathize使用者研究與AI輔助洞察 User Research and AI-Assisted Insights\n第6週：Define核心問題發現與問題定義 Identifying Core Problems and Definition\n第7週：Ideate創意發想及腦力激盪KJ法 Ideation, Brainstorming, and the KJ Method\n第8週：Ideate AI輔助創意策略討論及篩選 AI-Assisted Creative Discussion and Selection\n第9週：期中發表-問題定義與創意提案 Midterm Presentation: Problem Definition and Creative Proposal\n第10週：視覺設計表達工具介紹 Introduction to Visual Design and Communication Tools\n第11週：Prototype低擬真原型開發與AI輔助製作 Low-Fidelity Prototyping\n第12週：Test使用者初步測試與回饋 Preliminary User Testing and Feedback\n第13週：Prototype中高擬真原型開發與製作 Mid- to High-Fidelity Prototype Development\n第14週：Test使用者測試與回饋 User Testing and Feedback\n第15週：小組內容成果討論 Group Project Discussion and Content Review\n第16週：小組設計討論與成果整合 Group Discussion and Project Integration\n第17週：期末成果發表與評量I  Final Project Presentation and Assessment I\n第18週：期末成果發表與評量II  Final Project Presentation and Assessment II"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授與案例分析：透過講授、案例分析及課堂討論，建立對設計思考五大流程（Empathize、Define、Ideate、Prototype、Test）的基本認識，並理解設計思考方法在實際問題解決中的應用。\n設計思考工具操作與實務演練：透過同理心地圖、隨行觀察、Why–How Laddering、2×2 矩陣、腦力激盪、KJ Method法等工具進行課堂實作，熟悉設計思考各階段的操作方法與應用情境。\n議題觀察與使用者研究：以小組方式選定與生活、社會、環境或特定使用者相關之議題，進行實地觀察、使用者訪談或隨行觀察等研究方法，蒐集第一手資料，理解使用者需求、行為、情緒與痛點。\nAI 輔助創意發想與製作：引導學生適切運用生成式 AI 與相關數位工具，協助進行研究資料整理、使用者洞察、創意發想、視覺化表達及原型製作。\n小組專題實作：課程採小組合作方式進行課程工作坊操作，學生依循設計思考流程進行完整之設計歷程。\n透過期中與期末成果發表，呈現設計思考歷程、研究成果、設計概念、原型製作、使用者測試與最終設計成果，培養設計提案、視覺表達及溝通能力。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與及出席15%\n小組作業與階段性練習20%\n期中製作發表30%\n期末成果發表35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Jeremy Utley & Perry Klebahn (2022), Ideaflow: The Only Business Metric That Matters, Portfolio.\nSarah Stein Greenberg, Stanford D School (2021), Creative Acts for Curious People: How to Think, Create, and Lead in Unconventional Ways, Ten Speed Press.\nTim Brown (2019), Change by Design: How Design Thinking Transforms Organizations and Inspires Innovation, HarperBusiness.\nLarry Leifer, Michael Lewrick & Patrick Link (2018), The Design Thinking Playbook: Mindful Digital Transformation of Teams, Products, Services, Businesses and Ecosystems, Wiley.\nDavid Kelley & Tom Kelley (2013), Creative Confidence: Unleashing the Creative Potential Within Us All, Currency.\nDonald A. Norman (1988),The Psychology of Everyday Things, Basic Books.\nbtrax (2025)，設計背後的思考法圖鑑，瑞昇。\n玉樹真一郎 (2021)，「體驗設計」創意思考術，平安文化。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "擁有關懷利他且具國際觀的視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數位科技知識與應用的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合開發與團隊合作素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養美學賞析與創新思維的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

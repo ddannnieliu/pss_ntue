@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0024",
+ "name": "多元文化數學教育",
+ "enName": "Multicultural Mathematics Education",
+ "teacher": "陳玟樺",
+ "className": "數資三數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "行動研究, 自主學習, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "The objectives of the Multicultural Mathematics Education (MME) course are to enhance students' understanding and respect for diverse cultures while applying mathematical concepts. Key goals include fostering cultural awareness regarding how different backgrounds influence mathematical thinking, encouraging diverse perspectives in problem-solving, and improving practical math skills through culturally relevant contexts. The course also aims to promote collaborative learning through group discussions, cultivate critical thinking skills, and prepare students for the challenges of a multicultural society, ultimately providing a comprehensive and enriching mathematical educational experience.\n*課堂上引導設計多元文化數學教育雙語教材，且可能於暑假移地至芬蘭實習約二至三周，是否獲經費補助視當學期申請核定結果為準。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "The following is an overview of the course content for Weeks 1–18, focusing on the context of mathematics teaching and learning.\nWeeks 1–16: Five Core Modules\n- Module 1 – MME and Language for Lectures\n- Module 2 – MME and Language for Small-Group Discussions\n- Module 3 – MME and Language for Communication\n- Module 4 – MME and Language for Feedback\n- Module 5 – MME and Language for Developing Professional Roles\nWeeks 17–18: Individual Reflections and Group Presentations\nStudents may schedule individual consultations with the instructor as needed."
+  },
+  {
+   "title": "實施方法",
+   "text": "Through listening, speaking, reading and writing, discussion, observation, imitation, etc.\n*若有線上會議，連結如下: https://meet.google.com/fkn-gpvw-isc"
+  },
+  {
+   "title": "評量方式",
+   "text": "The following includes all tasks, assignments, and reports for Weeks 1–18.\n1.\tClass participation: 60%\n2.\tTask & Practices: 40%\n\n** Everyone is responsible for being aware of his/her attendance status in class and making responsible decisions about attending all classes regularly. The student should monitor his/her attendance and obtain and make-up class work missed due to absences. Everyone should be responsible for his/her study."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Mehisto, P., & Ting, Y. L. T. (2017). CLIL Essentials for Secondary School Teachers. Cambridge: Cambridge University Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數學教材設計與教學的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、國際化的能力及關懷社會之情懷。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

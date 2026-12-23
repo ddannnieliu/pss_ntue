@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1152",
+ "name": "運動生物力學當前議題研究",
+ "enName": "Current Topics in Sport Biomechanics",
+ "teacher": "翁梓林",
+ "className": "夜體碩專一、二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、能熟悉運動生物力學各重要前瞻議題。\n\n二、培養運動生物力學研究前瞻議題有關分析、描述與應用之能力。\n\n三、能夠將運動生物力學之前瞻議題知識，應用於競技運動與健身運動中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程內容簡介\n生物力學之運動學前瞻議題相關研究(1)\n生物力學之運動學前瞻議題相關研究(2)\n生物力學之動力學前瞻議題相關研究(1)\n生物力學之動力學前瞻議題相關研究 (2)\n生物力學之能量學前瞻議題相關研究(1)\n生物力學之能量學前瞻議題相關研究 (2)\n生物力學之肌電學前瞻議題相關研究 (1)\n生物力學之肌電學前瞻議題相關研究 (2)"
+  },
+  {
+   "title": "實施方法",
+   "text": "講解、操作、討論、報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、上課書面報告：50%。\n二、期末口頭報告：50%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Grimshaw, P., Lee, A., Fowler, N., & Burden, A.(2006). Sport & Exercise Biomechanics. Gromwell Press Ltd:Taylor & Francis group.\n\nMcGinnis, P. M. (2013). Biomechanics of Sport and Exercise(3rd). Champaign, IL: Human Kinetics.\n\nRobertson, D. G. E., Caldwell, G. E., Hamill. J., Kamen, G., & Whittlesey, S. N.(2004). Research Methods in Biomechanics. Champaign, IL: Human Kinetics."
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動學術專業精進",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動專業實踐",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動學術跨域學習",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

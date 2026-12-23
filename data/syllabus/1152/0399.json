@@ -1,0 +1,76 @@
+{
+ "semester": "1152",
+ "code": "0399",
+ "name": "學習科技與教學",
+ "enName": "Learning Technology and Instruction",
+ "teacher": "林柏翰",
+ "className": "學習國際碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 媒體識讀或資訊判讀, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Description: This course introduces two major theories of computer-assisted instruction based on the cognitive learning perspective. More importantly, it provides students with ample opportunities to practice using the computer to teach in a real-world classroom environment. Students are expected to create digital teaching lectures or materials such as eBooks, synchronized and asynchronous online lectures, and video and voice editing. The practice of AI usage in education will be the main point of this course.\n\nCourse Objectives: The computer is a very powerful tool for presentation. After successfully completing this course, you will be able to:\n•\tUnderstand the theories behind computer-assisted instruction.\n•\tDesign a lecture based on the design principles of a theory.\n•\tBeing more confident in using AI.\n•\tCreate digital teaching lectures or materials.\n•\tIncrease efficiency in using the computer for data organization."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week1.\tExplain the syllabus. Introducing the concept of computer-assisted learning and its goal.  Outcome-based learning instruction Introduction\nWeek2.  Cognitive load theory\nWeek3.  Multimedia learning theory\nWeek4.  Understanding by Design (UbD): Instruction on lesson plan design and writing\nWeek5.  AI Generative picture function\nWeek6.  UbD: Backward designing on lesson plan composition that incorporated the generative picture function.\nWeek7.  Co-lesson planning on a generative picture function-related lesson plan 1\nWeek8. \tCo-lesson planning on a generative picture function-related lesson plan 2\nWeek9.  AI Generative movie function\nWeek10. UbD: Backward designing on lesson plan composition that incorporated the generative movie function.\nWeek11. Co-lesson planning on a generative movie function-related lesson plan\nWeek12. AI Generative text analytical function\nWeek13. UbD: Backward designing a lesson plan that incorporated the text analytical function.\nWeek14. Co-lesson planning on a generative  text analytical  function-related lesson plan\nWeek15. Trial teaching in the class\nWeek16. Trial teaching in an elementary school\nWeek17. Reflection on Trial Teaching\nWeek18. Final Revised Lesson Plan Submission"
+  },
+  {
+   "title": "實施方法",
+   "text": "Instructional Activities:  The primary format of this course will be:\n1.\tFlipped classroom teaching: watching videos, reading academic articles, and students' in-class presentations and sharing.\n2.\tIn-class discussion: Sharing thoughts and their composited lesson plans.\n3.\tLecture: Instructor’s feedback and teachings.\n4.\tThree projects: Lesson plan compositions.\n5.\tReflection and Homework."
+  },
+  {
+   "title": "評量方式",
+   "text": "Grades:\nHomework Assignments (30 pts): The total point for the homework is 30 points. Students will have homework and share their responses/answers in the class.\n\nIn-Class Participation and Presentation (25 pts): The total points for in-class participation (15 pts) and individual presentation (10 pts) are 25 points. In-class participation will be based on your attendance (5 pts) and participation in the discussion (10 pts). Students are responsible for presenting at least an article selected by the instructor. The presentation will last about 30 minutes, followed by a 15-minute discussion. The individual presentation part is worth 10 points in total.\n\nThree Projects (30 pts): There will be three lesson plan compositions and presentations. The three lesson plans will incorporate the use of the following AI functions: (1) AI generative pictures, (2) AI generative movies (sounds and captions), and (3) AI text analytical function. The lesson plans will be designed on art, physical education, and life education subjects, respectively. The total points for all three projects are 30 points.\n\nTeam final project (15 pts): There will be a final trial teaching in an elementary school. That is worth 10 points. After the trial teaching, students need to revise their team lesson plan accordingly. The revision is worth 5 points.\n\nA: 90-100  \tB: 80-89  \tC: 70-79\tD: 60-69\tF: 59 & Below"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Required Textbook:\n•\tGarrison, D. R. (2011). E-Learning in the 21st century: A framework for research and practice (2nd edition). London: Taylor & Francis. ISBN: 0415885833\n•\tMayer, R. E. (2009). Multimedia Learning. London: Cambridge University Press.\n•\tAlessai, S. M., & Trollip, S. R. (2001). Multimedia for learning: Methods and development. Needham Heights; MA: Allyn Bacon.  ISBN:978-0-205-27691-2\n•\tHorton, W. (2011). e-Learning by Design (2nd edition). Pfeiffer. ISBN: 978-0-470-90002-4\n•\tRysinger, L. (2004). Exploring Digital Video (2nd). NY: Delmar Cengage Learning."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展數位學習教材之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展數位學習教材之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "semester": "1152",
+ "code": "0183",
+ "name": "新世代網際網路",
+ "enName": "New Generation of Internet Technology",
+ "teacher": "陳鈺方",
+ "className": "資科碩1",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "本課以探討新世代網路相關技術為主，包括有線與無線通訊技術，透過研讀論文與討論，對重要的網路基本技術與應用議題等進行探討。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 網路通訊架構與協定技術(OSI 7 Layer Model)\n2. 網路封包解析\n3. 網路建構與管理\n4. Wireless communication\n5. Sensor networks\n6. Wireless networks\n7. Network security\n8. Software defined networks\n9. Named data Networking/Content Delivery Network"
+  },
+  {
+   "title": "實施方法",
+   "text": "蒐集論文、報告論文研讀、課堂講授"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與及論文報告 70%\n期末考 30%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有參與研究計畫、撰寫報告、簡報、溝通與合作之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "0178",
+ "name": "資料庫系統",
+ "enName": "Database System",
+ "teacher": "游象甫",
+ "className": "資三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 個案研討, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "資料庫系統是商業上最常見的電腦應用之一，本課程將教授資料庫系統原理、資料庫系統設計、資料庫管理系統及SQL程式設計。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction to Database System\n2. Overview of Database Languages and Architectures\n3. Basic Relational Model\n4. Structured Query Language (SQL)\n5. Advanced SQL\n6. Conceptual Data Modeling Using Entities and Relationships\n7. Mapping a Conceptual Design into a Logical Design\n8. Database Design Theory"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 老師授課\n2. 專題報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 期中考 40%\n2. 期末考 45%\n3. 專題實作 15% (第17~18週自主學習繳交)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Fundamentals of Database Systems, 7th edition, Elmasri & Navathe, Addison-Wesley"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有參與研究計畫、撰寫報告、簡報、溝通與合作之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有實務技術與邏輯思考之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體認資訊科技對於社會、教育、經濟、文化等的影響與責任。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "尊重學術、工程倫理及智慧財產權。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

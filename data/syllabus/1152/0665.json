@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "0665",
+ "name": "影格動畫",
+ "enName": "Stop Motion",
+ "teacher": "蕭美玲",
+ "className": "藝設三甲-藝術組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "電影藝術源於影格動畫, 雖然當今數位時代3d電腦動畫盛行,但有時因受限於軟體技術層面, 學生創作的自由性無法淋漓盡致地發揮畫, 而手作的質感也非電腦動畫可以取代, 因此本課程以影格動畫的方式, 結合手繪、照片、立體素材、真人…等方式, 運用鏡頭、佈景、道具等來營造特殊效果。\n   本課程以最簡單的手作方式, 結合剪接軟體, 發揮最大的創意, 製作實驗性的動畫作品。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程讓學生認識動畫藝術隨著不同時代社會環境、文化思想與美學的改變其表現與變革。介紹始於1960年至今法國來安錫動畫影展(Annecy International Animated Film Festival)之精選作品, 當代藝術家以手繪動畫的形式作為藝術表現之作品, 及網路上各類型之優秀動畫作品。"
+  },
+  {
+   "title": "實施方法",
+   "text": "週次/ 課程內容\n1.\t實驗影格動畫始祖Fernand Léger《機械芭蕾》（Ballet Mécanique）\n2. 捷克動畫大師 Jan Svankmajer  / 實務方面-腳本構圖、內容討論學生影片企劃討論\n3.法國安錫國際動畫影展(Annecy International Animated Film Festival)作品選1/  實務方面-腳本構圖、內容討論學生影片企劃討論\n4. 南非手繪素描動畫藝術大師William Kentridge「Drawings for Projection」/ 實務方面-腳本構圖、內容討論學生影片企劃討論\n5. 抽象動畫大師 Oskar Fischinger /  實務方面-學生課堂製作影片\n6. 法國安錫國際動畫影展(Annecy International Animated Film Festival)作品選2/  實務方面-學生課堂製作影片\n7. 美國動畫家 Suzan Pitt  / 實務方面-學生課堂製作影片\n8. 臺灣優秀動畫作品/ 實務方面-學生課堂製作影片\n9. 加拿大動畫大師 Norman McLaren /實務方面-腳本構圖、內容討論學生影片企劃討論\n10. 法國安錫國際動畫影展(Annecy International Animated Film Festival)作品選3/  實務方面-腳本構圖、內容討論學生影片企劃討論\n11. 英國動畫家 Vivienne Jones The House – preview /實務方面-腳本構圖、內容討論學生影片企劃討論\n12. 法國安錫國際動畫影展(Annecy International Animated Film Festival)作品選5\n    實務方面-學生課堂製作影片\n14 . Leigh Hodgkinson/ 台灣動畫作品介紹\n15. Alexandre DUBOSC/ 台灣動畫作品介紹\n16 johan rijpma/ 台灣動畫作品介紹\n17.校外大型展演檢討"
+  },
+  {
+   "title": "評量方式",
+   "text": "平時出席率課堂參與40%\n影格動畫作品3分鐘以上60%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生能具備從新媒體跨域創作中汲取專門知識、跨域整合及創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

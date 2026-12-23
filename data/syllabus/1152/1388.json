@@ -1,0 +1,36 @@
+{
+ "semester": "1152",
+ "code": "1388",
+ "name": "英語教學評量",
+ "enName": "English Language Assessment",
+ "teacher": "何東憲",
+ "className": "兒英三A班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Description: This course aims to familiarize students with how to evaluate (assess) children English education. Seven in-class lectures will focus on the following areas: (1) introductions & types of assessments, (2) principles & vocabulary testing, (3) validity & reliability, (4) listening comprehension testing, (5) oral production testing, (6) item analysis, and (7) portfolio assessment."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Required Textbooks:\nReading Package includes the articles excerpted from:\nHenning, G. (1987). A guide to language testing: Development, evaluation, research. Boston, MA: Heinle & Heinle Publishers.\nHeaton, J. B. (1988). Writing English language tests. New York: Longman Inc.\nFarr, R., & Tone, B. (1998). Portfolio and performance assessment: Helping students evaluate their progress as readers and writers (2nd ed). Orlando, FL: Harcourt Brace & Company.\nMabry, L. (1999). Portfolios plus: A critical guide to alterative assessment. Thousand Oaks, CA: Corwin Press, Inc."
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lecture\n2. Group Discussion"
+  },
+  {
+   "title": "評量方式",
+   "text": "Grades:\nWritten Reports of Practice Test: 40%\nMidterm Exam: 50%\nAttendances & In-Class Discussions: 10%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

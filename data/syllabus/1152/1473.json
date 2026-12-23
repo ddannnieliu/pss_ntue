@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1473",
+ "name": "3D電腦繪圖入門",
+ "enName": "Introduction of Computer Aided 3D drawing",
+ "teacher": "許逸弘",
+ "className": "全校大二到大四通識課程數位科技與傳播領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程講授3D建模軟體Rhino，以範例解說向學生介紹2D與3D建模方法，認識\n專業曲面建模指令，將課程分為兩個部分並介紹建構物件流程，從平面到立體\n的建模步驟，學生可藉由相關指令學習到Rhino基本表面建模技術、產品設計\n與展示。\nThis course teaches the 3D modeling software Rhino, using examples to\nintroduce students to 2D and 3D modeling methods, and familiarizing them\nwith professional surface modeling commands. The course is divided into two\nparts, each covering the process of constructing objects, from flat to three-\ndimensional modeling steps. Students will learn basic surface modeling\ntechniques in Rhino, as well as product design and presentation through\nrelevant commands."
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一周 課程介紹\n第二周 Rhinoceros 座標系、作業視窗、視圖介紹\n第三周 Rhinoceros 工具介紹(移動、縮放、旋轉、複製)\n第四周 Rhinoceros 曲線工具介紹\n第五周 Rhinoceros 曲面工具介紹\n第六周 Rhinoceros 2D範例練習\n第七周 Sub D功能介紹\n第八周 Sub D 進階功能介紹\n第九周 期中作業\n第十周 Rhinoceros 工具介紹:布林、扭轉、鏡射、薄殼\n第十一周 Rhinoceros 工具介紹:直線擠出、混接曲線與曲面\n第十二周 Rhinoceros 工具介紹:操作軸、物件鎖點\n第十三周 Rhinoceros 工具介紹:放樣、單軌與雙軌掃掠\n第十四周 Rhinoceros 工具介紹:彩現、檔案輸出\n第十五周 Rhinoceros 3D範例練習 公仔與滑鼠\n第十六周 期末作業\n第十七周 預備周(3D模型範例 I)\n第十八周 預備周(3D模型範例 II)\nWeek 1: Course Introduction\nWeek 2: Rhinoceros Coordinate System, Workspace, and View Introduction\nWeek 3: Introduction to Rhinoceros Tools (Move, Scale, Rotate, Copy)\nWeek 4: Introduction to Rhinoceros Curve Tools\nWeek 5: Introduction to Rhinoceros Surface Tools\nWeek 6: Rhinoceros 2D Example Practice\nWeek 7: Sub D function\nWeek 8: Sub D function (advanced)\nWeek 9: Midterm Assignment\nWeek 10: Introduction to Rhinoceros Tools: Boolean, Twist, Mirror, Shell\nWeek 11: Introduction to Rhinoceros Tools: Linear Extrusion, Blend Curve and\nSurface\nWeek 12: Introduction to Rhinoceros Tools: Manipulating Axes, Object Snap\nWeek 13: Introduction to Rhinoceros Tools: Lofting, Single and Double Rail\nSweep\nWeek 14: Introduction to Rhinoceros Tools: Rendering, File Export\nWeek 15: Rhinoceros 3D Example Practice: Figurine and Mouse\nWeek 16: Final Assignment\nWeek 17: Preparation Week(3D Model I)\nWeek 18: Preparation Week(3D Model II)"
+  },
+  {
+   "title": "實施方法",
+   "text": "實施方法\n課程講解\n實際操作\nImplementation Strategy\nCourse explanation\nHands-on practice\n註: 課程內容將視進度與吸收狀態調整"
+  },
+  {
+   "title": "評量方式",
+   "text": "評量方式\n平時作業(20%)\n平時表現(20%)\n期中作業(30%)\n期末作業(30%)\n\nEvaluation Methods\nRegular Assignments (20%)\nRegular Performance (20%)\nMidterm Assignment (30%)\nFinal Assignment (30%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "課本:自編教材\n參考資料\n1.Rhino新手設計必修速成：3D繪圖暨建模入門、精深到案例實踐\n作者:設計之門\n出版社：深石\nISBN：9789865003166\n2.Rhinoceros 6全攻略：自學設計與3D建模寶典\n作者:馮國書\n出版社：博碩文化\n3.ISBN：9789864343652\nRhinoceros User Guide Level 01~02"
+  }
+ ],
+ "core": [
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

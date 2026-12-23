@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1187",
+ "name": "教育統計",
+ "enName": "Educational Statistics",
+ "teacher": "楊志強",
+ "className": "教育一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 認知領域：使學生熟稔教育統計學的基本理論與方法。\n2. 技能領域：使學生具有統計分析結果解釋及軟體操作的能力；並能正確應用在教育研究領域上。\n3. 情意領域：使學生能領略並欣賞統計之美；並養成凡事求真求實的態度。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week01\t課程大綱介紹與討論\nWeek02\t教育統計學的意義與內容介紹\nWeek03\t統計資料的蒐集與整理\nWeek04\t統計資料的陳示\nWeek05\t統計量數的介紹\nWeek06\t常見的資料分配介紹\nWeek07\t抽樣方法\nWeek08\t抽樣分配（一）\nWeek09\t抽樣分配（二）\nWeek10\t估計（一）\nWeek11\t估計（二）\nWeek12\t假設檢定的基本概念（一）\nWeek13\t假設檢定的基本概念（二）\nWeek14\t單一母體參數的假設檢定（一）\nWeek15\t單一母體參數的假設檢定（二）\nWeek16\t單一母體參數的假設檢定（三）\nWeek17\t自主學習週：非同步線上課程JASP和PSPP介紹\nhttps://www.youtube.com/watch?v=fH5PCBglhms\nWeek18\t自主學習週：非同步線上課程JAMOVI介紹\nhttps://www.youtube.com/watch?v=NoIfDB9TKY0&list=PL4OIs3AT-hnoIfsB1dOG-uUi3NGSlHQ8A\n\n*上課講義與學習單請至下列網站下載\nhttps://sites.google.com/mail.ntue.edu.tw/cyang"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授與電腦教室上機操作"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 上課出席：30%\n2. 學習單活動與參與：30%\n3. 學習成效自我評估：40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 朱經明（2001）。教育統計學，第三版。台北：五南。\n2. 林惠玲、陳正倉（2002）。應用統計學，第二版。台北：雙葉。\n3. 林清山（1992）。心理與教育統計學。台北：東華。\n4. Glass, G. V. & Hopkins, K. D. (1984). Statistical methods in education and psychology. New Jersey: Prentice Hall Inc."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備創新與批判思考解決教育問題能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

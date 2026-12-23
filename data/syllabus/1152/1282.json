@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1282",
+ "name": "智慧製造執行系統",
+ "enName": "Intelligent Manufacturing Execution Systems",
+ "teacher": "TAICA聯盟教師",
+ "className": "TAICA(限校內學生修習)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 建立系統思維與製造系統基礎\n培養學生具備系統思維與系統化分析能力,理解生產系統、製造作業管理(MOM)、製造資源管理(MRM)、生產PDCA及精實生產之基本概念、架構與運作模式。\n2. 掌握智慧製造與iMES之核心功能及系統架構\n協助學生理解智慧製造之發展、產業生態系與系統架構,掌握製造執行系統(MES)及智慧製造執行系統(iMES)之核心功能、智慧化運作機制與系統架構。\n3. 理解iMES關鍵實現技術及其整合應用\n培養學生理解工業物聯網、資料工程與分析、人工智慧與深度學習、數位孿生、生成式人工智慧、大型語言模型(LLM)、AI Agents及多代理人系統(MAS)等關鍵技術,及其在iMES之整合應用。\n4. 培養智慧決策與自主調適之分析與應用能力\n培養學生運用智慧監控、異常預測與診斷、智慧決策及自主調適等方法與技術,分析製造系統問題,並提出改善與優化方案之能力。\n5. 培養智慧製造系統轉型與規劃能力\n透過製程監控、設備生命週期管理及Holonic智慧製造等實務案例,培養學生運用系統工程理念與方法,進行製造系統智慧轉型之需求分析、系統規劃及技術整合應用的能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 2/2 5 Chapter 0、課程介紹 (Course Introduction)\nChapter 1、系統與系統工程 (Systems and System Engineering)\n  1.1 系統(Systems)\n  1.2系統工程與管理(Systems Engineering and Management)\n  1.3 系統思維與系統化思維 (System Thinking and Systematic Thinking)\n  1.4 系統化運作模式 (Systematic Operation Model)\n4. 3/4 Chapter 2、智慧與人工智慧 (Wisdom and Artificial Intelligence)\n  2.1 智能與智慧(Intelligence and Wisdom)\n  2.2 人類認知系統(Human cognitive system)\n  2.3 人工智慧(Artificial Intelligence)\n  2.4 智慧系統(Intelligent Systems)\n3. 3/11 Chapter 3、製造系統 (Manufacturing Systems)\n  3.1 宏觀看製造 (Macroscopic View of Manufacturing)\n  3.2 生產與製造系統(Production and Manufacturing Systems)\n  3.3 生產PDCA(Production PDCA)\n  3.4 製造執行系統 (Manufacturing Execution System, MES)\n4. 3/18  3.5 製造作業管理(Manufacturing Operations Management, MOM)\n  3.6 精實管理(Lean Management)\n5. 3/25 Chapter 4 智慧製造 (Intelligent Manufacturing)\n  4.1 工業轉型歷史 (Evolution of Industry)\n  4.2 智慧製造的概念與定義(Concept and Definition)\n  4.3 Holonic智慧製造模式 (Holonic Intelligent Manufacturing Model)\n6 4/1 4.4 智働化生產模式 (Intelligent Autonomation Production Model)\n  4.5智慧製造系統架構(Intelligent Manufacturing System Architecture)\n  4.6 智慧製造的產業生態系(Industrial Ecosystem)\n7. 4/8 Chapter 5 智慧製造執行系統 (Intelligent Manufacturing Execution System, iMES)\n  5.1 iMES概念功能與系統架構與(iMES Concept, Functions and Architecture)\n  5.2 智慧製造執行模式 (Intelligent Manufacturing Execution Model)\n8. 4/15期中考\n9. 4/22 期中考試題檢討\n  5.3 製程監控與監控分析 (Manufacturing ProcessMonitoring Analytics)\n10. 4/29 5.4 智慧製造資源管理(Intelligent Manufacturing Resource Management):設備健康管理\n11. 5/6 5.5 智慧製造資源管理(Intelligent Manufacturing Resource Management):原物料追蹤追溯管理、品質管理、知識管理\n12. 5/13 Chapter 6 智慧製造執行系統實現技術 (Enabling Technology)\n  6.1 IIoT、感測與工業資料整合(IIoT, Sensing, and Industrial Data Integration)\n  6.2 資料與特徵工程(Data and Feature Engineering)\n13. 5/20 6.3 智慧分析(Inteligent Analytics)\n14. 5/27 6.4 AI Agents與多代理人系統在iMES之應用 (AI Agents and Multi-Agent Systems in iMES Applications)\n15. 6/3 6.5 數位孿生(Digital Twins)技術在 iMES 的應用(Digital Twin Technology)\n16. 6/10 Chapter 7 智慧轉型(Intelligent Transformation)\n  7.1 智慧轉型方法論 (Intelligent Transformation Methodology)\n  7.2 案例 (I): 製程監控 & 異常處理與管理\n  7.3 案例 (II): 設備生命週期管理\n17. 6/17 期末考\n18. 6/24 期末考題檢討課程總結"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程要求\n出席上課(Class attendance)\n參與討論(Discussion participation)"
+  },
+  {
+   "title": "評量方式",
+   "text": "● 期中考 (Mid-term exam) 40%\n● 期末考 (Final exam) 40%\n● 作業 (Homework) 20%\n● 上課問答(In-class Q&A) (extra points) 10%\n\n【停修申請】TAICA課程統一於學期第10週至第11週（4 / 19 至 4/29）辦理期中停修申請(NTU COOL線上申請)；本校受理停修課程時，亦須辦理紙本停修申請(5/10-5/21)。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "無 (上課講義)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

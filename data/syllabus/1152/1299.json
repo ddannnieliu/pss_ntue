@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1299",
+ "name": "英文(二)",
+ "enName": "English Ⅱ",
+ "teacher": "楊恩華",
+ "className": "人文2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "The students will be able to:\n1.\tBe involved in Language Arts program\n2.\tImprove general English Communicative ability\n3.\tUse English to construct and share meaning"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Tentative Weekly Schedule\nPlease Note: The following schedule is subject to change. Additional activities may be assigned.\n\nClass Sessions\tTopic\n2/15\t                Personality test\n2/22\t                Illnesses and injuries\n3/01\t                One day off\n3/08\t                Air travel\n3/15\t                Weather\n3/22\t                Fascinating facts about sleep\n3/29\t                Midterm Examination\n4/05\t               One day off\n4/12\t               John Newberry Awards\n4/19\t               Student Learning Teams\n4/26\t               Learning to speak\n5/3\t                      Answering 6 common interview questions\n5/10\t              Job Interview Dos and Don’ts\n5/17\t              Email\n5/24\t              Business customs and etiquette\n5/31\t              Final Examination\nWeek 17\t      Autonomous self-learning\nWeek 18              Autonomous self-learning"
+  },
+  {
+   "title": "實施方法",
+   "text": "A variety of teacher lead interactive activities (Whole -class, individual, pairs, and groups).\n「本課程提供全英語教學環境。教師並基於專業，依學生學習狀況彈性調整，建構最佳的英語溝通互動情境。」"
+  },
+  {
+   "title": "評量方式",
+   "text": "Assessment/evaluation:\nYour final grade in the course will be based upon the following factors:\nAttendance and class participation                  30%\nAssignments                                                          20%\nMid-term Examination                                        25%\nFinal Examination                                                 25%\nStudents will not be allowed to participate in final examination if they are absent more than 3 times during the semester without a valid excuse approved by the instructor."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Required Text:\nNone"
+  }
+ ],
+ "core": [
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

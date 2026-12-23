@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "0385",
+ "name": "專業實務實作",
+ "enName": "Professional Field Practice",
+ "teacher": "呂佩怡",
+ "className": "策展全英碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "Professional Field Practice is for students to know the working reality in the art industry."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Search for the art relating organizations and institutions\nIdentify the target\nApply for the internship\nWork onsite\nWrite a report"
+  },
+  {
+   "title": "實施方法",
+   "text": "Self-learning via the Intern in the art relating organizations and institutions."
+  },
+  {
+   "title": "評量方式",
+   "text": "Working performance  60%\nReport   40%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學生積極參與校內外藝術研究及行政單位的實習、服務並展現專業能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

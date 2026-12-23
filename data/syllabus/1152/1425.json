@@ -1,0 +1,64 @@
+{
+ "semester": "1152",
+ "code": "1425",
+ "name": "西語系國家文化面面觀",
+ "enName": "Hispanic culture from different perspectives",
+ "teacher": "方真真",
+ "className": "全校大二到大四通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 個案研討, 自主學習, 專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG11 永續城市與社區, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t認識西班牙文化的特色\n2.\t瞭解西班牙與中南美洲文化的關連性\n3.\t培養學生的國際觀及對不同文化的欣賞與尊重"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週:課程簡介 (Introducción)\n第2-3週:了解西班牙人的生活作息與用語 (Conocer la vida cotidiana española y el uso de su leguaje)\n第4-5週:了解西班牙人的飲食文化與各地特色菜餚 (Conocer las típicas comidas españolas)\n第6-7週:認識西班牙各地節慶與傳統舞踏 (Conocer las fiestas y los bailes tradicionales en España)\n第8-9週:西班牙的世界文化遺產 (El Patrimonio de la Humanidad en España)\n第10週:西班牙文化的往外散播 (La difusión de la cultura española fuera de España)\n第11-12週:哥倫布以前的中南美洲：印地安文化的獨特性 (Latinoamérica antes de llegar Cristóbal Colón: peculiaridad de las culturas indias)\n第13-14週:哥倫布以後的中南美洲：不同文化的衝擊與融合(Latinoamérica después de llegar Cristóbal Colón: influencia y mezcla de diferentes culturas)\n第15-16週:期末報告\n第17-18週:補充性教學 (觀賞影片, 閱讀相關資料)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.配合圖片和影片教學\n2.課堂討論\n3.繳交相關的報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出席與平時參與討論（20％）\n2. 期中作業（20％）\n3. 期末報告（60％）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "方真真、方淑如，《西班牙史》（台北：三民，2022年4月增訂二版)。\nJesús Sánchez Lobato, Concha Moreno García, Isabel Santos Gargallo, Español sin fronteras (Madrid: Sociendad General Española de Librería, S. A., 1997).\nJuan Goytisolo, España y los españoles( Barcelona: editorial Lumen, 1979).\nJuan Kattán-Ibarra, Perspectivas culturales de España (Lincolnwood: National Textbook Company, 1995).\nManuel Lucena Salmoral (Coordinador), Historia de Iberoamérica, Tomo I-II (Madrid:Catedra, 2002).\nMaximiano Cortés Moreno, Guía de usos y costumbres de España (Madrid: Edelsa Grupo Didalcalia, S.A., 2003).\nPeter Bakewell, A history of Latin America: c. 1450 to the present (Malden, MA, USA : Blackwell Pub., 2004).\nTeresa Rojas Rabiera et all, Historia general de América Latina (Madrid: Edirorial Trotta, 19999).\nWill Fowler, Latin America, 1800-2000: modern history for modern languages ( London : Arnold ; New York : Oxford University Press, 2002).\nNeil Morris、Manuela Cappon等，《中南美洲古文明：失落的黃金帝國》（臺北：閣林國際圖書，2007）。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "環境與自然科學領域具備1.專業精進與終身學習2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

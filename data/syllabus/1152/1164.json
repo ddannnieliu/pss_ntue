@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "1164",
+ "name": "英文文法與修辭",
+ "enName": "English Grammar and Rhetoric(s)",
+ "teacher": "張秀穗",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is designed to help students better understand traditional grammar as well as how form functions in discourse.  During the course study, guided to conduct contextual analysis of English, student participants will be more conscious about how grammar functions in discourse. They will thus develop concepts concerning when and how to teach English grammar in the future.  Note that certain structures that seem to cause more difficulty for the students will be chosen."
+  },
+  {
+   "title": "教材大綱",
+   "text": "☆Course Calendar\nWk\tDate\tTopic & Activity\n1\tFeb. 17\tCourse Introduction; Diane Larsen-Freeman’s \"Grammar Pie\"\n2\tFeb. 24\tCh. 4 Review of Verb Tenses; Errors Commonly Made by Taiwanese EFL Learners\n3\tMarch 3\tCh. 11 (The Passive); Contextual Analysis & Practice\n4\tMarch 10\tTest 1 (Ch. 11); Contextual Analysis & Practice\n5\tMarch 17\tCh. 12 (Noun Clauses); Contextual Analysis & Practice\n6\tMarch 24\tTest 2 (Ch. 12); Contextual Analysis & Practice\n7\tMarch 31\tCh. 13 (Adjective Clauses); Contextual Analysis & Practice\n8\tApril 7\tTest 3 (Ch. 13); Contextual Analysis & Practice\n9\tApril 14\tMid-Term Exam\n10\tApril 21\tCh 16 (Coordinating Conjunctions) & Ch. 19 (Connectives That Express Cause and Effect, Contrast, and Condition); Contextual Analysis & Practice\n11\tApril 28\tTest 4 (Ch. 16 & Ch.19); Contextual Analysis & Practice\n12\tMay 5\tCh. 17 (Adverb Clauses); Contextual Analysis & Practice\n13\tMay 12\tTest 5 (Ch. 17); Contextual Analysis & Practice\n14\tMay 19\tCh. 20 (Conditional Sentences & Wishes); Contextual Analysis & Practice\n15\tMay 26\tTest 6 (Ch. 20); Contextual Analysis & Practice\n16\tJune 2\tFinal Exam\n17\tJune 9\tNo Class Meeting (*Dragon Boat Festival)\n18\tJune 16\tLocate 2 Chinglish Examples & Orally Share Them in the Line Group (with correction)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. oral report/sharing\n2. group work\n3. written practices and exams"
+  },
+  {
+   "title": "評量方式",
+   "text": "☆Evaluation: Your total semester grade will be calculated based on the following--\n1. Attendance and in-class participation and practices (30%);\n2. 6 Written tests (30%);\n3. Mid-Term Exam (20%)\n4. Final Exam (20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "☆ Major Texts\n1. Azar, B. S., Hagen, S. A., Tesh, G, & Koch, R. S. (2017). Understanding and using English grammar (5th ed.). White Plains, NY: Pearson Education.\n[available at Caves (敦煌出版社).]\n2. Passages from the Internet and other authentic materials for contextual analyses of English\n\n☆Reference Materials\nCelce-Murcia, M. (2002). Why it makes sense to teach grammar in context and through discourse. In E. Hinkel & S. Fotos (Eds.), New perspectives on grammar teaching in second language\n         classrooms (pp. 119-133). Mahwah, NJ: Erlbaum Associates.\n\nLarsen-Freeman, D. (2001). Teaching grammar. In M. Celce-Murcia (Ed.), Teaching English as a second or foreign language (3rd ed.) ( pp. 251-266). Boston, MA: Heinle & Heinle.\n\nXiao, L.-M. (蕭立明) (2001). English-Chinese comparative studies & translation. Shanghai, China: Shanghai Foreign Language Education Press. [英漢比較研究] (Ch. 2 & Ch. 3)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫溝通協調及問題解決能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

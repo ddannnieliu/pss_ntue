@@ -1,0 +1,64 @@
+{
+ "semester": "1152",
+ "code": "0381",
+ "name": "美術館博物館研究",
+ "enName": "Museum Studies",
+ "teacher": "丁頴茵",
+ "className": "策展全英碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG13 氣候行動, SDG16 和平正義與有力的制度, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "* Students are required to engage with current museological debates about socio-cultural responsibilities of the institutions, public needs, and (inter)disciplinary thinking.\n* Students are expected to apply research skills and techniques for developing museum professional practices, such as collecting, documentation, interpretation, learning programmes, and community outreach projects within the context of contemporary cultural production.\n* Students are encouraged to critically reflect on the rationale for museum operations and develop an intellectual framework in considering how museums would relate to knowledge construction, identity-building, and place-making."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Museums and their collection\n   * What is a museum\n   * Managing collection\n   * Collecting museum objects\n   * Documentation and object research\n2. Meaning-making processes in museums\n    * Interpreting collection for audiences\n    * Digital technology and its usage in exhibitions\n    * Museum learning for all\n3. Museums and their communities\n    * Studying visitors and their museum experiences\n    * Marketing and promotion\n    * Museums and city branding\n    * Ecomuseums and the representation of place\n4. Social purposes of museums\n    * Museums as a centre of wellbeing\n    * Museums as an advocate of social justice\n    * Museums as a multi-platform network"
+  },
+  {
+   "title": "實施方法",
+   "text": "In engaging students in museological debates, each session will examine various case studies alongside theoretical discussions in the context of recent professional development. Students are expected to read the reference materials (as uploaded on the e-platform before class) and actively participate in class exercises."
+  },
+  {
+   "title": "評量方式",
+   "text": "Class discussions and field trip (20%)\nClass discussions will be arranged to facilitate students’ development of research skills and intellectual frameworks in a practical and progressive approach.\n\nIndividual Presentation (30%)\nBy conducting a case study, students are required to present a critical evaluation of a specific aspect of museum operation to engage in museological discussions.\n\nFinal Report (50%)\nStudents are required to submit an analytical essay examining a specific aspect of museum works in response to contemporary museological theories and cultural concerns."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Basic readings:\nBennett, Tony. The Birth of the Museum: History, Theory, Politics. London:\nRoutledge, 1995.\nCsikszentmihalyi, M. & Robinson, R. The Art of Seeing: An Interpretation of the\nAesthetic Encounter. Malibu: Getty Center for Education in the Arts, 1990.\nDuncan, Carol. Civilizing Rituals: Inside Public Art Museums. London: Routledge,\n1992.\nFalk, John Howard, and Lynn Diane Dierking. The Museum Experience: Visitor Experiences and the Making of Meaning. Oxon: Routledge, 2016.\nGolding, Viv. Learning at the Museum Frontiers: Identity, Race and Power. \nBurlington: Ashgate, 2007.\nHein, George. Progressive museum practice: John Dewey and democracy. Walnut\nCreek: Left Coast Press, 2012.\nKnell, Simon Jeremy, ed. Museums and the Future of Collecting. Hampshire: Ashgate,\n2004.\nKotler, Neil G (et al). Museum Marketing & Strategy: Designing Missions, Building Audiences, Generating Revenue & Resources. [2nd edition] San Francisco: John Wiley & Sons, Inc., 2008.\nLord, Barry, and Gail Lord. The Management of Museum Exhibitions. Walnut Creek, Cal.: AltaMira Press, 2002.\nWatson, Sheila, ed. Museums and their Communities. London: Routledge, 2007.\nWeil, Stephen. Making Museums Matter. Washington and London: Smithsonian\nInstitution Press, 2002.\n\nRecommended readings:\nAnderson, Gail (ed), Reinventing the Museum: Historical and Contemporary Perspectives on the Paradigm Shift. Walnut Creek, Calif.: AltaMira Press, 2004.\nDudley, Sandra H. (et al). Narrating objects, collecting stories: Essays in honour of Professor Susan M. Pearce. New York: Routledge, 2012.\nEricksen, Hilary and Unger, Ingrid. The Small Museums Cataloguing Manual: A Guide to Cataloguing Object and Image Collections. Victoria: Museums Australia, 2009.\nGolding, Viv and Modest, Wayne. (eds) Museums and Communities: Curators, Collections, Collaboration. London: Bloomsbury, 2013.\nKeene, Suzanne. Fragments of the World: Uses of Museum Collections. Oxford: Elsevier Butterworth–Heinemann, 2005.\nKnell, Simon Jeremy, Suzanne MacLeod, and Sheila Watson, eds. Museum Revolutions: How Museums Change and Are Changed. London: Routledge, 2007.\nLang, Caroline, Reeve, John and Woollard, Vicky. The Responsive Museum: Working\nwith Audiences in the Twenty-first Century. Ashgate: Aldershot, 2006.\nMalaro, Marie C. Museum Governance: Mission, Ethics, Policy. Washington: Smithsonian Institution Press, 1994.\nMarstine, Janet (ed.) New Museum Theory and Practice: An Introduction. Oxford: Blackwell Publishing, 2006.\nSimon, Nina. The Participatory Museum. Santa Cruz, CA: MUSEUM 2.0., 2010."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具策展及博物館專業發展與實踐之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能進行當代藝術及博物館學的學術研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能正確以專業語文理解及表達，進行作品或展覽分析、問題發掘及研究",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學生能具創造思考、反省思辨與創新轉化的專業態度與能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "發展學生多元思考能力，培養具跨領域學習知能及人文關懷意識",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

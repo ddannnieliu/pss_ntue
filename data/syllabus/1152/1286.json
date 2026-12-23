@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1286",
+ "name": "研究方法",
+ "enName": "Research Methods",
+ "teacher": "崔夢萍",
+ "className": "傳科碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t本課主要目的在於介紹各種研究的方法，透過研究論文之研讀增進對研究設計之認識，並瞭解如何發展研究的計畫、執行、分析、撰寫。\n2.課程目標\n• 瞭解研究基本概念\n• 熟稔研究目的、問題、假設\n• 瞭解各種主要研究方法和步驟、強化研究能力\n• 運用電腦協助教育研究的進行\n• 認識教育研究計畫與研究報告的格式與內容\n• 探討教育研究工具的選擇與編製\n• 探討國內和國外數位學習研究或教育科技的研究趨勢與和發展"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 課程簡介\n2. 研究計畫的基本概念、資料庫檢索\n3. 擬定研究題目方向\n4. 文獻探討、研究倫理\n5. APA格式\n6. 研究問題撰寫\n7. 選擇樣本的方法\n8. 研究計劃的撰寫\n9.研究工具的選擇、難度鑑別度、信度、效度\n10.問卷、測驗卷編製與信效度 (1)\n11. 問卷、測驗卷編製與信效度 (2)\n12. 調查研究法\n13. 觀察研究法\n14. 內容分析法\n15.實驗研究法(1)\n16. 實驗研究法(2)\n17. 單一受試者個案研究\n18. 個案研究法\n19. 設計本位研究法\n期末考試\n期末報告 (線上繳交)"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述\n討論\n報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "(1)上課研究文獻範例報告(10%)：每次上課需先複習各研究方法章節，並將老師所列的文獻進行導讀。並再從以下資料庫中對應研究方法找到另一篇範例文獻，從（TSSCI或SSCI資料庫）進行報告。\n報告的同學需對照研究步驟與該研究方法作對照做成簡報，並於報告前將文獻全文放置教學平台。報告時，全班同學需事先預習並提出2-3個問題進行討論(請寫在教學魔法師平台討論版)。各組研究法報告範圍:\nTSSCI收錄期刊、SSCI相關期刊舉例 :\nBritish Journal of Educational Technology (Blackwell)\nComputers & Education (Elsevier)\nJournal of Computer Assisted Learning (Blackwell Science)\nComputers in Human Behavior (Elsevier, on-line)\nEducational Technology Research and Development\nJournal of Educational Computing Research\nInteractive Learning Environments (Taylor & Francis)\nJournal of Educational Technology & Society\n\t(2)作業四項：\n\t研究題目目的(5%)\n\t問題與參考文獻(5%)\n\t期中作業-個人論文計畫報告 （內容另定）(30%)\n\t期末報告（內容另定）(30%)\n以教育科技、傳播、數位學習相關題目，撰寫相關文獻分析，擬定一份可執行計畫書\n\t(3) 台灣學術倫理教育資源中心線上修課證明(5%): https://ethics.nctu.edu.tw/ \t\t　(期末繳交通過證書PDF檔案)\n\t(4) 期末考試 (15%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "暫定-開學前更新\n調查研究法: 洪淑芬、楊崇宏、周照偉、林建宏、蔡賢亮 (2013)。國民小學高年級學生對互動式電子白板教學之學習動機與滿意度研究。數位學習科技期刊，5(1)，29-50。\n觀察研究法: Mercier, E. M., Higgins, S. E., & Joyce-Gibbons, A. (2016). The effects of room design on computer-supported collaborative learning in a multi-touch classroom. Interactive Learning Environments, 24(3), 504-522.\n內容分析法: Chavez, J., Montano, R., & Barrera, R. (2016). Structure and content of messages in an online environment: An approach from participation. Computers in Human Behavior, 54, 560-568.\n實驗研究法(1): Liu, Q, Yu, S., Chen, W., Wang, Q., & Xu, S. (2021). The effects of an augmented reality based magnetic experimental tool on students' knowledge improvement and cognitive load. Journal of computer assisted learning, 37, 645-656.\n實驗研究法(2): Yorganci, S. (2022). The interactive e-book and video feedback in a multimedia learning environment: Influence on performance, cognitive, and motivational outcomes. Journal of Computer Assisted Learning, 38(4), 1005- 1017.\n個案研究法: Di Blas, N. (2022). Authentic learning, creativity and collaborative digital storytelling: Lessons from a large-scale case-study. Educational Technology & Society, 25 (2), 80-104.\n設計本位研究法: Lo, C. K., & Hew, K. F. (2011). Developing a flipped learning approach to support student engagement: A design‐based research of secondary school mathematics teaching. Journal of Computer Assisted Learning, 37(1), 142-157."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備當代教育傳播與科技理論之專業知識",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備學術研究能力",
+   "type": "系級核心能力"
+  }
+ ]
+}

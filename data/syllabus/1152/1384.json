@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1384",
+ "name": "現代西洋戲劇",
+ "enName": "Modern Western Drama",
+ "teacher": "陳嘉煥",
+ "className": "兒英二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to give students a comprehensive knowledge of the development of modern western dramas and an opportunity to read some masterpieces on the stages of Brodway and West End closely.\nThis coursed will be taught in English, thus students will have many opportunities to improve their English listening and reading comprehension ability as they read the texts with the lecturer."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Date      Work\nWeek 1     Orientation\nWeek 2    J. M. Synge (1871-1909): Riders to the Sea (1904)\nWeek 3    J. M. Synge (1871-1909): Riders to the Sea (1904)\nWeek 4    Quiz on Riders to the Sea\nWeek 5    The Good Woman of Setzuan (1943)\nWeek 6    The Good Woman of Setzuan (1943)\nWeek 7    The Good Woman of Setzuan (1943)\nWeek 8    The Good Woman of Setzuan (1943)\nWeek 9    Quiz on The Good Woman of Setzuan (1943)\nWeek 10   Arthur Miller: Death of a Salesman (1948)\nWeek 11    Arthur Miller: Death of a Salesman (1948)\nWeek 12   Arthur Miller: Death of a Salesman (1948)\nWeek 13   Arthur Miller: Death of a Salesman (1948)\nWeek 14   Arthur Miller: Death of a Salesman (1948)\nWeek 15   Arthur Miller: Death of a Salesman (1948)\nWeek 16   Quiz on Death of a Salesman"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures, PPTs, and video clips."
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance and Class Discussion: 10%\n3 Quizzes : 90 %"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Miller, Arthur.  Death of a Salesman [推銷員之死].  英若誠譯.  Taipei: Bookman, 2006.\nSynge, J. M..  The Playboy of the Western World and Other plays.  Oxford: OUP, 1998.\nBrecht, Bertolt.  The Good Woman of Setzuan [四川好女人].  Taipei: Bookman, 2006."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

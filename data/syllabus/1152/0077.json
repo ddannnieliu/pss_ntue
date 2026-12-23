@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0077",
+ "name": "資訊教育教學法",
+ "enName": "Information Education Pedagogy",
+ "teacher": "顏榮泉",
+ "className": "AI資教在職一二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.了解科技輔助領域教學相關文獻的研究方法與內容\n2.閱讀並分享資訊教材教法相關文獻之閱讀心得\n3.運用科技工具輔助個人論文研究之文獻蒐集與整理\n4.小組合作進行資訊領域先導研究之行為分析實驗研究"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程著重在科技輔助領域教學的相關議題，會先了解選課者的需求，再依論文方向與論文研究方法進行分組，因此第一週請務必到校參與。此外，修課同學必須加入FB課程討論區參與討論。\n預計授課內容及進度\n第1週 課程大綱與規範\n  (1)課程內容與教學模式介紹\n  (2)課程評量方式\n  (3)FB課程社團(科技輔助自主學習)登入\n  (4)Notion基本操作示範\n  (5)課程閱讀文獻說明\n第2週 Notion的進階操作與在論文撰寫的應用、文獻資料搜集\n第3週 自主學習(SRL)的相關理論基礎-建構主義、社會學習理論-後設認知\n第4週 科技輔助自主學習的教學設計：曾振富-同音不同調的露與霜\n第5週 科技輔助自主學習：實驗研究法與個案研究法\n第6週 科技輔助自主學習：Delphi調查法\n第7週 徑路分析法、認知情意的理論辯證法\n第8週 清明節\n第9週 KANO二維品質、IPA分析法\n第10週 滯後序列行為分析(LSA)-I：量化的質性研究\n第11週 滯後序列行為分析(LSA)-II：GSEQ工具實際演練/結果解釋\n第12週 期中作業檢核：個人Notion學習心得與筆記分享報告\n第13週 自主學習行為分析小組實驗研究設計(1)\n第14週 自主學習行為分析小組實驗研究設計(2)\n第15週 自主學習行為分析小組實驗研究報告(1)\n第16週 自主學習行為分析小組實驗研究報告(2)\n第17週 線上繳交各組報告及反思回饋與檢討\n地18週 課堂作業及報告最後補教期限、線上學期成績試算與討論"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、小組文獻報告、Notion個人心得與筆記、期末小組行為分析實驗研究"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.小組指定文獻閱讀與報告(30%)\n2.個人Notion課程學習心得與筆記(20%)\n3.小組期末學習行為分析實驗研究報告(50%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.林堂馨（2019）。國小六年級學生自然與生活科技領域自主學習方案之建構及成效研究。國立中正大學，嘉義縣。\n2.郭柏臣（2020）。教育部科技輔助自主學習推動計畫簡報。\n3.教育部（2020）。資訊及科技教育司-科技輔助自主學習推動計畫。\n4.國家教育研究院（2014）。十二年國民基本教育課程綱要。https://www.naer.edu.tw/files/11-1000-1593-1.php\n5.魏麗敏（1995）。影響國小兒童數學成就之自我調節學習與情感因素分析及其策略訓練效果之研究。國立臺灣師範大學，臺北市。\n6.Fletcher, A., & Shaw, G. (2012). How does student-directed assessment affect learning? Using assessment as a learning process. International Journal of Multiple Research Approaches, 6(3), 245-263.\n7.Hadwin, A., & Oshige, M. (2011). Self-regulation, coregulation, and socially shared regulation: Exploring perspectives of social in self-regulated learning theory. Teachers College Record, 113(6), 240-264.\n8.Järvelä, S., & Hadwin, A. F. (2013). New frontiers: Regulating learning in CSCL. Educational Psychologist, 48(1), 25-39. doi:10.1080/00461520.2012.748006\n9.McKeachie, W. J. (1987). The new look in instructional psychology:Teaching strategies for learning and thinking. In E. D. Corte, H. L. Wijks, R. Parmentier, & P. Span, (Eds), Learning and Instruction (pp.443-456). Leuven University Press and Pergam on press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備研究和分析人工智慧與資訊教育問題及論文的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備人工智慧、資訊教育與跨領域教學的能力，及人工智慧與資訊教育教材設計、實作能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

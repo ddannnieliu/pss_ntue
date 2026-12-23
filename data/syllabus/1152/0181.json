@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0181",
+ "name": "最佳化演算法",
+ "enName": "Optimization Algorithm",
+ "teacher": "蕭瑛東",
+ "className": "資四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "了解演算法設計方法與分析技巧，培養學生以核心演算法解決真實物理世界問題之能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週: Introduction\n第2週: The Complexity of Algorithms and the Lower Bounds of Problems\n第3週: The Complexity of Algorithms and the Lower Bounds of Problems\n第4週: Greedy Method\n第5週: 期中考一\n第6週: Genetic Algorithm\n第7週: PSO Algorithm\n第8週: Ant Colony Optimization\n第9週:  Projects\n第10週: 期中考二\n第11週: Projects\n第12週: Projects\n第13週: Projects\n第14週: Projects\n第15週: Projects\n第16週: 期末考\n第17週: 彈性補充教學\n第18週: 彈性補充教學"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授、論文研讀、問題討論、專題實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "論文研讀(專題)報告20%、作業30%、期中考30%、期末考試20%、課程互動(+- 10%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "相關期刊論文"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有參與研究計畫、撰寫報告、簡報、溝通與合作之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

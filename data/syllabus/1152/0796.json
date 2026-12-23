@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0796",
+ "name": "區域防災特論",
+ "enName": "Special Topics in Regional Disaster Prevention",
+ "teacher": "蔡元芳",
+ "className": "日碩班區發一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG13 氣候行動"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程主要探討各式區域環境環境災害包括地震、颱風、洪水、土石流、旱災、地層下陷、火山爆發、海嘯、崩塌及地滑等之災害成因及防災方法，藉由論文評讀、議題討論及現場探勘，希望給予學生區域防災之重要概念，從瞭解區域環境災害進而能預防災害，使能永續及有效管理區域環境資源，亦期望能引發學生相關防災研究之興趣。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 區域颱風災害及防治方法\n2. 區域地震災害及防治方法\n3  區域洪水災害及防治方法\n4. 區域乾旱災害及防治方法\n5. 區域土石流災害及防治方法\n6. 區域地層下陷災害及防治方法\n7. 區域火山爆發災害及防治方法\n8. 區域海嘯災害及防治方法\n9. 區域崩塌及地滑災害及防治方法\n10. 區域土壤液化災害及防治方法\n11. 論文評讀與報告\n12. 災害現勘"
+  },
+  {
+   "title": "實施方法",
+   "text": "自備教材PPT上課"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.論文評讀\n2.期中報告\n3.現勘報告\n4.期末報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\t林俊全(2005)，台灣的天然災害，遠足文化。\n2.\t詹錢登(2000)，土石流概論，科技圖書有限公司。\n3.\t陳怡臻、李欣輯、蘇文瑞、蔡元芳（2011）。利用層級分析法建置屏東沿海地區之水災脆弱性地圖。台灣水利，第59卷，第4期，頁30-46。\n4.\tYuan-Fan TSAI, Huai-Kuang TSAI & Yu-Lun CHENG (2011). Study on The Configurations of Debris-Flow Fans. 2011, Italian Journal of Engineering Geology and Environment. pp. 273-282(EI)\n5.\tJinn-Chyi CHEN, Wen-Shun HUANG, Chyan-Deng JAN & Yuan-Fan TSAI (2011), Rainfall Conditions for The Initiation of Debris Flows during Typhoon Morakot in The Chen-Yu-Lan Watershed in Central Taiwan. 2011, Italian Journal of Engineering Geology and Environment pp. 31-36 (EI)\n6.\t蘇文瑞、蔡元芳、林立偉、陳怡臻（2010）。 國民小學天然災害風險評估之研究。華岡地理學報，第25期，頁21-35。\n7.\t蔡元芳、蘇文瑞、鄭于綸（2009）。導入公眾參與式地理資訊系統於互動式社區防災資訊網建置之研發。華岡地理學報，第12期，頁37-47。（NSC-98-2511-S-152-007)\n8.\t蔡元芳、黃姿榕、鄭于綸（2008）。虛擬實境地理資訊教學平台之建置。社會與區域發展學報。1(1),77~110。(NSC-96-2515-S-152-002)\n9.\t蔡元芳、洪捷勝、郭金水、賈立人（2008）。淡水鎮戶外遊憩行動導覽資訊系統之建置。環境與世界，16，1～24。\n10.\tTsai Yuan-Fan (2007). A Debris-flow Simulation Model for the Evaluation of Protection Structures. Journal of Mountain Science, 4(3), 193-202. (SCIE)\n11.\tTsai Yuan-Fan (2007) The application of genetic algorithm on clustering analysis of debris-flow streams, Engineering Science & Technology Bulletin, 93, 106-111.(NSC-93-2211-E-152-001)\n12.\t余昭青、蔡元芳(2007)。地理資訊系統應用於土石流危險度評估--以臺北縣三峽鎮為例。地理教育，第33期，137～150。\n13.\tTsai Yuan-Fan (2006) “Three dimensional topography of debris flow fans,” ASCE Journal of Hydraulic Engineering, Vol. 132, Issue 3, pp. 308-318. (SCI, Impact factor 1.214)\n14.\tTsai Yuan-Fan, Huai-Kuang Tsai and Cheng-Yan Kao (2004) “Clustering analysis of debris flow streams,” International Journal of Sediment Research, vol. 19, no.1, pp. 37-46. (NSC-93-2211- E-152-001) (SCI,EI)\n15.\t蔡元芳、謝正倫（2002）。土石流危險範圍之劃定。中華民國力學學會期刊，18（2），91～102。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "2.具備在自然、人文、景觀、使用者面向對環境進行科學問題分析並具備整合解決的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

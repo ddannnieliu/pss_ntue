@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0115",
+ "name": "語文創造思考研究",
+ "enName": "Study of Creative Thinking in Language",
+ "teacher": "林于弘",
+ "className": "語創在職專班1年級",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.釐清語文創造思考的限制與運用。\n2.培養語文創造思考的態度與方法。\n3.提升語文創造思考的策略與能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "線上課程連結：https://meet.google.com/gke-ryav-ixq\n教師信箱:fbi@tea.ntue.edu.tw\n\n課程介紹＆自我介紹＆創造力白皮書 [A4個人簡介]\n創造力的理論與內涵2001修訂Bloom’s認知領域\n「什麼是創造力」＆創意文宣示範 [創意、創造力專書選擇]\n「創造力系列文章」（科學人）＆創意圖（照）片評選\n「語文的創造力與教學」＆創意文宣示範 [實作]\n「語文領域創造思考教學研究」+「嵌字」[實作]\n創造思考寫作A\n創造思考寫作B\n「創造思考」專書報告A\n「創造思考」專書報告B\n廣告金句評選＆教學運用 [實作]\n創意影片評選＆教學運用[實作]\n「校外創造思考實踐活動」A\n「校外創造思考實踐活動」B\n作業彙整\n期末考\n彈性補充教學\n彈性補充教學"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授、討論、個案研究、書面報告、分組活動、專題報告、觀摩、展演。"
+  },
+  {
+   "title": "評量方式",
+   "text": "書面報告（30%）\n創意作品及展演（40%）\n學習態度及檔案（30%）\n\n（教師保留彈性調整配分比重之權力）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "王振德、薛文光（1986）：兒童語文創造思考研究。台北市立師範專科學校兒童研究實驗中心。\n李德高（1990）：創造心理學。台北：五南。\n杜明城譯（2000）：創造力。Csiksentmihalyi, M. Creativity. 台北：時報出版。\n林崇德主編（1999）：兒童創造力發展心理。台北：五南。\n林育瑋（1986）：培養孩子的創造力。兒福，11期，頁40~46。\n張玉成（1988）：開發腦中金礦的教學策略。台北：心理。\n張玉成（1993）：思考技巧與教學。台北：心理。\n張世彗（2003）：創造力──理論、技術／技法與培育。台北：五南。\n張春榮（2003A）：文學創作的途徑。台北：爾雅。\n張春榮（2003B）：創意造句的火花。台北：螢火蟲。\n陳昭儀、陳崎、張素華（1995）(Piirto, J.)：瞭解創意人（Understanding those who create）。台北：心理。\n陳英豪（1985）：創造思考與情意的教學。台北：復文。\n陳龍安（1993）：創造思考教學的理論與實際。 台北：心理。\n陳龍安、朱湘吉（1998）：創造與生活。 台北：五南。\n彭震球（1990）：創造性教學之實踐。台北：五南。\n游乾桂（1996）：啟發孩子的創造力。台北：遠流。\nCrook, S. & Farmer, B. (1996). Just imagine: Creative play experiences for children under six. TAFT Publications.\nEdward, L. C. (1990). Affective development and the creative arts: A process approach to early childhood education. New York: Merrill.\nEdward, C. P. & Springate, K. W. (1995). Encouraging creativity in early childhood classroom. ERIC Digest.\nFeinburg, S. & Mindess, M. (1994). Eliciting children‘s full potential: Designing and evaluating developmentally based program for young children. (pp. 183-232). CA: Pacific Grove Books/Cole.\nFlemming B. M. & Hamilton, D. S. (1972). Resources for creative teaching in early childhood education."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備文學及文化思想深廣知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "掌握語文創作與表達精深能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備語文跨域創新應用之素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

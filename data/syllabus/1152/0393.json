@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0393",
+ "name": "專業實習",
+ "enName": "Practicum",
+ "teacher": "林柏翰",
+ "className": "學習國際碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives:\n•\tTo connect with Taiwan schools, classrooms, and teachers\n•\tGet hands-on experiences with teaching in Taiwan\n•\tTo apply the instructional practices to real teaching sessions"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Textbooks and reading materials: No textbooks are required, but additional reading may be necessary.\nLesson plan writing will be required.\nWeek 1: Course Introduction and Syllabus Explanation\nWeek 2: School Visits and Study Plan Design\nWeek 3: School Visits and Study Plan Design\nWeek 4: Local Practicum\nWeek 5: Local Practicum\nWeek 6: Local Practicum\nWeek 7: Return to NTUE for group sharing\nWeek 8: Local Practicum\nWeek 9: Local Practicum\nWeek 10: Local Practicum (Professor visiting the local school/organization)\nWeek 11: Local Practicum (Professor visiting the local school/organization)\nWeek 12: Local Practicum (Professor visiting the local school/organization)\nWeek 13: Local Practicum\nWeek 14: Local Practicum Class evaluation and self-reflection\nWeek 15: NTUE for group sharing 1\nWeek 16:  NTUE for group sharing 2\nWeek 17:  Individual Q&A sections\nWeek 18:  Final Report Submission and Individual Q&A sections"
+  },
+  {
+   "title": "實施方法",
+   "text": "Instructional Activities:  The primary format of this course will be students’ personal involvement in the practicum institution. This typically included classroom observation, identification of proposed classroom issues, design of instruction to address these issues, implementation, and feedback from practicum mentors at the practicum institution."
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance Policy: The University's attendance policy states that if a student misses too many classes of a course, they will receive a grade of 0 for that particular course. The University Administration determines the amount of class considered “too much.” (over 1/2 of the expected attendance weeks, approximately 9 unexcused absences). I am very strict about attendance. Please do not ask me to remove an absence from your record; I will not. Arrival in class more than fifteen minutes later will be considered an absence. If you need to miss class for any reason, please remember to submit the electronic notification to the administration office so your absence will be excused.\n\nAcademic Honesty: The University has deemed instructors with the responsibility of handling cases of dishonesty (i.e., cheating in any form) or plagiarism (i.e., copying someone’s written work). My policy is that, on the first occurrence of academic dishonesty, a student will receive a grade of 0% on that particular assignment.  A student will fail the course after the second occurrence of dishonesty. Cheating is not tolerated. Academic dishonesty will be referred to the department chair.\n\nGrading Procedures:  Course grades will be calculated in the following manner:\n\tPerformance in the practicum institution (from practicum mentor) \t\t40 pts\n\tStudy recorder 120 HR (NTUE advisor; instructor of this course)\t\t45 pts\n\tIndividual meetings X3 (NTUE advisor; instructor of this course)\t\t15 pts\nTotal: 100 pts.\nA: 90-100  \tB: 80-89\tC: 70-79\tD: 60-69\tF: 59 & Below"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "No textbook is required. However, you might be asked to prepare lessons. Please make sure you respect the intellectual property of a work (e.g., a textbook, social media, artworks, etc.) and do not engage in illegal printing."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、跨文化溝通合作之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

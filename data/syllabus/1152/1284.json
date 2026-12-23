@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1284",
+ "name": "大型語言模型與資訊安全系統",
+ "enName": "Applying Large Language Models in Cybersecurity Systems",
+ "teacher": "TAICA聯盟教師",
+ "className": "TAICA(限校內學生修習)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程探討大型語言模型(LLMs)如何重塑資安領域。學生將學習如何運用 AI 於安全任務、資料整理、機器學習與防禦系統開發。透過專題式學習,團隊將設計並測試真實的 AI+資安解決方案,同時思考倫理、治理,以及「保護 AI」與「運用 AI 防禦」的雙重挑戰。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 2/22 Can AI cyber defendwith us?\nThis opening theme sets the stage by asking whether AI can act as a partner in defending cyberspace. We will examine how AI shifts from a passive tool to an active collaborator.\n2.3/1 AI Evolution, a cybersecurity focus\nWe trace the evolution of AI, with emphasis onhow each wave—from expert systems toLLMs—intersects with security.\n和平紀念日放假一次,當週仍有進度。\n3.3/8 True AI+Cybersecurity Stories\nReal-world case studies illustrate how AI has already been used in cyber defense and offense. We will examine success stories, failures, and lessons learned.\n4. 3/15 AI & Cybersecurity Lingo\nThis module builds a shared vocabulary at the intersection of AI and security. Students learn terms used in both communities to prevent miscommunication.\n5. 3/22 Prompting AI for Cybersecurity\nStudents learn how to craft effective prompts for LLMs in security tasks. We discuss prompt design, adversarial prompting, and failure cases.\n校慶放假一日,當週仍有進度。\n6.3/29 Data Curation for Cybersecurity\nWe explore how security data must be cleaned, structured, and curated for effective AI use. Students will learn challenges of logs, alerts, and threat intelligence feeds.\n7. 4/5 Machine Learning for Cybersecurity\nThis module covers classical and modern machine learning applied to intrusion detection, anomaly detection, and malware classification. Students will see how supervised, unsupervised, and reinforcement learning differ in security contexts.\n清明連假放假一次,當週仍有進度。\n8. 4/12 Developing AI-powered Cyber Defense\nWe transition from theory to system building. Students design end-to-end workflows for AI-driven defense, including data pipelines, model integration, and automation layers.\n9. 4/19 Governing Ethics and Security\nAI in security raises governance and ethical concerns. Students study bias, accountability, explainability, and dual-use risks. We also cover standards, regulations, and compliance frameworks.\n10. 4/26 True AI+ Cybersecurity Stories\nA second set of case studies builds on earlier discussions, with deeper analysis of emerging trends. We examine ongoing incidents where AI is suspected to play a role.\n11. 5/3 AI for Cybersecurity\nWe focus on how AI enhances security functions such as monitoring, detection, and response. Students review tools and frameworks that integrate AI in SOC workflows.\n12. 5/10 Cybersecurity for AI\nHere the perspective flips: securing AI systems themselves. Students examine threats to models, data pipelines, and APIs. Topics include adversarial attacks, data poisoning, and model theft.\n13. 5/17 PBL: AI+ Security Requirements\nTeams begin project-based learning by gathering requirements for an AI+security solution. The focus is on defining scope, use cases, and constraints.\n14.5/24 PBL: AI+ Security Design\nTeams progress to high-level and detailed design. Students create system architectures, data flows, and defense logic. Emphasis is on\naligning design with requirements while considering risks.\n15. 5/31 PBL: AI+ Security POC\nTeams implement a proof-of-concept based on their designs. The emphasis is on demonstrating feasibility, not completeness. Students test core functions and identify limitations.\n16. 6/7 PBL: AI+ Security Solution\nThe course culminates with a full solution built from requirements, design, and POC iterations. Students deliver a working system or detailed prototype."
+  },
+  {
+   "title": "實施方法",
+   "text": "同步遠距上課時間:\n● 台科大上課時間:週一 9:20–12:20,第一個小時為線上課程自修;10:20–12:20為直播演練時間。\n● 聯盟學校學生可非同步上課,先自行完成一小時線上自修,其餘兩小時則於助教固定時段(週一至週五擇一時段,未來將補充公布)參與線上練習,此練習為必修環節,所有學生皆須參與。\n實體評量時間:沒有考試,但是週週有作業,週週給作業評分"
+  },
+  {
+   "title": "評量方式",
+   "text": "● Weekly assignments are graded on a scale of 1–5 points (0 if not submitted).\n● The total score is calculated as 20 base points + the sum of all assignment points, with a maximum of 100 points.\n\n【停修申請】TAICA課程統一於學期第10週至第11週（4 / 19 至 4/29）辦理期中停修申請(NTU COOL線上申請)；本校受理停修課程時，亦須辦理紙本停修申請(5/10-5/21)。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定書目\nThink Artificial Intelligence: A Student’s Guide to AI’s Building Blocks, by Jerry Cuomo\n參考書目\nPractical AI for Cybersecurity, by Ravi Das\nChatGPT for Cybersecurity Cookbook: Learn Practical Generative AI Recipes to\nSupercharge Your Cybersecurity Skills, by Clint Bodungen"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

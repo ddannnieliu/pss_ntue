@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1509",
+ "name": "幼兒及國小音樂教育研究",
+ "enName": "Study of Music Education in Early Childhood and Elementary School",
+ "teacher": "李之光",
+ "className": "音碩一、二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "(一)\t能熟悉音樂教育史\n(二)能理解音樂教育心理學之概論\n(三)能理解音樂教育哲學之概論\n(四)能理解音樂教育課程之內涵\n(五)能熟悉五大音樂教學法相關理論。\n(六)\t能分析各大音樂教學法之相關研究內涵。\n(七)\t能瞭解九年一貫藝術與人文學習領域之音樂課程設計理念與著\n     名音樂教學之實施方法。\n（八）\t能熟悉國小音樂課程七項基本能力運用著名教學之方法與研究。\n（九）能熟悉國小音樂教材與教學媒體之運用方法。\n（十）能熟悉著名音樂教學法，綜合適當的教材及教法進行教學。\n（十一）能確實運用多元評量於教學活動中以達到學生音樂多元智慧之開發。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "探討幼兒教學之美感領域與後現代音樂教學之相關方法\n引導世界著名各大教學法Orff Dalcroze Kodaly Gordon Suzuki之理念, 教學手段 ,教學模式\n探討各大教學法之相關研究與議題"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、報告、小組討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.出席與參與度\n2.個人報告\n3.筆記與小組討論\n4.期末報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Harold F. Abeles（1995）.Foundations of Music Education.Wadsworth, Inc.\nCh 1 History of Music Education\nCh 2 Philosophical Foundations of Music Education\nCh 7 Psychological Foundations of Music Education\nCh 9 Curriculum\n(每週一組報告一章節，進度視情況彈性調整)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.創新思辨能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

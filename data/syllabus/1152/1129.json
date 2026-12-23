@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1129",
+ "name": "自然科課程統整的實施與評量",
+ "enName": "Science-Based Integrated Curriculum",
+ "teacher": "鄭秉漢",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "能了解自然科課程統整的設計與實施原則，並且設計具有跨域學習的雙語教學架構以及雙語評量 ，並進行教學演示"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一\t2/17\t自然科課程統整簡介\nIntroduction of Science-based integrated curriculum\n二\t2/24\t自然科課程統整的目的與主題－基於素養的跨領域整合特色議題\nThe aims and topic of science-based integrated curriculum\n三\t3/3\t跨領域整合課程的原則與架構\nThe principle and structure of science-based integrated curriculum\n四\t3/10\t跨領域整合課程的教學內涵\nThe teaching process of transdisciplinary-integrated curriculum\n五\t3/17\t跨領域整合課程的教學示範\nDemonstration of transdisciplinary-integrated bilingual curriculum\n六\t3/24\t跨領域整合課程的設計與規劃\nThe design and planning of transdisciplinary-integrated curriculum\n七\t3/31\t跨領域整合課程的應用與鷹架\nThe implementation and scaffolding of transdisciplinary-integrated curriculum\n八\t4/7\t跨領域整合課程的評量及預先實施\nThe assessments and prior-practice of transdisciplinary-integrated curriculum\n九\t4/14\t期中報告：說課－教學設計 Midterm report: teaching plan\n十\t4/21\t跨領域整合課程的再修正與準備 The modification and preparation of transdisciplinary-integrated curriculum\n十一\t4/28\t跨領域整合課程的再修正與準備 The modification and preparation of transdisciplinary-integrated curriculum\n十二\t5/5\t微型教學Microteaching\n十三\t5/12\t微型教學Microteaching\n十四\t5/19\t微型教學Microteaching\n十五\t5/26\t微型教學Microteaching\n十六\t6/2\t期末：教學設計修正Modifying the teaching plan\n十七\t6/9\t彈性教學：教學設計修正與繳交\n十八\t6/10\t彈性教學：教學設計修正與繳交"
+  },
+  {
+   "title": "實施方法",
+   "text": "每週課堂：教師講述、小組課堂討論與實作練習\n期中報告：下半學期微型試教（教學演示）之說課\n微型試教：統整課程之小組微型試教\n期末報告：繳交教學檔案"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與\t30% 課堂參與、小組討論、課程設計\n期中報告\t10% 期中報告（小組）\n微型試教\t40% 微型試教（小組）\n期末成果\t20% 教學檔案（小組）"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備科學素養與跨領域的思維，遵守專業倫理，培養跨領域的學習能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

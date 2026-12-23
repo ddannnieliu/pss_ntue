@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "0395",
+ "name": "教學設計與發展",
+ "enName": "Instructional Design and Development",
+ "teacher": "蓋允萍",
+ "className": "學習國際碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Objectives\n1.\tUnderstand and apply key learning theories in instructional design.\n2.\tDevelop a deep understanding of backward design and its application.\n3.\tIdentify potential pitfalls in instructional planning and implementation.\n4.\tConstruct lesson plans based on clear and meaningful learning objectives.\n5.\tImplement, revise, and assess instructional plans based on collected evidence.\n6.\tUtilize video-recorded teaching practice for reflective analysis.\n7.\tEngage in iterative lesson design and assessment using the action research model."
+  },
+  {
+   "title": "教材大綱",
+   "text": "week \tDate \t Content\n1.\tFeb 15\t Introduction & pre-test\n2.\tFeb 22 Chap 1. Backward design\n3.\tMar 1 \tHoliday\n4.\tMar 8\tChap 2. Understanding Understanding\n5.\tMar 15 Chap 3. Gaining Clarity on Our Goals\n6.\tMar 22\t Classroom observation and discussion with Sarah in NTUEEES (affiliated Elementary School. Date subject to change due to Sarah’s schedule)\n7.\tMar 29\t．Chap 4. The Six Facets of Understanding + Chap 5. Essential Questions: Doorways to Understanding\n8.\tApr 5\tHoliday\n9.\tApr 12\tPresent and Revise the lesson plan and prepare for the teaching practice\n10.\tApr 19\tImplementation of lesson plan in a classroom-Topic: introduce my country/culture/specific social event/festival\n11.\tApr 29  Self and peer review of recorded teaching practice +  Chap 6. Crafting Understandings\n12.\tMay 3\tChap 7. Thinking like an Assessor\n13.\tMay 10 Implementation of the same lesson plan in another classroom (Date subject to change due to school schedule)\n14.\tMay 17 Chap 8. Criteria and Validity\n15.\tMay 24  Chap 9. Planning for Learning + Chap 10. Teaching for Understanding\n16.\tMay 31 Term report\n17.\tJun 7 Self-directed learning: Revise term report\n18.\tJun 15\tSelf-directed learning: Submit and Portfolio Submission"
+  },
+  {
+   "title": "實施方法",
+   "text": "This course adopts a practice-oriented and collaborative approach, integrating theoretical exploration, instructional design, teaching practice, peer feedback, and reflective inquiry. Students are expected to apply instructional design principles to authentic teaching contexts and refine their instructional practices through an iterative process."
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\tPresentation 10%\n2.\tDiscussion and engagement 10%\n3.\tLesson plans（two versions）20%\n4.\tReflection (two times) 20%\n5.\tPortfolio 10%\n6.\tTerm report 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Cazden, C. B. (1988). Classroom discourse: The language of teaching and learning. Portsmouth, NH: Heinemann Educational Books.\nDewey, J. (1897). My pedagogic creed (No. 25). EL Kellogg & Company.\nHershey, Pa. (2011). Instructional design: concepts, methodologies, tools and applications. IGI Global.\n*McTighe, J., & Wiggins, G. (2012). Understanding by design. Alexandria, VA: Association for Supervision and Curriculum Development.\nTyler, R. W. (1949). Basic principles of curriculum and instruction. University of Chicago press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0934",
+ "name": "諮商倫理專題研究",
+ "enName": "Seminar in Ethical and Professional Issues in Counseling",
+ "teacher": "劉彥君",
+ "className": "心日碩12",
+ "sections": [
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 了解與熟悉諮商實務相關法規及倫理規範，增進對諮商專業倫理的認識與應用能力\n2. 探討倫理規範背後的精神，促進對諮商專業核心價值的思考與澄清。\n3. 培養對諮商倫理問題的敏感度及思辨能力\n4. 培養面對倫理兩難問題做決策的能力\n5. 協助學生以多元的角度了解諮商心理師之專業角色發展與認同"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1\t緒論/課程介紹\n2\t諮商倫理基本議題探討\n3\t與諮商工作相關的法規\n4\t諮商師：個人角色與專業角色\n5\t價值觀與助人關係\n6\t彈性放假\n7\t多元文化觀點與多元文化議題\n8\t當事人權利與諮商師責任\n9\t諮商倫理議題：保密議題\n10\t諮商倫理議題：界限管理與多重關係\n11\t諮商倫理議題：專業能力與訓練\n12\t諮商倫理議題：督導/諮詢議題\n13\t諮商倫理議題：理論與實務議題\n14\t伴侶與家庭治療的倫理議題\n15\t團體工作的倫理議題\n16\t社區工作的倫理議題"
+  },
+  {
+   "title": "實施方法",
+   "text": "文獻閱讀、小組討論、案例討論與角色扮演、案例分析撰寫、倫理專題研討"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.課前閱讀、課堂參與及討論\n2.分組倫理相關法令報告\n3.反思心得\n4.分組專題報告及案例討論\n5.期末報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定用書：\n1. 修慧蘭、林蔚芳、洪莉竹、王淳弘譯（2024）。專業助人工作倫理（三版）。臺北：雙葉書廊。（原著：Corey, G., Corey, M. S., & Corry, C. (2024). Issues and ethics in the helping professions (11th ed.). Belmont, CA : Brooks/Cole Cengage Learning.）\n參考用書：\n1.\t王文秀 總校閱（2020）: 諮商與心理治療倫理—準則、研究與新興議題。心理出版社。（Welfel, E. R. (2013). Ethics in counseling & psychotherapy—standers, research. And emerging issues. (5th ed.)\n2.\tWelfel, E. R. (2019). Ethics in counseling & psychotherapy—standers, research. And emerging issues. (6th ed.)\n3.\t林家興（2023）。諮商專業倫理—臨床應用與案例分析(第二版)。台北:心理出版社。\n4.\t洪莉竹(2013)。學生輔導工作倫理守則暨案例分析。台北張老師文化。\n5.\t洪莉竹(2021)。督導倫理規範與案例實例。台北：張老師文化。\n\n~~請尊重智慧財產權，勿非法影印書籍~~"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備諮商心理學基礎知識與諮商專業素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備專業諮商倫理與人文關懷之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備獨立執行諮商與心理治療的專業能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元文化觀點的諮商能力與國際觀點",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

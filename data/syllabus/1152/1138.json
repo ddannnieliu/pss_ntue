@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1138",
+ "name": "物理特論",
+ "enName": "Special Topics in Physics",
+ "teacher": "何慧瑩",
+ "className": "自碩專一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "學生能了解重要物理知識及相關實驗"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程主要以實驗為主，引導學生了解以下各領域的知識\n1. 力學\n2. 波動學\n3. 光學\n4. 電磁學\n3. 近代物理\n4. 奈米科技\n5. 半導體物理\n\n17-18 週學期報告檢視與撰寫"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述、實驗、討論、發表"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席  20%\n實驗報告 80%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Walker, Halliday, & Resnick (2018). Principle of Physics, Wiley Custom Edition 11E.\nBennett, A. (2008). Physical Optics, John Wiley & Sons.\nThornton, S. T. (2006). Modern Physics 3E, Thomson.\nCallister,  W. D. & Rethwisch, D. G. (2021). Fundamentals of Materials Science and Engineering: An Integrated Approach, 6th Edition, Wiley.\n自製講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備跨領域的學習能力，增加科學教育研究領域的廣度。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

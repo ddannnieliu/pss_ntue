@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1128",
+ "name": "分子生物學",
+ "enName": "Molecular Biology",
+ "teacher": "梅惠卿",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "介紹分子生物學DNA複製、RNA轉錄、蛋白質合成及基因表現的調節等原理，融入新進研究技術的介紹，期使學生了解生物核酸物質應用在醫療、食品、農業、及工業各領域的可行性。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. DNA replication\n2. Gene transcription and RNA modification\n3. Protein synthesis, posttranslational modification\n4. Gene regulation in bacteria\n5. Gene regulation in eukaryotes\n6. Gene mutation and DNA repair\n7. DNA technologies\n8. Biotechnology\n9. Genomics\n10. Medical genetics and cancer\n11. Experiment 1: DNA modeling\n12. Experiment 2: DNA quantification and gel electrophoresis\n13. 期末總整課程及檢討"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講解授課及實驗操作"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課態度   10%\n平時考試及書面報告   15%\n實驗操作及報告  15%\n期中考試   30%\n期末考試   30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Robert J. Brooker, Genetics 6th ed. 2018\n2.  Roger L. Miesfeld and Megan M. McEvoy, Biochemistry 1st ed. 2017"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

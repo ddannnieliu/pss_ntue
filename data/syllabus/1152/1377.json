@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "1377",
+ "name": "英語聽講練習(二)",
+ "enName": "Listening and Speaking Practice II",
+ "teacher": "林盈妤",
+ "className": "兒英一單號",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This EMI (English as Medium of Instruction) course aims to help students advance English proficiency and presentation skill and further develop critical thinking and creative thinking through speaking, reading, writing in English."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Course Syllabus would be provided at our first meeting.\nWeek 1 Course Introduction & Group planning\nWeek 2 Group activity 1\nWeek 3  Group activity 2\nWeek 4  Group activity 3\nWeek 5  Group activity 4\nWeek 6  Group activity 5\nWeek 7 Workshop/Seminar\nWeek 8 Midterm review\nWeek 9 Group activity 1\nWeek 10 Group activity 2\nWeek 11 Group acitivty 3\nWeek 12 Group activity 4\nWeek 13 Group activity 5\nWeek 14 Invited talk/seminar\nWeek 15 Field trip\nWeek 16 Final review\nWeek 17 Independent Study\nWeek 18 Final project submission"
+  },
+  {
+   "title": "實施方法",
+   "text": "Group activities, lectures, peer review exercises, group discussion, library workshops, and field trips."
+  },
+  {
+   "title": "評量方式",
+   "text": "Class Participation (30%): Attendance (participation and discussion)\nProgress report (30%)\nGroup Presentation (40%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Teaching materials will be announced in class."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語教材研發及課程規劃知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備教師人文素養與教育服務之熱忱",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備知識整合並運用跨域創新思維解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

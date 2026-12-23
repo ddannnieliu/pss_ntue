@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1236",
+ "name": "科學、科技與人文專題研究",
+ "enName": "Special Topics in Science, Technology, and Humanity",
+ "teacher": "林靜雯",
+ "className": "自博二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "Understanding AI in Education: Develop a comprehensive understanding of artificial intelligence (AI) and its potential applications in elementary education, with a focus on socio-scientific issues.\nCross-Curricular Integration: Explore ways to integrate AI tools and technologies into cross-curricular learning experiences, specifically in the context of Socio-scientific Issues (SSI).\nLeadership in Educational Reforms: Equip senior science teachers with the knowledge and competencies to lead curricular education reforms at the district level, leveraging AI for enhanced student engagement and learning outcomes."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1-2: Introduction to AI in Education\nWeek 3-4: Socio-Scientific Issues in Elementary Education\nWeek 5-8: Integrating AI into Cross-Curricular Learning\nWeek 9-10: Project Development and Prototyping\nWeek 11-13: Implementation and Reflection\nWeek 14-15: District-Level Education Reforms\nWeek 16: Final Presentations and Reflection\nWeek 17-18: Teaching Plan Implementation"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures and Seminars: To provide foundational knowledge on AI, SSI, and cross-curricular integration.\nHands-on Workshops: Practical sessions to explore and experiment with AI tools.\nCollaborative Project Work: Team-based development of AI-enhanced cross-curricular units.\nClassroom Implementation: Apply concepts in real elementary classrooms."
+  },
+  {
+   "title": "評量方式",
+   "text": "Project Development and Presentation 30％.\nClassroom Implementation Report 30％.\nClass Participation: Active engagement in discussions, workshops, and activities.40％"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "NGSS Lead States. (2013). Next Generation Science Standards: For States, By States.\n自然領綱\nInnovative Approaches to Socioscientific Issues and Sustainability Education. Learning Sciences for Higher Education."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備完整科學教育的整體認知及研究能力，建立有創意的科學教育研究架構。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "運用正確科學教育知能，領導有關科學教育輔導的工作，能在科學教育界貢獻所學之科學教育知能。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

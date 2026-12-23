@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0003",
+ "name": "微積分(二)",
+ "enName": "Calculus (II)",
+ "teacher": "鄭彥修",
+ "className": "數資一數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "讓學生了解微積分的基本理論、方法和計算，為以後各學科建立數學基礎。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程主要在介紹微積分的理論、方法、計算及應用，內容包括：旋轉體體積與表面積、積分技巧、數列與級數、泰勒公式、多變數函數的微分與積分。\n週  次\t\t\t進度\n第1週 2/16,2/18\t\t\t7.2-7.3: Volume: the disk method, the shell method\n第2週 2/23,2/25\t\t\t7.4: Arc length and surfaces of revolution\n第3週 3/2,3/4\t\t\t8.1-8.3: Basic integration rules; Integration by parts; Trigonometric integrals\n第4週 3/9,3/11\t\t\t8.4-8.5:Trigonometirc substitution; Partial fractions\n第5週 3/16,3/18\t\t\t8.8: Improper integrals\n第6週 3/23,3/25\t\t\t9.1-9.3: Sequences; Series and converges; The integral test and p-series\n第7週 3/30,4/1\t\t\t9.4: Comparison of series\n第8週 4/6,4/8\t\t\t9.5: Alternating series (4/6放假)\n第9週 4/13,4/15\t\t\t期中考\n第10週 4/20,4/22\t\t\t9.6-9.7 : The ratio and root tests; The Taylor polynomials\n第11週 4/27,4/29\t\t\t9.8-9.10: Taylor polynomials; Power series; Taylor and Maclaurin series\n第12週 5/4,5/6\t\t\t13.2-13.3: Limits and continuity; Partial derivatives\n第13週 5/11,5/13\t\t\t13.5-13.6: Chain rules; Directional derivative\n第14週 5/18,5/20\t\t\t13.7: Extrema of functions of two variables\n第15週 5/25,5/27\t\t\t14.1-14.2: Iterated integrals; Double integrals\n第16週 6/1,6/3\t\t\t14.3, 14.5: Polar coordinates; Surface area\n第17週 6/8,6/10\t\t\t14.6-14.7:  Triple integrals; Change of variables: Jacobians\n第18週\t\t\t期末考"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授與討論。"
+  },
+  {
+   "title": "評量方式",
+   "text": "小考 40％；期中考 25％；期末考 35％。\n註：缺考者，若有依學校規定請假，可在一個星期內補考。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Calculus, Ron Larson, Metric Version, 11th Edition\n2. Calculus: One and Several Variables, S.L. Salas, G.J. Etgen and E. Hille\n3.自編講義"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

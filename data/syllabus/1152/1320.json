@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1320",
+ "name": "教育經濟學",
+ "enName": "Educational Economics",
+ "teacher": "陳秋蓉",
+ "className": "校經碩1+校經碩2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 社會參與課程, 人文關懷課程, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG10 減少不平等, SDG11 永續城市與社區, SDG12 負責任的消費與生產, SDG16 和平正義與有力的制度, SDG3 良好健康和福祉, SDG4 優質教育, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程目標 (Course Objectives)：\n本課程旨於介紹金融體系及財務管理之基本觀念、知識與工具。期望裨益學生建立正確且良好之財務管理觀念，將財務管理之知識與工具適時適度地運用於校務行政之財務實務規劃與運作上，使學校之資源運用與財務規劃管理更具專業與效率性，於此同時，亦能增進同學們之個人家庭理財能力。基於上述課程目標，本課程之設計規劃為兩部分，第一部份為財務管理之基礎介紹，分別為財務管理緒論、金融市場與機構、金融工具、財務報表分析、貨幣之時間價值、風險與報酬等共計六大主題，第二部分為財務管理實務應用，分別為評估長期投資專案之資本預算、管理短期資產與負債之營運資金管理以及校務基金管理等三大主題。此外，為增進同學對相關財務管理知識與技術之瞭解與應用能力，本課程將隨授課主題輔以電腦軟體 Excel 之教學。\nThis course is to provide graduate students with a general understanding and learning on the fundamental concepts and techniques of financial management, and thus help students to employ them to improve efficiency and financial gain in practical school administration.  Also, the fundamentals of financial management will be helpful to personal financial management. Two parts of topics will be introduced in this course. The first part is introduction of fundamental topics about financial management, such as financial markets, institutions and instruments, analysis of financial statements, time value of money, risk and return.  The second part is practical application of financial management, such as capital budgeting, working capital management and school funds management. Finally, real-data exercises with software (EXCEL) will be instructed."
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程內容 (Course Topics)：\n1.\t緒論 (Introduction)\n2.\t金融市場與機構 (Financial Markets and Financial Institutions)\n3.\t金融工具 (Financial Instruments)\n4.\t貨幣的時間價值 (Time Value of Money)\n5.\t風險與報酬 (Risk and Return)\n6.\t財務報表分析 (Analysis of Financial Statements)\n7.\t資本預算 (Capital Budgeting)\n8.\t營運資金管理 (Working Capital Management)\n9.\t大學校務基金管理 (Endowment Funds Management)：哈佛、耶魯、臺灣、清華等四校校務基金分析\n10.\t第十七～十八週：請同學們回顧本學期，並且熱烈的規劃美好暑假及下個學期！\nPlease look back on this semester and warmly plan for a wonderful summer vocation and the next semester!"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程講授、課堂提問及討論、全球財經新聞探討與討論。\nLecture note delivery and discussion, global financial news discussion."
+  },
+  {
+   "title": "評量方式",
+   "text": "評量方式 (Course Evaluation)：\n課堂參與  Class Participation                       30%\n期末課堂報告  Term Paper                            70%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "課程教材 (Required Textbook)：\n謝劍平，財務管理─新觀念與本土化，智勝文化出版，第8版，2023年9月。\n姜堯民，財務管理概論，新陸書局出版，第 2 版，民國 100年。\n\n參考網站 Web Information\n台灣證券交易所公開資訊觀測站  http://mops.twse.com.tw/mops/web/index\n奇摩理財網  http://tw.money.yahoo.com/\n經濟日報 https://money.udn.com/money/index\n工商時報 https://ctee.com.tw/\n鉅亨網  http://www.cnyes.com/\n天下雜誌  http://www.cw.com.tw/\n遠見雜誌 https://www.gvm.com.tw/\n央視財經網 https://finance.cctv.com/\n金融時報 Financial Time  http://www.ft.com/home/uk\nFT中文網  http://big5.ftchinese.com/\n經濟學人The Economist http://www.economist.com/\n英國廣播公司 British Broadcasting Corporation  http://www.bbc.co.uk/\nBBC 中文網  http://www.bbc.co.uk/zhongwen/trad/\n\nYouTube  Programs：\n      CCTV財經\n      Euronews (in english)\n      FRANCE 24 English\n      DW NEWS\n\nOther Requirement：\nPlease register your e-mail in “Moodle teaching platform of NTUE”to make sure that you will be able to receive all information about this course.\n請選修此課程之同學務必於國立臺北教育大學Moodle teaching平臺登錄每日聯繫之電郵信箱，以利接收老師之課程公告！"
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育行政與管理知識的理解",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學校經營與管理的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學校經營問題解決與創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

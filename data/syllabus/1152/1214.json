@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1214",
+ "name": "當代課程趨勢與議題",
+ "enName": "Contemporary Curriculum Trends and Issues",
+ "teacher": "徐超聖",
+ "className": "教育四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向, 專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.了解當前主要的課程趨勢與議題。\n2.養成對當前主要的課程趨勢與議題的探究興趣。\n3.養成對當前課程趨勢與議題的反思與實作。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程將包括以下主要的議題與課程領域的關聯性\n1.注意力經濟學（Attention Economy）\n2.情緒粒度（Emotional Granularity）\n3.SDGS\n4.AI\n5.特教融合\n6.文化剝奪\n7.包容性領導\n8.實驗教育\n9.偏鄉教育\n10.探究與實作\n11.世界性公民\n12.PISA\n13.校訂課程\n14.行動者網路理論(ANT)"
+  },
+  {
+   "title": "實施方法",
+   "text": "講解/討論/作業/口頭報告"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育學專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與批判思考解決教育問題能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備教育多元文化關懷與國際觀",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

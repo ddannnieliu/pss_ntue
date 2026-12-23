@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "1167",
+ "name": "國小英語教學實務",
+ "enName": "Elementary English Language Teaching Practicum",
+ "teacher": "張秀穗",
+ "className": "兒英日碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is designed to provide students with opportunities to explore and practice English teaching in elementary schools. Topics such as lesson planning, classroom English, group work, individual learner differences, etc. will be the foci of this course. Also, the following practical experiences will be included: lesson plan writing, classroom observation, and practice teaching."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Tentative Course Calendar\nWk\tDate\tTopic & Activity\n1\tFeb. 16\tCourse Introduction; Warm-up Activities (Handout)—Lesson Planning\n2\tFeb. 23\tPPP and Alternatives to PPP; Classroom English\n3\tMarch 2\tLesson Plan 1\n4\tMarch 9\tPair work & Groupwork to Be Reexamined\n5\tMarch 16\tLesson Plan 2\n6\tMarch 23\tClassroom Observation 1\n7\tMarch 30\tLesson Plan 3\n8\tApril 6\tNo Class Meeting\n9\tApril 13\tConferencing with the Instructor (re: lesson plans for practice teaching)\n10\tApril 20\tPractice Teaching 1 (15min. for each person)\n11\tApril 27\tPractice Teaching 1 (15min. for each person)\n12\tMay 4\tClassroom Observation 2\n13\tMay 11\tLearner Differences; Practice Teaching Examples—Video Watching & Discussion\n14\tMay 18\tClassroom Observation 3\n15\tMay 25\tPractice Teaching 2 (3-4 periods) (10min. for each person)\n16\tJune 1\tPractice Teaching 3 (3-4 periods) (10min. for each person)\n17\tJune 8\tNo Class Meeting\n18\tJune 15\tNo Class Meeting"
+  },
+  {
+   "title": "實施方法",
+   "text": "＊Topics & Activities Include:\n1. Lesson Plan Writing\n2. Classroom English\n3. Video Watching Followed by Discussion\n4. Classroom Observation (School Visits)\n5. Oral Sharing/Report and Reflective Writing\n6. Teaching Demonstration/Practice Teaching"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance: 10%\nClassroom English & Other In-Class Discussions: 10%\nClassroom Observation & Reflection: 20%\nLesson Plans: 30%\nTeaching Demonstration/Practice Teaching: 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Brown, H. D., & Lee, H. (2015). Teaching by principles: An interactive approach to language pedagogy. (Allyn & Bacon)\nCross, D. (1999). A practical handbook of language teaching. (Longman)\nHarmer, J. (2007). The practice of English language teaching (4th ed.) Essex: Pearson Education.\nLarsen-Freeman, D., & Anderson, M. (2011). Techniques & principles in language teaching. New York: Oxford University Press.\nShaping the way we teach English: Successful practices around the world. https://americanenglish.state.gov/resources/shaping-way-we-teach-english-successful-practices-around-world\nMotivating learning DVD teacher training series. (British Council, 2008)\n      https://www.bebc.co.uk/motivating-learning-dvd-teacher-training-series"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0005",
+ "name": "視覺化程式設計語言",
+ "enName": "Visual programming language",
+ "teacher": "游志弘",
+ "className": "數資一AI資教組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程目標在了解視覺化程式語言的特色與優缺點，透過教師示範與專題實作來培養學生邏輯思考、程式概念與運算思維的能力。課程主要使用Blockly、Scratch與App Inventor，三種視覺化程式設計語言。具體而言，共有四項教學目標：\n1.\t了解視覺化程式語言的特色與利弊。\n2.\t了解程式設計的循序、判斷/選擇、重複/迴圈等基本結構。\n3.\t具備應用視覺化程式語言發展遊戲、動畫與App的實作能力。\n4.\t培養運算思維能力並能將其應用於程式設計專案中。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 課程說明與師生介紹（同步）\n  2. 運算思維內涵與概念說明（非同步）\n  3. 運算思維與程式設計基本結構（同步）\n  4. Scratch介面介紹與基礎操作練習（非同步）\n  5. Scratch 動畫專題（I）（同步）\n  6. Scratch 動畫專題（II）（非同步）\n  7. Scratch 動畫專題（III）（非同步）\n  8. Scratch 動畫專題（VI）（同步）\n  9. Scratch 遊戲專題（I）（同步）\n10. Scratch 遊戲專題（II）（非同步）\n11. Scratch 遊戲專題（III）（非同步）\n12. Scratch 遊戲專題（VI）（同步）\n13. APP Inventor專題（I）（同步）\n14. APP Inventor專題（II）（非同步）\n15. APP Inventor專題（III）（非同步）\n16. APP Inventor專題（VI）（同步）\n17. 期末分享與討論（非同步）\n18. 個別討論與作業補繳（非同步）"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程採遠距同步/非同步上課方式。遠距同步上課的週次，由授課教師採線上教學、同學實體上課的方式進行，請同學實體出席並在隨班的課程助教協同下完成當週課程。遠距非同步上課週次，請同學自行至課程Youtube平台中觀看教學影片，並於規定期限內將課程要求的文件分享至Padlet或上傳至Moodle學習平台。所有教學進度、學習資源、專題規定、作業繳交皆公告於本校Moodle學習平台（https://md.ntue.edu.tw/），若有任何問題可透過課程Line群組或Email向授課教師或助教反應。課程使用之教學方式包括：\n1.\t教師示範與說明\n2.\t課堂討論與分享\n3.\t合作學習\n4.\t遠距教學（同步/非同步）"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 課後個人練習作業（共 2 次，每次 10%）\n2. Scratch小組專題：動畫專題、遊戲專題（共 2 次，每次 20%）\n3. App Inventor小組專題（20%）\n4. 期末測驗：自編Scratch測驗（10%）\n5. 出席及課堂參與（10%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Blockly Game: https://blockly.games/?lang=zh-hant\n2. BlockPy: https://think.cs.vt.edu/blockpy/blockpy/load\n3. Scratch: https://scratch.mit.edu/\n4. AI with MIT App Inventor: https://appinventor.mit.edu/explore/ai-with-mit-app-inventor\n5. 教師自編教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備人工智慧與資訊教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備邏輯分析、程式設計與資訊科技應用能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備團隊合作與創新的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

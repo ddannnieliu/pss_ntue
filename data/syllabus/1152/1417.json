@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "1417",
+ "name": "英美語言與文化",
+ "enName": "English Language and Culture",
+ "teacher": "陳嘉煥",
+ "className": "全校大一通識課程外國語言與文化領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "Students will be reading articles and watching video clips or movies about the history and development of the English language and culture of both America and England in this course.  Issues like variations of the English language, party politics, racial conflicts, social reformations, literary fashions, gender equality, as well as multilingualism will be explored to give students a comprehensive and genuine picture of America and England."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1: Orientation\nWeek 2: History of England\nWeek 3: Holiday\nWeek 4: United Kingdom: England, Scotland, Wales, and North Ireland\nWeek 5: English Monarchy and English Parliaments\nWeek 6: British English and American English\nWeek 7: American Parliament and Democracy\nWeek 8: Holiday\nWeek 9: Mid-term Assignment due\nWeek 10: USA Higher Education\nWeek 11: UK Higher Education\nWeek 12: Festivals of England\nWeek 13: Festivals of America\nWeek 14: Literary Achievement of English Writers\nWeek 15: Literary Achievement of English Writers\nWeek 16: Final Examination\nWeek 17: Course Review\nWeek 18: Traditional English Afternoon Tea Party"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures, discussions, hands-on activities, and watching video clips/movie"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance: 10%\nOral Presentation: 10%\nMid-term Assignment: 40%\nFinal Assignment: 40%\nExtra Points"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "王恩銘主編，英美文化基礎教程。上海：上海外語教育出版社，2013。\n董曉波主編，英美國家社會與文化（英文版）。北京：清華大學出版社，2014。\n董曉波主編，英美歷史文化概況（英文版）。北京：對外經濟貿易大學出版社，2015。\n朱永濤、王立禮主編，英語國家社會與文化入門（上冊）。北京：高等教育出版社，2000。\n朱永濤、王立禮主編，英語國家社會與文化入門（下冊）。北京：高等教育出版社，2000。\nHandouts, films, and open-access resources from internet"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "環境與自然科學領域具備1.專業精進與終身學習2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
