@@ -1,0 +1,39 @@
+{
+ "semester": "1152",
+ "code": "0195",
+ "name": "語意網路與資訊擷取",
+ "enName": "Semantic Web and Information Retrieval",
+ "teacher": "許揚",
+ "className": "資科系在職專班夜碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 個案研討, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course includes two parts : (1) Information Retrieval/IR (Primary)，and (2) Semantic Networks"
+  },
+  {
+   "title": "教材大綱",
+   "text": "(1) Traditional Information Retrieval\n    Basics:\n    1. Term-document matrices\n    2. The inverted index\n    3. Query processing with the inverted index\n    4. The Boolean retrieval model and an extended Boolean model\n    5. Phrase queries and positional indexes\n    Ranked IR\n    1. Introducing ranked retrieval\n    2. Scoring with the Jaccard coefficient\n    3. Term-frequency weighting\n    4. Inverse document frequency weighting\n    5. TF-IDF Weighting\n(2) Semantic Networks\n  1. WordNet\n  2.Semantic Web"
+  },
+  {
+   "title": "實施方法",
+   "text": "In-class lectures and quiz"
+  },
+  {
+   "title": "評量方式",
+   "text": "Mid-term and Final exams"
+  }
+ ],
+ "core": []
+}

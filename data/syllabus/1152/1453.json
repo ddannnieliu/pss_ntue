@@ -20,15 +20,15 @@
   },
   {
    "title": "教學目標",
-   "text": "一、進行專書閱讀，了解系統思考與問題分析之主要議題、管理原則。\n二、透過個案討論，熟悉系統分析與問題分析之分析方法。\n三、藉由電腦模擬，掌握系統思考與分析問題之程序與流程。\n**商管學院採用個案教學法的功能，是從企業成功或失敗的大量案例中，歸納出方法和經驗，提供後人借鏡參考，這不是門教授預測或預報的學科，而是提醒後人儘量不要重蹈覆徹。**\n【本課程視課堂狀況，保留動態調整內容與進度的彈性與必要性】"
+   "text": "一、進行專書閱讀，了解系統思考與問題分析之主要議題、管理原則。\n二、透過個案討論，熟悉系統分析與問題分析之分析方法。\n三、藉由電腦模擬，掌握系統思考與分析問題之程序與流程。\n此課程源自於MIT Sloan School System Dynamics Group 參閱：System Dynamics Classes Available on OCW、以及System Dynamics Classes at MIT\n參閱 https://ocw.mit.edu/courses/res-15-004-system-dynamics-systems-thinking-and-modeling-for-a-complex-world-january-iap-2020/pages/session-info-resources/\n**商管學院採用個案教學法的功能。個案教學法係由企業成功或失敗的大量案例中，歸納出方法和經驗，提供後人借鏡參考，這不是門教授預測或預報的學科，而是提醒後人儘量不要重蹈覆徹。**"
   },
   {
    "title": "教材大綱",
-   "text": "【本課程視課堂狀況，保留動態調整內容與進度的彈性與必要性】\n1. 【OVERVIEW】課程介紹：第一堂課說明課程內容與進行方式。\n2. 【Software】個案模擬。「事件、行為、結構」分析觀點\n3. The Appeal and Power of Strategic Modelling\n4. Introduction to Feedback Systems Thinking\n5. Modelling Dynamic Systems\n6. World of Showers\n7. Cyclical Dynamics and the Process of Model Building\n8. 【個案】People Express\n9. The Dynamics of Growth from Diffusion\n10. Managing Business Growth\n11. Industry Dynamics – Oil Price and the Global Oil Producers\n12. Public Sector Applications of Strategic Modelling\n13. Model Validity, Mental Models and Learning\n14. Diversification Dynamics\n15. Managing Metamorphosis\n16. 【REVIEW】\n17. 【彈性週】\n18. 【彈性週】第十八週上課時間結束前交送"
+   "text": "【本課程視課堂狀況，保留動態調整內容與進度的彈性與必要性】\n1. 【OVERVIEW】課程介紹：第一堂課說明課程內容與進行方式。\n2. 【Software】個案模擬。「事件、行為、結構」分析觀點\n3. The Appeal and Power of Strategic Modelling\n4. Introduction to Feedback Systems Thinking\n5. Modelling Dynamic Systems\n6. World of Showers\n7. Cyclical Dynamics and the Process of Model Building\n8. 【個案】People Express\n9. The Dynamics of Growth from Diffusion\n10. Managing Business Growth\n11. Industry Dynamics – Oil Price and the Global Oil Producers\n12. Public Sector Applications of Strategic Modelling\n13. Model Validity, Mental Models and Learning\n14. Diversification Dynamics\n15. Managing Metamorphosis\n16. 【REVIEW】課程回顧與展望\n17. 【彈性週】彈性週 WFH Q&A 整理筆記紀錄\n教學活動→下載WFH題目\\進行獨立研究、收集資料、解讀與分析。\n自行閱覽公開影片：單靠Gemini Notebook就能讓Excel數據變成互動式儀表板 https://www.youtube.com/watch?v=rup0tmCdXCkhttps://www.youtube.com/watch?v=hZmoxvsFpA0\n18. 【彈性週】第十八週上課時間結束前交送\n自行閱覽公開影片：做出正確且專業的數據儀表板，還能自動更新，用NotebookLM + Gemini 就能輕鬆搞定 https://www.youtube.com/watch?v=rup0tmCdXCk\n教學活動規劃：整合與繳交學期報告：可用線上連結交送 ch@mail.ntue.edu.tw。Canvas、Google文件與簡報、Notion 均可。交送報告會收到確認可讀取回信。"
   },
   {
    "title": "實施方法",
-   "text": "使用英文電子書教材、部分單元補充閱讀資料、部分單元使用電腦模擬操作輔助教學。\n使用數位教學網站。\n採用個案教學、分析與討論。\n採用電腦模擬實作：部分課程內容，需自備電腦，進行案例與問題分析。\n【本課程視課堂狀況，保留動態調整內容與進度的彈性與必要性】"
+   "text": "使用中英文電子書教材、部分單元補充閱讀資料、部分單元使用電腦模擬操作輔助教學。\n使用數位教學網站。採用個案教學、分析與討論。採用電腦模擬實作：部分課程內容，需自備電腦，進行案例與問題分析。\n【本課程視課堂狀況，保留動態調整內容與進度的彈性與必要性】"
   },
   {
    "title": "評量方式",
@@ -36,7 +36,7 @@
   },
   {
    "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
-   "text": "陶在樸，2022，超圖解系統思考，五南出版社。\n陶在樸，2011，系統動態學-直擊「第五項修鍊」奧秘, 台北: 五南。\nJohn D. W. Morecroft. 2015. ***Strategic Modelling and Business Dynamics: A feedback systems approach***. John Wiley & Sons. 【NTUE圖書館電子書】\n Sterman, J. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*, NY: McGraw-Hill. 【NTUE圖書館】658.4038 S838 2000\n【譯】朱岩，鐘永光 譯（2008）, 商務動態分析方法：對複雜世界的系統思考與建模，中國：清華大學出版社。\n>"
+   "text": "陶在樸，2022，超圖解系統思考，五南出版社。\n陶在樸，2025，超圖解系統思考（2版），五南出版社。\nDonella H. Meadows，2016，系統思考：克服盲點、面對複雜性、見樹又見林的整體思考 Thinking in Systems: A Primer。譯者： 邱昭良、劉昕。經濟新潮出版社。\nDennis Sherwood，2024，系統思考實作篇：一眼看清規律背後的結構和邏輯，解決現實世界中的複雜問題，Seeing the Forest for the Trees: A Manager’s Guide to Applying Systems Thinking。譯者： 邱昭良、劉昕。經濟新潮出版社。\n陶在樸，2011，系統動態學-直擊「第五項修鍊」奧秘, 台北: 五南。\nJohn D. W. Morecroft. 2015. ***Strategic Modelling and Business Dynamics: A feedback systems approach***. John Wiley & Sons. 【NTUE圖書館電子書】\n Sterman, J. (2000). *Business Dynamics: Systems Thinking and Modeling for a Complex World*, NY: McGraw-Hill. 【NTUE圖書館】658.4038 S838 2000\n【譯】朱岩，鐘永光 譯（2008）, 商務動態分析方法：對複雜世界的系統思考與建模，中國：清華大學出版社。"
   }
  ],
  "core": [

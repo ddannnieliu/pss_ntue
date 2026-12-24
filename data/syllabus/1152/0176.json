@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0176",
+ "name": "軟體工程",
+ "enName": "Software Engineering",
+ "teacher": "許揚",
+ "className": "資三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "不同於基礎程式語言或程式設計類課程，本課程旨在使同學認識、學習產生中大型軟體系統所需的軟體工程理論與知識。在本課程中，除了介紹一般性軟體工程課題外，我們還將稍微著重於軟體測試與驗證之理論及其實際練習。最後，本課程內容設計為一般性地涵蓋軟體工程/流程之理論知識，並特別深入探討軟體測試此一軟體工程的主要階段/分支之一，因此，作為搭配此課程，建議後續可再選修系統分析與設計等課程，以俾深入了解軟體工程/流程的需求、分析設計階段，建構對軟體工程的完整認知。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Part 1 (Textbook: Foundation of Computer Science)\nA general introduction to software engineering\n(1) Software lifecycle\n(2) Programming paradigms\n(3) Analysis and design\n(4) Software quality\n(5) Software testing\n(6) Documentation\nPart 2 (Textbook: Software Engineering, Ian Sommerville)\n(1) Introduction to Software Engineering\n(2) Software Processes\n(3) Agile Software Development"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程主體上以教師講授軟體工程方法與理論為主，學期將分為上下兩部分(如教材大綱)，並且在軟體測試的部分(或其他課程章節)設計程式實作課題給同學們練習。"
+  },
+  {
+   "title": "評量方式",
+   "text": "將有兩次主要考試，期中與期末考試，各佔總成績３５－４０％左右，其餘為平時表現與回家作業練習之分數。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Reference textbooks: Learning UML 2.0, Introduction to Software Testing, Junit 5 user guide, and self-prepared slides."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具有資訊、數學與科學知識之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具有分析、設計、實作、整合、測試與評估資訊系統之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

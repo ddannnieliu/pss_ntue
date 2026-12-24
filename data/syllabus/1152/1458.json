@@ -1,0 +1,39 @@
+{
+ "semester": "1152",
+ "code": "1458",
+ "name": "資訊科技軟體應用",
+ "enName": "Information Technology Software Application",
+ "teacher": "許揚",
+ "className": "全校大一通識課程數位科技與傳播領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 自主學習, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "高階電腦程式語言(如Python、C++、C#、JAVA等)為現代資訊科技的基礎，而要有效率地撰寫與開發程式則必需借助整合式開發環境（Integrated development environment，ＩＤＥ）軟體，本課程將以輕鬆簡單的方式帶領同學們學習與理解如何操作、使用這些程式開發軟體，包括IDE與Python Interpreter。(從頭教起，無需任何程式設計經驗與基礎，並視同學們的學習狀況適度調整課程進度與難度)"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1．PyCharm for Python\nOptional:\n2．Visual Studio for C++\n3．Eclipse for Java"
+  },
+  {
+   "title": "實施方法",
+   "text": "授課教師課堂講授與操作示範為主，同學們課後自我練習與實驗為輔。"
+  },
+  {
+   "title": "評量方式",
+   "text": "期末為個人作品展示與報告，期中則是簡易筆試測驗(預定)。"
+  }
+ ],
+ "core": []
+}
