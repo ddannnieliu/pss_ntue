@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1317",
+ "name": "課程與教學專題研究",
+ "enName": "Studies in Curriculum and Instruction",
+ "teacher": "陳建志",
+ "className": "教經系校經班碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 社會參與課程, 人文關懷課程, 行動研究, 個案研討, 自主學習, 問題導向, 專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG16 和平正義與有力的制度, SDG17 夥伴關係, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "使學生瞭解課程與教學的相關議題，探討臺灣的課程與教學發展，並養成對課程與教學議題批判、反省的態度及興趣，進而熟練課程與教學的理論與實務。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "[以下為預計授課內容，與修課同學討論後再微調確認]\n期刊完整書目與 DOI 連結見「參考資料」。\n\n第1週 課程導論與專題分組：從服務學校提出課程與教學問題\n指定閱讀　摘要導讀　Lin & Chen (2024)、林官蓓、陳建志（2023）\n閱讀重點　先讀第2、3週兩篇摘要，從服務學校選出一個能觀察的課程或教學問題。\n\n第2週 課程領導（curriculum leadership）\n指定閱讀　Lin & Chen (2024)〈Curriculum leadership in a rural indigenous high school in Taiwan implementing the 108 Curriculum Guidelines〉\n閱讀重點　偏鄉原住民族高中如何兼顧課綱要求與在地文化？哪些做法適合自己的學校？\n\n第3週 教學領導（instructional leadership）\n指定閱讀　林官蓓、陳建志（2023）〈普通高中校長實施 108 課綱之課程與教學領導探究：兼論校長公開授課成效〉\n閱讀重點　校長公開授課如何影響教師教學？哪些觀察或訪談資料可支持判斷？\n\n第4週 課程發展與設計（curriculum development & design）\n指定閱讀　林成財等（2024）〈國中 STEM 跨領域教師專業發展與課程設計實踐探究：以一所臺灣東部完全中學為例〉\n閱讀重點　以跨領域單元為例，分析教師如何分工，並使學習目標、活動與評量一致。\n\n第5週 課程評鑑（curriculum evaluation）\n指定閱讀　劉鎮寧、郭瓊揚（2026）〈國民小學校長促進教師協作實施課程評鑑之領導實踐研究〉\n閱讀重點　教師如何從課程設計、實施與成效三方面蒐集證據，決定下一輪修訂？\n\n第6週 班級經營與管理（classroom management）\n指定閱讀　Zoder-Martell et al. (2023)〈Classroom management systems to address student disruptive behavior〉\n閱讀重點　選一項班級經營策略，說明如何記錄干擾行為與學生投入程度的變化。\n\n第7週 合作學習（cooperative learning）/ 協作學習（collaborative learning）\n指定閱讀　Cochon Drouet et al. (2023)〈Effects of the Jigsaw method on student educational outcomes: Systematic review and meta-analyses〉\n閱讀重點　拼圖法如何促進成員互賴？比較其對學業成就與同儕互動的影響。\n\n第8週 問題導向學習（problem-based learning）\n指定閱讀　Erdem (2024)〈A comparative meta-analysis of the effects of problem-based learning model on K-12 students’ cognitive outputs〉\n閱讀重點　問題導向學習對知識、思考與解題能力的影響有何差異？\n\n第9週 分組期刊評析：比較研究發現與服務學校的教學實務\n指定閱讀　文獻對讀　林成財等（2024）、Erdem (2024)\n閱讀重點　對讀第4、8週，區分個案研究與後設分析能回答的問題，評估研究發現能否用於服務學校。\n\n第10週 潛在課程（hidden curriculum）\n指定閱讀　Whittaker (2024)〈‘Alone in a crowd’: Teacher-level and pupil-level hidden curricula and the theoretical limits of teacher–pupil relationships〉\n閱讀重點　從師生與同儕互動辨識未明說的規範，分析兩者傳遞的訊息是否一致。\n\n第11週 課程美學（aesthetic inquiry of curriculum）\n指定閱讀　黃彥文（2023）〈植基在地化共鳴—偏鄉地區美感教育校本課程的可能與限制之研究〉\n閱讀重點　在地生活經驗如何轉化為美感課程？分析偏鄉學校的資源與限制。\n\n第12週 部定課程（MOE-mandated curriculum）與校訂課程（school-decided Curriculum）\n指定閱讀　陳斐卿（2023）〈從教學者為主體到學習者為主體：普通高中校訂必修課程教師的難題〉\n閱讀重點　比較部定與校訂課程的設計空間。當學生進度不一時，教師如何兼顧進度與個別進步？\n\n第13週 STEAM（S - Science, T - Technology, E - Engineering, A -Art, M - Mathematics）\n指定閱讀　Yim et al. (2025)〈STEAM in practice and research in primary schools: A systematic literature review〉\n閱讀重點　藝術在 STEAM 單元中扮演什麼角色？如何從學生作品辨識跨域學習？\n\n第14週 遠距教學（distance learning）\n指定閱讀　王淳瑩、洪承宇（2022）〈遠距教學與遠距中輟：臺灣國高中英語實體課程轉線上教學的挑戰與因應策略〉\n閱讀重點　如何辨識已上線卻未投入學習的學生？比較不同支持策略的適用條件。\n\n第15週 團體口頭發表（一）：課程領導與校本課程設計案例評析\n指定閱讀　文獻對讀　Lin & Chen (2024)、陳斐卿（2023）\n閱讀重點　對讀第2、12週，從校長領導與教師實作兩種觀點，說明校本課程設計的取捨。\n\n第16週 團體口頭發表（二）：教學策略與學習成效案例評析、綜合討論\n指定閱讀　文獻對讀　Cochon Drouet et al. (2023)、王淳瑩、洪承宇（2022）\n閱讀重點　對讀第7、14週，說明如何將拼圖法用於遠距課堂，並提出檢驗參與及學習成效的證據。\n\n第17週 自主學習與總複習\n\n第18週 自主學習與總複習"
+  },
+  {
+   "title": "實施方法",
+   "text": "一、教師教學：主要透過教師講述、分組討論與案例評析來進行，同時輔以簡報、教學影片觀摩。\n二、學習者就課堂上呈現的個案與期刊內容，進行課堂討論。\n三、小組任務：分組報告，針對分配之議題進行專題報告，並結合本身服務場域進行專業剖析。"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、出席：25%\n二、討論：25%\n三、分組期刊評析：25%\n四、團體口頭發表：25%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "參考書籍\n周淑惠（2020）。幼兒STEM教育：課程與教學指引。心理。\n教育部國民及學前教育署（2020）。幼兒園教保活動課程大綱。作者。\n黃光雄、楊龍立（2019）。課程發展與設計：理念與實作。師大書苑。\n蔡清田（2019）。核心素養的課程與教學。五南。\nField, K., Holden, P., & Lawlor, H. (2000). Effective subject leadership. Routledge.\nPreedy, M. (Ed.) (1989). Approaches to curriculum management. Open University Press.\nPreedy, M. (2002). Managing the curriculum for student learning In T. Bush & L. Bell (Eds.), The principles and practice of educational management (pp.153-169). SAGE.\nSachs, J. (2003). The activist teaching profession. Open University Press.\n\n期刊指定閱讀週次索引\n第1週　摘要導讀　Lin & Chen (2024)、林官蓓、陳建志（2023）\n第2週　Lin & Chen (2024)\n第3週　林官蓓、陳建志（2023）\n第4週　林成財等（2024）\n第5週　劉鎮寧、郭瓊揚（2026）\n第6週　Zoder-Martell et al. (2023)\n第7週　Cochon Drouet et al. (2023)\n第8週　Erdem (2024)\n第9週　文獻對讀　林成財等（2024）、Erdem (2024)\n第10週　Whittaker (2024)\n第11週　黃彥文（2023）\n第12週　陳斐卿（2023）\n第13週　Yim et al. (2025)\n第14週　王淳瑩、洪承宇（2022）\n第15週　文獻對讀　Lin & Chen (2024)、陳斐卿（2023）\n第16週　文獻對讀　Cochon Drouet et al. (2023)、王淳瑩、洪承宇（2022）\n第17–18週　自主學習與總複習\n\n中文期刊文獻（2022–2026）\n王淳瑩、洪承宇（2022）。遠距教學與遠距中輟：臺灣國高中英語實體課程轉線上教學的挑戰與因應策略。中等教育，73（1），11–28。 https://doi.org/10.6249/SE.202203_73(1).0002\n\n林成財、鄭章華、孫台育（2024）。國中 STEM 跨領域教師專業發展與課程設計實踐探究：以一所臺灣東部完全中學為例。人文社會科學研究：教育類，18（2），47–70。 https://doi.org/10.6618/HSSRP.202406_18(2).2\n\n林官蓓、陳建志（2023）。普通高中校長實施 108 課綱之課程與教學領導探究：兼論校長公開授課成效。課程與教學季刊，26（4），33–62。 https://doi.org/10.6384/CIQ.202310_26(4).0002\n\n陳斐卿（2023）。從教學者為主體到學習者為主體：普通高中校訂必修課程教師的難題。教育研究與發展期刊，19（2），47–78。 https://doi.org/10.6925/SCJ.202306_19(2).0002\n\n黃彥文（2023）。植基在地化共鳴—偏鄉地區美感教育校本課程的可能與限制之研究。課程與教學季刊，26（4），189–228。 https://doi.org/10.6384/CIQ.202310_26(4).0007\n\n劉鎮寧、郭瓊揚（2026）。國民小學校長促進教師協作實施課程評鑑之領導實踐研究。教育政策與管理，15，1–32。 https://doi.org/10.53106/251889252026060015001\n\n英文期刊文獻（2022–2026）\nCochon Drouet, O., Lentillon-Kaestner, V., & Margas, N. (2023). Effects of the Jigsaw method on student educational outcomes: Systematic review and meta-analyses. Frontiers in Psychology, 14, Article 1216437. https://doi.org/10.3389/fpsyg.2023.1216437\n\nErdem, C. (2024). A comparative meta-analysis of the effects of problem-based learning model on K-12 students’ cognitive outputs. Educational Studies, 50(6), 1498–1519. https://doi.org/10.1080/03055698.2022.2103650\n\nLin, K.-P., & Chen, C.-C. (2024). Curriculum leadership in a rural indigenous high school in Taiwan implementing the 108 Curriculum Guidelines. British Educational Research Journal, 50(5), 2260–2278. https://doi.org/10.1002/berj.4023\n\nWhittaker, D. (2024). ‘Alone in a crowd’: Teacher-level and pupil-level hidden curricula and the theoretical limits of teacher–pupil relationships. Education Sciences, 14(5), Article 477. https://doi.org/10.3390/educsci14050477\n\nYim, I. H. Y., Su, J., & Wegerif, R. (2025). STEAM in practice and research in primary schools: A systematic literature review. Research in Science & Technological Education, 43(4), 1065–1089. https://doi.org/10.1080/02635143.2024.2440424\n\nZoder-Martell, K. A., Floress, M. T., Skriba, H. A., & Taber, T. A. (2023). Classroom management systems to address student disruptive behavior. Intervention in School and Clinic, 58(5), 361–370. https://doi.org/10.1177/10534512221114397"
+  }
+ ],
+ "core": [
+  {
+   "competency": "學校經營與管理的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學校經營問題解決與創新能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育行政與管理議題的探究能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

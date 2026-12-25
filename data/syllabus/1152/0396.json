@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "0396",
+ "name": "語言習得與發展",
+ "enName": "Language Acquisition and Development",
+ "teacher": "蓋允萍",
+ "className": "學習國際碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "By the end of this course, students will be able to:\n1. Explain fundamental linguistic concepts and major theories of first and second language acquisition and development.\n2. Analyze second language learners’ linguistic performance and identify cognitive, individual, and sociocultural factors influencing language acquisition.\n3. Apply theories of second language acquisition to identify learners’ linguistic challenges and design appropriate instructional strategies to address these challenges.\n4. Critically examine research on language acquisition and development and relate research findings to language teaching and learning."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Course Schedule:\n1.\t2/15 Introduction of language development: A brief review (Gleason, 2017)\n2.\t2/22 What is language? (Fromkin, Rodman, Hyams, 2018)\n3.\t3/1 Holiday\n4.\t3/8 Language choice in multilingual communities (Holmes & Wilson, 2017)\n5.\t3/15  Language Learning in Early Childhood (Lightbown & Spada, chap 1, 2021)\n6.\t3/22 Explaining second language learning (Lightbown & Spada, chap 2)\n7.\t3/29  Krashen’s Five Hypotheses of Second Language Acquisition (Krashen, 1982)\n8.\t4/5 Holiday\n9.\t 4/12 Individual differences in second language learning (Lightbown & Spada, chap 3)\n10.\t4/19 National language and language planning  (Holmes & Wilson, 2017)\n11.\t4/26 Second and foreign language data (Gass, & Selinker, 2008)\n12.\t5/3 Explaining second language learning (Lightbown & Spada, chap 4)\n13.\t5/10 Invited guest lecture – Sarah Lee (The date is subject to adjust according to Sarah’s schedule)\n14.\t5/17 Observing learning and teaching in the second language classroom (Lightbown & Spada, chap 5)\n15.\t5/24 Phonological awareness and oral language proficiency in learning to read English among Chinese kindergarten children in Hong Kong (Yeung & Chan, 2013)\n16.\t5/31 6/7 term report\n17.\tSelf-directed learning: revise the term report\n18.\tSelf-directed learning: complete the term report and submit to Moodle"
+  },
+  {
+   "title": "實施方法",
+   "text": "This course adopts a combination of lectures, student presentations, group discussions, linguistic analysis, and practical instructional design. Students are encouraged to actively engage in the following learning activities:\n1. Lectures: Introduce fundamental linguistic concepts and major theories of language acquisition and development.\n2. Student presentations: Develop students’ understanding and critical examination of assigned readings.\n3. Group discussions: Explore language learning phenomena and connect theoretical perspectives with personal and professional experiences.\n4. Linguistic analysis: Analyze authentic language data to identify learners’ linguistic patterns and challenges.\n5. Instructional design: Develop research-informed lesson plans to address specific linguistic challenges faced by second or foreign language learners.\n6. Self-reflection: Reflect on learning experiences and evaluate the applicability of language acquisition theories to teaching practices."
+  },
+  {
+   "title": "評量方式",
+   "text": "multiple assessment\n1. presentation 30%\n2. attendance 10%\n2.  participation 20%\n3.  term report 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "*Akmajian, A., Demers, R. A., Farmer, A. K., & Harnish, R. M. (2010). Linguistics: An Introduction to Language and Communication (6th ed.). MIT Press.\n* Fromkin, V., Rodman, R., & Hyams, N. (2018). An introduction to language (11th ed.). Cengage Learning.\n*Gass, S. M., & Selinker, L. (2008). Second language acquisition: An introductory course. New York: Routledge.\n*Lightbown, P. M. & Spada, N. (2021). How languages are learned (5rd Edition). Oxford: Oxford University Press.\n*Lin, A. M. Y. (2016). Language Across the Curriculum & CLIL in English as an Additional Language (EAL) Contexts-Theory and Practice: Springer Singapore.\nBrown, H. D. (2000). Principles of Language Learning and Teaching (4th ed.). White Plains, NY: Pearson Education.\nCarroll, D.W. (2008). The psychology of language (5th ed.). Belmont, CA: Wadsworth/Thomson Learning.\nCummins, J. (2009). Bilingual and immersion programs. The handbook of language teaching, 159-181.\nGleason, J.B. & Ratner, N.B. (ed.) (2013). The development of language (8th ed). New York: Macmillan.\nHolmes, J., & Wilson, N. (2017). An introduction to sociolinguistics. (5th ed.) (Learning about language). Taylor and Francis. https://doi.org/10.4324/9780367821852\nNation, I. S. P. (2009). Teaching ESL/EFL Reading and Writing. New York: Routledge.\nO’Grady W. (2005). How children learn language. Cambridge: Cambridge University Press.\nYeung, S. S., & Chan, C. K. (2013). Phonological awareness and oral language proficiency in learning to read English among Chinese kindergarten children in Hong Kong. The British journal of educational psychology, 83(Pt 4), 550–568. https://doi.org/10.1111/j.2044-8279.2012.02082.x"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備執行教學、學習與評量研究的知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的教學之知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備發展「以學生學習為中心」的評量之知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

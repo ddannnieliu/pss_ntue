@@ -1,0 +1,36 @@
+{
+ "semester": "1152",
+ "code": "0742",
+ "name": "國民小學語文領域教材教法-英語教材教法",
+ "enName": "Teaching Materials and Methods of Language Field in Elementary SchoolMaterials and Methods of Teaching English",
+ "teacher": "陳玟心",
+ "className": "113師資生(大三)、114教程生/碩士級師資生",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "This course aims to equip prospective elementary school teachers with the essential knowledge and practical skills needed for English language teaching. It introduces the theoretical foundations, principles, and techniques of various language teaching methods and approaches, with an emphasis on their application in elementary school English classrooms. Through lesson planning and teaching demonstrations, students will develop the ability to select, adapt, and apply appropriate teaching methods and techniques to meet learners’ needs in different teaching contexts."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n1\tIntroduction / Topic: Evolution and Trends in Taiwan’s Elementary School English Curriculum\n2\tTopic: Lesson Planning\n3\tTopic: The Grammar-Translation Method\n4\tTopic: The Direct Method\n5\tTopic: The Audio-Lingual Method\n6\tTopic: The Silent Way and Desuggestopedia\n7\tTopic: Community Language Learning\n8\tMidterm Exam\n9\tTopic: Total Physical Response\n10\tTopic: Communicative Language Teaching\n11\tNo Class (勞動節遇假日補假)\n12\tTopic: Content-Based Instruction\n13\tTopic: Task-Based Language Teaching\n14\tMini-Lesson Project Demonstration I\n15\tMini-Lesson Project Demonstration II\n16\tFinal Exam\n17\tGroup Homework Assignment\n18\tGroup Homework Assignment\n\nSchedule for Weeks 17 and 18\nDuring the Flexible Teaching Weeks (Weeks 17 and 18), students should work with their group members to complete the group homework assignment. Details of the assignment will be explained in class and posted in the Moodle Announcements section.\n\nThis assignment will count as one homework assignment grade, just like the other assignments completed during the semester."
+  },
+  {
+   "title": "實施方法",
+   "text": "․\tLectures\n․\tGroup discussions and cooperative activities\n․\tPresentation\n․\tDemonstration\n․\tObservation"
+  },
+  {
+   "title": "評量方式",
+   "text": "․\tAttendance\n(Deductions for unexcused absences are not limited to the percentage allocated to attendance and may reduce the overall course grade to zero.)\n․\tIn-Class Participation and Assignments\n․\tBook Chapter Presentations\n․\tMini-Lesson Project\n․\tMidterm Exam\n․\tFinal Exam"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Required Textbook:\nLarsen-Freeman, D., & Anderson, M. (2011). Techniques and principles in language teaching (3rd ed.). Oxford University Press.\n(ISBN: 9780194423601)\n\nReference Materials:\n胡潔芳（主編）（2020）。素養導向系列叢書：國小英語文教材教法。五南。\n陳淳麗（2014）。國小英語師資訓練手冊（第3版）。師德文教。\n鄒文莉（2009）。兒童英語教學13堂課。三民書局。\nRichards, J. C., & Rodgers, T. S. (2014). Approaches and methods in language teaching (3rd ed.). Cambridge University Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備任教領域/群科/科目所需的專門知識與學科教學知能，以進行教學。",
+   "type": "系級核心能力"
+  }
+ ]
+}

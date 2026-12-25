@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0795",
+ "name": "專題討論(二)",
+ "enName": "Seminar（Ⅱ）",
+ "teacher": "王安民,蘇愛媜",
+ "className": "日碩班區發一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認識社會科學之研究範疇及研究方法\n二、學習區域環境之相關領域文獻發展\n三、理解與熟悉社會科學之量化研究相關概念\n四、學習統計套裝軟體之應用"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 科學研究之目的與方法\n2. 研究題目與研究問題擬定\n3. 研究假設與變項定義\n4. 研究設計\n5. 資料蒐集\n6. 問卷設計與資料建檔\n7. 研究計畫書撰寫\n8. 期中報告(1)\n9. 期中報告(2)\n10.課程說明與STATA套裝軟體介紹\n11.敘述統計、統計表與類別變數之分析(1)\n12.敘述統計、統計表與類別變數之分析(2)\n13.連續變數之平均數差異檢定(1)\n14.連續變數之平均數差異檢定(2)\n15.線性迴歸分析(1)\n16.線性迴歸分析(2)\n17.因素分析、信度、效度\n18.期末考"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授、文獻閱讀、分組討論、分組（或個人）報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與10%、平時作業20%、期中報告20%\n出席率與課堂參與15%、課堂作業10%、期末考25%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "畢恆達，(2010)，教授為什麼沒告訴我，新北：小畢空間。\n彭明輝，(2017)，研究生完全求生手冊：方法、秘訣、潛規則，新北：聯經。\n張可婷譯，Ridley, D.著，(2010)，一步步教您做文獻回顧，新北：韋伯文化國際。\nHamilton, Lawrence C. (2013) Statistics with Stata: Version 12, Cengage Learning.\nKosuke Imai (2019) Quantitative Social Science: An Introduction in Stata, Princeton University Press.\nLisa Daniels, Nicholas W. Minot (2019) An Introduction to Statistics and Data Analysis Using Stata: From Research Design to Final Report, SAGE Publications.\nKyle C. Longest (2019) Using Stata for Quantitative Analysis (3 ed), SAGE Publications.\nNancy Whittier, Tina Wildhagen, Howard J. Gold (2019) Statistics for Social Understanding: With Stata and SPSS, Rowman & Littlefield Publishers.\nRobert Kaufman (2018) Interaction Effects in Linear and Generalized Linear Models: Examples and Applications Using Stata, SAGE Publications.\nMehmet Mehmetoglu and Tor Georg Jakobsen (2017) Applied Statistics Using Stata: A Guide for the Social Sciences, SAGE Publications Ltd.\nErik Mooi, Marko Sarstedt and Irma Mooi-Reci (2018) Market Research: The Process, Data, and Methods Using Stata, Springer.\n劉彩卿、陳欽賢，2020，STATA基礎操作與統計模型應用（二版），雙葉書廊，臺北。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.具備區域發展相關基礎專業理論與獨立研究能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "2.具備在自然、人文、景觀、使用者面向對環境進行科學問題分析並具備整合解決的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "3.具備透過資訊與科技應用創造人類與環境和諧關係，以及管理環境資源的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "1319",
+ "name": "教育計畫專題研究",
+ "enName": "Studies in Educational Planning",
+ "teacher": "林宜樺",
+ "className": "校經碩1+校經碩2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 自主學習, 問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 探討教育計畫的概念與理論基礎\n2. 分析教育計畫的架構與核心內容\n3. 剖析教育計畫的技術實作與系統化設計\n4. 提升教育計畫的普及性與行政執行效能\n5. 掌握教育計畫的國際發展趨勢與未來方向"
+  },
+  {
+   "title": "教材大綱",
+   "text": "(實際授課內容以正式上課後公告為準)\n第1-16周\n課程介紹\n服務對象的分析\n需求分析與問題界定\n教育計畫目標設定\n教育產業分析\n利害關係人管理\n教育計畫試行設計與風險管理\n教育計畫的資金與資源籌措\n第17-18周:\n自主學習與獨立研究"
+  },
+  {
+   "title": "實施方法",
+   "text": "(實際實施方法以正式上課後公告為準)\n課堂討論\n分組教材導讀\n期末教育計畫撰寫"
+  },
+  {
+   "title": "評量方式",
+   "text": "(實際評量方式以正式上課後公告為準)\n課堂出席率\n課堂討論與小組共同筆記\n分組教材導讀\n期末教育計畫撰寫"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "林文達(1988)。教育計畫。三民。\n秦夢群(2020)。教育行政實務與應用(4版)。五南。\n陳信豪、陳惠美(2022)。校園危機管理之探討。臺灣教育評論月刊，11(5)，207-215。\n湯堯(2010)。教育市場化與行銷思維策略之案例分析探究。教育學誌,，(24)，157-176。\n黃俊英(2011)。整合性行銷溝通—強化政策宣導與溝通的利器。文官制度季刊，3(2)，1-23。\n鄭崇趁(1998)。教育計畫與評鑑(增訂本)。心理。\n鄭崇趁(2008)。教育計畫反映教育政策的學理分析。教育研究月刊，167，68-80。\n戴國良(2017)。企劃案撰寫：理論與案例(7版)。大碩文化。\n謝文全等(2009)。教育行政學：理論與案例。五南。\nHumalisto, N. H., & Moilanen, N. E. (2019). Anticipating public expectations of humanitarian\naction—An ethnographic study of recruiting donors through face-to-face\nfundraising. International Journal of Nonprofit and Voluntary Sector Marketing, 24(1), e1615.\nThanetnit, P., & Potipairatana, S. (2025). Fundraising campaign content strategy for animal donation\nvia Facebook: Case study of page Soi Dog-in Thai and page the Dodo. https://doi.\norg/10.12982/VIS. 2025.079. Veterinary Integrative Sciences, 23(3).\nUNESCO(2016). Guidelines for transitional education plan preparation.\nhttps://www.iiep.unesco.org/en/publication/guidelines-transitional-education-plan\npreparation\nUNESCO(2021). Education in a post-COVID world: additional considerations.\nhttps://unesdoc.unesco.org/ark:/48223/pf0000375522\nUNESCO(2023).Education in a post-COVID world towards a RAPID transformation.\nhttps://www.unicef.org/media/135736/file/Education%20in%20a%20Post-COVID%20World.pdf\nUNESCO(2024). IIEP competency framework for educational planning and management.\nhttps://unesdoc.unesco.org/ark:/48223/pf0000389048"
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育行政與管理知識的理解",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學校經營與管理的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學校經營問題解決與創新能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育行政與管理議題的探究能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "semester": "1152",
+ "code": "1415",
+ "name": "寫作(二)",
+ "enName": "English Writing II",
+ "teacher": "陳玟心",
+ "className": "兒英一單號",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "This two-semester course aims to help students develop their ability to express themselves effectively in written English by mastering essential writing skills and principles. Specifically, the course aims to (1) familiarize students with the fundamentals of paragraph structure, including topic sentences, supporting details, and conclusions; (2) equip students with organizational skills to enhance the effectiveness of their writing from paragraphs to short essays; and (3) improve students’ language skills for the concise and clear expression of ideas.\n\nTo achieve these goals, course assignments will provide intensive writing practice in a variety of rhetorical modes, including narration, process analysis, definition, cause-and-effect, and comparison-and-contrast writing."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n1\tIntroduction\n2\tIntroduction to Process Paragraphs (Chapter 5)\n3\tChapter 5 (cont’d)\n4\tChapter 5 (cont’d)\n5\tIntroduction to Definition Paragraphs (Chapter 6)\n6\tChapter 6 (cont’d)\n7\tChapter 6 (cont’d)\n8\tIntroduction to Cause/Effect Paragraphs (Chapter 7)\n9\tChapter 7 (cont’d)\n10\tChapter 7 (cont’d)\n11\tIntroduction to Comparison/Contrast Paragraphs (Chapter 8)\n12\tChapter 8 (cont’d)\n13\tChapter 8 (cont’d)\n14\tIntroduction to Essay Organization (Chapter 9)\n15\tChapter 9 (cont’d)\n16\tChapter 9 (cont’d)\n17\tWriting Support Week\n18\tWriting Support Week\n\nSchedule for Weeks 17 and 18\nDuring the Flexible Teaching Weeks (Weeks 17 and 18), students should use this time to complete the paragraph writing assignment. Details of the assignment will be explained in class and posted in the Moodle Announcements section.\n\nStudents who would like feedback or guidance on their writing may schedule an online consultation with the instructor during Week 18."
+  },
+  {
+   "title": "實施方法",
+   "text": "․\tLectures\n․\tGroup discussions and cooperative activities\n․\tPeer review and editing\n․\tAI-assisted writing tasks and guided use of AI tools for editing and feedback"
+  },
+  {
+   "title": "評量方式",
+   "text": "․\tAttendance: 10%\n․\tIn-Class Participation and Assignments: 45%\n․\tParagraph Writing: 45%\nNote. Deductions for unexcused absences are not capped at 10 points and may reduce the overall course grade to zero."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Oshima, A., & Hogue, A. (2020). Longman academic writing series 3: Paragraphs to Essays (4th ed.). Pearson Education. (ISBN：9780136838531)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

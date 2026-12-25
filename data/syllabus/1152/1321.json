@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "1321",
+ "name": "學校行政個案研究",
+ "enName": "Case  Study  of  School Administration",
+ "teacher": "林宜樺",
+ "className": "校經碩1+校經碩2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 自主學習, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 培養分析學校行政問題與解決能力。\n2. 理解學校行政理論並結合理論與實務。\n3. 提升決策與溝通協調技巧。\n4. 設計創新且具利社會價值的行政策略。\n5. 建立專業倫理與持續反思能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "(實際授課內容以正式上課後公告為準)\n第1-16周:\n課程介紹\n校園餐食與健康促進議題\n教育設施與學習環境議題\n性別平等教育議題\n融合教育政策議題\n校園心理健康與幸福感 -學生篇與教師篇\n數位學習與智慧校園議題\n第17-18周:\n自主活動與獨立研究"
+  },
+  {
+   "title": "實施方法",
+   "text": "(實際實施方法以正式上課後公告為準)\n課堂討論投入與教材預讀\n分組教材導讀\n期末自選學校行政議題報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "(實際評量方式以正式上課後公告為準)\n課堂出席率\n課堂討論投入與教材預讀\n分組教材導讀\n期末自選報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "丁志權(2020)。中小學教育行政法規分析：法規與現象之間。師大書苑。\n陳枝烈等譯（2020）。多元文化教育。心理。\n秦夢群等(2020)。教育行政實務與應用。五南。\n林進財(2022)。學校行政第一本書：策略與方法。五南。\n林文律(2022)。中小學校園裡的繽紛世界：學校行政個案集。天空數位圖書。\n秦夢群等(2018)。學校特色發展與創新。五南。\nStrike, K. A., Haller, E. J., & Soltis, J. F. (2014). The ethics of school administration. Teachers College\nPress.\nHarber, C., & Davies, L. (2005). School management and effectiveness in developing countries: The\npost-bureaucratic school. A&C Black.\nReiss, K. (Ed.). (2015). Leadership coaching for educators: Bringing out the best in school"
+  }
+ ],
+ "core": [
+  {
+   "competency": "教育行政與管理知識的理解",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學校經營與管理的領導能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "學校經營問題解決與創新能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育行政與管理議題的探究能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "semester": "1152",
+ "code": "1175",
+ "name": "英語教學理論與實踐",
+ "enName": "English Language Teaching: Theory and Practice",
+ "teacher": "陳玟心",
+ "className": "兒英夜碩一",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "This course aims to provide students with an understanding of the theories and principles underlying English language teaching and learning for young learners. It also helps students explore how these theories and principles can be applied to primary school English teaching and reflect on their own teaching beliefs and practices."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n1&2\tIntroduction\nChildren Learning a Foreign Language\n3&4\tGuest Speaker (TBA)\n5&6\tTheory: Learning the Spoken Language\nIssue: Adaptive Learning\n7&8\tTheory: Learning Words\nIssue: 素養導向教學\n9&10\tTheory: Learning Grammar\nIssue: Interdisciplinary Teaching\n11&12\tTheory: Learning Literacy Skills\nIssue: Technology Enhanced Language Learning\n13&14\tTheory: Learning Through Stories\nIssue: CLIL 與繪本教學\n15&16\tTheory: Theme-Based Teaching and Learning\nIssue: 議題融入英語教學\n17&18\tTheory-to-Practice Decision Lab\n\nSchedule for Weeks 17 and 18\nDuring the Flexible Teaching Weeks (Weeks 17 and 18), students are required to work independently to complete their final project, Theory-to-Practice Decision Lab. Details of the final project will be explained in class and posted in the Announcements section on Moodle."
+  },
+  {
+   "title": "實施方法",
+   "text": "•\tLectures\n•\tGroup discussions and cooperative learning activities\n•\tPresentations"
+  },
+  {
+   "title": "評量方式",
+   "text": "․\tClass Participation (including attendance): 20%\n(Deductions for unexcused absences are not limited to the 20 percentage points allocated to class participation and may reduce the overall course grade to zero.)\n․\tPresentations: 40%\n․\tReflections: 10%\n․\tFinal Project: 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Cameron, L. (2001). Teaching languages to young learners. Cambridge University Press. https://doi.org/10.1017/CBO9780511733109\n(ISBN: 9780521774345)\n\n胡潔芳（主編）（2020）。素養導向系列叢書：國小英語文教材教法。五南。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

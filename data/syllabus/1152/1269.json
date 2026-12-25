@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1269",
+ "name": "教育政策",
+ "enName": "Education Policy",
+ "teacher": "林宜樺",
+ "className": "教經四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG3 良好健康和福祉, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 理解教育政策的基本概念、理論基礎及形成過程。\n2. 探討教育政策與SDGs及108課綱19項議題之關聯。\n3. 比較國內外教育政策的制度設計及實施方式。\n4. 培養教育政策分析、批判思辨及公共議題探究能力。\n5. 提出具體的教育政策建議及教育行動方案。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "(實際授課內容以正式上課後公告為準)\n第1-16周\n課程介紹與分組\n教育政策基本概念與議題形成\n國際教育政策與全球議題\n生命教育政策與倫理思辨\n海洋教育政策與海洋永續\n環境教育政策與永續發展\n性別平等與人權教育政策\n食農教育政策與永續飲食\n數位教育政策與媒體素養\n實驗教育政策與學校參訪\n多元文化教育政策與文化傳承\n第17-18周:\n自主活動與獨立研究"
+  },
+  {
+   "title": "實施方法",
+   "text": "(實際實施方式以正式上課後公告為準)\nPBL學習單、Padlet與課堂討論\n期末自選教育政策專題報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "(實際評量方式以正式上課後公告為準)\n1. 課堂出席率\n2. PBL學習單、Padlet與課堂討論\n3. 期末自選教育政策專題報告"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "楊思偉、林政逸（主編）（2024）。當代臺灣教育政策議題分析（第2版）。五南。\n楊洲松、王俊斌（主編）（2021）。臺灣重大教育政策與改革的許諾及失落：批判性檢視。\n學富。\n蔡進雄（2022）。教育政策研究。五南。\nUnited Nations. (2015). Transforming our world: The 2030 agenda for sustainable development.\nhttps://sdgs.un.org/2030agenda\nUNESCO. (2017). Education for sustainable development goals: Learning objectives.\nhttps://doi.org/10.54675/CGBA9153\nUNESCO. (2021). Reimagining our futures together: A new social contract for education.\nhttps://doi.org/10.54675/ASRB4722"
+  }
+ ],
+ "core": [
+  {
+   "competency": "溝通協調與團隊合作的能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "教育議題探究的態度與興趣",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "社會關懷與終身學習的能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
