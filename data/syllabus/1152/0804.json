@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0804",
+ "name": "休閒遊憩專題研究",
+ "enName": "Special Topic on Leisure and Recreation",
+ "teacher": "沈立",
+ "className": "社習假碩專一二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG13 氣候行動, SDG3 良好健康和福祉"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程透過討論觀光遊憩與環境經營管理之相關理論，奠定學生對於環境經營管理的概念，並透過相關研究之案例討論，訓練學生對所處環境之觀察力，並瞭解觀光遊憩開發對於環境的影響，以及應考量的經營管理方法與策略。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 休閒遊憩管理的範疇\n2. 戶外遊憩管理模式\n3. 遊憩容許量\n4. 資源管理\n5. 遊客管理\n6. 服務管理\n7. 民眾參與\n8. 生態旅遊"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講述、論文評析、小組報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 個人平時與課堂參與 25％\n2. 論文分析與討論 35%\n3. 相關議題專題討論   40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Wall, G., & Mathieson A., 2006. Tourism: Change, Impacts and Opportunities, Essex, UK: Pearson Education Limited.\n2.Page, S. J., brunt, P., Busby, G., Connell, J., 2001. Tourism: A Modern Synthesis, New York: EMEA.\n3.歐聖榮等，2007，休閒遊憩理論與實務，前程文化事業有限公司，台北。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.具備人文、社會科學領域相關專業知識與理論。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "5.具備關心與參與公共議題的態度並善盡全球公民責任。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

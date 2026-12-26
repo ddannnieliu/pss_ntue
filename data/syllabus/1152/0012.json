@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "0012",
+ "name": "數學解題研究",
+ "enName": "Study of Problem Solving in Mathematics",
+ "teacher": "謝佳叡",
+ "className": "數資二數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程的目的，在於讓學生親身經驗數學解題的思維歷程，並培養學生以數學解題為中心的教學能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、\t數學解題的思維歷程\n1.\t經驗數學思維：特殊化、一般化、臆測、取信等。\n2.\t數學解題四階段：see, plan, do, check。\n3.\t發展擬題、佈題能力。\n4.\t發展數學思維。\n二、\t培養教學能力\n1.\t啟發數學思維的教學。\n2.\t擬題與解題的教學。\n三、\t數學專題研究\n1.\t指導學生研究數學問題。\n2.\t提昇數學寫作的能力。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.分組討論實行\n2.每次挑選一至二具有指標意義的數學問題，讓學生分組討論，然後上台報告他們的思維、解題過程。最後才給予評鑑，並給予一些課餘習題。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂表現（30%）分組報告（30％）期中、期末評量（40％）。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\t黃敏晃（民75） 數學解題規則，台北市：牛頓\n2.\tG. Polya, How to solve it. （中文譯本書名：怎樣解題）\n3.\tA. Posamentier, Problem-solving Strategies In Mathematics: From Common Approaches To Exemplary Strategies.\n4.\tJ. Mason with L.Burton & K. Stacey, Thinking Mathematically（中文譯本書名：數學思考）\n5.\tR. fisher ed. Problem Solving in Primary Schools\n6.  新加坡—亞太小學數學奧林匹克試題題庫（Singapore-Asia Pacific Mathematical Olympiad for Primary Schools）\n7.  林福來(主編)(2011)。數學素養評量樣本試題（上）、（下）。臺北市：南一。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數學教材設計與教學的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備團隊合作與創新的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、國際化的能力及關懷社會之情懷。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

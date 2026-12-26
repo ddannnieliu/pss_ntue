@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "1392",
+ "name": "微型教學實作",
+ "enName": "Micro-Teaching",
+ "teacher": "陳湄涵",
+ "className": "兒英四",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 引導學生透過自我探索與 SWOT 分析，認識自身興趣、人格特質、專業能力及發展潛能。\n2. 拓展學生對英語教學以外多元職涯發展的認識，了解英語專業在不同產業及職場中的應用與價值。\n3. 培養學生蒐集、分析及比較職涯資訊的能力，了解不同職業的工作內涵、專業要求及發展前景。\n4. 引導學生關注產業發展趨勢及人工智慧（AI）對職場的影響，培養因應未來職場變遷的能力。\n5. 透過業界人士訪談，增進學生對實際職場環境的理解，培養人際溝通、提問及資訊統整能力。\n6. 協助學生評估個人能力與職場需求之間的落差，確立職涯方向，擬定具體的能力培養與職涯發展計畫。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Wk 1 Introduction/檢視自己目前擁有的能力SWOT分析\nWk 2 Career exploration\nWk 3 Career exploration\nWk 4 Career exploration\nWk 5 Career exploration\nWk 6 Career exploration\nWk 7 Compare and Contrast\nWk 8 Interview project\nWk 9 Interview project\nWk 10 Interview project\nWk 11 Interview project\nWk 12 My career\nWk 13 My career\nWk 14 My career\nWk 15 My career\nWk 16 Career show and presentations\nWk 17 Final project due\nWk 18 Comments due"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程採小班制教學，以學生自主探究與專題導向學習（Project-Based Learning）為核心，結合教師引導、個別諮詢、同儕討論及實務訪談，循序漸進地引導學生進行職涯探索與規劃。\n1. 自我探索與能力盤點\n   透過 SWOT 分析，引導學生檢視自身優勢、劣勢、外在機會與挑戰，作為職涯探索的基礎。\n2. 跨產業職涯探索\n   學生依據自我分析結果，選擇橫跨至少三種產業的五項職業進行深入探究，蒐集並分析工作內容、資格要求、薪資福利、英語應用、產業趨勢及個人適配程度等資訊。\n3. 職涯比較與評估\n   以表格方式統整五項職業的探索結果，透過比較分析與課堂討論，評估不同職涯選擇的優劣及個人發展的可能性。\n4. 業界人士訪談\n   學生自行聯繫相關領域的從業人員，設計訪談大綱、進行實際訪談並撰寫報告，藉此了解職場實況及專業人才需求，反思原有認知與實務之間的差異。\n5. 個人職涯規劃與求職實作\n   選定目標職業，分析真實職缺及徵才條件，依據職務需求撰寫個人履歷，並針對尚待培養的能力提出具體學習與發展計畫。\n6. 成果發表與學習反思\n   透過口頭發表、同儕回饋及教師講評，分享職涯探索成果，並統整學期各階段的學習紀錄，完成個人職涯探索與規劃報告。"
+  },
+  {
+   "title": "評量方式",
+   "text": "職涯探索報告（Career Exploration）50%\n職涯比較分析（Career Comparison）10%\n業界人士訪談（Interview Project）20%\n個人職涯規劃（My Career）10%\n期末成果發表（Career Show）10%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備知識整合並運用跨域創新思維解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

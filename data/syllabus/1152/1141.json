@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1141",
+ "name": "量的研究法",
+ "enName": "Quantitative Research in Eduction",
+ "teacher": "周金城",
+ "className": "自碩一、自碩專一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.瞭解教育研究法的概念、原理、原則、與理論\n2.利用合適教育研究方法進行研究。\n3.為碩士論文撰寫進行準備。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第01週  Chapter 1教育研究的性質 Chapter 2研究問題Chapter 3尋找與探討文獻\n第02週  Chapter 4倫理與研究Chapter 5變項與假設\n第03週  Chapter 6抽樣 Chapter 7工具的使用\n第04週  Chapter 8效度與信度Chapter 9內部效度\n第05週  Chapter 10敘述統計Chapter 11推論統計\n第06週  Chapter 12善用統計法Chapter 13實驗研究法\n第07週  Chapter 14單一對象研究法Chapter 15相關性研究法\n第08週  Chapter 16因果比較研究法Chapter 17調查研究法\n第09週  期中測驗\n第10週  SPSS 操作練習-資料處理\n第11週  SPSS 操作練習-統計圖表與描述性統計\n第12週  SPSS 操作練習-t檢定\n第13週  SPSS 操作練習-變異數分析與共變數分析\n第14週  SPSS 操作練習-相關係數\n第15週  SPSS 操作練習-卡方檢定\n第16週  SPSS 操作練習-因素分析\n第17週  期末報告\n第18週  期末報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "主要以多媒體簡報講述式方式進行，並讓學生進行課堂練習。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t期中考試 (25%)\n2.\t期末報告 (25%)\n3.\t平常成績 (50%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Fraenkel, J.R., Wallen,N.E., & Hyun, Helen H. 著，楊孟麗,謝水南 譯 (2021)。教育研究法：研究設計實務（第三版）。台北市:心理出版社。\n陳正昌。 (2022)。 SPSS與統計分析。五南出版社。ISBN：978-626-317-507-5"
+  }
+ ],
+ "core": [
+  {
+   "competency": "運用適當的資料處理方法，對於科學教育數據進行有意義的分析與推論的能力，進而提升寫作表達及獨立研究的能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

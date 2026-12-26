@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0802",
+ "name": "社會與節慶研究管理",
+ "enName": "Society & Festival Event Management",
+ "teacher": "沈立",
+ "className": "多元夜碩專一二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程以休閒活動設計的基本理念為基礎，以文獻分析討論以瞭解現今社會休閒活動之重要課題，並藉由對於時事的分析討論，啟發學生對休閒文創產業的見解與評估能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 節慶活動的類型。\n2. 活動企劃的意義。\n3. 活動企劃的內容與方法。\n4. 市場資料收集與分析。\n5. 贊助資源尋找\n6. 企劃目標研擬。\n7. 腦力激盪與活動設計。\n8. 活動行銷策略。\n9. 活動執行與管理。\n10.活動效益評估。"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授、文獻分析討論。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 個人平時課堂參與 30％\n2. 活動時事報告 30%\n3. 分組節慶活動之文獻評析 40％"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Schmader, S. W. & Jackson, R., 1997, Special events:Inside and out. Champaign, Ill. : Sagamore.\n2. J. R. Rossman & B. E. Schlatter, 2003, Recreation programming: Designing leisure experiences. Champaign, Sagamore.\n3.陳惠美譯，(2003)，特別節慶活動企劃與管理，台北：品度股份有限公司。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "4.具備多元文化與社會創新研究的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "5.具備關心並參與公共議題的態度並善盡全球公民責任。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

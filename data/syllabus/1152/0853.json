@@ -1,0 +1,80 @@
+{
+ "semester": "1152",
+ "code": "0853",
+ "name": "教學專業英文(二)",
+ "enName": "English Usage and Teaching Practice II",
+ "teacher": "陳劍涵",
+ "className": "115教程生/碩士級師資生",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "社會參與課程, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is a bilingual course.\n1. Students are able to develop academic English skills needed for bilingual education.\n2. Students are able to improve English proficiency for the needs of bilingual education.\n3. Students are able to design and practice teaching in English."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.\tCourse introduction\n2.     Principles of bilingual course design and language use\n3.\tUsing AI in inquiry-based instruction through instructional language\n4.\tInternational Education & bilingual education\n5.     Bilingual workshop in various subjects\n6.\tBilingual class observation\n7.\tBilingual assessment\n8.\tTeaching preparation\n9.\tLesson Plan feedbacks\n10.\tGroup teaching practice\n11.\tTeaching demonstration\n12.\tTeaching demonstration\n13.\tSchool visit\n14.\tFinal evaluation"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lectures\n2. Teaching preparation\n3. Assignments and Participation"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Assignments and Participation 30%\n2. Final Reflections 30%\n3. Teaching demonstration 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Dale, L., van der Es, W., & Tanner, R. (2011). CLIL Skills: A practical book on Content and Language Integrated Learning. European Platform.\nDale, L., & Tanner, R. (2012)1. CLIL Activities. A Resource for Subject and Language Teachers. Cambridge: Cambridge University Press, 284 pp. + CD-ROM."
+  }
+ ],
+ "core": [
+  {
+   "competency": "了解並運用學習原理，以符合學生個別學習需求與發展。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以規劃素養導向課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以協同發展跨領域/群科/科目課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備任教領域/群科/科目所需的專門知識與學科教學知能，以進行教學。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "掌握社會變遷趨勢與議題，以融入課程與教學。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用多元教學策略、教學媒材與學習科技，以促進學生有效學習。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "根據多元評量結果調整課程與教學，以提升學生學習成效。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "透過教育實踐關懷弱勢學生，以體認教師專業角色。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "透過教育實踐與省思，以發展溝通、團隊合作、問題解決及持續專業成長的意願與能力。",
+   "type": "系級核心能力"
+  }
+ ]
+}

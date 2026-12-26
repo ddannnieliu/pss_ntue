@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "1386",
+ "name": "英語教學活動設計",
+ "enName": "English Language Teaching Activity Design",
+ "teacher": "陳湄涵",
+ "className": "兒英三",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 理解英語教學活動設計的基本原則及其與語言學習理論之關聯。\n2. 認識不同類型的英語教學遊戲及其在國小英語課堂中的應用。\n3. 培養依據學生年齡、語言程度及學習需求設計多元教學活動的能力。\n4. 提升英語教學指令、活動引導、時間掌握及班級經營能力。\n5. 培養教學創新、團隊合作、教學反思與活動修正的專業能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Wk 1 Introduction/make groups/Classroom Language\nWk 2 Classroom Language test/Multiple Intelligences\nWk 3 Game Time: How do you explain how to play a game?\nWk 4 肢體反應類\nWk 5 博愛國小三週觀摩\nWk 6 肢體反應類\nWk 7 記憶配對類\nWk 8 清明節放假\nWk 9 三週實習傳承\nWk 10 記憶配對類\nWk 11 推理猜謎類\nWk 12 推理猜謎類\nWk 13 資訊落差類\nWk 14 資訊落差類\nWk 15 任務闖關類\nWk 16 任務闖關類\nWk 17 同儕回饋\nWk 18 同儕回饋"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 理論講授：介紹英語教學活動設計原則、遊戲式學習理念及語言學習目標與活動設計之關聯。\n2. 示範與體驗：透過肢體反應、記憶配對、資訊落差、桌遊、推理猜謎及任務闖關等六種類型的教學遊戲，讓師資生實際體驗並分析各類活動的特色與適用情境。\n3. 分組設計與實作：師資生依據指定的活動類型及教學主題，合作設計英語教學活動、製作教具並規劃教學流程。\n4. 微型教學演示：以全英語進行教學活動演示，練習教學指令、規則說明、師生互動及課堂管理。\n5. 同儕回饋與教學反思：透過同儕互評、教師講評及自我省思，檢視活動的可行性、學生參與度及語言學習成效，據以修正並優化教學設計。"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance and participation 10%\nClassroom language test 10%\nLessons 60%\nPeer feedback 20%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

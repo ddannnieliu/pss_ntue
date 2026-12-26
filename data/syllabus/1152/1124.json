@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1124",
+ "name": "科學教育導論",
+ "enName": "Introduction to Science Education",
+ "teacher": "周金城",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\tStudents can explain the development process of international science education.\n2.\tStudents can write about the development process of science education in Taiwan.\n3.\tStudents can design courses and teaching using science education theory.\n4.\tStudents can analyze the advantages and disadvantages about the formal and informal science education.\n5.\tStudents can use technology to assist science teaching.\n6.\tStudents can analyze the main direction of the next generation science education."
+  },
+  {
+   "title": "教材大綱",
+   "text": "01 The Guideline of Science Education &Curriculum Guidelines of 12-Year Basic Education\n02 The Processes of Science Education Development\n03 The Theoretical Framework in Science Education\n04 The Curriculum and Teaching Materials of Science Education\n05 Teaching Science Courses\n06 The Evaluation of Science Learning(I)\n07 The Evaluation of Science Learning(II)\n08  Midterm examination\n09 Teaching Methods in Science\n10 Instant Response System for elementary school\n11 Using Media to Enhance Science Teaching\n12 Lab Equipment for Science Teaching\n13 Science in Special Education for Gifted and disabled\n14 In-service and preservice Science Teacher\n15 Inquiry and Practice Experiment\n16 Final term examination\n17 Speech: Science Education\n18 Self-directed Learning"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\tLecture: Using PPT to illustrate the basic concepts of natural science.\n2.\tHands on activity : Group discussion\n3.\tInvite experts to Keynote speeches"
+  },
+  {
+   "title": "評量方式",
+   "text": "Evaluation\n1.\tMidterm examination 25%, (Multiple Choice, True and False, short answer questions),\n2.\tFinal term examination 25%,\n3.\tHomework and Classroom Participation 50%."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tAkpan, Ben (Ed.) (2017). Science Education: A Global Perspective. Springer Switzerland. ISBN 978-3-319-32351-0\n2.\tChiu, M. H. (Eds.) (2016). Science Education Research and Practice in Asia. Springer Singapore. (ISBN: 978-981-10-0845-0).\n3.\tChiu, M. H. (Eds.) (2015) Science Education Research and Practices in Taiwan--Challenges and Opportunities. Springer-Verlag Singapur. (ISBN: 978-981-287-472-6).\n4.\tBoersma, K., Goedhart, M., de Jong, O., Eijkelhof, H. (Eds.)(2005). Research and Quality of Science Education. Springer Singapore. (ISBN 978-1-4020-3673-6)\n5.\t黃鴻博主編(2020)。國小自然科學教材教法。台北市:五南。\n6.\t魏明通（2006）。科學教育。五南圖書公司。\n7.\t王美芬、熊召弟（2005）。國小階段自然與生活科技教材教法。台北：心理。\n8.\t莊奇勳譯（2005）。自然與科技領域教材教法。台北：學富。\n9.\t黃萬居譯（2002）。自然科學教育—K-9 以「發現為基礎」的教材教法。台北：學富。\n\n Website\nK-12 Education Administration, Ministry of Education, Curriculum and Instruction Resources Network https://cirn.moe.edu.tw/Module/index.aspx?sid=1154"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

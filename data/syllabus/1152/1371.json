@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1371",
+ "name": "英美小說選讀",
+ "enName": "Selected Readings in English and American Fiction",
+ "teacher": "賴維菁",
+ "className": "兒英一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to familiarize students with effective ways to read and appreciate short stories in English. Students will read and discuss assigned texts in class and are expected to complete the readings in advance in order to participate actively in discussions."
+  },
+  {
+   "title": "教材大綱",
+   "text": "This is only a tentative schedule. The finalized schedule will be distributed in the first hour of class.\nweek 1\nOrientation\nJamaica Kincaid, “Girl”\n\nweek 2\nLiterary term: Plot\nJohn Updike, “A & P”\n\nweek 3\nLiterary term: Point of View\nEarnest Hemingway, “Hills Like White Elephants”\n\nweek 4\nLiterary term: Character\nAlice Walker, “Everyday Use”\n\nweek 5\nLiterary Term: Setting\nKate Chopin, “The Storm”\n\nweek 6\nLiterary term: Tone and Style\nErnest Hemingway, “A Clean, Well-Lighted Place”\n\nweek 7\nLiterary term: Theme\nChinua Achebe, “Dead Man’s Path”\n\nweek 8\nMid-term exam\n\nweek 9\nLiterary Term: Symbol\nShirley Jackson, “The Lottery”\n\nweek 10\nJamil Jan Kochai, “Playing Metal Gear Solid V: The Phantom Pain”\n\nweek 11\nEdgar Allan Poe, “The Cask of Amontillado”\n\nweek 12\nWilliam Faulkner, “A Rose for Emily”\n\nweek 13\nWilliam Faulkner, “A Rose for Emily”\n\nweek 14\nSalman Rushdie, “The Prophet’s Hair”\n\nweek 15\nExcerpt from Art Spiegelman’s Maus\n\nweek 16\nFinal exam\n\nweek 17\nonline class: discussing the final exam and reviewing the whole semester\n\nweek 18\nself-directed learning and individual conference upon request\nturn in your made-up in-class assignments"
+  },
+  {
+   "title": "實施方法",
+   "text": "lecture and discussion"
+  },
+  {
+   "title": "評量方式",
+   "text": "mid-term exam 25%; final exam 25%; in-class assignments 30% (please write in English); class participation and attendance 20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Mays, Kelly J. ed. The Norton Introduction to Literature. 14th ed. New York: W. W. Norton, 2022.\nKennedy, X. J., and Dana Gioia. An Introduction to Fiction. New York: Longman, 2005.\nKennedy, X. J., and Dana Gioia. Literature: An Introduction to Fiction, Poetry, Drama, and Writing. New York: Pearson, 2009.\nBausch, Richard, and R. V. Cassill. The Norton Anthology of Short Fiction. New York: W. W. Norton, 2015."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

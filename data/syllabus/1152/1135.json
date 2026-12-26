@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1135",
+ "name": "科學課程設計",
+ "enName": "Curriculum Planning in Science Education",
+ "teacher": "周金城,林靜雯",
+ "className": "自碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "1.\t學生能理解並闡釋科學課程發展的理論基礎與改革脈絡，說明不同科學課程取向所反映的知識觀與學習觀。\n2.\t學生能分析與比較各國科學課程綱要（歐美、亞洲及臺灣），批判性理解其課程設計理念與實踐特徵。\n3.\t學生能辨識並運用主要科學課程設計導向（學科知識、科學實作、真實情境、社會與公民），進行具理論依據的課程設計。\n4.\t學生能整合多元課程元素與學習需求（如 STEM / STEAM、文化回應性與特殊學習需求），發展具教育公平意識的科學課程設計方案。\n5.\t學生能運用課程評鑑與反思能力檢視科學課程設計成效，並能將課程設計成果連結至研究或實務議題之探究"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週\t課程導論\n第2週\t科學課程發展脈絡\n第3週\t科學素養理論\n第4週\t課程設計模式\n\t第5週\t歐美取向的科學課程綱要\n\t第6週\t亞洲國家的科學課程綱要\n第7週\t比較分析與臺灣課綱定位\n第8週\t期中評量\n第9週\t學科知識導向科學課程設計\n第10週\n\t實作導向科學課程設計\n第11週\t真實情境導向科學課程設計\n第11週\t社會與公民導向科學課程設計\n第12週\tSTEM / STEAM 導向科學課程設計\n第13週\t特殊兒童科學課程設計與發展\n第14週\t原住民科學課程設計\n第15週\t科學課程評鑑與發展\n第16週\t期末評量\n第17週\t彈性課程\n第18週\t彈性課程"
+  },
+  {
+   "title": "實施方法",
+   "text": "主要以討論與講述式方式進行，並讓學生進行課堂報告。"
+  },
+  {
+   "title": "評量方式",
+   "text": "評量方式\n1. 課堂參與口頭報告與評析 60%\n2. 期中與期末報告 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Kim, E.-J. A. (2021). Integrating Indigenous and Western education in science curricula: Relationships at play. Palgrave Macmillan. https://doi.org/10.1007/978-3-030-88949-4\nSchulte, T. (2017). Desirable science education: Findings from a curricular Delphi study on scientific literacy in Germany. Springer Spektrum. https://doi.org/10.1007/978-3-658-18254-0\nCorrigan, D., Gunstone, R., & Jones, A. (Eds.). (2013). Valuing assessment in science education: Pedagogy, curriculum, policy. Springer. https://doi.org/10.1007/978-94-007-6668-6\nFan, G., & Popkewitz, T. S. (Eds.). (2020). Handbook of education policy studies: Volume 2. School/university, curriculum, and assessment. Springer. https://doi.org/10.1007/978-981-13-8343-4"
+  }
+ ],
+ "core": [
+  {
+   "competency": "運用科學或科教知能，進行各項科學或科教服務推廣活動，使成為有利科學或科教進步之動力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

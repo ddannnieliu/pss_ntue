@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "1178",
+ "name": "英語教材教具研發",
+ "enName": "English Teaching Materials Development",
+ "teacher": "陳湄涵",
+ "className": "兒英夜碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course aims to equip in-service elementary EFL teachers with the knowledge and practical skills to explore, evaluate, and integrate AI tools into their professional practice. Through hands-on experimentation, peer-led demonstrations, and collaborative learning, participants will examine how AI can address everyday teaching needs, enhance student engagement and learning, and improve teaching efficiency. The course culminates in the design of an AI-integrated lesson plan grounded in sound pedagogical principles and responsible AI use."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Wk 1 Introduction to AI in Education/Understanding AI's potential and limitations\nWk 3 Lesson Planning and Curriculum Design 備課與課程設計\nWk 5 Teaching Materials and Worksheet Generation 教材與學習單製作\nWk 7 Audio, Visual and Multimedia Creation 影音與多媒體教材製作\nWk 9 Student Interaction and Language Practice 課堂互動與語言練習\nWk 11 Assessment and Feedback 學習評量與回饋\nWk 13 Teacher Productivity and Communication 班級經營、行政與親師溝通\nWk 15 AI-Integrated Lesson Design Showcase 整合應用與教學實踐\nWk 17 Peer-review"
+  },
+  {
+   "title": "實施方法",
+   "text": "The course adopts a student-centered, hands-on approach combining video-based learning, peer-led presentations, live demonstrations, and collaborative discussions. Each week, participants will explore and introduce an AI tool that addresses a specific teaching or professional need, demonstrate its practical applications, and critically evaluate its strengths and limitations. Through shared exploration and experimentation, participants will develop a collective repertoire of AI tools and apply their learning to the design of a comprehensive AI-integrated lesson plan."
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance & Participation (10%)\n6 AI tool presentations (60%)\nFinal Lesson Plan (30%)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
