@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0907",
+ "name": "創造力教育",
+ "enName": "Creativity Education",
+ "teacher": "呂金燮,馮理詮",
+ "className": "特一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 看見創造力：能從自己的高峰經驗與日常觀察發現創意的起點，弄懂「新奇 × 適用」的定義和「有創意不等於該推出」，並分辨測驗分數跟真正的創造力。\n2. 理解創造力：能用「歷程與思考、特質與智力、環境與系統」三組角度看街頭現象和創意人物，分清楚「個人為了創作付出的犧牲」跟「有沒有傷害別人」，不硬套名詞，也不自己編公式。\n3. 引導創造力與判斷好壞：能用創造力教學技法設計讓學生敢發言、能發散也能收斂的活動，並把 AI 寫得不好的活動改到真的能帶 10 分鐘試教。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "一、創造力的意涵、特性與教育價值。\n二、創造力的定義、發展、層次及倫理議題。\n三、擴散性思考與創造力測驗及評量。\n四、創造力的歷程與思考理論（Wallas、Guilford、Williams）。\n五、創造力的特質與智力理論（Gardner、Sternberg、Amabile）。\n六、創造力的環境與系統理論（Rhodes、Csikszentmihalyi）。\n七、日常生活中的創造力與城市創意觀察。\n八、創意人物的生命歷程與創造力發展分析。\n九、創造力教育的認知、情意與環境營造。\n十、創造思考教學技法及其應用，包括腦力激盪法、曼陀羅思考法、奔馳法、屬性列舉法、強迫連結法、KJ法、六頂思考帽及六雙行動鞋。\n十一、生成式人工智慧輔助創造力教學活動之分析與改寫。\n十二、創造力教學活動設計、試教、評析與反思。"
+  },
+  {
+   "title": "實施方法",
+   "text": "一、教師講授與引導討論：介紹創造力相關理論、研究成果及教育實務，透過提問與案例討論促進學生理解。\n二、理論圖像判讀與創意筆記：透過理論圖像的觀察、手繪、解釋及個人反思，建立創造力相關概念。\n三、創造力測驗實作：透過測驗體驗與計分練習，認識創造力評量的方法及其限制。\n四、小組合作學習與專題報告：分組探討創造力理論學者之主張，並進行創造思考教學技法的示範與實作。\n五、戶外踏查與情境觀察：透過臺北城市街區的實地觀察，運用創造力理論分析日常生活中的創意現象。\n六、傳記閱讀與案例分析：透過創意人物的生命故事，探討個人特質、創造歷程、社會環境與倫理議題。\n七、數位輔助與生成式人工智慧應用：運用互動式數位教材輔助學習，並引導學生批判分析及改寫人工智慧生成的教學活動。\n八、教學演示與同儕回饋：透過創造力教學活動設計、試教、同儕互評及教師講評，培養學生的教學實踐與專業判斷能力。"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、個人作業（50%）\n（一）理論學者圖像判讀與說明（20%）：完成8位創造力理論學者之圖像繪製與概念解說，共16頁。\n（二）每週重點概念與反思筆記（10%）：包含個人高峰經驗、課程重點概念、提問與學習反思。\n（三）期中個人創意人物解析（20%）：選讀《創造心靈》中的一位創意人物，運用創造力理論進行分析，取代期中紙筆測驗。\n\n二、小組作業（50%）\n（一）創造力理論學者專題報告（10%）：包含理論解說、案例分析及課堂提問。\n（二）城市創意觀察與交叉分享（10%）：包含實地觀察、理論應用、證據分析與小組交流。\n（三）創造思考教學技法報告（10%）：包含情意環境營造、技法操作引導及創意成果的收斂與應用。\n（四）期末創造力教學活動改寫與試教（20%）：分析並改寫人工智慧生成之創造力教學活動，進行10分鐘試教及臨場應變。評分包含問題診斷30%、活動改寫與結構35%、教學帶領與臨場應變35%。\n\n三、課堂加分\n課堂中提出高品質問題、有效反駁或具體理論反例者，每次加1分，學期加分以3分為限。\n\n四、作業繳交、遲交扣分及生成式人工智慧使用規範，詳見正式課程大綱。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "一、中文參考資料\n\n張世彗（2018）。創造力理論、教育與技法。五南。\n\n李乙明、李淑貞（譯）（2006）。創造力。五南。\n\n林佩芝（譯）（2006）。創造心靈。牛頓。\n\n于曉平、林幸台（修訂）（2024）。威廉斯創造力測驗（第二版）。心理出版社。\n\n張世彗（2011）。創造力教學、學習與評量之探究。教育資料與研究雙月刊，100，1–22。\n\n林偉文（2011）。創意教學與創造力的培育——以「設計思考」為例。教育資料與研究雙月刊，100，53–74。\n\n蕭佳純（2019）。國內運用創造力教學模式對學生創造力影響之後設分析研究。特殊教育研究學刊，44（3），93–120。\n\n教育部（2019）。十二年國民基本教育資賦優異相關之特殊需求領域課程綱要。\n\n二、英文參考資料\n\nAmabile, T. M., & Pratt, M. G. (2016). The dynamic componential model of creativity and innovation in organizations: Making progress, making meaning. Research in Organizational Behavior, 36, 157–183.\n\nGardner, H. (1993). Creating minds. Basic Books.\n\nGuilford, J. P. (1988). Some changes in the structure-of-intellect model. Educational and Psychological Measurement, 48(1), 1–4.\n\nKaufman, J. C., & Beghetto, R. A. (2009). Beyond big and little: The four C model of creativity. Review of General Psychology, 13(1), 1–12.\n\nRhodes, M. (1961). An analysis of creativity. The Phi Delta Kappan, 42(7), 305–310.\n\nRunco, M. A., & Jaeger, G. J. (2012). The standard definition of creativity. Creativity Research Journal, 24(1), 92–96.\n\nSadler-Smith, E. (2015). Wallas’ four-stage model of the creative process: More than meets the eye? Creativity Research Journal, 27(4), 342–352.\n\nSternberg, R. J., & Lubart, T. I. (1991). An investment theory of creativity and its development. Human Development, 34(1), 1–31.\n\nTorrance, E. P. (1993). The beyonders in a thirty year longitudinal study of creative achievement. Roeper Review, 15(3), 131–135.\n\n三、其他補充資料\n授課教師自編教材、互動式數位學習資源及每週指定閱讀文獻。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "特殊教育專業知能及態度",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "創意思考、勇於批判與解決問題",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備學習新資訊和運用新技能的能力及態度(含外語)",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

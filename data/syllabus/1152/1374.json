@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1374",
+ "name": "英語語言學概論(二)",
+ "enName": "Introduction to English Linguistics Ⅱ",
+ "teacher": "賴昱達",
+ "className": "兒英一",
+ "sections": [
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course studies what language is and what knowledge of a language consists of. We will focus on the major core subfields of linguistics: morphology (structure of words), phonetics (physical properties of speech sounds), phonology (rules and patterns of speech sounds), syntax (sentence organization), and semantics (meanings), in the context of which, we also ask some fundamental questions like how children learn languages, whether language is unique to humans, why and how language evolves the way it becomes now, whether any language or dialect is superior to another …etc. The first semester concentrates on an introduction to language itself, Morphology, Phonetics, and Phonology; the second semester focuses on Syntax, Semantics, Pragmatics, and other subfields like psycholinguistics and sociolinguistics. The course objectives include:\n•\tTo equip the student with general knowledge of linguistics, including phonetics, phonology, morphology, syntax, semantics, and pragmatics\n•\tTo enable student to do basic linguistic analysis\n•\tTo enable students to apply the linguistics knowledge to English teaching and learning"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n1\tOrientation & Syntax-Grammaticality & Constituent\n2\tSyntax-PS rules & tree structure analysis\n3\tSyntax-PS rules & tree structure analysis (cont.)\n4\tSyntax-Tree structure analysis & X-bar Theory\n5\tPhonetics-Basic Concepts (consonants)\n6\tPhonetics-Basic Concepts (consonants_cont.)\n7\tPhonetics-Basic Concepts (vowels)\n8\tMid-term review exam\n9\tPhonology: Introduction - phonemes, allophones, minimal pairs\n10\tPhonology: Distinctive features; Phonological rules in English\n11\tPhonological analysis exercise\n12\tGroup presentation 1: Semantics 1 & Group presentation 2: Semantics 2\n13\tGroup presentation 3: Sociolinguistics 1 & Group presentation 4: Sociolinguistics 2\n14\tGroup presentation 5: Psycholinguistics 1 & Group presentation 6: Psycholinguistics 2\n15\tGroup presentation 7: First language acquisition & Group presentation 8: Second Lg. Acquisition\n16\tFinal exam (subject to change)\n17\tDiscussion on final exams\n18\tExtended online linguistics lectures (chosen according to students' own interests)"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecturing, Individual linguistic analysis, Group work, Group discussion, Oral presentation, Q & A methods\n\n1. ASSIGNMENTS:\n•\tAssignments are preferably submitted typewritten.\n•\tLate submission of assignments is NOT acceptable. If you are unable to attend class, you should remember to have your assignment submitted prior to your absence or via your classmate on the given dates. In case of absence due to emergency, assignments can be made up at a time convenient for the instructor.\n•\tAny assignment that appears to be copying of others (plagiarism) will receive a failing grade.\n2. ATTENDANCE:\n•\tYou are expected to come to class on time with assignments (if any) completed (uploaded).\n•\tAny leave without permission will subtract 5% from the 20% of the weekly attendance."
+  },
+  {
+   "title": "評量方式",
+   "text": "•\tAttendance & participation: 15%\n•\tAssignment & Quiz: 20%\n•\tGroup presentation: 20%\n•\tMid-term exam: 25%\n•\tFinal exam:  15%\n•\tReflection on the chosen linguistic lecture in Week 18:  5%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Required textbook:\nFromkin, V., Rodman, R., and Hyams, N. (2017). An Introduction to Language (10th ed.; Concise Edition). Wadsworth: Cengage Learning."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學與文化領域之賞析能力及英語語言學領域之應用能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備知識整合並運用跨域創新思維解決問題之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

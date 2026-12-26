@@ -1,0 +1,36 @@
+{
+ "semester": "1152",
+ "code": "0013",
+ "name": "代數",
+ "enName": "Algebra",
+ "teacher": "劉宣谷",
+ "className": "數資二數學組",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "The goal is to provide the students with some basic knowledge in elementary abstract algebra, as required by the Department of Mathematical Sciences.\nThe following topics will be covered:\n1.\tGroups\n2.\tRing Theory\n3.\tField"
+  },
+  {
+   "title": "教材大綱",
+   "text": "CLASS SCHEDULE\n\nNo.\t Chapter\t  Subjects and Assignments\n 1. \t1.2-1.3\tSet Theory; Mapping; The set of 1-1 Mappings;\n 2.\t1.4-1.7\tThe integers; Mathematical induction; Complex numbers\n 3.\t2.1-2.2\tDefinition and examples of groups; Some simple remarks\n 4.\t2.3-2.4\tSubgroups; Lagrange’s Theorem;\n 5.\t2.5\tHomomorphism and Normal subgroups\n 6.\t2.6\tFactor groups\n 7.\t2.7\tThe homomorphism Theorems"
+  },
+  {
+   "title": "實施方法",
+   "text": "老師教學生聽"
+  },
+  {
+   "title": "評量方式",
+   "text": "Students are suggested to review some basic knowledge in Linear Algebra.\nTwo Midterm Exams and the Final Exam count 30%, 30% and 40%, respectively."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tHerstein, I. N., 1995, Abstract Algebra. 3rd edition. (Text book)\n2.\tGallian, J.A., 1994, Contemporary Abstract Algebra, 3rd edition."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "1173",
+ "name": "英語語言學理論與研究",
+ "enName": "English Linguistics: Theory and Research",
+ "teacher": "賴昱達",
+ "className": "兒英夜碩一",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "The course aims to provide an in-depth examination of the core concepts and theories in the major areas of English linguistics, including phonology, morphology, syntax and semantics. It is hoped that students could relate these linguistic constructs to teaching English as a second language and utilize linguistic research methods to solve problems in class."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week\tContent\n1\tOverview & What is language?\n2\n3\tFeatures of grammar, arbitrariness and iconicity, design features\n4\n5.     Language and thought & G1 presentation (Lai & Boroditsky, 2013); Morphology-Basic concepts\n6\n7\tG2 presentation (Ch. 2 in Fromkin et al., 2000); Syntax-Basic concepts (constituency & phrase structure rule)\n8\n9\tMid-term exam; G3 presentation (Ch. 3 in Fromkin et al., 2000) & In-class practice (tree structure analysis)\n10\n11\tPhonology: Principles and methods + In-class practice\n12\n13\tSemantics & G4 presentation\n14\n15\tLanguage Acquisition & G5 presentation\n16\n17\tFinal assignment due\n18"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture, Group discussion, Q & A methods, Multimedia visual aids"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance & participation: 20%\nAssignment (practice & presentation): 20%\nGroup presentation: 20%\nMid-term exam: 20%\nFinal assignment:  20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Primary reading:\n•\tLanguage Files: Materials for an Introduction to Language and Linguistics. (13th Edition). Ohio State University Press.\nSuggested readings:\n•\tFromkin, Victoria et al. (2000). Linguistics: An introduction to linguistic theory. Blackwell Publishing.\n•\tJournal articles to be announced in class."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元的國際宏觀視角及研究問題與分析資料之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備對英語專業自我成長之終身學習與研究發展之精神。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

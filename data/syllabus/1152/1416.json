@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "1416",
+ "name": "英語聽講練習(二)",
+ "enName": "Listening and Speaking Practice II",
+ "teacher": "賴昱達",
+ "className": "兒英一雙號",
+ "sections": [
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. Develop effective listening strategies and critical thinking skills through authentic TED Talks.\n2. Enhance spoken fluency and interactional competence through real-life communicative tasks.\n3. Strengthen pronunciation, intonation, and presentation delivery through guided practice and performance."
+  },
+  {
+   "title": "教材大綱",
+   "text": "W1 Orientation\nW2 Unit 3-Faster, Higher, Stronger\nW3 Unit 3-Faster, Higher, Stronger (cont.)\nW4 Unit 3-Faster, Higher, Stronger (cont.)\nW5 Unit 5-It's not rocket science\nW6 Unit 5-It's not rocket science (cont.)\nW7 Oral interview (1)\nW8 Oral interview (2)\nW9 Unit 7-Outside the box\nW10 Unit 7-Outside the box (cont.)\nW11 Unit 7-Outside the box (cont.)\nW12 Unit 7-Outside the box (cont.)\nW13 Unit 9-Lending a helping hand\nW14 Unit 9-Lending a helping hand (cont.)\nW15 Oral interview (1)\nW16 Oral interview (2)"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lecture, Group-discussion, Group work, Drill practice, Presentation"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Participation\n2. Assignment\n3. Mid-term exam\n4. Final oral presentation"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Lansford, L. (2017). Perspectives 3: Student book. National Geographic Learning / Cengage Learning. ISBN: 9781337277143."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備教師人文素養與教育服務之熱忱",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
