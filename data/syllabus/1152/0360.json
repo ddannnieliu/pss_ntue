@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0360",
+ "name": "醫聯網應用專題研究",
+ "enName": "Independent Studies in medical networking applications",
+ "teacher": "陳治臻",
+ "className": "玩遊一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "為因應醫療資訊服務需求激增，且未能服務廣大偏遠的醫療人口，醫聯網之遠距醫療的應用勢必成為未來醫療的主流，運用醫聯網中生醫訊號擷取、儲存資料庫的建立及統合運用資料分析，來建構新型態的醫聯網遠距醫療服務。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.生醫訊號擷取介紹\n2.生醫訊號分析介紹\n3.生醫訊號資料庫建立介紹(資料庫增、刪、插入...等)\n4.資料庫統合運用\n5.生醫訊號資料庫應用論文導讀、分組報告\n第17、18週為彈性教學活動週，進行課程統整與完成專題實作"
+  },
+  {
+   "title": "實施方法",
+   "text": "微控制器搭配感測單元 專題實作\n手勢辨識程式實作\n生醫訊號資料庫應用論文導讀、分組報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席 15%\n平時 實作 45%\n論文導讀、分組報告 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Telemedicine and Telehealth 2.0: A Practical Guide for Medical Providers and Patients Kindle Edition\nVictor Lyuboslavsky  (Author)\nTelemedicine: A Practical Guide for Professionals Kindle Edition\nAndrea Kamenca  (Author)"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與研發的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合研究與合作協調素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

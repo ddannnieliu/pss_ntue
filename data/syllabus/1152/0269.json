@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0269",
+ "name": "文化研究概論",
+ "enName": "Introduction to Cultural Studies",
+ "teacher": "蕭旭智",
+ "className": "文一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG12 負責任的消費與生產"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程為大一文化研究概論。希望盡可能生活化地提供入學的新生一個關於廣義的文化研究發展歷史、旨趣、重要議題、觀點、理論等相關的脈絡與思考。\n本課程採取全球在地的對話，從社會變遷與結構的角度入門，尋求學院知識與實際個人生活經驗、情感構造之間可能對話。期許同學能夠更廣泛地理解文化研究與社會生活之間的關係。\n本課程以四個部分進行，包含：學科知識場域的發展、不同理論觀點的視角、全球在地的大哉問、以及兩種知識取徑的綜合思辨。希望能夠以提供修習課程同學有關文化研究入門的階梯。歡迎光臨文化研究！"
+  },
+  {
+   "title": "教材大綱",
+   "text": "三、教材：\n1. 教材選讀於課堂中指定。\n2. 本學期必讀讀本由教師同學協商決定。\n3.打星號者有中譯\n*Barker, C. (2000). Cultural studies: Theory and practice. London: SAGE.\nChen, K., & Chua, B. H. (2007). The Inter-Asia cultural studies reader. London: Routledge.\n*During, S. (2005). Cultural studies: A critical introduction. London: Routledge.\n*Hartley, J. (2003). A short history of cultural studies. London: SAGE.\n*Lewis, J. (2002). Cultural studies: The basics. London: SAGE Publications.\nMunns, J., Rajan, G., & Bromley, R. (1995). A Cultural studies reader: History, theory, practice. London: Longman.\nStorey, J., & Storey, J. (1998). Cultural theory and popular culture: A reader. Athens: University of Georgia Press.\n*Storey, J. (2009). Cultural theory and popular culture: An introduction. Harlow, England: Pearson Longman."
+  },
+  {
+   "title": "實施方法",
+   "text": "文化研究什麼？（State of the Field）\n\n第一週 開場白；多元與差異的當代\n第二週 文化左轉、右轉、倒轉？\n第三週 英美文化研究＝學院左派？\n第四週 南亞、南美：南半球與底層研究\n第五週 我們活在不同的世界？中國、香港、臺灣......\n\n寰宇兩人三腳（Three Legged…...）\n\n第六週 社會學、人類學各插一腳\n第七週 精神分析與獨腳戲\n第九週 期中考\n第八週 技術、媒介、網路無影腳\n第十週 在空間飛踢一腳\n\n在地大哉問（Local Issues）\n\n第十一週 天然獨：想像共同體與臺灣文化\n第十二週 311、318、911：文化民粹主義與公民行動\n第十三週 文化待價而沽\n第十四週 青年亂入：那一年青田七號不老少女看見艋舺雞排\n第十五週 娛樂至死\n\n異己同處（Against Kitsch）\n\n第十六週 生活在他方：文化研究的使用價值\n第十七週 回家的路：魯迅、龍瑛宗、鶴見俊輔、陳映真、寶可夢\n\n第十八週 期末考"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.本課程主要為演講課，歡迎同學隨時參與討論。\n2.評分方式：每週繳交心得筆記，期中、期末考。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "多元文化與社會研究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "異質空間創造與活化能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
