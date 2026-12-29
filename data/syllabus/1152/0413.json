@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0413",
+ "name": "音樂教育研究方法論(下)",
+ "enName": "Research Methods in Music Education",
+ "teacher": "許允麗",
+ "className": "音碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知方面：\n  1.能瞭解教育研究的本質。\n  2.能熟悉教育研究基本概念。\n  3.能瞭解重要的研究方法。\n  5.能具備基本的統計知識。\n    二、技能方面：\n  1.能按部就班建構科學的教育研究。\n  2.能評鑑各教育研究方法的優、缺點。\n  三、情意方面：\n  1.能樂於進行研究找尋教育問題的答案。\n  2.能樂於與他人分享自己的想法。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本學期課程的主題如下：\n一、課程說明，文獻探討：讓既有知識參與研究\n二、Research Blueprint I：看見我現在站在哪裡\n三、研究倫理\n四、抽樣\n五、研究工具\n六、信度與效度\n七、統計概述（描述統計）\n八、質性研究概述\n   1.質性研究的本質\n   2.觀察與訪談的方法\n七、質化研究方法論\n   -個案研究\n   -設計研究法\n八、實務工作者的研究\n   -行動研究法"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.教師講授\n2.課堂討論\n3.個人口頭報告\n4.互評各單元指定作業"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.平時指定閱讀與討論：30﹪。\n2.各單元指定作業：50﹪。\n3.出缺席：20﹪\n\n注意事項：\n1.各項作業均需實際到場參與並於指定時間完成，如有公假或其他特殊狀況者請先報備，否則皆不予以計分。\n2.本課程之出、缺席登記按學校相關規定辦理，15分鐘以內以遲到計，15分鐘以上以曠課論。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.王文科、王智弘(2013)。教育研究法。臺北：五南圖書。\n2.吳明清(2004)。教育研究-基本觀念與方法之分析。臺北：五南圖書。\n3.郭生玉(2001)。心理與教育研究法。新北市：精華。\n4.張芳全(2013)。論文就是要這樣寫。臺北：心理。\n5.美國心理學會(American Psychological Association，2011)。美國心理學會出版手冊：論文寫作格式(陳玉鈴、王\n  明傑譯，原出版年：2010)。臺北：雙葉書廊\n6.傑克‧弗蘭克爾、諾曼‧瓦倫(Jack R.Fraenkel & Norman E. Wallen，2004)。教育研究法：規劃與評鑑(卯靜儒等\n  人譯，原出版年：2003)。高雄：麗文文化事業。\n\n參閱期刊：\n1.Journal of research in music education. Reston:Music Educators National Conference.\n2.Research studies in music education. Toowoomba: USQ Press and the Faculty of Arts.\n3.Council for Research in Music Education. Urbana: Council for Research in Music Education, School\n  of Music, University of Illinois."
+  }
+ ],
+ "core": [
+  {
+   "competency": "1.創新思辨能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

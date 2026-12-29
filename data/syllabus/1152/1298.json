@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1298",
+ "name": "英文(二)",
+ "enName": "English Ⅱ",
+ "teacher": "蔡宗斌",
+ "className": "人文1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 自主學習"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "The course is aimed at helping students develop a basic English capacity by\nincorporating the four skills of English learning, while focusing more on\nvocabulary development and reading strategies.\n(本班為人文1組，課程有一定的堅持，欲重修的同學選課前請多加考慮)"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週 2/15 Unit 7:  I Have a Dream\n第2週 2/22 Unit 7:  Désirée's Baby\n第3週 3/1 補假\n第4週 3/8 Unit 8:　 Pluto: Dwarf Planet\n第5週 3/15 Unit 8:  Pluto: Dwarf Planet\n第6週 3/22 Unit 8:  Asteroid Impacts on Earth\n第7週 3/29 Unit 9:  Asteroid Impacts on Earth\n第8週 4/5 春假\n第9週 4/12 Unit 9: QI\n第10週 4/19期中考\n第11週 4/26 Unit 10: Under the Influence\n第12週 5/3 Unit 10: Anita Roddick\n第13週 5/10 Unit 11: Ideas about Beauty\n第14週 5/17 Unit 11:  Bribery or Business as Usual?\n第15週 5/24 Unit 12: Adventure Tours for Charity\n第16週 5/31 Unit 12: Ranking Companies\n第17週 6/7 U期末考\n第18週 6/14  彈性週  請自主完成線上測驗練習"
+  },
+  {
+   "title": "實施方法",
+   "text": "The class is conducted with lectures, in-class drills, and group discussion."
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance 10%  (Students are required to attend class regularly. Leave-taking\nrequires a form of proof or verbal reasonable explanation. For student who misses\nmore than 6 hours of class, one point will be deducted from his/her semester\nultimate score from his/her 7th absent hour onward.)  (請假紀錄以 Moodle 為主)\n\nMidterm Exam + Final Exam 70%  (Midterm exam and Final exam don't allow students to\ntake MC leave without medical proof.)\n\nClass Participation 7%\nOnline Test 6% Text Reading Recording 7%\n\nOptional Term Presentation 10%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

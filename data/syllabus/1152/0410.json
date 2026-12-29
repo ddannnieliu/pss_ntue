@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0410",
+ "name": "文化科技創新應用",
+ "enName": "Innovation application of cultural technology",
+ "teacher": "林展立,陳春蘭",
+ "className": "文創系EMBA週末假日班碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在探討文化科技之發展趨勢、理論基礎及創新應用，結合文化創意產業特性與在職學生之專業經驗，透過數位轉譯、沉浸式體驗、生成式人工智慧、博物館科技及文化場域實務案例，引導學生理解科技介入文化內容、觀眾體驗及產業發展之影響，培養跨領域整合、創新規劃與實務決策能力。\n1. 理解文化科技之發展趨勢、數位轉譯與跨領域應用模式。\n2. 探討沉浸式科技、互動展示及人工智慧於文化創意產業之應用。\n3. 認識生成式人工智慧所涉及之著作權、智慧財產權及倫理議題。\n4. 培養文化場域觀眾體驗分析與科技應用成效評估能力。\n5. 強化跨領域資源整合、文化科技創新提案及實務應用能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週：文化科技概論與數位轉譯。(陳春蘭)\n第二週：沉浸式體驗與互動展示案例探討。(陳春蘭)\n第三週：專題演講——著作權與生成式AI衍生的挑戰（專業律師）。\n第四週：專題演講——博物館科技運用（施登騰老師）。\n第五週：文化科技與觀眾體驗設計。(林展立)\n第六週：文化資產與科技創新應用——新芳春茶行場域踏查及XR劇場個案研討。(林展立)\n第七週：生成式人工智慧與文化科技創新應用設計工作坊。(林展立)\n第八週：文化科技創新應用專題成果發表與綜合討論。(林展立)\n第九週：文化科技創新應用之實務反思與延伸研究（彈性自主學習）。"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程採協同教學及個案導向學習方式進行，結合理論講授、專題演講、案例研討、場域踏查及設計工作坊，透過跨領域交流及專題實作，促進理論與產業實務之整合。\n1. 協同教學：由授課教師依專業領域進行文化科技、數位轉譯、觀眾體驗及創新應用等主題之教學。\n2. 專題演講：邀請法律及博物館領域專業人士，分享生成式人工智慧、著作權及博物館科技應用實務。\n3. 個案研討：透過國內外文化科技應用案例，探討科技導入之策略、設計方法、應用成效及發展限制。\n4. 場域踏查：安排文化資產場域實地參訪，結合文化內容分析、觀眾體驗觀察及科技應用案例進行討論。\n5. 專題實作：結合學生不同產業背景及工作經驗，透過分組討論、設計工作坊及生成式人工智慧工具，發展具創新性與實務可行性之文化科技應用方案。\n6. 彈性教學：第九次課程採非同步自主學習方式實施，學生自主安排學習時間、地點及探索內容，完成專題成果修正與實務應用反思。相關學習任務、繳交期限及評量標準於學期初說明，並透過數位學習平台繳交成果及進行教師回饋。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 課堂參與及案例討論（20%）：依據課堂參與、議題討論、實務經驗分享及批判思考能力進行評量。\n2. 文化科技案例分析及專題演講反思（30%）：依據案例分析、理論理解、專業議題探討及實務應用反思進行評量。\n3. 場域踏查及設計工作坊（15%）：依據場域觀察、問題分析、科技應用構想及跨領域協作能力進行評量。\n4. 期末文化科技創新應用專題（25%）：依據問題意識、文化內涵、科技創新性、觀眾體驗、實務可行性及成效評估進行評量。\n5. 彈性自主學習成果（10%）：學生依據期末專題發表回饋，自主進行案例比較、方案修正或職場應用探索，繳交約1,000字之個人實務應用與反思報告，依據理論應用、反思深度及實務價值進行評量。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Bekele, M. K., Pierdicca, R., Frontoni, E., Malinverni, E. S., & Gain, J. (2018). A survey of augmented, virtual, and mixed reality for cultural heritage. Journal on Computing and Cultural Heritage, 11(2), Article 7. https://doi.org/10.1145/3145534\nBitner, M. J., Ostrom, A. L., & Morgan, F. N. (2008). Service blueprinting: A practical technique for service innovation. California Management Review, 50(3), 66–94. https://doi.org/10.2307/41166446\nDoshi, A. R., & Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. Science Advances, 10(28), Article eadn5290. https://doi.org/10.1126/sciadv.adn5290\nMakransky, G., & Petersen, G. B. (2021). The cognitive affective model of immersive learning (CAMIL): A theoretical research-based model of learning in immersive virtual reality. Educational Psychology Review, 33, 937–958. https://doi.org/10.1007/s10648-020-09586-2\nSimon, N. (2010). The participatory museum. Museum 2.0. https://participatorymuseum.org/"
+  }
+ ],
+ "core": [
+  {
+   "competency": "企業管理觀念知識與技術能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "現代傳媒及科技應用創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

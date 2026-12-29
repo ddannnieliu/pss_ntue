@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "0023",
+ "name": "跨領域數學課程探索與設計",
+ "enName": "Exploration and Design of Interdisciplinary Mathematics Curriculum",
+ "teacher": "吳正新",
+ "className": "數資三數學組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 問題導向, 專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "伍、教學目標：\n一、認知:學生能習得各種不同跨領域數學課程的模式\n二、技能：學生能嘗試進行跨領域數學活動並設計跨領域數學教案\n三、情意：學生能欣賞不同跨領域數學活動與數學教案"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程主要內容包含：\n1.\t跨領域數學課程介紹\n2.\t數學與哲學\n3.\t數學與科學\n4.\t數學與藝術\n5.\t數學與科技\n6.\t數學與運動休閒\n7.\t數學與文學\n8.\t數學中的文化議題\n9.\t數學與真實世界的經驗\n10.\t跨領域數學活動實作：數學與文學\n11.\t跨領域數學課程教案實作"
+  },
+  {
+   "title": "實施方法",
+   "text": "1、\t實施方式：教學方式主要由學生進行試作、演習、見習、討論、實測等理論與實際並重的方式進行。\n2、\t評量方式則以實作與報告為主。"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課參與25%，期中考25%、期中創作25%、期末教案設計25%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Van den Heuvel-Panhuizen, Marja, and Paul Drijvers. \"Realistic mathematics education.\" Encyclopedia of mathematics education. Springer Netherlands, 2014. 521-525.\n2. 《HPM通訊》各期內容\n3. 教師自製講義\n4. 其他參考文獻（數學小說、數學詩、真實世界的數學元素彙整…）"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學教育專業知能。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數學教材設計與教學的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備團隊合作與創新的能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、國際化的能力及關懷社會之情懷。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

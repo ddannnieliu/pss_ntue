@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1290",
+ "name": "人力資源發展",
+ "enName": "Human Resource Development",
+ "teacher": "胡秋帆",
+ "className": "傳科碩2",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程主要讓學生了解人力資源發展之相關理論與應用，學生完成本課程後，能：\n1.\t認識人力資源發展與人力資源管理\n2.\t了解人力資源發展概念\n3.\t熟悉訓練與發展的架構\n4.\t了解人力資源發展的應用"
+  },
+  {
+   "title": "教材大綱",
+   "text": "*本大綱得依修課人數與實際教學情形調整\n1.\t課程與期末專題說明\n2.\tHRD概念與HRM\n3.\t人才發展體系、TTQS PDDRO架構\n4.\t組織分析與績效分析\n5.\t職務與個人分析、職能\n6.\tHRD介入：訓練、職涯發展、師徒制、Coaching、AI工具\n7.\t評估HRD課程：Kirkpatrick四層次與ROI\n8.\t職涯發展與管理\n9.\t文獻導讀\n10.\t文獻導讀\n11.\t期中：各組專題期中報告\n12.\t學習遷移與組織支持\n13.\t主題演講：企業人才發展現況與挑戰\n14.\t科技與HRD、AI在人力資源的應用與倫理\n15.\t企業AI in HR實例分享與討論\n16.\t期末專題報告發表與總結\n17.\t書面評比意見修正期末報告\n18.\t完成期末報告並上傳"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t講述\n2.\t討論\n3.\t口頭報告\n4.\t文獻導讀與分析"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t出席、課堂參與、作業（20%）\n2.\t同儕互評（10%）\n3.\t文獻導讀與分析（20%）\n4.     期中報告（25%）\n5.     期末報告（25%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\t張仁家（2024）。企業訓練與發展（五版）。台北：全華。\n2.\t黃佳純譯（2024）。員工訓練與能力發展（初版）。台北：華泰。\n3.\t職能發展應用平台 https://icap.wda.gov.tw/ap/index.php\n4.\t人才發展品質管理系統 https://ttqs.wda.gov.tw/ttqs/index.php\n5.\tAssociation for Talent Development. (2024). Talent development capability model definitions. https://assets.td.org/m/6c9087bc07156878/original/ATD-Capability-Model-Definitions-Nov2024.pdf\n6.\tNoe, R. A. (2023). Employee training and development (9th ed.). McGraw-Hill.\n7.\tNgu, P.-C., Chien, C.-C., Ho, Y.-T., & Hou, H.-T. (2025). A generative AI educational game framework with multi-scaffolding supports workplace competency development. Computers & Education, 239, Article 105421. https://doi.org/10.1016/j.compedu.2025.105421\n8.\tRuona, W. E. A., & Gibson, S. K. (2004). The making of twenty-first-century HR: An analysis of the convergence of HRM, HRD, and OD. Human Resource Management, 43(1), 49–66.\n9.\tWerner, J. M. (2019). Human Resource Development: Talent Development (Asia Edition) (7th ed.). South-Western Cengage Learning."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育訓練之專案規劃、設計、發展、運用及評鑑之能力",
+   "type": "系級核心能力"
+  }
+ ]
+}

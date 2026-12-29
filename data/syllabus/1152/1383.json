@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1383",
+ "name": "雙語教學理論與實踐",
+ "enName": "Bilingual Education : from Theory to Practice",
+ "teacher": "張文嘉",
+ "className": "兒英二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "The course aims to deepen students’understandings of bilingual education in global and local contexts. Students will enhance their bilingual teaching abilities, explore global and local issues, and develop cross-cultural communication skills."
+  },
+  {
+   "title": "教材大綱",
+   "text": "W1 Course overview & warm-up questions\nW2 Bilingual education in local and global\nW3 Teaching strategies: translanguaging\nW4 Teaching strategies: multimodality\nW5 Teaching strategies: authenticity\nW6 Teaching strategies: scaffolding\nW7 Case analysis & discussion: scaffolding, authenticity, multimodality, translanguaging\nW8 Midterm group presentation: translanguaing and multimodality case analysis\nW9 Midterm group presentation: translanguaing and multimodality case analysis\nW10 Models\nW11 Culturally Responsive-Sustaining Education\nW12 Designing bilingual teaching materials\nW13 Case analysis & discussion\nW14 Teaching demonstration practice and peer-feedback\nW15 Micro-teaching\nW16 Micro-teaching\nW17 Self-directed learning: analyze 1 bilingual lesson plan\nW18 Self-directed learning: analyze 1 bilingual teaching video"
+  },
+  {
+   "title": "實施方法",
+   "text": "This course adopts a communicative and multimodal approach. Instruction centers on interactive hands-on activities to help students apply communication strategies in real-world contexts. Active class participation is essential, as students are expected to engage consistently in pair discussions and peer feedback."
+  },
+  {
+   "title": "評量方式",
+   "text": "Micro-teaching 30%\nPresentation 20%\nTeaching reflection 10%\nIn-class assignments 20%\nParticipation 10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Celic, K., & Seltzer, K. (2013). Translanguaging: A CUNY-NYSIEB guide for educators. CUNY-NYSIEB."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語教材研發及課程規劃知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

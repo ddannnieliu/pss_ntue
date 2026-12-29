@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1507",
+ "name": "媒體素養課程設計專題",
+ "enName": "Seminar in Media Literacy and Curriculum Design",
+ "teacher": "胡秋帆",
+ "className": "課傳所課程科技碩專一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程目標在了解國人媒體使用現況及當前媒體素養教育重要議題。並透過文獻討論熟悉研究現況，並設計媒體素養課程的教案與教學內容。\n1. 認識媒體素養的定義與理論\n2. 了解媒體素養重要議題現況與問題\n3. 完成媒體素養課程的教案與教材"
+  },
+  {
+   "title": "教材大綱",
+   "text": "*本大綱得依修課人數與實際教學情形調整\n1. W1-W2課程說明；媒體使用行為現況；媒體意涵與教育走向\n2. W3-W4媒體素養教育政策與實踐、媒體素養理論\n3. W5-W6數位內容產製與發展、訊息解讀與辨識\n4. W7-W8 AI、社群媒體與社會情緒學習\n5. W9-W10 個人期中報告–媒體素養課程主題構思；小組文獻導讀與討論\n6. W11-W12 AI倫理；小組文獻導讀與討論\n7. W13-W14媒體素養教育的推動與反思；小組文獻導讀與討論\n8. W15-W16期末報告：完整教案與教學內容報告\n9. W17-W18 同儕回饋彙整及文獻導讀評論、期末教案修改與繳交"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t教師講述\n2.\t合作討論\n3.\t論文導讀與分析\n4.\t口頭報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t出席與課堂參與（15%）\n2.\t小組導讀報告與討論（25%）\n3.\t個人期中教案報告（10%）\n4.     期末教案設計（40%）\n5.\t同儕互評（10%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\t陳炳宏、柯舜智（2023）。媒體與資訊素養：數位公民培力。台北：五南。\n2.\tAhmed, S. (2023). Navigating the maze: Deepfakes, cognitive ability, and social media news skepticism. New Media & Society, 25(5), 1108-1129. https://doi.org/10.1177/14614448211019198.\n3.\tSarikakis, K., & Winter, L. (2017). Social media users’ legal consciousness about privacy. Social Media+ Society, 3(1), 205630511769532. https://doi.org/10.1177/2056305117695325\n4.\tLee, L., Chen, D.-T., Li, J.-Y., & Lin, T.-B. (2015). Understanding new media literacy: The development of a measuring instrument. Computers & Education, 85, 84–93. https://doi.org/10.1016/j.compedu.2015.02.006\n5.\tLin, T. B., Li, J. Y., Deng, F., & Lee, L. (2013). Understanding new media literacy: An explorative theoretical framework. Educational Technology & Society, 16(4), 160-170.\n6.\t課堂指定閱讀文章"
+  }
+ ],
+ "core": [
+  {
+   "competency": "課程與教學方案的反思與創新知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備教學設計能力、執行設計與製作各類型教材所需之技術",
+   "type": "系級核心能力"
+  }
+ ]
+}

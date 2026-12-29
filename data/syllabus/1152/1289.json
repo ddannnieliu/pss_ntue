@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1289",
+ "name": "多媒體企畫與專題研究",
+ "enName": "Multimedia Project and Seminar",
+ "teacher": "胡秋帆",
+ "className": "傳科碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程以多媒體教與學設計為主，旨在讓學生了解多媒體理論基礎，並透過數位作品的企劃實踐所學。亦藉由文獻閱讀，深入了解目前的研究現況與趨勢。具體教學目標如下：\n1.\t認識多媒體學習理論與設計原則\n2.\t產出多媒體腳本與影片\n3.\t運用GAI工具輔助影片製作"
+  },
+  {
+   "title": "教材大綱",
+   "text": "[課程內容會依修課人數與實際上課情形調整]\n週次與主題\n1.\tW1課程簡介\n2.\tW2認知學習與多媒體原則I\n3.\tW3認知學習與多媒體原則II\n4.\tW4互動敘事\n5.\tW5案例分析\n6.\tW6學習者分析與企劃發想、[作業1]\n7.\tW7文獻閱讀I\n8.\tW8文獻閱讀II\n9.\tW9文獻閱讀III\n10.\tW10期中專題企劃提案\n11.\tW11大綱腳本設計、[作業2]\n12.\tW12影片剪輯與後製 & AI輔助工具\n13.\tW13-W15影片拍攝與生成\n14.\tW16期末專題報告\n15.\tW17期末專題回饋與修正\n16.\tW18期末專題企劃書與成果繳交"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.\t講述\n2.\t討論\n3.\t文獻閱讀\n4.\t實作"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.\t出席、作業與課堂參與（15%）\n2.\t文獻分析與評論（20%）\n3.\t期末專題（45%）\n4.\t期末專題個人反思與心得（10%）\n5.\t同儕互評（10%）"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "（請尊重著作權，不得⾮法影印與下載）\n1.\t課堂指定閱讀文章\n2.\tMayer, R. E. & Fiorella, L. (Ed.). (2022). The Cambridge handbook of multimedia learning. Cambridge university press.\n3.\tMayer, R. E. (2002). Multimedia learning. Psychology of Learning and Motivation, 41, 85-139. https://doi.org/10.1016/S0079-7421(02)80005-6"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備當代教育傳播與科技理論之專業知識",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備資訊應用、程式設計、多媒體影音製作之能力",
+   "type": "系級核心能力"
+  }
+ ]
+}

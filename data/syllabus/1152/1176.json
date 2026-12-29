@@ -1,0 +1,36 @@
+{
+ "semester": "1152",
+ "code": "1176",
+ "name": "英語教育專題研究",
+ "enName": "Topics in Elementary School English Education Policy",
+ "teacher": "許炳煌",
+ "className": "兒英夜碩二",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "1. 獲得專題類型與進行方式的相關知識;\n2. 培養從自己的教學現場、個人經驗或興趣中尋找及訂定專題的能力。\n3. 發展進行專題研究的能力;\n4. 訓練評析專題研究論文的能力;\n5. 培養發表專題研究成果的能力."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.\t國小實施電腦輔助教學\n2.\t國小英語閱讀教學模式\n3.\t國小英語多元化評量模式\n4.\t國小學童英語程度雙峰現象\n5.\t國小英語教師在職進修\n6.\t九年一貫課程英語教材銜接問題(國小國中)\n7.\t學生課後輔導問題面面觀\n8.\t國小家長對子女的教育信念與態度\n9.\t國小英語教師自我評鑑指標\n10.\t少子化對國小英語教學之省思\n11.\t戲劇活動融入國小英語教學\n12.\t兒童英語學習網站之分析(聽、說、讀、寫)\n13.\t家長、幼兒及教師對學校英語教學的看法\n14.\t英語遊戲的教與學\n15.\t國小英語教師教學信念與教學實踐\n16. 國小雙語教育\n17. 國小差異化教學\n18. 學科內容與語言整合學習 (CLIL)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 課堂授課;\n2. 小組討論及簡報;\n3. 相關專題論文剖析;\n4. 個人專題討論發表."
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出席率: 20%\n2. 課堂討論參與: 30%;\n3. 專題研究簡報: 50%."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Brown, J. D. & T. S. Rodgers. (2002). Doing Second Language Research. Oxford University Press.\nBrown, J. D. (1998). Understanding Research in Second Language Learning. Cambridge University Press.\nCohen, L., Manion, L. & K. Morrison. (2000). Research Methods in Education (5th edition). RoutledgeFalmer.\n楊孟麗, 謝水南譯 (2003). 教育研究法: 研究設計實務. 麥格羅希爾.\n\n5. 戴維揚（主編），國民小學英語科教材教法。臺北：文鶴。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1186",
+ "name": "情緒、心智與大腦",
+ "enName": "Emotion, Mind and Brain",
+ "teacher": "范利霙",
+ "className": "教育二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動"
+  },
+  {
+   "title": "教學目標",
+   "text": "一.\t培養學生對情緒、心智與大腦運作機制的了解，並運用相關知識於日常生活；\n二.\t促進學生由課程銜接到心智腦運作之理解，並發展出自我理解、對他人之同理心和社會關懷能力，以具備「知情並重的全人教育」的基本知識與能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次Week\t授課內容 Content\t備註\n1\t課程介紹\n2\tWhat’s Educational neuroscience?\n3\t腦科學研究方法\n4\t大腦結構&功能 (I)\n5\t大腦結構&功能 (II)\n6\t參訪MRI/MEG(台大身心文中心)\n7\t知覺意識與大腦\n8\t注意力與大腦\n9\t電影欣賞\n10\t記憶與大腦\n11\t語言與大腦\n12\t電影欣賞或邀請專家講師演講\n13\t執行功能與大腦\n14    情緒與大腦\n15\t教育與大腦可塑性\n16\t期末報告\n17    期末省思， 整合本學期核心概念，開放線上諮詢。\n18   期末報告撰寫，並於指定期限內上傳完整期末報告\n實際課程教學內容請以第一週課程說明為主。"
+  },
+  {
+   "title": "實施方法",
+   "text": "一.講授法；\n二.小組活動與報告；\n三.影片賞析；\n四.實際場地參觀與體驗。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂出席10%、課程參與及討論20%、作業20%、期中報告20%、期末報告30%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "•Andrew C. Papanicolaou (2017). The Oxford Handbook of Functional Brain Imaging in Neuropsychology and Cognitive Neurosciences. Oxford Library of Psychology.\n•Blakemore, S.-J., & Frith, U. (2007)。樂在學習的腦─神經科學可以解答的教育問題(The Learning Brain；游婷雅譯)。臺北市：遠流。\n•Lisa Feldman Barrett (2017). How Emotions Are Made: The Secret Life of the Brain. N.Y.: Houphton Mifflin Harcourt Publish Co.\n•Michael S. Gazzaniga, Richard B. Ivry, and George R. Mangun (2008). Cognitive Neuroscience: The Biology of the Mind (Third Edition). W. W. Norton & Company.\n•Robert J. Sternberg; Karin Sternberg (2016). Cognitive Psychology (Seventh Edition). Cengage Learning.\n•Sidney Segalowitz (2003). Handbook of Neuropsychology (2nd Edition).\n•參考書目亦包含期刊論文 、影片等相關文獻。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育學專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

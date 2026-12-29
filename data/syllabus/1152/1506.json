@@ -1,0 +1,64 @@
+{
+ "semester": "1152",
+ "code": "1506",
+ "name": "人工智慧教學應用專題",
+ "enName": "Seminar in Teaching Practice in Artificial Intelligence",
+ "teacher": "張循鋰",
+ "className": "課傳所課程科技碩專二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 個案研討, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程以學術探討為主、實作為輔，引導學習者從自身工作現場的問題出發，研讀 AI 教育應用的理論與研究，設計並試行教學應用方案，再依據證據反思其效果與限制。課程秉持「人為主、AI 為輔」，最後的判斷與責任在人。\n\n1. 知識：使學習者能說明人工智慧（Artificial Intelligence, AI）與生成式 AI 的基本概念、教學應用理論及研究證據。\n2. 技能：使學習者能針對教學現場的問題，設計、試行並改進一項 AI 教學應用方案。\n3. 態度：使學習者能以審慎、負責的態度使用 AI，重視學術誠信、個資保護與教育公平。\n4. 素養：使學習者能整合理論、實作與專業判斷，提出適合自身教學現場的 AI 應用成果，並說明其效果、限制與理由。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "單元一　課程導論：AI 教學應用現況、使用規範與現場問題盤點\n單元二　生成式 AI 的基本概念、能力限制與提示設計\n單元三　教師 AI 素養與科技整合理論：研究證據的閱讀與評析\n單元四　AI 融入教學設計：從現場問題到教學方案\n單元五　AI 輔助教材與評量設計：評量調整與學術誠信\n單元六　AI 倫理、個資與教育公平：方案發表與同儕回饋\n單元七　現場試行：資料蒐集、成效分析與方案修正\n單元八　成果發表：效果、限制與專業反思\n\n※ 每單元以 4 節規劃，實際日期與內容依行事曆及學習情形調整。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 教學流程：各單元以「情境提問、概念講解、動手做、回饋、反思修正」進行，可跨週完成。\n2. 教學方法：講述、文獻研討、案例分析、實作、同儕回饋與成果發表。\n3. 鷹架安排：初期提供範例與步驟引導，再逐步減少支持，由學習者獨立完成方案。\n4. 現場試行：學習者於自身教學或培訓現場進行小規模試行；無合適場域者，得改於課堂進行模擬教學。\n5. AI 使用規範：\n（1）每份作業標示「不用 AI」、「AI 協助」或「AI 共作」等級。\n（2）先能以自己的話說明基本概念，再進行 AI 共作。\n（3）使用 AI 時，應揭露工具、用途及自行修改之處，並能說明與負責所繳交的成果。\n（4）不得將同學、學童或受訪者的個人資料輸入 AI 工具。\n（5）未揭露或無法說明者，先面談、補件或重做；再犯依校規處理。不以 AI 偵測工具作為判定依據。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 課堂參與與同儕回饋 20%（不用 AI）：參與討論，並提出有理由與具體建議的回饋。\n2. 研究與案例評析 20%（AI 協助）：評析一篇 AI 教育應用研究或案例，說明證據、限制與現場啟示。\n3. 教學應用方案 25%（AI 共作）：針對現場問題提出教學設計、AI 使用理由及評量方式。\n4. 現場試行成果與期末發表 25%（AI 共作）：呈現試行歷程、成果證據與改進建議。\n5. 反思與修正紀錄 10%（不用 AI）：說明修正歷程、效果與限制，並納入進步幅度。\n\n※ 評量尺規於各項任務開始前提供。若以 AI 協助初評，將事先告知，成績由教師決定。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "教育部（2024）。中小學數位教學指引 3.0。https://pads.moe.edu.tw/download.php\n\nBastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), Article e2422633122. https://doi.org/10.1073/pnas.2422633122\n\nMiao, F., & Cukurova, M. (2024). AI competency framework for teachers. UNESCO. https://doi.org/10.54675/ZJTE2084\n\nMiao, F., & Holmes, W. (2023). Guidance for generative AI in education and research. UNESCO. https://unesdoc.unesco.org/ark:/48223/pf0000386693\n\nMishra, P., Warr, M., & Islam, R. (2023). TPACK in the age of ChatGPT and generative AI. Journal of Digital Learning in Teacher Education, 39(4), 235–251. https://doi.org/10.1080/21532974.2023.2247480\n\nPerkins, M., Furze, L., Roe, J., & MacVaugh, J. (2024). The Artificial Intelligence Assessment Scale (AIAS): A framework for ethical integration of generative AI in educational assessment. Journal of University Teaching and Learning Practice, 21(6). https://doi.org/10.53761/q3azde36"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備學術研究能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "解決學校課程與教學問題之研究能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "課程與教學方案的反思與創新知能",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備當代教育傳播與科技理論之專業知識",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備教學設計能力、執行設計與製作各類型教材所需之技術",
+   "type": "系級核心能力"
+  }
+ ]
+}

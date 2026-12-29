@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1219",
+ "name": "數位學習行為分析",
+ "enName": "Behavioral analysis methodology in e-learning",
+ "teacher": "王靖曄",
+ "className": "創評日碩(全)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、理解數位學習行為分析之理論基礎與研究趨勢。\n二、熟悉數位學習歷程資料的蒐集、整理與處理方式。\n三、培養學習行為編碼架構設計與編碼一致性檢驗的能力。\n四、掌握內容分析與序列分析的基本原理及實作方法。\n五、培養學習行為分析結果的視覺化、解釋及研究撰寫能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週 課程介紹與概述\n第2週 數位學習行為分析之理論基礎與研究方法\n第3週 線上討論與合作學習行為分析\n第4週 網路資訊搜尋與數位閱讀行為\n第5週 數位遊戲式學習與問題解決行為\n第6週 數位學習環境中的視覺行為\n第7週 生成式AI輔助學習與人機互動行為\n第8週 數位學習行為分析相關文獻綜整\n第9週 期中報告\n第10週 內容分析與行為編碼實作\n第11週 序列分析之理論基礎與研究應用\n第12週 序列分析工具與資料分析實作\n第13週 期末報告進度報告與問題解決\n第14週 期末報告與討論（一）\n第15週 期末報告與討論（二）\n第16週 參與數位學習行為分析相關研習活動或工作坊\n第17週 端午節\n第18週 期末報告內容與心得繳交、學習反思與回饋"
+  },
+  {
+   "title": "實施方法",
+   "text": "一、理論講授與研究案例探討。\n二、國內外學術期刊文獻導讀。\n三、數位學習歷程資料分析實作。\n四、小組討論與合作學習。\n五、專題研究與成果發表。\n六、專業研習與自主學習。"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、課程出席狀況 10%\n二、課程討論參與 10%\n三、個人文獻導讀 10%\n四、個人研習心得 10%\n五、期中報告 25%\n六、期末報告 35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "一、Du, J., Hew, K. F., & Liu, L. (2023). What can online traces tell us about students’ self-regulated learning? A systematic review of online trace data analysis. Computers & Education, 201, Article 104828. https://doi.org/10.1016/j.compedu.2023.104828\n二、Guo, C., Shea, P., & Chen, X. (2022). Investigation on graduate students’ social presence and social knowledge construction in two online discussion settings. Education and Information Technologies, 27(2), 2751–2769. https://doi.org/10.1007/s10639-021-10716-8\n三、He, S., Demmans Epp, C., Chen, F., & Cui, Y. (2024). Examining change in students’ self-regulated learning patterns after a formative assessment using process mining techniques. Computers in Human Behavior, 152, Article 108061. https://doi.org/10.1016/j.chb.2023.108061\n四、Lang, C., Siemens, G., Wise, A. F., Gašević, D., & Merceron, A. (Eds.). (2022). Handbook of learning analytics (2nd ed.). Society for Learning Analytics Research. https://doi.org/10.18608/hla22\n五、Lim, J. (2023). Exploring the relationships between interaction measures and learning outcomes through social network analysis: The mediating role of social presence. International Journal of Educational Technology in Higher Education, 20, Article 14. https://doi.org/10.1186/s41239-023-00384-8\n六、Mao, P., Cai, Z., Wang, Z., Hao, X., Fan, X., & Sun, X. (2024). The effects of dynamic and static feedback under tasks with different difficulty levels in digital game-based learning. The Internet and Higher Education, 60, Article 100923. https://doi.org/10.1016/j.iheduc.2023.100923\n七、Sun, D., Boudouaia, A., Zhu, C., & Li, Y. (2024). Would ChatGPT-facilitated programming mode impact college students’ programming behaviors, performances, and perceptions? An empirical study. International Journal of Educational Technology in Higher Education, 21, Article 14. https://doi.org/10.1186/s41239-024-00446-5\n八、Tsai, M.-J., Wu, A.-H., Bråten, I., & Wang, C.-Y. (2022). What do critical reading strategies look like? Eye-tracking and lag sequential analysis reveal attention to data and reasoning when reading conflicting information. Computers & Education, 187, Article 104544. https://doi.org/10.1016/j.compedu.2022.104544"
+  }
+ ],
+ "core": [
+  {
+   "competency": "以創新與評鑑知能探究教育相關議題及發展教育方案",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

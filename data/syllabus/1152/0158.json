@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0158",
+ "name": "創意城市專題研究",
+ "enName": "Creative Urban Space Seminar",
+ "teacher": "沈裕昌",
+ "className": "文創系EMBA週末假日班碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 個案研討, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG4 優質教育, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "掌握文本分析與城市文化空間分析之基本能力，通過跨領域文獻與材料之選段精讀，以及城市文化空間之影像鑑賞，建立具批判性之創意城市發想視角。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週：巴黎：楚浮（François Truffau）《四百擊》（Les quatre cents coups）1959\n第二週：羅馬：威廉．惠勒（William Wyler）《羅馬假期》（Roman Holiday）1953\n第三週：米蘭：安東尼奧尼（Michelangelo Antonioni）《夜》（La Notte）1961\n第四週：倫敦：麥可．雷德福（Michael Radford）《一九八四》（1984）1984\n第五週：柏林：沃夫岡．貝克（Wolfgang Becker）《再見列寧！》（Good bye, Lenin!）2003\n第六週：紐約：馬丁．史柯西斯（Martin Scorsese）《計程車司機》（Taxi Driver）1976\n第七週：洛杉磯：昆汀．塔倫提諾（Quentin Tarantino）《從前，有個好萊塢》（Once Upon a Time in Hollywood）2019\n第八週：東京：小津安二郎《東京物語》1953\n第九週：大阪：小田基義《哥吉拉的逆襲》1955\n第十週：廣島：亞倫．雷奈（Alain Resnais）《廣島之戀》（Hiroshima mon amour）1959\n十一週：首爾：周戴維（Davy Chou）《回到首爾》（Retour à Séoul）2022\n十二週：北京：陳凱歌《霸王別姬》1993\n十三週：上海：李安《色，戒》2007\n十四週：香港：王家衛《重慶森林》1994\n十五週：澳門：蔡元元《大辮子的誘惑》（A Trança Feiticeira）1996\n十六週：臺北：李安《飲食男女》1994\n十七週：彈性補充教學（安排與城市文化相關的當期展覽參訪，並進行綜合討論）\n十八週：彈性補充教學（安排與城市文化相關的當期展覽參訪，並進行綜合討論）"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述授課，案例分析，課堂討論，文獻導讀。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂討論60%，期末心得40%。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "課程以教師自編講義與影像資料為主要教材。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "企業管理觀念知識與技術能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "現代傳媒及科技應用創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

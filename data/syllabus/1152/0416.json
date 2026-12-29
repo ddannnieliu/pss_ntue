@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0416",
+ "name": "音樂教育概論(下)",
+ "enName": "Introduction to Music Education",
+ "teacher": "許允麗",
+ "className": "音二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知\n  1.瞭解著名音樂教學法（達克羅茲、奧福、柯大宜、鈴木）。\n  2.具備音樂心理學及應用等相關知識。\n  二、技能\n  1.能依據音樂心理學及應用之理論分析音樂教學實例。\n  2.能分析整理著名教學法的教學知能。\n三、情意\n  1.能瞭解音樂教育的重要性。\n  2.能建立從事音樂教育工作的正確態度。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本學期課程的主題如下：\n一、達克羅茲教學法簡介\n二、奧福教學法簡介\n三、柯大宜教學法簡介\n四、鈴木教學法簡介\n五、Psychological Foundation of Music Education\n六、Application of Psychology to Music Teaching"
+  },
+  {
+   "title": "實施方法",
+   "text": "1.教師講授\n2.指定閱讀\n3.小組討論"
+  },
+  {
+   "title": "評量方式",
+   "text": "1.討論題綱應答（小組）：30﹪\n2.筆記（個人）：25﹪。\n3.期中、期末小組測驗：25﹪。\n4.其他指定作業：5%。\n5.出缺席：15﹪。\n\n注意事項：\n1.各項活動與作業均需實際到場參與並於指定時間完成，如有公假或其他特殊狀況者請先報備，否則皆不予以計分。\n2.本課程之出、缺席登記及成績評量等皆按學校相關規定辦理，15分鐘以內以遲到計，15分鐘以上以曠課論。\n3.討論題綱回應成績以小組為單位計算，為每次上課各小組對教師所提出問題之應答。\n4.筆記與作業成績以個人為單位計算。\n5.期末將進行小組成員間各項工作參與之互評，做為成績評量之參考。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.高萩保治(2006)。音樂學科教學法概論。（謬裴言、林能杰、謬力譯）。北京：人民音樂出版社。（原著1992年出版）。\n2.H. F. Abeles, C. R. Hoffer, R. H. Klotman (1984): Foundations of Music Education. New  York:Schirmer Books.\n3.P. Carder. (Ed.)(1990): The eclectic curriculum in American music education. Reston: Menc.\n4.C. R. Hoffer & M. L. Hoffer (1976): Basic musicianship for Classroom teachers. Belmont:  Wadsworth publishing company.\n5.M. L. Mark (1986): Contemporary Music Education.New York:Schirmer Books.\n6.R. E. Nye & V. T. Nye (1985): Music in the elementary school. New Jersey: Prentice-Hall."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備音樂教學相關專業領域之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "semester": "1152",
+ "code": "1379",
+ "name": "英語會話(二)",
+ "enName": "English Conversation II",
+ "teacher": "張文嘉",
+ "className": "兒英二(上午)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "This conversation class prioritizes fluency and building confidence so you can express your ideas for sustained spoken interaction. The class provides a supportive, judgment-free safe space where mistakes are a normal part of learning—no laughing at errors, and no peer error-logging or awkward spotlighting. Accuracy is supported gently through recasting when communication breakdown and summary feedback when appropriately, allowing students to maintain communicative momentum while steadily refining linguistic precision."
+  },
+  {
+   "title": "教材大綱",
+   "text": "W1 Course overview\nW2 Speaking test & AI feedback/ Group challenge\nW3 Freetalk: 4-3-2 technique\nW4 Small talk\nW5 Shadowing: different accents\nW6 Voice acting\nW7 Dubbing practice\nW8 Midterm group project presentation: dubbing\nW9 Speaking & board games\nW10 Themes and storybanks\nW11 Interview techniques\nW12 Structured talk\nW13 Communication strategies\nW14 Mock Interview carousel\nW15 Individual mock interview\nW16 Speaking test & feedback\nW17 Self-directed learning: upload a 1-min recording (What have you learned this semester?)\nW18 Self-directed learning: upload a 1-min recording (What do you wish to improve in the future?)"
+  },
+  {
+   "title": "實施方法",
+   "text": "This course adopts a communicative and multimodal approach. Instruction centers on interactive hands-on activities to help students apply communication strategies in real-world contexts. Active class participation is essential, as students are expected to engage consistently in pair discussions and peer feedback."
+  },
+  {
+   "title": "評量方式",
+   "text": "Dubbing 20%\nInterview 30%\nIn-class assignments 40%\nParticipation 10%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫之溝通技巧且能有效掌握與運用語文之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

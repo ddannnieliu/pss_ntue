@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1188",
+ "name": "媒體識讀教育",
+ "enName": "Media Literacy and Education",
+ "teacher": "王靖曄",
+ "className": "教育一甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、了解媒體識讀教育的核心概念、主要理論與發展脈絡，認識媒體在社會與教育中的角色與影響。\n二、辨識與分析數位媒體環境中的假新聞、深偽影像與AI生成內容等新興議題，培養媒體判讀與資訊分析能力。\n三、運用適切的方法蒐集與整理資料，進行媒體識讀相關的專題報告與課堂討論，培養問題思考與合作能力。\n四、培養媒體批判思考能力、數位公民素養與清晰的學術表達與溝通能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週 課程架構介紹與評分準則說明\n第2週 媒體識讀教育的核心理念\n第3週 和平紀念日補假\n第4週 媒體與資訊素養\n第5週 線上資訊判準\n第6週 深偽媒體與 AI 識讀\n第7週 真假訊息識讀\n第8週 民族掃墓節連假\n第9週 期中考週\n第10週 媒體倫理與數位公民責任\n第11週 AI 協作共創與教材初稿\n第12週 同儕互評-查證證據\n第13週 補查證據與教材修訂、學童試讀\n第14週 期末報告與討論 (一)\n第15週 期末報告與討論 (二)\n第16週 參與媒體識讀教育相關研習與工作坊活動\n第17週 期末報告內容與心得撰寫及確認繳交\n第18週 學習反思與課程回饋"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 講述法\n2. 分組討論\n3. 報告實作\n4. 同儕互評"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 課程出席與討論參與 20%\n2. 個人心得與反思 10%\n3. 期中考 35%\n4. 期末報告 35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 社團法人台灣放伴教育協會（2024）。次世代數位公民素養：不被AI取代的資訊判讀力。一品文化出版社。\n2. 教育部（2023）。數位時代媒體素養教育白皮書。\n3. 陳炳宏, 柯舜智（2023）。媒體與資訊素養：數位公民培力（2版）。五南圖書出版公司。\n4. 鄭麗玉（2024）。認知心理學─理論與應用（第4版第2刷）。五南圖書出版公司。\n5. Bråten, I., Ferguson, L. E., Strømsø, H. I., & Anmarkrud, Ø. (2013). Justification beliefs and multiple-documents comprehension. European Journal of Psychology of Education, 28(3), 879–902. https://doi.org/10.1007/s10212-012-0145-2\n6. Mayer, R. E. (2021). Multimedia learning (3rd ed.). Cambridge University Press. https://doi.org/10.1017/CBO9781139164603\n7. Tsai, M.-J., Wang, C.-Y., Wu, A.-H., & Bråten, I. (2025). Differences in epistemic justification profiles during conflicting socio-scientific information processing: A study of visual and memory-based behavior via eye tracking. Acta Psychologica, 252, 104680. https://doi.org/10.1016/j.actpsy.2024.104680\n8. Wang, C.-Y., Tsai, M.-J., & Tsai, C.-C. (2020). Predicting cognitive structures and information processing modes by eye-tracking when reading controversial reports about socio-scientific issues. Computers in Human Behavior, 112, 106471. https://doi.org/10.1016/j.chb.2020.106471\n9. Wang, C.-Y., Tsai, M.-J., & Tsai, C.-C. (2016). Multimedia recipe reading: Predicting learning outcomes and diagnosing cooking interest using eye-tracking measures. Computers in Human Behavior, 62(3), 9-18. https://doi.org/10.1016/j.chb.2016.03.064"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育學專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與批判思考解決教育問題能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

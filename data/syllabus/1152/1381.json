@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1381",
+ "name": "英語教學概論",
+ "enName": "Introduction to English Language Teaching",
+ "teacher": "張文嘉",
+ "className": "兒英二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course introduces approaches to English language teaching. Students will be able to examine how theoretical principles translate into teaching activities, reflect on their teaching philosophy, and adapt teaching techniques to diverse learners and contexts."
+  },
+  {
+   "title": "教材大綱",
+   "text": "W1 Course overview\nW2 Teaching philosophy\nW3 Chapter 1: Introduction\nW4 Chapter 2: The Grammar-Translation Method\nW5 Chapter 3: The Direct Method\nW6 Chapter 4: The Audio-Lingual Method\nW7 Chapter 5: The Silent Way\nW8 Chapter 6: Desuggestopedia\nW9 Chapter 7: Community Language Learning\nW10 Chapter 8: Total Physical Response\nW11 Chapter 9: Communicative Language Teaching\nW12 Chapter 10: Content-based Instruction\nW13 Chapter 11: Task-based Language Teaching\nW14 Teaching strategies\nW15 Teaching philosophy + teaching reflection\nW16 Exam\nW17 Self-directed learning: ELT meme\nW18 Self-directed learning: Peer feedback"
+  },
+  {
+   "title": "實施方法",
+   "text": "This course adopts a communicative and multimodal approach. Instruction centers on interactive hands-on activities to help students apply communication strategies in real-world contexts. Active class participation is essential, as students are expected to engage consistently in pair discussions and peer feedback."
+  },
+  {
+   "title": "評量方式",
+   "text": "Micro-teaching 30%\nExam 30%\nTeaching philosophy 20%\nIn-class assignments 10%\nParticipation 10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Larsen-Freeman, D., & Anderson, M. (2011). Techniques and principles in language teaching (3rd ed.). Oxford University Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英語教材研發及課程規劃知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備英語課程教學之專業知能",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

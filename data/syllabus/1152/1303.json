@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1303",
+ "name": "英文(二)",
+ "enName": "English Ⅱ",
+ "teacher": "季天蓓",
+ "className": "人文6",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG17 夥伴關係, SDG4 優質教育, SDG8 尊嚴就業與經濟發展"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course is designed with wide range of topics that will give students opportunity to gain proficiency in reading, writing, and responding to everyday conversations in English."
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week   1\tWarm up / Talk about Winter break\nWeek   2\tUnit 4: Away from Home\nWeek   3\tMake-up day\nWeek   4\tUnit 5: Looking Good\nWeek   5\tUnit 5: Looking Good/ Activities\nWeek   6\tUnit 6: Eating Well\nWeek   7\tUnit 6: Eating Well/Activities\nWeek   8\tUnit 7: Driving Around/Units Review\nWeek   9\tMidterm exam\nWeek   10\tUnit 8: Doing the Right Thing\nWeek   11\tUnit 8: Doing the Right Thing/Activities\nWeek   12\tUnit 9: Enjoy the Arts\nWeek   13\tUnit 9: Enjoy the Arts/Activities\nWeek   14\tUnit 10: Technology\nWeek   15\tUnit 10: Technology /Activities\nWeek   16\tFinal exam\nWeek   17\tFlexible\nWeek   18\tFlexible"
+  },
+  {
+   "title": "實施方法",
+   "text": "Lectures\nOral drill\nGroup activities\nPresentation\nExams"
+  },
+  {
+   "title": "評量方式",
+   "text": "Attendance, Assignments, Quizzes , Essay writing & Class Participation: 40%\nMidterm Exam : 30%\nFinal Exam : 30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.Connectivity Level 2\n   Joan Saslow/Allen Ascher  Pearson Education 2022\n2. Handouts"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

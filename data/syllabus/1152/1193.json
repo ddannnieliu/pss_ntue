@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1193",
+ "name": "學習科技與教學",
+ "enName": "Learning Technology and Instruction",
+ "teacher": "王靖曄",
+ "className": "教育二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 理解學習科技的理論基礎與教育應用脈絡。\n2. 熟悉科技輔助自主學習的設計原則與運用AI輔助教材與評量設計。\n3. 能運用數位工具與STEAM教育理念設計創新跨域教案與教學活動。\n4. 培養數位教學設計、協作與反思能力，成為具備科技素養的未來教師。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週 課程介紹與概述\n第2週 數位科技融入教學之應用\n第3週 生成式AI融入教育之理論與策略\n第4週 ADDIE模式與教學策略\n第5週 數位學習平台與自主學習\n第6週 數位工具設計與教學應用\n第7週 教學演示-數位工具學習活動設計報告\n第8週 民族掃墓節連假\n第9週 數位遊戲學習活動設計與應用\n第10週 教學演示-數位遊戲學習活動設計報告\n第11週 STEAM教育與教育機器人\n第12週 教育機器人之學習活動設計實務\n第13週 教育機器人學習活動規劃\n第14週 期末小組報告與討論 (一)\n第15週 期末小組報告與討論 (二)\n第16週 參與學習科技與教學相關研習活動或教案競賽\n第17週 期末報告內容與心得撰寫及確認繳交\n第18週 學習反思與課程回饋"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 講述與示範教學法\n2. 探究與討論學習法\n3. 分組合作學習\n4. 專題導向學習\n5. 實作與操作練習"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 課程出席狀況 10%\n2. 課程討論參與 10%\n3. 課堂教案設計與報告30%\n4. 研習/競賽心得 10%\n5. 期末報告 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 沈中偉、黃國禎（2012）。《科技與學習：理論與實務》（第4版）。心理出版社。\n2. 蔡孟蓉、梁至中、李文瑜、許衷源（2025）。《AI教育，從Robot開始：用機器人STEAM跨領域課程打造21世紀關鍵能力》。臺灣師大出版社。\n3. Kuo, B.-C., Wu, P.-C., Fan, Y.-C., & Liao, C.-H. (2026). Constructing and validating the AIPACK scale: Measuring teachers' AI pedagogical content knowledge. European Journal of Education, 61, e70464. https://doi.org/10.1111/ejed.70464\n4. Ning, Y., Zhang, C., Xu, B., Zhou, Y., & Wijaya, T. T. (2024). Teachers' AI-TPACK: Exploring the relationship between knowledge elements. Sustainability, 16(3), 978. https://doi.org/10.3390/su16030978\n5. Ning, Y., Zhang, W., Yao, D., Fang, B., Xu, B., & Wijaya, T. T. (2025). Development and validation of the Artificial Intelligence Literacy Scale for Teachers (AILST). Education and Information Technologies. Advance online publication. https://doi.org/10.1007/s10639-025-13347-5\n6. Smaldino, S. E., Lowther, D. L., & Mims, C.（2025）。教學科技與媒體（徐新逸、陳揚學、郝永崴、李佳玲、張瓊穗、陳信助、林維真、陳姿伶、張宇樑、岳修平譯；二版）。華騰文化。\n7. Wang, C.-Y., & Lin, Y. H. (2025). STEAM in early childhood education: Teachers' curriculum design thinking and implementation self-efficacy. Teachers and Teaching, 1–15. https://doi.org/10.1080/13540602.2025.2490833"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育學專業知能",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備創新與批判思考解決教育問題能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

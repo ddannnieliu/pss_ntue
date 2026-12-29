@@ -1,0 +1,68 @@
+{
+ "semester": "1152",
+ "code": "1291",
+ "name": "英文(二)",
+ "enName": "English Ⅱ",
+ "teacher": "施子美",
+ "className": "兒英一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "Course Overview This course builds on real-world communication by focusing on intergroup work: collaborate, negotiate, share information, and bridge differences, while extending these skills to academic contexts such as asking questions, participating in discussions, and exchanging viewpoints. Conducted primarily in English (EMI) with bilingual support as needed to ensure comprehension, the semester follows a 16+2 week structure (16 weeks of instruction plus 2 flexible weeks for online testing and make-up work).\nIn accordance with the university's bilingual education initiative, students will also complete an assigned Cool English \"Academic Vocabulary\" self-directed task and take the \"Test My English\" proficiency check at the end of the semester.\nNote: Assigned platform units, test logistics, and the final presentation topic are tentative and will be finalized after Week 1 following a student needs survey and confirmation from the Center for Bilingual Education.\n本課程延續「以語言作為實際溝通工具」的核心方向，本學期著重於小組合作與溝通，培養學生進行協作、協調溝通、資訊交流與化解差異的能力，並適度延伸至學術情境中的提問、討論及意見交流。課程以全英語授課（EMI）為主，視理解需求輔以中文說明；學期採「16＋2 週」架構進行（16 週授課，另含 2 週彈性週用於線上檢測及補作安排）。\n配合學校雙語化學習計畫，學生須於課後自主完成 Cool English 大專區指定之「學術詞彙（Academic Vocabulary）」學習任務，並於學期末配合完成一次「Test My English」英語能力檢測。\n備註： 指定學習單元、檢測執行細節及期末報告主題均為暫定，將於第 1 週完成學生需求調查並獲雙語教育中心確認後正式公告。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Online resources, instructor-selected materials, and Cool English platform (College/University section: Academic Vocabulary).\n線上資源、教師自編／選用教材，以及 Cool English 平臺（大專區「學術詞彙」指定任務）。"
+  },
+  {
+   "title": "實施方法",
+   "text": "•\tGroup and Intergroup Collaboration\n•\tClass Discussion & Communication Practice (questioning, sharing ideas, exchanging viewpoints)\n•\tGroup Presentations\n•\tSelf-Directed Online Learning (Cool English – Academic Vocabulary)\n•\tEnd-of-Semester English Proficiency Check (Test My English) & Make-up Work\n\n•\t小組與跨組合作\n•\t課堂討論與互動（提問、討論、意見交流）\n•\t小組報告\n•\t課後線上自主學習（Cool English 學術詞彙）\n•\t學期末英語能力檢測（Test My English）與彈性補作安排"
+  },
+  {
+   "title": "評量方式",
+   "text": "Grading (Percentages and details may be slightly adjusted after Week 1 per Center confirmation)\n•\tAttendance: 20% (based on class roll call records)\n•\tClass Participation & Online Task: 30% (individual grade)\n                  Group contract records: 25%\n                  Cool English \"Academic Vocabulary\" task (self-directed): 5%\n•\tFinal Presentation: 40% (individual grade = group score × intra-group peer evaluation %)\n                  Presentations tentatively scheduled for Weeks 14–16 depending on final number of groups.\n                 Topic: To be determined (pending Center confirmation).\n•\tFinal Reflection Report (Survey): 10% (individual grade)\n•\tRequired Non-Graded Check: Complete the \"Test My English\" online assessment once at the end of the semester (scheduled in Week 17 or 18; no mandatory B2 threshold and currently not counted toward the semester grade).\n成績評分 （細節得依第 1 週調查及雙語中心後續確認彈性調整）\n•\t出席：20%（依據上課點名紀錄）\n•\t課堂參與度與線上任務：30%（個人成績）\n                小組合約紀錄：25%\n                Cool English 大專區「學術詞彙（Academic Vocabulary）」指定任務（課後自主學習）：5%\n•\t期末呈現：40%（個人成績 ＝ 小組成績 × 小組組內評分紀錄％）\n                 依分組數量暫定於第 14–16 週進行小組報告呈現；報告主題待中心相關細節確認後公告。\n•\t期末心得報告（問卷）：10%（個人分數）\n•\t必做但不計分項目： 學期末須於第 17 或 18 週完成一次「Test My English」英語能力檢測（不強制須達 B2 程度，暫不納入學期總成績）。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "文史哲領域具備1.人文美感與責任承擔 2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "藝術美感與設計領域具備1.問題解決與資訊素養2.創新研發與數位科技3.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "數位科技與傳播領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作 4.創新研發與數位科技5.人文美感與責任承擔",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "環境與自然科學領域具備1.專業精進與終身學習2.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "生涯職能領域具備1.溝通表達與團隊合作 2.創新研發與數位科技",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "外國語言與文化領域具備1.專業精進與終身學習2.人文美感與責任承擔 3.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

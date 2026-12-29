@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0021",
+ "name": "統計學",
+ "enName": "Statistics",
+ "teacher": "陳佩君",
+ "className": "數資三數學組AI資教組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "統計學是一門科學法門，它也是一種方法及工具，依據目的去搜集、整理及分析資料並透過統計的推論方法，來推論母體的性質，做出合理的決策。期望培養學生能學習如何用圖形呈現資料、用數字描述資料、運用統計方法做合理的估計與正確的推論和決策。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "上課進度(預估，以實際進度為準)\n第一週: Introduction and review\n第二週:  Descriptive statistics\n第三週:  Central limit theorem\n第四週:  Point estimation\n第五週: Point estimation I\n第六週: Point estimation II\n第七週: 段落複習\n第八週: 期中考\n第九週: Interval estimation\n第十週: Interval estimation\n第十一週: Tests of statistical hypotheses\n第十二週: Tests of statistical hypotheses\n第十三週: Tests of statistical hypotheses\n第十四週: Tests of statistical hypotheses\n第十五週:  段落複習\n第十六週: 期末考\n第十七週:  期末檢討\n第十八週:  自主學習-生活中的統計"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講解"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率10%，小考20%，期中考30%，期末考30%，自主學習報告10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Robert V. Hogg，Tanis Elliot A.，Zimmerman Dale L., Probability and Statistical Inference, 9th Edition\nAllan G. Bluman; Elementary statistics : a step by step approach, 10th ed., New York : McGraw-Hill"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備跨領域、國際化的能力及關懷社會之情懷。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0143",
+ "name": "創新設計專題研究",
+ "enName": "Contemporary art and media study",
+ "teacher": "林展立",
+ "className": "文碩班1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 自主學習, 問題導向, 專題導向, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在探討創新設計之理論基礎、方法與跨領域應用，結合文化創意產業之特性，培養學生整合人文、藝術、設計、科技及社會科學等不同領域知識之能力。透過設計理論研讀、文化轉譯分析、案例研討及設計實踐，引導學生探索文化資源轉化為創新產品、服務與體驗之可能性，並建立設計研究、問題重構、創意實踐與研究驗證之能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第一週：設計的本質、設計學與跨領域設計研究。\n第二週：創造力理論、設計認知與創意生成。\n第三週：設計思考、問題重構與創新設計方法。\n第四週：設計驅動創新與意義創新。\n第五週：文化編碼、文化層次與文化轉譯設計。\n第六週：設計符號學、隱喻與敘事設計。\n第七週：情感設計、感性工學與文化產品設計。\n第八週：期中文化創新設計個案研究發表。\n第九週：使用者中心設計與設計民族誌。\n第十週：服務設計、體驗設計與文化場域創新。\n第十一週：參與式設計、共同設計與價值共創。\n第十二週：社會設計、系統性設計與永續創新。\n第十三週：生成式人工智慧與人機協同設計。\n第十四週：思辨設計、批判性設計與未來設計。\n第十五週：設計研究方法、原型製作與創新評估。\n第十六週：跨領域創新設計專題研究成果發表。\n第十七週：跨領域創新設計案例自主探索\n第十八週：創新設計研究反思與成果深化"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程採專題研討（Seminar）及研究導向學習（Research-Based Learning）方式進行，結合理論講授、學術文獻研讀、案例分析、設計實作及自主學習，培養學生跨領域整合、創新思考與設計研究之能力。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 課程參與及課堂討論（10%）：依據課程參與程度、議題討論、批判思考及同儕回饋表現進行評量。\n2. 學術文獻導讀與評論（20%）：依據文獻理解、理論分析、研究方法評析及學術論述能力進行評量。\n3. 設計實作與案例分析（10%）：依據設計方法應用、文化轉譯、創意思考及跨領域整合能力進行評量。\n4. 期中專題研究計畫（20%）：依據研究議題之原創性、問題意識、理論基礎及研究設計之適切性進行評量。\n5. 期末專題研究成果（30%）：依據跨領域知識整合、設計創新性、研究方法之嚴謹性、成果完整性及學術與實務貢獻進行評量。\n6. 彈性教學自主學習成果（10%）：第17週繳交跨領域創新設計案例分析（5%），第18週繳交專題研究反思與修正報告（5%），依據自主探索、理論應用、反思深度及成果品質進行評量。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Bitner, M. J., Ostrom, A. L., & Morgan, F. N. (2008). Service blueprinting: A practical technique for service innovation. California Management Review, 50(3), 66–94. https://doi.org/10.2307/41166446\nBuchanan, R. (1992). Wicked problems in design thinking. Design Issues, 8(2), 5–21. https://doi.org/10.2307/1511637\nCross, N. (1982). Designerly ways of knowing. Design Studies, 3(4), 221–227. https://doi.org/10.1016/0142-694X(82)90040-0\nDorst, K. (2011). The core of ‘design thinking’ and its application. Design Studies, 32(6), 521–532. https://doi.org/10.1016/j.destud.2011.07.006\nDoshi, A. R., & Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. Science Advances, 10(28), Article eadn5290. https://doi.org/10.1126/sciadv.adn5290\nDunne, A., & Raby, F. (2013). Speculative everything: Design, fiction, and social dreaming. MIT Press.\nLin, R. T. (2007). Transforming Taiwan aboriginal cultural features into modern product design: A case study of a cross-cultural product design model. International Journal of Design, 1(2), 45–53. https://www.ijdesign.org/index.php/IJDesign/article/view/46\nSanders, E. B.-N., & Stappers, P. J. (2008). Co-creation and the new landscapes of design. CoDesign, 4(1), 5–18. https://doi.org/10.1080/15710880701875068\nVerganti, R. (2009). Design-driven innovation: Changing the rules of competition by radically innovating what things mean. Harvard Business Press.\nZimmerman, J., Forlizzi, J., & Evenson, S. (2007). Research through design as a method for interaction design research in HCI. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 493–502). Association for Computing Machinery. https://doi.org/10.1145/1240624.1240704"
+  }
+ ],
+ "core": [
+  {
+   "competency": "多元文化與社會研究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "行銷企劃和設計表現整合能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

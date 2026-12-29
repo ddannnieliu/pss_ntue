@@ -1,0 +1,64 @@
+{
+ "semester": "1152",
+ "code": "1288",
+ "name": "人工智慧在教育上應用",
+ "enName": "Educational Practice in Artificial Intelligence",
+ "teacher": "張循鋰",
+ "className": "課傳所博班、教傳碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "媒體識讀或資訊判讀, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "【課程簡介】\n本課程探討人工智慧（Artificial Intelligence, AI）在教育上的應用與研究。課程以學術研讀為主、實作為輔，引導學習者理解概念、評析研究，並完成一份學術報告與一項小型實作。\n\n【教學目標】\n1. 知識：使學習者能說明人工智慧與生成式 AI 的基本概念，以及其在教育上的主要應用與研究議題。\n2. 技能：使學習者能檢索並評析相關研究，並運用 AI 工具完成一項小型教育應用實作。\n3. 態度：使學習者能以審慎、負責的態度使用 AI，重視學術誠信、公平與個人資料保護。\n4. 素養：使學習者能整合理論、實作與倫理考量，判斷 AI 教育應用的價值與限制，並提出有依據的研究觀點。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週 課程說明；AI 在教育上的應用與研究問題\n第2週 AI 與生成式 AI 的基本概念；提示設計初探\n第3週 和平紀念日補假，停課一次\n第4週 AI 素養與教師 AI 能力架構\n第5週 AI 教育應用的研究概況；文獻檢索\n第6週 研究評析方法；評量尺規說明與示範\n第7週 AI 支援教學設計與教材發展\n第8週 民族掃墓節，停課一次\n第9週 期中文獻評析報告與同儕回饋\n第10週 AI 支援學習：智慧家教、對話機器人與適性學習\n第11週 AI 支援評量與回饋；學習分析\n第12週 AI 倫理：公平、隱私與學術誠信；期末專題提案\n第13週 專題工作坊（一）：確認研究問題與設計\n第14週 專題工作坊（二）：原型製作\n第15週 專題工作坊（三）：同儕試用、回饋與修正\n第16週 期末成果發表與同儕回饋\n【彈性補充教學】\n第17週 依回饋修正並繳交期末學術報告\n第18週 整理並繳交反思與修正紀錄\n\n※ 進度得依學習狀況與學校公告調整。"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 單元活動：以情境提問、概念講解、動手做、回饋、反思修正為主要步驟，可跨週完成。\n2. 文獻導讀與討論：學習者輪流導讀，說明研究問題、方法、發現與限制。\n3. 小組實作：2 至 3 人一組，完成一項小型 AI 教育應用，並說明設計依據。\n4. 同儕回饋：指出優缺點、說明理由、提出建議，並給出具體改善方法；進行前由教師示範。\n5. 逐步放手：前期提供範例與鷹架，後期由學習者自主規劃與完成專題。\n\n【AI 使用規範】\n1. AI 使用分為「不用 AI」「AI 協助」「AI 共作」三級，每份作業均標示等級。\n2. 先能用自己的話說明基本概念，再進行 AI 共作。\n3. 使用 AI 時，須寫明工具、用途及自己修改的內容，並為成果負責。\n4. 不得將同學、學童或受訪者的個人資料輸入 AI 工具。\n5. 未揭露 AI 使用情形或無法說明成果者，先面談、補件或重做；再犯依校規處理。不以 AI 偵測工具作為判定依據。\n6. 引用文獻採 APA7 格式，僅引用查得到且讀過的文獻。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 課堂討論與文獻導讀 20%（個人；不用 AI）\n2. 期中文獻評析報告 25%（個人；AI 協助）\n3. 期末小型實作與成果發表 20%（小組；AI 共作）\n4. 期末學術報告 25%（個人；AI 協助）\n5. 反思與修正紀錄 10%（個人；不用 AI）\n\n※ 各項評量尺規於任務開始前提供。\n※ 作業可能以 AI 工具協助初評，初評前移除姓名、學號等個人資料；成績一律由教師決定。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Hwang, G.-J., Xie, H., Wah, B. W., & Gašević, D. (2020). Vision, challenges, roles and research issues of artificial intelligence in education. Computers and Education: Artificial Intelligence, 1, Article 100001. https://doi.org/10.1016/j.caeai.2020.100001\n\nMiao, F., & Cukurova, M. (2024). AI competency framework for teachers. UNESCO. https://doi.org/10.54675/ZJTE2084\n\nMiao, F., & Holmes, W. (2023). Guidance for generative AI in education and research. UNESCO. https://unesdoc.unesco.org/ark:/48223/pf0000386693\n\nNg, D. T. K., Leung, J. K. L., Chu, S. K. W., & Qiao, M. S. (2021). Conceptualizing AI literacy: An exploratory review. Computers and Education: Artificial Intelligence, 2, Article 100041. https://doi.org/10.1016/j.caeai.2021.100041\n\nYan, L., Sha, L., Zhao, L., Li, Y., Martinez-Maldonado, R., Chen, G., Li, X., Jin, Y., & Gašević, D. (2024). Practical and ethical challenges of large language models in education: A systematic scoping review. British Journal of Educational Technology, 55(1), 90–112. https://doi.org/10.1111/bjet.13370\n\nZawacki-Richter, O., Marín, V. I., Bond, M., & Gouverneur, F. (2019). Systematic review of research on artificial intelligence applications in higher education – where are the educators? International Journal of Educational Technology in Higher Education, 16, Article 39. https://doi.org/10.1186/s41239-019-0171-0"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備當代教育傳播與科技理論之專業知識",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備資訊應用、程式設計、多媒體影音製作之能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "能與他人協力合作，具備團隊成員溝通協調並完成任務之能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "能整合相關知識、資料，尋找資源，以分析組織、方案之優勢，並以創意的方法解決學習或組織績效問題",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備學術研究能力",
+   "type": "系級核心能力"
+  }
+ ]
+}

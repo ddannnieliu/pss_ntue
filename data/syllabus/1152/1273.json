@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1273",
+ "name": "數位學習設計研究",
+ "enName": "Research on Digital Learning",
+ "teacher": "王靖曄",
+ "className": "創評日/夜碩(全)",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、瞭解數位學習設計之相關理論基礎與研究脈絡。\n二、掌握數位學習內容設計與學習體驗設計方法。\n三、培養分析數位學習成效與研究方法之能力，且具備基礎研究設計與資料分析知能。\n四、透過文獻閱讀與探討，培養數位學習研究報告撰寫能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週 課程介紹與數位學習設計發展趨勢\n第2週 數位學習理論基礎概念\n第3週 高層次思維於數位學習設計中的應用\n第4週 AIPACK與生成式AI相關研究\n第5週 數位遊戲式學習相關研究\n第6週 數位學習環境與教學實踐\n第7週 數位學習文獻綜整與回顧\n第8週 期中報告\n第9週 數位學習環境設計介紹與操作\n第10週 數位學習環境設計與建置（一）\n第11週 數位學習環境設計與建置（二）\n第12週 數位學習環境設計實際測試\n第13週 數位學習環境設計資料綜整與撰寫\n第14週 期末報告與討論\n第15週 期末報告與討論\n第16週 參與數位學習相關研習活動或競賽\n第17週 端午節\n第18週 期末報告繳交、學習反思與回饋"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 講述法\n2. 分組討論\n3. 文獻導讀\n4. 實作應用\n5. 期末成果展示\n(上課方式分為實體與遠距教學，其中有6次為遠距同步教學課程，遠距教學相關內容公布於Moodle教學平台https://md.ntue.edu.tw/。)"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、課程出席狀況 10%\n二、課程討論參與 10%\n三、個人作業與評量 10%\n四、文獻導讀 10%\n五、期中報告 25%\n六、期末報告 35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 宋曜廷、吳昭容、劉子鍵、廖遠光、洪煌堯、吳心楷、籃玉如、周倩、廖楷民、辛靜婷、潘佩妤（2011）。數位學習研究方法。高等教育出版社。\n2. 黃湘玲、陳美華（2018）。STEAM教育之理論基礎與教學設計原則。科技教育學刊, 25(2), 1–18。\n3. 蔡今中（2014）。社會科學研究與論文寫作：成功發表秘笈。高等教育出版社。\n4. Lai, M. L., Tsai, M.-J., Yang, F.-Y., Hsu, C.-Y., Liu, T. C., Lee, S. W.-Y., Lee, M.-H., Chiou, G.-L., Liang, J. C., & Tsai, C.-C. (2013). A review of using eye-tracking technology in exploring learning from 2000 to 2012. Educational Research Review, 10, 90-115. https://doi.org/10.1016/j.edurev.2013.10.001\n5. Mayer, R. E. (2021). Multimedia learning (3rd ed.). Cambridge University Press. https://doi.org/10.1017/CBO9781139164603\n6. Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive load theory. Springer.\n7. Wang, C.-Y., & Lin, Y. H. (2025). STEAM in early childhood education: Teachers’ curriculum design thinking and implementation self-efficacy. Teachers and Teaching, 1–15. https://doi.org/10.1080/13540602.2025.2490833"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備教育創新與評鑑理論的專業知識",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "以創新與評鑑知能探究教育相關議題及發展教育方案",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

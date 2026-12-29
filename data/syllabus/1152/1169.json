@@ -1,0 +1,40 @@
+{
+ "semester": "1152",
+ "code": "1169",
+ "name": "英語教材教具研發",
+ "enName": "English Teaching Materials Development",
+ "teacher": "許炳煌",
+ "className": "兒英日碩二",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "1. Introduce various teaching materials and instructional aids for English language teaching.\n2. Understand issues related to the development of teaching materials and instructional aids for English language teaching.\n3. Design relevant teaching materials and instructional aids.\n4. Gain practical experience in developing teaching materials and instructional aids for English language teaching."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction to the Course\n2. Theories of English Language Teaching\n3. Methods, Techniques, and Strategies for English Language Teaching\n4. Principles of Developing English Teaching Materials and Instructional Aids\n5. Techniques for Developing English Teaching Materials and Instructional Aids\n6. Selection and Application of English Teaching Materials and Instructional Aids\n7. Analysis of the English Teaching Materials and Instructional Aids Market\n8. Review and Analysis of Research on English Teaching Materials and Instructional Aids\n9. Midterm Report\n10. Theories of Developing English Teaching Materials and Instructional Aids\n11. Principles of Developing English Teaching Materials and Instructional Aids\n12. Techniques for Developing English Teaching Materials and Instructional Aids\n13. Practice in Developing English Teaching Materials\n14. Practice in Developing Instructional Aids\n15. Presentation of Projects on the Development of English Teaching Materials and Instructional Aids\n16. Sharing of Experiences in Developing English Teaching Materials and Instructional Aids by Elementary School English Teachers\n17. Sharing of Development Experiences by Publishers of English Teaching Materials and Instructional Aids\n18. Final Assignment"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lectures\n2. Group Discussions and Sharing\n3. Practice of Teaching Materials and Instructional Aids, and Presentation of Outcomes\n4. Sharing of Experiences in Developing Teaching Materials and Instructional Aids by Teachers and Industry Professionals"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Attendances:   10%\n2. In-class discussions:   20%\n3. Group presentation:   30%\n4. Final assignment:   40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Brown, H. D. (2001). Teaching by principles: An interactive approach to language pedagogy (2nd Ed.). Addison Wesley Longman.\nGraves, K. (1999). Designing language courses: A guide for teachers. Heinle & Heinle.\nHalliwell, S. (2000). Teaching English in the primary classroom. Longman.\nHedge, T. (2003). Teaching and learning in the language classroom. Oxford University Press.\nNunan, D. (1988). Syllabus Design. Oxford University Press.\nRichards, J. C. (2001). Curriculum development in language teaching. Cambridge University Press.\n林敏宜、楊素玲 (2001)。實用教具的設計與製作。啟英。\n新形象 (2003)。教具製作設計。作者。\n張麗雲 (2001)。小朋友教室佈置與教具。民聖文化。\n蔡延治 (1990)。教具設計與製作。 龍騰。\n鄒文莉 (2009)。兒童英語教學13堂課。三民。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

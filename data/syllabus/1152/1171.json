@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "1171",
+ "name": "英語教育專題研究",
+ "enName": "Topics in Elementary School English Education Policy",
+ "teacher": "陳錦芬",
+ "className": "兒英夜碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "Explore current educational issues, including educational policies, educational administration, special/ experimental education, teaching materials, teaching strategies and assessment, classroom management.\nConduct literature survey concerning specific field of English education.\nRespective consultation on design and implementation of studies selected"
+  },
+  {
+   "title": "教材大綱",
+   "text": "Week 1   Policies of Primary School English Education\n\t     Curriculum Guidelines: General/English 9-year/12-year\nWeek 3   Theories of Language acquisition /learning (Chomsky’s UG, \t Natural/Cognitive Learning (Direct method, Natural approach, TPR)\nWeek 5   Behaviorism, Memory\nWeek 7\t Constructivism (1950s~): Vygosky’s Scaffolding\nWeek 9\t Krashen’s comprehensible input, emotional filter, i + 1\n\t Communicative language learning\nWeek 11\t Task-based/ theme-based/content-based instruction/ explicit/\n         implicit/incidental Teaching and Learning/\nWeek 13\t Technology in Education CALL, CMC, AI\nWeek 15 Bilingual education\nWeek 17-18 National Reading Panel: Criteria of Assessment\n        Alphabetics、Phonemic Awareness、Phonics Instruction"
+  },
+  {
+   "title": "實施方法",
+   "text": "Individually deliberate and express personal interest and expertise in certain field of English education.\nGroup students with similar interest topics of English education discussing, exploring, and sharing the data and concepts they have developed  with each other.\nEngage in individual consultations, discussions, and communication with the course professor regarding the specific educational issues selected by each student."
+  },
+  {
+   "title": "評量方式",
+   "text": "Participate enthusiastically in classroom activities and group discussions. 20%\nComplete study paper, including study background and motivation, research questions, and literature structure. 70%\nAttend class rate  10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Coyle, D., Hood, P. & Marsh, D. (2010). Content and language integrated learning. Cambridge University Press.\nGass, S. M. & Mackey, A. (20120). The Routledge handbook of second language acquisition. Routledge.\nLarsen-Freeman, D. & Anderson, M. (2016). Techniques and principles in language teaching. Oxford University Press.\nMarsh, D. (2012). Content and language integrated learning: A development trajectory. Servicio de Publicaciones de la Universidad de Cordoba.\nNational Reading Panel (2000). Teaching children to read: An evidence-based assessment of the scientific research literature on reading and its implications for reading instruction\nRichards, J. C. & Rodgers, T. S. (2001). Approaches and methods in language teaching. Cambridge University Press."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備高階英語聽說讀寫溝通協調及問題解決能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備對英語專業自我成長之終身學習與研究發展之精神。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

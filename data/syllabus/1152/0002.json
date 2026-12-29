@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0002",
+ "name": "線性代數(二)",
+ "enName": "Linear Algebra (II)",
+ "teacher": "陳佩君",
+ "className": "數資一數學組AI資教組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知\n能了解矩陣eigenvalues 與eigenvectors意義\n二、技能\n能解出矩陣eigenvalues 與eigenvectors，以及相關應用\n三、情意\n能明白矩陣eigenvalues 與eigenvectors運算的用途"
+  },
+  {
+   "title": "教材大綱",
+   "text": "上課進度(預估，以實際進度為準)\n第1週\tIntroduction and reviews\n第2週\tEigenvalues and eigenvectors I\n第3週\tEigenvalues and eigenvectors II\n第4週\tDiagonalization I\n第5週\tDiagonalization II\n第6週\t段落複習\n第7週\t期中考\n第8週\t期中檢討\n第9週\tSimilarity I\n第10週\tSimilarity II\n第11週\tPositive definite I\n第12週\tPositive definite II\n第13週\tQuadratic form\n第14週\tConstrained optimization\n第15週    Singular value decomposition\n第16週\t段落複習\n第17週  期末考\n第18週  期末檢討"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授，作業繳交"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席率10%，作業10%，小考20%，期中考30%，期末考30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Gilbert Strang, Linear algebra and its applications , Belmont, CA : Thomson, Brooks/Cole, c2006, 4th ed"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數學專業知能及欣賞能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備多元思考能力與持續追求專業成長。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備資訊素養，並遵守資訊倫理。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

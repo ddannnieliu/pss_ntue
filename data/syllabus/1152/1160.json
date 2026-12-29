@@ -1,0 +1,36 @@
+{
+ "semester": "1152",
+ "code": "1160",
+ "name": "質性研究",
+ "enName": "Qualitative Research Methods",
+ "teacher": "許炳煌",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "This course is designed to introduce the process of carrying out a qualitative study in English language teaching and learning. As it is intended to address the definition and elements of research, students can understand the nature of qualitative research in which a reality of normative behavior in a natural context can be represented and understood. Thus, this course will cover the whole range of methods and approaches currently employed by educational researchers.\nMoreover, in order to acquaint students with skills to conduct a qualitative research, this course will describe the common methods including ethnography, action research, phenomenological research, and narrative research, and will explain how various factors can affect the validity internally or externally. By doing so, practical issues will also be provided through the development of research designs, data-gathering, procedures and data analysis. So that, students are able to consider possible ways of planning their own research, and to collect and analyze non-numerical data.\nIn this respect, qualitative research papers are provided as a reference, and by analyzing and discussing, students will get a clear idea about both the theory that underpins research methodology and practical guidelines for planning and conducting their own research."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction\n2. Research design\n3. Sampling and participants\n4. Contextual issues\n5. Validity examination\n6. Ethnography\n7. Fieldwork/Field research\n8. Narrative research\n9. Case study\n10. Action research\n11. Content analysis\n12. Interview\n13. Observation\n14. Focus groups\n15. Data analysis and Interpretation\n16. Studies related to qualitative research\n17. Group discussion and presentation on research paper\n18. Final assignment (research proposal design)"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lecture: Main ideas and key concepts of related topics will be presented, described, explained and discussed.\n    2. In-class discussion: During the class, students are divided into several groups and each group are given related topics to discuss, and then to share their ideas, opinions or reflections with others.\n    3. Paper presentation: Students are divided into several groups and each group is assigned to a qualitative research paper. Then, each group will give a presentation of research literature, design and results, and their findings and reflection as their mid-term assignment.\n    4. Final assignment: Each student will choice one approach and design a research proposal, including research questions, subjects, instruments and procedures, as final assignment."
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Attendances:\t10%\n2. In-class discussions:   20%\n3. Group presentation:   30%\n4. Final assignment: \t 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Allwright, D. (1996). Observation in the language classroom. Longman.\nBoyatiz, R. E. (2005). Transforming qualitative information: Thematic analysis and code development. SAGE.\nBryman, A. (2012). Social research methods (4th ed.). Oxford University Press.\nCohen, L., Manion, L., & Morrison, K. (2000). Research methods in education. Routledge Falmer.\nCorrine, G. (2011). Becoming qualitative researchers: An introduction (4th ed.). Pearson.\nGoertzen, M. J. (2017). Introduction to quantitative research and data. Library Technology Reports, 53(4), 12–18.\nLofland, J., Snow, D. A., Anderson, L., & Lofland, L. H. (1971). Analyzing social settings: A guide to qualitative observation and analysis. Wadsworth.\nSeliger, H. W., & Shohamy, E. (1989). Second language research methods. Oxford University Press.\nSilverman, D. (2006). Interpreting qualitative data: Methods for analyzing talk, text and interaction. Sage."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

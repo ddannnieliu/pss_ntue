@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0341",
+ "name": "數位互動設計",
+ "enName": "Digital Interaction Design",
+ "teacher": "待聘(數位玩遊)",
+ "className": "數位二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "行動研究, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG17 夥伴關係, SDG4 優質教育, SDG8 尊嚴就業與經濟發展, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程旨在培養對數位互動設計的基本認知與創意思維，理解人與人、人與物及人與數位媒體之間的互動關係，並認識感知、回饋機制、遊戲化、互動敘事及人工智慧等設計應用。透過案例分析、設計思考與實作練習，引導學生掌握使用者需求分析、互動流程規劃、體驗設計及原型製作等能力，培養跨領域整合、創意發想與問題解決能力。最終結合數位科技與設計方法，發展具創新性、易用性及體驗價值的互動作品，並透過專題企劃、使用者測試與成果展演，提升設計實踐及溝通表達能力。\nThis course aims to develop students’ fundamental understanding of digital interaction design and creative thinking. Students will explore the interactive relationships between people, objects, and digital media, while gaining an understanding of design applications such as human perception, feedback mechanisms, gamification, interactive storytelling, and artificial intelligence. Through case studies, design thinking, and practical exercises, students will develop skills in user needs analysis, interaction flow planning, experience design, and prototyping, while cultivating interdisciplinary integration, creative ideation, and problem-solving abilities. Ultimately, students will apply digital technologies and design methodologies to create innovative, user-friendly, and engaging interactive experiences. Through project planning, user testing, and final presentations, students will further enhance their design practice and communication skills."
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週：什麼是互動設計？ Introduction to Interaction Design\n第2週：互動與人的感知 Interaction and Human Perception\n第3週：人與人的互動 Interpersonal Interaction\n第4週：人與物的互動 Human-Object Interaction\n第5週：互動與回饋機制 Interaction and Feedback Mechanisms\n第6週：遊戲化與互動體驗 Gamification and Interactive Experiences\n第7週：互動敘事與情感體驗 Interactive Narrative and Emotional Experiences\n第8週：空間與環境互動 Spatial and Environmental Interaction\n第9週：期中評量 Midterm Assessment\n第10週：資訊傳達互動 Interactive Information Communication\n第11週：數位媒體互動 Digital Media Interaction\n第12週：AI與互動創意 Artificial Intelligence and Interactive Creativity\n第13週：互動設計與公共議題 Interaction Design and Public Issues\n第14週：期末專題企劃-主題設定與問題分析 Topic Development and Problem Analysis\n第15週：期末專題企劃-體驗流程與設計提案 UX Flow and Design Proposal\n第16週：期末專題製作-原型製作與使用者測試 Prototyping and User Testing\n第17週：數位互動體驗展演設計 Exhibition and Presentation\n第18週：期末評量 Final Assessment"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程採用講授教學、案例分析、設計思考、實作練習及專題導向學習等教學方法。透過互動設計案例探討與課堂討論，建立學生對數位互動設計的基本認知；藉由創意發想、使用者需求分析及互動流程規劃，培養設計思考與問題解決能力。課程結合數位工具、AI應用及原型製作，引導學生進行互動體驗設計及使用者測試，並透過小組合作、專題發表及成果展演，提升跨領域整合、創新實踐與溝通表達能力。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與及出席 15%\n小組作業與階段性練習 20%\n期中製作發表 30%\n期末成果發表 35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Sharp, H., Preece, J., & Rogers, Y. (2019). Interaction Design: Beyond Human-Computer Interaction 5/E.\nMacklin, C., & Sharp, J. (2016). Games, Design and Play: A detailed approach to iterative game design. Addison-Wesley Professional.\nIrene Pereyra (2024)，吳郁芸(譯)，UX 互動設計聖經：提升互動體驗的 100 個 UX 設計法則，旗標。\nCharles Montgomery (2016)，鄭煥昇(譯)，是設計，讓城市更快樂：找回以「人」為本的大街小巷，創造人與人的互動連結，時報出版。\n李來春, 陳圳卿, 曹筱玥, 林寶蓮 (2018)，互動設計概論，全華圖書。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備數位科技知識與應用的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合開發與團隊合作素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "擁有設計互動環境與產品的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養美學賞析與創新思維的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

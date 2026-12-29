@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0375",
+ "name": "藝術與設計應用專題",
+ "enName": "Application of Arts and Design",
+ "teacher": "待聘(數位玩遊)",
+ "className": "數位系玩遊夜碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 行動研究, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG17 夥伴關係, SDG4 優質教育, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "課程以當代藝術與設計之理論探索、研究方法及創作實踐為核心，探討藝術、設計、科技與社會文化之間的跨領域關係。透過當代藝術思潮、藝術與設計研究方法、跨媒材實驗、設計思考、AI生成藝術及原型設計等課程內容，引導進行議題探究、創意發想、研究企劃與實驗創作。課程採專題導向及實踐研究之教學模式，結合個別研究、創作實驗、原型測試、同儕評論與迭代修正，培養批判思考、研究分析、創新設計及跨媒材整合能力。最終透過創作成果、研究論述與策展展示之整合，發展具學術研究價值、藝術表現特色及設計應用潛力之專題成果。\nThis course explores contemporary art and design through theoretical studies, research methods, and creative practice, focusing on the interdisciplinary relationships among art, design, technology, and society. Through cross-media experimentation, design thinking, AI-generated art, and prototyping, students develop research projects and creative solutions.\nUsing a project-based and practice-oriented approach, the course cultivates critical thinking, research skills, innovative design, and interdisciplinary integration through creative practice, prototype testing, peer critique, and iterative refinement. Students ultimately present integrated outcomes combining artistic creation, research, and curatorial practice."
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1週：課程導論與專題研究概念 Course Introduction\n第2週：當代藝術思潮與設計趨勢 Contemporary Art and Design Trends\n第3週：藝術與設計研究方法 Research Methods in Art and Design\n第4週：當代藝術與社會議題 Contemporary Art and Social Issues\n第5週：跨媒材設計與創作實驗I Mixed-media Design and Creative Experimentation I\n第6週：跨媒材設計與創作實驗II Mixed-media Design and Creative Experimentation II\n第7週：創意發想與設計思考 Creative Ideation and Design Thinking\n第8週：專題企劃與研究討論 Project Planning and Research Discussion\n第9週：期中評量 Midterm Assessment\n第10週：AI生成藝術與當代設計應用 AI-Generated Art and Applications in Contemporary Design\n第11週：低擬真設計原型與測試 Low-Fidelity Prototyping and Testing\n第12週：同儕評論與迭代設計 Peer Review and Design Iteration\n第13週：中高擬真設計原型與測試 Mid- to High-Fidelity Prototyping and Testing\n第14週：同儕評論與迭代設計 Peer Review and Design Iteration\n第15週：創作實踐 Creative Practice\n第16週：內容與策展規劃 Content Development and Curatorial Planning\n第17週：期末評量I Final Assessment I\n第18週：期末評量II Final Assessment II"
+  },
+  {
+   "title": "實施方法",
+   "text": "課程採取專題導向學習（Project-Based Learning）、研究導向學習及實踐創作之教學模式，結合理論講授、案例分析、研究討論、跨媒材創作實驗、設計原型製作與成果發表等教學方法，引導學生整合藝術與設計理論、研究方法及創作實務，發展具創新性、研究深度與應用價值之專題成果。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂參與及出席15%\n平時作業與階段性練習20%\n期中製作發表30%\n期末成果發表35%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "自編教材"
+  }
+ ],
+ "core": [
+  {
+   "competency": "擁有關懷利他且具國際觀的視野",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備數位科技知識與研發的素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "跨領域整合研究與合作協調素養",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "培養美學評析與設計思維的素養",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

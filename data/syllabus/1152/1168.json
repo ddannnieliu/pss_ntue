@@ -1,0 +1,40 @@
+{
+ "semester": "1152",
+ "code": "1168",
+ "name": "學科內容與語言整合學習：課程設計與實務",
+ "enName": "Content and Language Integrated Learning: Course Design and Practice",
+ "teacher": "許炳煌",
+ "className": "兒英日碩二",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "This course is designed for those who not only want to expand their knowledge of content and language integrated learning (CLIL), but also wish to get involved in pedagogic issues, including strategies and techniques for implementing or developing CLIL in classrooms and other learning situations.  It aims to provide theoretical and practical insight into CLIL by introducing its background, theories, practical ideas and research. Therefore, instructions will focus on reviewing a variety of concepts, characteristics, procedures and techniques in CLIL programs through evaluating the process and outcome of current CLIL classes, programs, projects and studies. It is to show how CLIL can be introduced and developed across very different types of classrooms and schools, and to provide opportunities to observe CLIL classes and to experience CLIL course design and teaching practice. So that, students are able to design, develop and carry out CLIL in their own teaching."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Background to the CLIL movement\n2. Theories, principles and ideas of CLIL\n3. Different curricular models of CLIL\n4. Variations of CLIL\n5. Planning issues of CLIL\n6. Implementation issues of CLIL\n7. Practical examples for translating theory into practice\n8. Mid-term test\n9. Materials for CLIL classrooms\n10. Tasks design for CLIL classrooms\n11. Adaption for CLIL classrooms\n12. Assessment issues in CLIL\n13. CLIL class observation\n14. Related studies in CLIL\n15. Direction for CLIL teachers’ professional development\n16. Final test\n17. CLIL lesson design and presentation\n18. Teaching practice in elementary school"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lecture: Main ideas or key concepts of related topics will be presented, described, explained and discussed.\n    2. In-class discussion: During the class, students are divided into several groups and each group are given related topics or research papers to discuss and to share their ideas, opinions or findings with others.\n    3. Classroom observation: Students are divided into several groups and each group is assigned to a CLIL class in an elementary school. Then, each group will observe and present their reflection and findings as their mid-term assignment.\n    4. Teaching practice: Students are divided into several groups and each group will discuss and design their CLIL lesson plans and activities. Then, each group will demonstrate their lessons as their final assignment."
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Attendances:   10%\n2. In-class discussions:   20%\n3. Mid-term test:\t  30%\n4. Final test: \t 40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Cammarata, L., & Tedick, D. J. (2012). Balancing content and language in instruction: The experience of immersion teachers. The Modern Language Journal,\n      96(2), 251-269.\nCenoz, J., Genesee, F., & Gorter, D. (2014). Critical analysis of CLIL: Taking stock and looking forward. Applied Linguistics, 35(3), 243-262.\nCoyle, D., Hood, P., & Marsh, D. (2010). CLIL: Content and language integrated learning. Cambridge University Press.\nDale, L., & Tanner, R. (2012). CLIL activities: A resource for subject and language teachers. Cambridge University Press.\nDallinger, S., Jonkmann, K., Hollm, J., & Fiege, C. (2016). The effect of content and language integrated learning on students' English and history competences -\n      Killing two birds with one stone? Learning and Instruction, 41, 23–31.\nEchevarria, J., Vogt, M. E., & Short, D. J. Making content comprehensible for elementary English learners: The SIOP model (3rd ed). Pearson.\nLin, A. M. (2016). Language across the curriculum & CLIL in English as an additional language (EAL) contexts: Theory and practice.  Springer.\nHoare, P., Kong, S., & Evans, M. (1997). Co-ordinating language across the curriculum: A handbook for English medium schools.  Hong Kong Institute of\n      Education.\nMehisto, P., Marsh, D., & Frigols, M. J. (2008). Uncovering CLIL: Content and language integrated learning in bilingual and multilingual education. MacMillan\n      Education.\nRuiz de Zarobe, Y. (Ed.). (2016). Content and language integrated learning: Language policy and pedagogic practice. Routledge.\nYang, W. (2015). Content and language integrated learning next in Asia: Evidence of learners’ achievement in CLIL education from a Taiwan tertiary degree\n      programme. International Journal of Bilingual Education and Bilingualism, 18(4), 361-382.\nYuen, Y. L. (2020). Professional development of CLIL teachers. Springer.\n鄒文莉、高實玫 (2018)。CLIL教學資源書：探索學科內容與語言整合教學。書林。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

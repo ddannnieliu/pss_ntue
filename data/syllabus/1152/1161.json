@@ -1,0 +1,36 @@
+{
+ "semester": "1152",
+ "code": "1161",
+ "name": "認知發展理論與研究",
+ "enName": "Cognitive Development: Theory and Research",
+ "teacher": "許炳煌",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "教學目標",
+   "text": "This course will describe and discuss theories and research about Children cognition development that have been formulated and explored over the past thirty years or so.  designed to offer a comprehensive understanding of essential principles for English language teaching assessment. Concepts are introduced with a maximum of practical exemplification and minimum of weighty definition. By the end of the course, students will have gained access to this field, by having a number of useful fundamental ideas and techniques so as to apply those principles to practical classroom contexts."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. Introduction\n2. Brain development\n3. Physiological development\n4. Piaget’s theory of development\n5. Vygotsky’s sociocultural theory of cognition development\n6. Zone of Proximal Development and Scaffolding\n7. Information-processing approaches\n8. Mind-term group presentation\n9. Sensory and perceptual development\n10. Visual development\n11. Auditory development\n12. Language development\n13. Memory development\n14. Conceptual development\n15. Problem solving\n16. Learning skills development\n17. Related studies on cognition development\n18. Final assignment"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. Lecture: Main ideas and key concepts of related topics will be presented, described, explained and discussed.\n    2. In-class discussion: During the class, students are divided into several groups and each group are given related topics to discuss, and then to share their ideas, opinions or reflections with others.\n    3. Presentation: Students are divided into several groups and each group is assigned to a related topic. Then, each group will give a presentation of their findings and reflection as their mid-term assignment.\n    4. Final assignment: Each student will choice one of the topics and discuss its related issues in current elementary school, as final assignment."
+  },
+  {
+   "title": "評量方式",
+   "text": "1. Attendances:   10%\n2. In-class discussions:   20%\n3. Mid-term paper presentation:\t30%\n4. Final assignment:   40%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Chomsky, N. (1972). Language and mind. Harcourt Brace Jovanovich.\nBruce, G. E. (2020). Cognitive psychology: Connecting mind, research, and everyday experience. Cengage.\nLipsitt, L. P., & Reese, H. W. (eds.) (1980). Advances in child development and behavior. Academic Press.\nPiaget, J. (1923). The language and thought of the child. Routledge & Kegean Paul.\nSiegler, R. S., & Alibali, M. W. (2005). Children's thinking. Prentice-Hall.\nWood, D. (1988). How children think and learn. Blackwell."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

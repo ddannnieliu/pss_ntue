@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0268",
+ "name": "畢業專題(二)",
+ "enName": "Graduation Project (II)",
+ "teacher": "林展立",
+ "className": "文四甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "STEAM領域, 個案研討, 自主學習, 問題導向, 專題導向, 實作課程, 總整課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 創新, 工作責任及紀律, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程延續上學期畢業製作之研究探索、文化轉譯與創意設計成果，透過專案實作、產業交流及公開展演，培養學生整合文化創意產業經營與實務執行之能力。具體教學目標如下：\n1. 培養學生整合文化內涵、創意思維與設計實務之能力。\n2. 強化專案管理、團隊協作、經費規劃及資源整合能力。\n3. 培養品牌經營、行銷傳播與文化創意產業實務能力。\n4. 提升展覽策劃、活動執行及觀眾體驗設計能力。\n5. 透過公開展演與成果評估，培養問題解決、專業反思及自主學習能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 畢業製作預展成果檢討與設計深化。\n2. 文化創意專案管理與執行策略。\n3. 團隊分工、進度管理與風險控管。\n4. 成本分析、預算編列與營運規劃。\n5. 群眾募資、政府補助與產業資源整合。\n6. 品牌經營、數位行銷與公共關係。\n7. 展覽策劃、空間規劃與觀眾體驗設計。\n8. 作品製作、使用者測試與品質管理。\n9. 畢業展覽籌備、布展及現場執行。\n10. 專案成效評估、成果彙整與學習反思。"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程採協同教學及專題導向學習（Project-Based Learning, PBL），結合理論講授、業界專題講座、案例研討、分組實作及階段性評圖等方式進行。\n1. 教師協同授課：由授課教師依專業領域講授專案管理、文化創意經營、策展規劃及設計實務等內容。\n2. 業界專題講座：邀請產業實務專家分享專案執行、活動規劃、募資補助、行銷及策展經驗。\n3. 分組專題指導：由各組指導教師定期進行進度檢核、作品討論及問題輔導。\n4. 階段性評圖：透過三次評圖，檢視專案執行、作品品質及展演成果，並依據評審意見持續修正。\n5. 公開展演與成果評估：透過畢業展覽之實際籌備與執行，整合所學並蒐集觀眾回饋，進行成果評估與反思。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 第一次評圖（專案執行計畫與設計深化）：15%\n2. 第二次評圖（作品完成度與展演規劃）：20%\n3. 第三次評圖（畢業展覽與最終成果）：30%\n4. 期末成果報告與專案成效評估：10%\n5. 個人專案貢獻與團隊合作：15%\n6. 課程參與及出席表現：10%\n各階段評量將綜合考量文化內涵、創意表現、專業品質、執行能力及成果完整性，並依據個人實際投入程度、工作紀錄及團隊合作表現進行個別評分。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. Brown, T. (with Katz, B.). (2009). Change by design: How design thinking transforms organizations and inspires innovation. Harper Business.\n2. Osterwalder, A., & Pigneur, Y. (2010). Business model generation: A handbook for visionaries, game changers, and challengers. Wiley.\n3. Project Management Institute. (2021). A guide to the project management body of knowledge (PMBOK® guide) and the standard for project management (7th ed.).\n4. Simon, N. (2010). The participatory museum. Museum 2.0.\n5. Stickdorn, M., Hormess, M. E., Lawrence, A., & Schneider, J. (2018). This is service design doing: Applying service design and design thinking in the real world. O’Reilly Media.\n6. 文化部。文化創意產業政策、獎補助及相關研究資料。https://www.moc.gov.tw/\n7. 文化內容策進院。文化內容產業研究、產業趨勢及相關計畫資料。https://taicca.tw/\n8. 授課教師自編教材、業界專題講座資料及國內外文化創意產業實務案例。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "多元文化與社會研究能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "企業產業經營模式與市場調查能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "行銷企劃和設計表現整合能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

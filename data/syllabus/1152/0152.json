@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0152",
+ "name": "創新設計專題研究",
+ "enName": "Contemporary art and media study",
+ "teacher": "林展立",
+ "className": "文創系EMBA週末假日班碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在探討創新設計之理論基礎、方法與跨領域應用，結合文化創意產業特性及在職學生之專業經驗，透過設計思考、文化轉譯、使用者研究、服務設計及新興科技應用，引導學生重新審視工作場域與產業實務中的問題，發展具有文化內涵、創新價值及實務可行性之設計方案。\n1. 理解創新設計之重要理論、發展趨勢及跨領域應用。\n2. 培養運用設計思考進行問題辨識、需求探索與問題重構之能力。\n3. 強化文化資源轉譯與創新產品、服務及體驗設計之能力。\n4. 培養跨產業知識整合、共同設計及創意實踐能力。\n5. 探討生成式人工智慧與新興科技對創新設計之影響。\n6. 培養創新設計方案之規劃、原型製作、成效評估與實務應用能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 創新設計理論、跨領域思維與設計驅動創新。\n2. 設計思考、使用者需求探索與問題重構。\n3. 文化轉譯、敘事設計與情感設計。\n4. 期中創新設計提案發表與跨領域共創工作坊。\n5. 使用者經驗、服務設計與文化體驗創新。\n6. 生成式人工智慧與人機協同設計。\n7. 社會創新、設計原型製作與成效驗證。\n8. 跨領域創新設計專題成果發表與綜合討論。\n9. 創新設計之職場實踐與延伸反思（彈性自主學習）。"
+  },
+  {
+   "title": "實施方法",
+   "text": "本課程採問題導向學習（Problem-Based Learning）及專題導向學習（Project-Based Learning），結合理論講授、個案研討、設計工作坊、跨領域協作及自主學習，充分運用在職學生之專業背景與實務經驗，促進理論與實務之整合。"
+  },
+  {
+   "title": "評量方式",
+   "text": "課程參與及個案討論\t15%\n設計工作坊與實作\t15%\n期中創新設計提案\t25%\n期末創新設計成果\t35%\n彈性自主學習成果\t10%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Bitner, M. J., Ostrom, A. L., & Morgan, F. N. (2008). Service blueprinting: A practical technique for service innovation. California Management Review, 50(3), 66–94. https://doi.org/10.2307/41166446\nBuchanan, R. (1992). Wicked problems in design thinking. Design Issues, 8(2), 5–21. https://doi.org/10.2307/1511637\nCross, N. (1982). Designerly ways of knowing. Design Studies, 3(4), 221–227. https://doi.org/10.1016/0142-694X(82)90040-0\nDorst, K. (2011). The core of ‘design thinking’ and its application. Design Studies, 32(6), 521–532. https://doi.org/10.1016/j.destud.2011.07.006\nDoshi, A. R., & Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. Science Advances, 10(28), Article eadn5290. https://doi.org/10.1126/sciadv.adn5290\nDunne, A., & Raby, F. (2013). Speculative everything: Design, fiction, and social dreaming. MIT Press.\nLin, R. T. (2007). Transforming Taiwan aboriginal cultural features into modern product design: A case study of a cross-cultural product design model. International Journal of Design, 1(2), 45–53. https://www.ijdesign.org/index.php/IJDesign/article/view/46\nSanders, E. B.-N., & Stappers, P. J. (2008). Co-creation and the new landscapes of design. CoDesign, 4(1), 5–18. https://doi.org/10.1080/15710880701875068\nVerganti, R. (2009). Design-driven innovation: Changing the rules of competition by radically innovating what things mean. Harvard Business Press.\nZimmerman, J., Forlizzi, J., & Evenson, S. (2007). Research through design as a method for interaction design research in HCI. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 493–502). Association for Computing Machinery. https://doi.org/10.1145/1240624.1240704"
+  }
+ ],
+ "core": [
+  {
+   "competency": "企業管理觀念知識與技術能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "現代傳媒及科技應用創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

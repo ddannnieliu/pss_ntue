@@ -20,11 +20,11 @@
   },
   {
    "title": "教學目標",
-   "text": "課程以Resolume Arena投影映射與VJ設計為核心，融入Photoshop製作與Adobe Firefly生成內容，第7-8週期中發表、第16-17週期末發表，安排3次請假（第3、9、13週），並且利用兩個週末進行校外補課（台北美術館），培養學生光雕實務能力。\n軟體方面將運用Adobe photoshop與Adobe Firefly與Resolume VJ Software (arena)進行教學"
+   "text": "本課程是影像藝術的理論與創作課程，探討影像的歷史、美學、媒介與當代實踐。本課程不是軟體教學課程。學期中安排 Photoshop 3 次、Nano Banana 3 與 Resolume Arena 各 1 次工作坊，目的只在讓學生有足夠的工具把想法做成作品，評分重點是概念、論述與影像語言。\n理解影像藝術的歷史脈絡與當代發展，從攝影、錄像到數位與即時影像。\n培養影像閱讀與批判能力，能分析作品的形式、符號與文化意涵。\n發展個人或小組的創作概念，並以影像清楚表達。\n思考影像生成、合成與現場演出等新媒介帶來的美學與倫理問題，包括 AI 生成影像的作者性。\n完成具有論述支撐的影像設計專案，並能公開發表、回應討論。"
   },
   {
    "title": "教材大綱",
-   "text": "軟體方面將運用Adobe photoshop與Adobe Firefly與Resolume VJ Software (arena)進行穿插式教學\n第1週：Resolume安裝與介面\n介紹Resolume Arena下載、硬體需求與Composition介面，載入媒體並測試Layer播放。 作業：設定基本Deck並輸出影片。\n​第2週：媒體管理與基本效果\n學習Clip組織、Group分層與Effects如Blur、Glitch，練習BPM同步轉場。 作業：建5層媒體組合序列。\n​第3週：老師請假1\n​第4週：第3週補課+輸出設定\n補請假內容+MIDI控制器映射與Output解析，測試多螢幕配置。 作業：MIDI控制簡單表演。\n​第5週：Photoshop遮罩製作\nPhotoshop建立精準Mask PNG，投影白光拍照描邊，匯入Resolume Layer Mask。 作業：製作建築物遮罩檔案。\n​第6週：MIDI控制跟Mask應用\n​第7週：期中發表準備\n小組整合前6週技巧，練習Slice映射與Mask應用，模擬表演流程。\n##本週末校外參訪(補課1)\n​第8週：期中發表\n各組展示基礎光雕原型，評審重點在遮罩精度與效果層次，反饋優化。\n​第9週：老師請假2\n​第10週：輸入映射\nInput Mapping Slice、Transform於幾何物件，測試Subdivision。 作業：映射簡單雕塑模型。\n​第11週：Adobe Firefly生成內容\nFirefly AI產生光雕視覺如Mood Boards、重塑樣式，匯入Resolume並映射。 作業：AI生成5個Firefly Clip並優化。\n##本週末校外參訪(補課2)\n​第12週：Firefly應用\n體驗Art-Net DMX與互動投影，分析Firefly應用。 作業：報告融入AI內容管線。\n​第13週：老師請假3\n​第14週：進階投影\nAdvanced Output、Cheat Slices與多表面映射如移動裝置。 作業：建複雜建築投影專案。\n​第15週：VJ表演工作流與優化\nGroup大型Composition、Effect Chain客製與效能調校，整合MIDI/DMX控制。 作業：設計1小時表演Deck。\n​第16週：期末專案準備與發表1\n小組開發完整光雕表演，現場硬體測試與Photoshop/Firefly整合演示。\n​第17週：期末發表2(彈性補充教學週 補課3)\n最終評審完整專案如互動光雕秀，分享部署指南與創意反思。"
+   "text": "單元一（第 1–4 週）：影像理論與歷史基礎\n單元二（第 5–9 週）：影像構成與創作方法，完成期中專案\n單元三（第 10–14 週）：當代影像媒介與議題\n單元四（第 15–18 週）：專案發展與期末發表"
   },
   {
    "title": "實施方法",

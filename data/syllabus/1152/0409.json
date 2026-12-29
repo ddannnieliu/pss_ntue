@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "0409",
+ "name": "復健科學導論",
+ "enName": "Introduction to Rehabilitation Science",
+ "teacher": "詹元碩",
+ "className": "特療碩1",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG1 消除貧窮, SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在使學生認識復健科學的基本理論與實務應用，了解不同身心障礙者的身心特質及復健需求，並結合特殊教育、運動醫學、適應體育及科技輔具等跨領域知識，培養學生分析、評估及應用復健相關策略的專業能力。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "課程說明\n肢體發展遲緩兒童復健理論\n心智發展遲緩兒童復健理論\n心肺功能復健理論\n運動醫學與復健概念\n運動傷害\n按摩理論與操作\n期中評量\n文獻探討-癲癇與復健模式\n文獻探討-腦性麻痺復健治療模式\n文獻探討-自閉症與復健治療模式\n文獻探討-過動症與復健治療模式\n文獻探討-躁症鬱症與復健治療模式\n文獻探討-焦慮症與復健治療模式\n專題報告- 適應體育與殘障運動\n專題報告-移動性科技輔具\n專題報告- 3Ｃ科技輔具\n專題報告-音樂治療與遊戲治療\n專題報告-休閒治療與馬術治療"
+  },
+  {
+   "title": "實施方法",
+   "text": "課堂講授、共同討論、專題報告"
+  },
+  {
+   "title": "評量方式",
+   "text": "上課參與狀況及學習態度 30%       \t期中考 20%   專題報告 50%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.\tSusan B O’Sullivan, Thomas J Schmitz (2007): Physical Rehabilitation: Assessment and Treatment. F.A. Davis Company (簡盟月 等人譯: 復健醫學-評量與治療。合記 台灣)\n2.\tJan C. Galvin, Marcia J. Scherer: Evaluating, Selecting, and Using Appropriate Assistive Technology (王明雯等譯2002，特教科技的評估與選用。五南，台北市)\n3.\t連倚南 等(2012)：復健醫學 台北市 合記"
+  }
+ ],
+ "core": [
+  {
+   "competency": "掌握早期療育趨勢與相關議題",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備批判思考與研究評析能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

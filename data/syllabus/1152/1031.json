@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1031",
+ "name": "合球教學與指導",
+ "enName": "Teaching and Guidance of Korfball",
+ "teacher": "黃英哲",
+ "className": "體三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "團隊合作, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、認知：\n(一)專門知識(知識層面)：瞭解合球運動的本質與基本規則。\n(二)認知過程能力（認知層面）：具備合球戰術與技術之基本理解與分析能力。\n二、技能：\n(一)增進合球比賽的互動溝通力、個人比賽解讀力與個人攻守技術。\n(二)具備合球基本技術示範能力。\n三、情意\n(一)能主動學習，享受合球的樂趣，培養邁向健康人生之福祉為己任之態度。\n(二)將合球講求團隊有效合作，犧牲個人目標以達成團隊目標的特性，實踐於生活中，促進博雅關懷。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "第1至16週：課程教學\n以下為本課程預定之教學內容，原則上依所列順序進行授課，惟考量各單元之關聯性、學生先備知識與能力、學習情形及實際教學需求，各單元之教學順序、內容、深度、時數及進度得予以彈性調整或相互整合。實際授課以促進學生有效學習及達成課程教學目標為原則，課程評量則以實際授課內容及相關學習任務為依據。\n\n一、基本規則介紹\n二、影帶賞析\n三、器材使用說明\n四、控球與定位投籃\n五、傳接球\n六、罰球與上籃\n七、V型(動態)投籃\n八、爭反彈球\n九、防守技術\n十、自由傳球\n十一、2-2進攻陣型(進攻角色介紹：虎、豹、狼、熊)。\n十二、3-1進攻陣型。\n十三、3-1及2-2進攻陣型變換訓練。\n十四、4-0進攻陣型。\n\n第17至18週：彈性授課與自主學習\n以自主學習為原則，惟得視實際授課進度及教學需求，彈性安排課堂教學或其他學習活動。自主學習期間，學生依據課程性質、實際授課內容及教師提供之學習指引，進行複習、統整、延伸學習或實作練習，以鞏固及深化學習成果。具體學習安排及成果檢核方式，由教師依實際教學情形適時向學生說明。"
+  },
+  {
+   "title": "實施方法",
+   "text": "一、基本技術練習。\n二、小組攻防陣型練習。\n三、比賽。"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、筆試：10%。\n二、課堂比賽溝通、解讀力與技術評量：60%。\n三、出缺席情況：30%\n\n各項評量之內容、次數及實施方式，得視實際教學進度、學生學習情形及教學需求彈性安排。若部分評量項目因實際教學需求而未實施，其原訂配分將依其餘評量項目之原訂比例重新分配，學期成績仍以百分制計算。\n有關出缺席及成績評定，悉依本校相關規定辦理。依本校學則第27條，缺、曠課累積達該科目授課總時數二分之一者，該科學期成績以零分計算。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1. 中華民國合球協會(2011) 。國際合球規則中文版。台北：作者。\n2. 陳祐正譯 (1993)。合球訓練1001講。台北：中華民國合球協會。\n3. 黃英哲(1995)。合球－兩性共存共榮的團隊球類運動。北師體育，2，61-74。\n4. 黃英哲(1997)。合球入門教材。北師體育，4，110-116。\n5. 黃英哲（2010）。合球，載於胡志鋒（主編），簡易運動規則（頁90-98）。臺北縣：龍騰文化。\n6. 黃英哲、林靜萍(2009)。學校體育教材教法與評量：合球。台北市：國立教育資料館。\n   (http://search.nioerar.edu.tw/edu_paper/data_image/e0001113/0n0/20091100/p0000184.pdf)\n7. Crum, B. (2003). Korfballconcepts. Bunnik, The Netherlands: KNKV.\n8. Crum, B. (2005). Korfball made sample and present stars. Utrecht, The Netherlands: KNKV.\n9. Crum, B. (2012). The IKF guide to korfball coaching. Zeist, The Netherlands: IKF.\n10. Emmerik, R et al. (1994). Korfball, an insight: The latest views about coaching and\n      training.  Bunnik, The Netherlands: IKF.\n11.Verheijen, R. (2014). The original guide to football periodisation: Always play with your strongest team\n      (Part 1). The Netherlands: World Football Academy BV.\n12.Verheijen, R. (2020). The original guide to football coaching theory: The fundamentals how to coach\n      football (Part 1). The Netherlands: Football Coach Evolution. ."
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動專業學習",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動觀摩與參與",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
