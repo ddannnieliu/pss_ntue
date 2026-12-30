@@ -1,0 +1,56 @@
+{
+ "semester": "1152",
+ "code": "0926",
+ "name": "創新教學案例研究",
+ "enName": "Studies in Case Study of Innovative Instruction",
+ "teacher": "王佩蘭",
+ "className": "課傳所課程科技碩專一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "個案研討, 專題導向"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 團隊合作, 創新, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、探討創新教學設計的定義與特性。\n二、建立創新教學設計的基本概念。\n三、認識創新教學設計的取向與趨勢。\n四、掌握不同創新教學分析取向進行案例分析。\n五、運用不同創新教學分析要素進行創新教學案例分析"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週次\t        課程與教材大綱\t參考用書\n(1.2)\t學期教學計畫說明、創新教學的結構與即興內涵與要素\t如參考資料\n(3.4)\t創造力與創新教學發展\t                        如參考資料\n(5.6)\t創新教學案例相關論文解析(一)\n(7.8)\t創新教學案例相關論文解析(二)\n(9.10)\t4P理論視角下的創新教學案例分析(一):案例討論\t如參考資料\n(11.12)\tEducating for Creativity & Innovation:\n                A Comprehensive Guide for Research-Based\n                Practice(一) :案例討論\t                        如參考資料\n(13.14)科技新視野:行動學習、Stem(Steam)課程:案例討論\t如參考資料\n(15.16)12年國教素養導向課程VS 創新教學發展:案例討論\t如參考資料\n(17.18)期末案例分析發表報告"
+  },
+  {
+   "title": "實施方法",
+   "text": "講述法、問答法案例討論、學習社群(小組合作、分組討論)、建置課程網站、多媒體輔助。"
+  },
+  {
+   "title": "評量方式",
+   "text": "一、平時教學設計與測驗(含演示或口頭報告):40%。\n二、期末分析報告(書面):40%\n三、平時參與表現:20%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Sawyer,R.K.(2011). Structure and improvisation in creative teaching.New York: Cambridge University Press.\nTreffinger,D.J., Schoonover,P.F.,Selby,E.C. (2013).\n\nEducating for Creativity & Innovation: A Comprehensive Guide for\nResearch-Based Practice. Tex. : Prufrock Press.\n\n張輝誠。(2018)。學思達增能 :張輝誠的創新教學心法。台北:親子天下。\n孫劍秋等。(2012)。創新教學與課室觀察。台北:五南。\n臺南市政府教育局。 (2018)。20個STEAM新視野：臺南創新教學典範。 台北:親子天下。\n鄭聖敏, 王曼娜, 桑慧芬, 顏靖芳(譯)(2014)。創造力與創新教育：創造力教學實務指引(原作者:Treffinger,D.J., Schoonover,P.F.,Selby,E.C.)。台北:華騰文化。(原著出版年:2013)\n潘裕豐等。(2015)。創新教學，教學創新：從幼兒園到高中的創意教學方案與課程設計。台北:華騰文化。\n蔡東鐘(2015)行動學習實踐與創新教學設計。台北:天空數位圖書。\n劉唯玉(主編)(2015)。老師說故事:創新教學案例。花蓮縣壽豐鄉:劉唯玉。\n韩雪译(譯)。(2017)。创新教育模式 :让课堂“活”起来(原作者:Gayle H. Gregory)。哈爾濱市 : 黑龍江教育出版社。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "能與他人協力合作，具備團隊成員溝通協調並完成任務之能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備學術研究能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "解決學校課程與教學問題之研究能力",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "課程與教學方案的反思與創新知能",
+   "type": "系級核心能力"
+  }
+ ]
+}

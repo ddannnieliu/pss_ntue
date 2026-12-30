@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0476",
+ "name": "管弦樂器之表演與實務(二)",
+ "enName": "Orchestra Performance and Practice II",
+ "teacher": "王雅蕙",
+ "className": "音碩班",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "人際互動, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "This class is a practical learning about leadership and performing in an Orchestra.  2023-24 will see this credit split into primarily two parts:\n\nA. 弓法, 指揮法及總譜閱讀 Principal Strings Leadership\nB. 實驗性小型樂團 Lab Orchestra\n\n*Pre-requisite 修課前 (Requirement必):\n•  Currently holding an orchestral Principal leadership\n現任交響樂團首席身分"
+  },
+  {
+   "title": "教材大綱",
+   "text": "實驗性小型樂團 Lab Orchestra\nTies in with 指揮 & 指揮法研究; actual rehearsals/concert performances with Graduate Conducting Majors.\n\nTarget: 管弦樂團團員，鋼琴主修 （彈奏交響曲）, 指揮\nOrchestral instrumentalists, Pianists (piano score of Symphonies), Conductors"
+  },
+  {
+   "title": "實施方法",
+   "text": "Monday evenings 6:30-7:50pm, additional Lab Orchestra times TBA."
+  },
+  {
+   "title": "評量方式",
+   "text": "評量方式：\nVarious. Fulfill at least (15x45mins = approx. 12 hours) per semester."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "REPERTOIRE Spring 2027\nBrahms Symphonies Nos. 1-4"
+  }
+ ],
+ "core": [
+  {
+   "competency": "3.團隊合作能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "9.專業知識能力。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "具備音樂展演相關專業領域之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備掌握音樂國際視野之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備全方位藝術表演能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

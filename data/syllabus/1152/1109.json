@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1109",
+ "name": "物理化學(二)",
+ "enName": "Physical Chemistry(II)",
+ "teacher": "王辰文",
+ "className": "自二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程將連結學生既有高中(物質科學化學部分)化學知識，再漸進式講解量子力學重要的基本概念和相關應用協助學生增進對課程的專業知識理解"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.Introduction\n2.Classical Mechanics and the Old Quantum Theory\n3.The Principles of Quantum Mechanics. I. De Broglie Waves and the Schrödinger Equation\n4.The Principles of Quantum Mechanics. II. The Postulates of Quantum Mechanics\n5.The Electronic States of Atoms. I. The Hydrogen Atom\n6.The Electronic States of Atoms. II. The Zero-Order Approximation for Multielectron Atoms\n7.The Electronic States of Atoms. III. Higher-Order Approximations\n8.The Electronic States of Diatomic Molecules\n9.The Electronic States of Polyatomic Molecules\n10.Translational, Rotational, and Vibrational States of Atoms and Molecules"
+  },
+  {
+   "title": "實施方法",
+   "text": "板書講課為主，投影片穿插輔助教學"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席成績佔10%\n三次考試各佔30%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定用書: Physical Chemistry, R. G. Mortimer, 3rd Ed. Academic Press (2008)，偉明圖書\n參考用書: Atkins' Physical Chemistry , 8th Ed, Oxford\n\n注意: 因配合著作權法規範，請勿非法影印，轉傳和下載以免觸法"
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備科學素養與跨領域的思維，遵守專業倫理，培養跨領域的學習能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

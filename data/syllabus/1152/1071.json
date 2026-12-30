@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1071",
+ "name": "體育教學法概論",
+ "enName": "Introduction of teaching methods for physical education",
+ "teacher": "鐘敏華",
+ "className": "體二甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 團隊合作, 問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "(一)瞭解健康與體育課程目標及體育之教學方法；\n(二)學習並改善對體育教材的組織及表達能力；\n(三)培養認真之專業態度。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "週 次        授    課    內    容\n----------------------------------------------------\n一溝通課程內容\n二第一章 健體領域目標與轉化\n三第一章 健體領域目標與轉化、第十一章 有效體育教學\n四第八章 體育教學策略 (講述、命令式、練習式）\n五第七章 基本教學技術（示範、練習式）、\n  第十三章三、四節 演式要領\n六分組教學法練習\n七第七章 基本教學技術（練習、互惠式）\n八分組教學法練習\n九第八章 體育教學策略（討論、包含式）\n十分組教學法練習\n十一第八章 體育教學策略（問答、導引式）\n十二分組教學法練習\n十三第三章 體育課程設計(運動教育模式)\n十四第三章 體育課程設計(適能教育模式)\n十五第三章 體育課程設計(動作分析模式)\n十六第十章 課室管理\n十七期 末 考\n十八第四章 學校本位課程發展"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授、作業、討論及實際演示等方法"
+  },
+  {
+   "title": "評量方式",
+   "text": "(一)平時表現 15%；      (二)課堂發言討論 15%；\n(三)作業 20%；      (四)學期測驗 20%；    (五)教案與教學法演示 30%。\n1. 作業必須於規定日期繳交，遲交一日扣十分；遲交超過五天，視同未交，以零分計。\n2. 無故缺席不到（非公、喪假）三次，視同退選，不給分數；遲到20分鐘等同於該節課缺席。若公假超過三次以上，則該次等同於缺席。\n3. 因故無法參與測驗或缺席，請自行約定時間補測或紀錄，教學者不需負責通知。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "指定書籍\n張春秀等著（2013）：健康與體育領域教材教法。台北縣三重市：冠學文化。\n周宏室(1997)： Mosston(摩斯登)體育教學光譜的理論與應用。台北市: 師大書苑。\n\n參考書籍\n林合懋譯（2004）：兒童發展指標：4到14歲學童的成長型態與合適課程。台北：遠流。（Original：Wood C. Yardsticks: Children in the classroom, ages 4-14: A resource for parents and teachers）\n李勝雄主編(民90)。九年一貫健康與體育教學理論與實務。台北市: 師大書苑。\n許義雄譯（1997）。兒童發展與身體教育，台北：美商麥格羅.希爾。（Original：Gallahue, D. L. Developmental physical education for today’s children.）.\n許義雄、黃月嬋譯(民90)。體育教學策略。台北市:麥格羅希爾。（Original：Rink, J. E. Teaching physical education for learning (3rd ed.), Madison: Brown & Benchmark.）\nClark, R.（2004）。優秀是教出來的，台北：雅言。（Original：The essential 55: An discovering the successful student in every child.）\nSiedentop, D. & Tannehill, D. (2000).  Developing teaching skills in physical education (4th ed.).  Mountain View, CA: Mayfield.\n期刊部份\n中華體育 、體育學報 (中華民國體育學會)；大專體育、大專體育學刊(大專體總)；\n學校體育雙月刊、國民體育季刊  (教育部)；\nJournal of Teaching in Physical Education. (JTPE; Human Kinetics)；\nJournal of Physical Education, Recreation, and Dance. (JOPERD; The American Alliance for Health, Physical Education, Recreation, and Dance, AAHPERD).\n網路\n教育部，國小/國中，國民教育社群網¬，課程綱要_97課綱。\n國家教育研究院，教育資源及出版中心。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "體育運動專業學習",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "體育運動專業實踐",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

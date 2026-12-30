@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1120",
+ "name": "無機化學",
+ "enName": "Inorganic Chemistry",
+ "teacher": "王辰文",
+ "className": "自三甲",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "自主學習, 問題導向, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG7 可負擔的潔淨能源, SDG9 產業創新與基礎設施"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習, 問題解決, 資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 本課程將連結學生既有高中化學知識，再漸進式講解無機化學重要的基本概念和相關應用協助學生增進對課程的專業知識理解\n2. 經由討論報告學習無機化學的邏輯分析能力和對基礎無機化學應用於當代化學科技的廣泛了解"
+  },
+  {
+   "title": "教材大綱",
+   "text": "1.Introduction\n2.Atomic Structure\n3.Simple Bonding Theory\n4. Symmetry and Group Theory\n5. Molecular Orbitals\n6. Acid-Base and Donor-Acceptor Chemistry\n7. Coordination Chemistry I: Structures and Isomers.\n8. Coordination Chemistry II: Bonding\n9. Coordination Chemistry III: Electronic Spectra"
+  },
+  {
+   "title": "實施方法",
+   "text": "板書/投影片穿插輔助教學"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席成績佔10%\n期中考佔45%\n期末考佔45%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "1.指定用書：”Gary L. Miessler, Paul J. Fischer, Donald A. Tarr “Inorganic Chemistry” 5th ed.  (Pearson New International Edition)\n2.參考書籍：    F. A. Cotton, \"Chemical Applications of Group Theory\", 3rd Ed., 1990, Wiley-Interscience."
+  }
+ ],
+ "core": [
+  {
+   "competency": "獲得基礎科學專門學科知識與實驗設計操作能力，並能提升專業知識的應用、探索與學習興趣。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備科學素養與跨領域的思維，遵守專業倫理，培養跨領域的學習能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

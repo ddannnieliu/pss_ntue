@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1177",
+ "name": "青少年小說研究",
+ "enName": "Studies on Young Adult Fiction",
+ "teacher": "賴維菁",
+ "className": "兒英夜碩二",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程以「科幻小說與反烏托邦」為主軸，涉及後人類、記憶、生命等議題。課程內容涵蓋三個部分: (一)青少年小說賞析--此部分由同學輪流提出問題(類似口頭報告的方式)，進行全班討論；(二)相關概念講授；(三)文學研究方法的簡介與實作。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "This schedule is merely tentative. A finalized schedule will be given in the first class.\nWEEK\tDATE\tTIMETABLE\n1\tOrientation\nKeywords discussion: Young Adult Literature, Science Fiction, Dystopia\nNever Let Me Go (video)\n2\tScythe\nLiterary terms (I)\n3\tHow to start your res\nScythe\nLiterary terms (II)\n4\tScythe\nTheory of Adaptation by Linda Hutcheon\n5\tScythe\nPossible topics\n6\tScythe\nhow to write an outline\n7\tOutline discussion, How to write a paper\nThe Giver\n8\tThe Giver\n9\tThe Giver\n        Final Paper Due"
+  },
+  {
+   "title": "實施方法",
+   "text": "Q & A, lecture, discussion, written report"
+  },
+  {
+   "title": "評量方式",
+   "text": "Q and A (20%); in-class assignments or reflections (30%); final paper (8-10 pages written in English) (30%); attendance and class participation (20%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Coats, Karen. The Bloomsbury Introduction to Children’s and Young Adult Literature. London: Bloomsbury Academic, 2018.\nLowry, Lois. The Giver. Houghton Mifflin, 2014.\nShusterman, Neil. Scythe. Simon & Schuster Books for Young Readers, 2026."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

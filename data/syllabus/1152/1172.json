@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1172",
+ "name": "科技輔助英語教學與學習",
+ "enName": "Technology enhanced language teaching and learning",
+ "teacher": "簡雅臻",
+ "className": "兒英夜碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "資訊科技應用"
+  },
+  {
+   "title": "教學目標",
+   "text": "This course explores the integration of emerging technologies into English language teaching (ELT). Students will critically analyze research on language learning in virtual worlds, game-based learning, corpus linguistics for ELF, Minecraft gameplay for ELT, AI applications, and synchronous online teaching for young learners. Emphasis will be placed on designing and evaluating digital lesson plans that align with Sustainable Development Goals (SDGs).\nHere are the learning objectives:\nTechnology-Assisted Language Learning Frameworks\n1.\tIdentify key theories and frameworks related to technology-assisted language learning, including TPACK, SAMR, and Ludic Language Pedagogy.\n2.\tExplain core concepts of corpus linguistics, game-based learning, and AI applications in English language teaching.\n3.\tIncorporate effective digital tools for synchronous English lessons.\nCorpus Linguistics and Data-Driven Learning\n4.\tExplain how corpus linguistics can support English as a Lingua Franca (ELF) instruction.\n5.\tImplement corpus-based techniques to develop authentic and data-driven language learning materials.\n6.\tCompare and contrast corpus-driven approaches with traditional ELT methodologies.\nGame-Based Learning and Virtual Worlds\n7.\tExplain how Minecraft and other virtual worlds can facilitate second language acquisition.\n8.\tDevelop an interactive Minecraft-based language task for communicative language teaching.\n9.\tEvaluate the effectiveness of game-based teaching methods through empirical research.\nArtificial Intelligence in English Language Teaching (AI for ELT)\n10.\tSummarize research findings on AI-powered language learning and game-based learning in ELT.\n11.\tCreate an AI-enhanced language lesson incorporating ChatGPT or AI-powered feedback tools.\n12.\tAssess the strengths and weaknesses of AI-driven feedback tools in English language learning.\n13.\tReflect on the ethical considerations of using AI and digital tools in language teaching.\nMobile and Online Teaching Tools for ELT\n14.\tUse digital tools like Nearpod, Pear Deck, Flipgrid, and Perusall to design engaging language-learning activities.\n15.\tDescribe the pedagogical applications of mobile-assisted language learning for reading and listening comprehension.\n16.\tCompare and contrast synchronous and asynchronous online teaching strategies for young language learners.\nVirtual & Synchronous Language Learning\n17.\tEvaluate the effectiveness of different virtual learning environments, such as VR-based learning, Minecraft, and Microsoft Teams.\n18.\tJustify the selection of specific game-based, AI-enhanced, or corpus-driven methodologies for ELT lesson plans.\n19.\tCritique existing digital lesson designs and propose improvements based on research-based principles.\nLesson Planning and Digital Task Design\n20.\tDesign a technology-enhanced ELT lesson plan aligned with Sustainable Development Goals (SDGs).\n21.\tProduce and present a final digital lesson demo incorporating AI, game-based learning, or corpus linguistics."
+  },
+  {
+   "title": "教材大綱",
+   "text": "This course will be conducted face-to-face, with a strong emphasis on hands-on learning, interactive discussions, and collaborative lesson design. Each session will integrate empirical research (2020-2024) with practical applications of digital tools for English language teaching. Students will engage in in-class workshops, where they will explore and experiment with technologies such as Minecraft Education, AI-powered writing assistants, corpus analysis tools, and mobile-assisted language learning applications. Group activities will involve designing and testing game-based, AI-enhanced, and synchronous online teaching strategies for various ELT contexts, with a particular focus on young learners and English as a Lingua Franca (ELF). Throughout the course, students will develop a technology-enhanced lesson plan, aligning their instructional design with Sustainable Development Goals (SDGs). Weekly discussions, peer feedback, and guided instructional design activities will help refine these lesson plans, culminating in a final in-class presentation where students will demonstrate their innovative, research-informed teaching strategies in action."
+  },
+  {
+   "title": "實施方法",
+   "text": "Week 1-2 – Introduction: Technology & ELT Frameworks\n•\tTopics:\no\tTPACK & Teaching SDGs in ELT\no\tMiro Lesson Planning\no\tChatGPT for ELT Lesson Planning\n•\tReadings:\no\tBrown, C. (2021). The New General Service List: A Revised Core Vocabulary for ELT.\nWeek 3-4 – Corpus Linguistics for English as a Lingua Franca (ELF)\n•\tTopics:\no\tUsing Corpora to Analyze ELF in Teaching\no\tLexile & Corpus-Based Material Design\n•\tReadings:\no\tBoulton, A. & Pascual Pérez-Paredes. (2024, in press). Data-driven learning: Pedagogy and technology. In R. Hampel & U. Stickler (Dir.), Bloomsbury handbook of language learning and technology. Bloomsbury Publishing.Week 5-6 – AI in English Language Teaching\n•\tTopics:\no\tAI for English Lesson Planning (MagicSchool, MagicStudent, Twee)\no\tAutomated Feedback for ELT (Mizou, Chatbot)\n•\tReadings:\no\tLai, W. Y. W., & Lee, J. S. (2024). A systematic review of conversational AI tools in ELT: Publication trends, tools, research methods, learning outcomes, and antecedents. Computers and Education: Artificial Intelligence, 7, 100291. https://doi.org/10.1016/j.caeai.2024.100291\nWeek 7-8 – Game-Based Learning: Minecraft for ELT\n•\tTopics:\no\tMinecraft for Vocabulary and Language Acquisition\no\tDesigning Interactive ELT Tasks\n•\tReadings:\no\tReinhardt, J., & Thorne, S. L. (2020). Ludic Language Pedagogy: Teaching with Games. Language Learning & Technology.\no\tChien, Y.-C. (2019). The language of massively multiplayer online gamers: A study of vocabulary in Minecraft gameplay. The Electronic Journal for English as a Second Language, 23(3). Retrieved from https://www.tesl-ej.org/wordpress/issues/volume23/ej91/\nWeek 9-10 – Digital Tools for ELT & SDG Lesson Planning\n•\tTopics:\no\tUsing Pear Deck, Nearpod, & Wordwall for ELT\no\tSDG Climate Action Superhero Lesson\n•\tReadings:\no\tSung, Y. T., et al. (2021). Effects of Mobile-Assisted Language Learning on EFL/ESL Reading Comprehension. Educational Technology & Society.\nWeek 11-12 – Synchronous Online Teaching for Young Learners\n•\tTopics:\no\tEngaging Young Learners in Virtual ELT\no\tVideo-based Feedback on Microsoft Teams\n•\tReadings:\no\tDao, P., Bui, T. L. D., Nguyen, D. T. T., & Nguyen, M. X. N. C. (2023). Synchronous online English language teaching for young learners: Insights from public primary school teachers in an EFL context. Computer Assisted Language Learning. https://doi.org/10.1080/09588221.2023.2260429\nWeek 13-14 – Virtual Worlds & Language Learning\n•\tTopics:\no\tLanguage Learning in the Metaverse & Virtual Reality\no\tTask-Based Learning in Virtual Worlds\n•\tReadings:\no\tChen, B., Wang, Y., & Wang, L.-H. (2022). The effects of virtual reality-assisted language learning: A meta-analysis. Sustainability, 14(6), 3147. https://doi.org/10.3390/su14063147\nWeek 15-18 – Final Project: ELT Digital Lesson Demos\n•\tFinal Presentations:\no\tStudent-led SDG-focused lesson demo\no\tPeer feedback & revision\n•\tAssessment:\no\tDigital Lesson Plan Submission\no\tReflection on Technology Integration"
+  },
+  {
+   "title": "評量方式",
+   "text": "•\tParticipation (20%) – Engagement in discussions, Perusall readings, and online forums.\n•\tReading Reflections (20%) – Weekly critical reflections on assigned empirical research.\n•\tLesson Design (30%) – Creation of a tech-integrated lesson aligned with SDGs.\n•\tFinal Project (30%) – Presentation and evaluation of a digital ELT lesson"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Browne, C. (2014). The New General Service List version 1.01: Getting better all the time. Korea TESOL Journal, 11(1), 35–50.\nBoulton, A. & Pascual Pérez-Paredes. (2024, in press). Data-driven learning: Pedagogy and\n    technology. In R. Hampel & U. Stickler (Dir.), Bloomsbury handbook of language learning\n    and technology. Bloomsbury Publishing.Week 5-6 – AI in English Language Teaching\n\nChen, H., & Lin, Y. (2022). The effectiveness of VR-based language learning in the EFL context.\n　　ReCALL Journal, 34(2), 123–140.\nChien, Y.-C. (2019). The language of massively multiplayer online gamers: A study of\n    vocabulary in Minecraft gameplay. The Electronic Journal for English as a Second\n    Language, 23(3). Retrieved from https://www.tesl-ej.org/wordpress/issues/volume23/ej91/\nDao, P., Bui, T. L. D., Nguyen, D. T. T., & Nguyen, M. X. N. C. (2023). Synchronous online English language teaching for young learners: Insights from public primary school teachers in an EFL context. Computer Assisted Language Learning. https://doi.org/10.1080/09588221.2023.2260429\nHwang, W. Y., & Chang, H. (2023). AI and English language teaching: Affordances and challenges. British Journal of Educational Technology, 54(2), 345–360.\nPérez-Paredes, P. (2020). Corpus linguistics for education: A guide for research. Routledge.\nReinhardt, J., & Thorne, S. L. (2020). Ludic language pedagogy: Teaching with games. Language Learning & Technology, 24(1), 35–53.\nSung, Y. T., Chang, K. E., & Yang, J. M. (2021). Effects of mobile-assisted language learning on EFL/ESL reading comprehension: A meta-analysis. Educational Technology & Society, 24(2), 1–16."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

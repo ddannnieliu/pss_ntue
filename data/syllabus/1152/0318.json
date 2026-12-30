@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0318",
+ "name": "英語教學觀摩與試教",
+ "enName": "English Language Teaching: Observation and Demonstration",
+ "teacher": "盧明,戴雅茗",
+ "className": "幼兒園雙語課程學分學程",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達"
+  },
+  {
+   "title": "教學目標",
+   "text": "本課程旨在培養學生幼兒園英語融入教學的基本知能與實務能力。透過幼兒語言習得理論、教學現場觀摩、教學活動設計及實際試教，引導學生理解幼兒認知發展特性與第二語言習得歷程，並學習運用適齡、適性且具互動性的教學策略。\n修習本課程後，學生應能夠：(1) 認識幼兒園英語融入的原則及適齡教學策略; (2) 觀察、分析及評估幼兒英語融入活動; (3) 運用兒歌、故事、遊戲、律動及教具設計英語融入活動; (4) 使用適當的 Classroom English 引導幼兒參與學習; (5) 設計並實施符合幼兒發展需求的英語教學活動; (6) 透過同儕回饋與教學反思，持續改善教學實踐。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "英語融入幼兒園學習活動\n(1)兒歌與韻文（Nursery Rhymes） (2)繪本故事（Storytelling） (3)TPR（Total Physical Response） (4)遊戲學習（Play-based Learning）(5)主題式教學（Theme-based Instruction）\n\n課程進度：\nW1 (2/15)\t課程介紹 Everyday Routines & Managing the classroom\nW2 (2/22)\tTotal Physical Response (Let’s Do It)\nW3 (3/1)\tHoliday\nW4 (3/8)\t多模態 (Multimodality) & 歌謠律動活動 (Let’s Sing)\nW5 (3/15)\tKindergarten Visit (1)\nW6 (3/22)\tDemo (1): 英語融入晨間活動 (Morning Session)\nW7 (3/29) \t多重感官 (Multisensory) & 美勞活動 (Let’s Make It)\nW8 (4/5)\tHoliday\nW9 (4/12)\t(Midterm Exam Week) Kindergarten Visit (2)\nW10 (4/19)\t繪本與故事教學 (Let’s Listen To A Story)\nW11 (4/26) \tInvited Speaker (楊禎禎老師) 講題: 適合幼兒的英語繪本\nW12 (5/3)\t玩遊戲 (Let’s Play)\nW13 (5/10)\tDemo (2): 英語融入故事與學習活動\nW14 (5/17)\t英語融入教保課程設計原則\nW15 (5/24)   英語融入主題教學試教 (1)\nW16 (5/31)\t英語融入主題教學試教 (2)\nW17 (6/7)\tProject: 幼兒園教保課程設計\nW18 (6/14)   Project: 英語融入幼兒園課程規劃"
+  },
+  {
+   "title": "實施方法",
+   "text": "學生將透過課室觀察及試教，練習以英語進行課堂指令、活動引導、師生互動與語言鷹架，並藉由同儕回饋及教學反思，逐步發展英語融入幼兒活動的專業能力。"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席參與\t\t         \t\t10%\n試教 Demo 1*             \t\t\t15%\n試教 Demo 2*             \t\t\t15%\n觀摩省思Reflections                 \t20%\n英語融入主題教學**                    40%"
+  }
+ ],
+ "core": [
+  {
+   "competency": "理解、運用與精進專業知識。",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "展現國際與跨域視野、多元文化觀點及美感素養。",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

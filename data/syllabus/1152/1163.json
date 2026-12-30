@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1163",
+ "name": "兒童文學專題研究",
+ "enName": "Topics in Children's Literature",
+ "teacher": "賴維菁",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG10 減少不平等, SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "問題解決"
+  },
+  {
+   "title": "教學目標",
+   "text": "Popular children’s and young adult fiction is frequently adapted into film, raising questions about the dynamics between two distinct semiotic systems: literature and cinema. While fiction relies on verbal narration, film operates through a combination of audiovisual codes. They require different modes of expression and interpretation. This course explores the relationship between original texts and their filmic adaptations, asking what is gained, lost, or transformed when a written work is transcoded into a multimedia “imagetext.”\nThe course is structured in three parts. First, we will discuss the assigned readings and film clips in class, learning how to interpret and analyze the two media. Students will share the responsibility of leading discussions on the assigned readings. Second, the instructor will lecture on some important concepts or relevant essays. Third, students will learn how to write academic papers that analyze literary works."
+  },
+  {
+   "title": "教材大綱",
+   "text": "This is merely a tentative schedule. The finalized schedule will be distributed during the first hour of class.\nweek 1\nOrientation: fantasy and adaptation\n\nweek 2\nHowl’s Moving Castle (Chapters 1-4)\nLiterary terms (I)\n\nweek 3\nHowl’s Moving Castle (Chapters 5-8)\nLiterary terms (II)\n\nweek 4\nHowl’s Moving Castle (Chapters 9-12)\n\nweek 5\nHowl’s Moving Castle (Chapters 13-16)\nTheory of Adaptation by Linda Hutcheon\n\nweek 6\nHowl’s Moving Castle (Chapters 17-21)\n\nweek 7\nHarry Potter and the Goblet of Fire (Chapters 1-5)\n\nweek 8\nHarry Potter and the Goblet of Fire (Chapters 6-9)\n\nweek 9\nHarry Potter and the Goblet of Fire (Chapters 10-14)\n\nweek 10\nHarry Potter and the Goblet of Fire (Chapters 15-18)\nHow to do research: Possible Topics and Secondary Sources\n\nweek 11\nHarry Potter and the Goblet of Fire (Chapters 19-22)\n\nweek 12\nHarry Potter and the Goblet of Fire (Chapters 23-26)\nDiscuss your titles (online)\n\nweek 13\nHarry Potter and the Goblet of Fire (Chapters 27-30)\nHow to write an outline\n\nweek 14\nHarry Potter and the Goblet of Fire (Chapters 31-34)\n\nweek 15\nHarry Potter and the Goblet of Fire (Chapters 35-37)\nHow to write a draft?\nDiscuss your outlines (online)\n\nweek 16\nFantasy and adaptation: review what you’ve learned\nIndividual conference\n\nweek 17\nSelf-directed learning\n\nweek 18\nFinal paper due"
+  },
+  {
+   "title": "實施方法",
+   "text": "Q & A, discussion, final paper"
+  },
+  {
+   "title": "評量方式",
+   "text": "final paper (10 pages) (40%); Q&A and sharing (30%); in-class assignments or reflections (20%); attendance and class participation (10%)"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Heilman, Elizabeth E., ed. Critical Perspectives on Harry Potter. New York: Routledge, 2009.\nHutcheon, Linda. A Theory of Adaptation. New York, NY: Routledge, 2006.\nMallan, Kerry, and Clare Bradford, eds. Contemporary Children’s Literature and Film: Engaging with Theory. New York: Palgrave Macmillan, 2011.\nMcCallum, Robyn. Screen Adaptations and the Politics of Childhood: Transforming Children’s Literature into Film. London, UK: Palgrave Macmillan, 2018.\nMeeusen, Meghann. Ideological Trends in Film Adaptations of Children’s Literature: Children’s Books on the Big Screen. Diss. Illinois UP, 2015.\nNaremore, James, ed. Film Adaptation. New Brunswick, N. J.: Rutgers UP, 2000.\nNel, Philip. “Bewitched, Bothered, and Bored: Harry Potter, the Movie.” Journal of Adolescent & Adult Literacy. 46.2 (2002): 172-75.\nShafer, Philip M. Transfiguration Maxima!: Harry Potter and the Complexities of Filmic Adaptation. Diss. Ann Arbor, 2016.\nZipes, Jack. Sticks and Stone: The Troublesome Success of Children’s Literature from Slovenly Peter to Harry Potter. New York: Routledge, 2001."
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備英美文學領域及英語語言學領域知識，並將其應用於英語教育與跨語文國際溝通之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "semester": "1152",
+ "code": "1162",
+ "name": "英語教材教法",
+ "enName": "English Language Teaching Materials and Methodology",
+ "teacher": "戴雅茗",
+ "className": "兒英日碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作"
+  },
+  {
+   "title": "教學目標",
+   "text": "The purpose of this course is to provide a complete introduction to material development in language teaching. The course offers current theoretical principles and research findings and aims to help students apply these to the realities of exploiting and developing classroom materials."
+  },
+  {
+   "title": "教材大綱",
+   "text": "1. 教學法            Teaching Methodologies\n2. 教材發展與評估    Material Development & Evaluation\n3. 語言教學方法      Pedagogical issues"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 授課 Lecture\n2. 討論 Discussion\n3. 報告 Presentation\nCourse Schedule\n2/16(W1)   Introduction; An Overview of Language Teaching\n2/23(W2)    Debate (1) Audiolingual Method vs. Total Physical Response\n3/2(W3)     Debate (2) Silent Way vs. Lexical Approach\n3/9(W4)     Debate (3) Suggestopedia vs. Community Language Learning\n3/16(W5)    Debate (4) Communicative Language Teaching vs. Task-based\n3/23(W6)    Debate (5) Whole Language vs. Text-based Approach\n3/30(W7)    Debate (6) Content-based vs. CLIL\n4/6(W8)\t      Holiday\n4/13(W9)    Working on Project (I) (Due Date: Apr. 16, 2027)\n4/20(W10)   School Visit\n4/27(W11)   (R&R) Chap.21; Materials Development: Principles (#1)\n5/4(W12)    Materials Development: Data Collection (#2)\n5/11(W13)   Materials Development: Process (#4)\n5/18(W14)   Materials Development: Evaluation (#6)\n5/25(W15)   Materials Development: Electronic Delivery (#9\n)\n6/1(W16)    Ideas for Materials Development (#11)\n6/8(W17)     Data Collection for Final Project\n6/15(W18)   Project (II) Writing (Due Date: 6/18/2027)"
+  },
+  {
+   "title": "評量方式",
+   "text": "課堂報告        Presentations   30%\n課堂參與        Participation   20%\n期中報告        Project(I)      25%\n期末報告        Project(II)     25%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Richards, J. C. & Rogers, T. S. (2001). Approaches and Methods in Language Teaching (2nd ed.).\n\nSelected Papers"
+  }
+ ],
+ "core": [
+  {
+   "competency": "具備創新與研發英語教材編輯規劃之能力",
+   "type": "系級學生核心素養"
+  },
+  {
+   "competency": "具備研究英語教學理論與方法之知能且對英語教學專業議題具獨立批判思考之能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}

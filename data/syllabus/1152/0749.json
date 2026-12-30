@@ -1,0 +1,60 @@
+{
+ "semester": "1152",
+ "code": "0749",
+ "name": "英語融入領域課程設計",
+ "enName": "English-Integrated Curriculum Design for Content Areas",
+ "teacher": "簡雅臻",
+ "className": "雙語教學次專長A模組",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "實作課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "持續學習"
+  },
+  {
+   "title": "教學目標",
+   "text": "By the end of the course, you will be able to\n1.\tApply all eight SIOP components to bilingual instruction.\n2.\tUse AI to draft a bilingual lesson plan and set measurable content and language objectives.\n3.\tAdapt tasks and language support using WIDA or CEFR descriptors.\n4.\tCreate and test an AI-generated interactive website and instructional video for a bilingual lesson.\n5.\tTeach a bilingual lesson individually and revise it using SIOP peer feedback."
+  },
+  {
+   "title": "教材大綱",
+   "text": "This course prepares pre-service teachers at National Taipei University of Education to integrate English into K–12 content instruction. Participants apply the Sheltered Instruction Observation Protocol (SIOP) model to Life Curriculum, Integrative Activities, Natural Sciences, Physical Education, and the Arts. They use generative AI to plan a bilingual lesson, create an interactive website and an instructional video, and design assessments. They adapt these materials to learners’ English proficiency levels and check them for accuracy. Each participant teaches a short lesson individually and uses peer feedback to revise the bilingual unit."
+  },
+  {
+   "title": "實施方法",
+   "text": "Week-by-Week Overview\nWeek\tTopic\tSIOP Focus\tAssignments / Activities\n1\tBilingual Education in Taiwan\tOverview of the SIOP model\tDiscuss classroom examples and assess prior knowledge of SIOP.\n2\tUnderstanding SIOP\tAll eight components\tIdentify the eight components in a sample bilingual lesson.\n3\tAI-Assisted Bilingual Lesson Planning\tLesson preparation and differentiation\tUse AI to draft a lesson. Refine the objectives, tasks, and language support.\n4\tBuilding Background\tPrior experience and key vocabulary\tUse a KWL chart to connect a new topic to pupils’ experiences.\n5\tAI-Generated Websites & Videos\tComprehensible input, modeling and scaffolding\tUse AI to build an interactive website and generate a video. Model a task with bilingual prompts.\n6\tInteraction, Practice & Application\tPeer support and hands-on practice\tDesign a paired task in which pupils take turns giving directions.\n7\tLesson Delivery\tPacing, engagement and alignment\tObserve a lesson and use the SIOP form to give feedback.\n8\tAI-Assisted Bilingual Assessment\tReview, assessment and feedback\tUse AI to add a video-based exit ticket to the website. Draft a rubric for content and language.\n9\tLife Curriculum\n生活課程\tSensory exploration and visual cues\tGuide pupils to sort leaves by shape or texture and describe one group.\n10\tIntegrative Activities\n綜合活動\tGroup roles and decision-making\tUse role cards to help pupils agree on a plan to reduce classroom waste.\n11\tNatural Sciences\n自然科學\tPrediction, observation and explanation\tHave pupils predict how a shadow will change, move a light source, and compare results.\n12\tPhysical Education\n體育\tModeling, action cues and peer feedback\tDemonstrate a chest pass. Have partners use short cues to coach each other.\n13\tThe Arts\n藝術\tVisual support and personal expression\tGuide pupils to mix colors and explain a color choice in their artwork.\n14\tIndividual Microteaching I\tLesson delivery and peer observation\tTeach or observe a lesson. Discuss how the teacher makes the objectives clear.\n15\tIndividual Microteaching II\tLesson delivery and peer observation\tTeach or observe a lesson. Discuss how the website or video supports learning.\n16\tIndividual Microteaching III\tLesson delivery and peer observation\tTeach or observe a lesson. Discuss how pupils show what they have learned.\n17\tSelf-Study\n(Extra Credit)\nAI for Gamified Bilingual Materials\tPractice and application\tUse AI to turn a bilingual task into a game with challenges, points, and feedback. Test the scoring.\n18\tSelf-Study\n(Extra Credit)\nCloud Databases for Student Records\tAssessment and progress monitoring\tTrack attempts and scores in a cloud database using sample student records. Compare results over time."
+  },
+  {
+   "title": "評量方式",
+   "text": "Class Participation & Reflections\t25%\nIndividual Microteaching & Peer Feedback\t25%\nBilingual Unit Project\t50%\nBilingual Unit Project\nChoose one of the five content areas. Submit a bilingual lesson plan, an AI-generated interactive website, an AI-generated instructional video, and a bilingual assessment. Show how each supports the unit’s content and language objectives.\nFor example, use a short video to ask pupils to predict how a shadow will change. Let them move the light source on the website, then ask them to draw and describe the result. Assess their science understanding and language use separately.\nIndividual Microteaching (Weeks 14–16)\nTeach one 10-minute segment of your unit during your assigned week. Use the SIOP observation form to give peers feedback and revise your unit based on the feedback you receive.\nSelf-Study for Extra Credit (Weeks 17–18)\nEarn extra credit for either or both activities. Create a bilingual game with AI in Week 17 or use a cloud database to track student progress in Week 18. The regular course grade totals 100% without these activities."
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "Making Content Comprehensible for Multilingual Learners (6th ed.) – Echevarria, Vogt, Short, & Toppel\nSupplemental: SIOP Observation Form, Components Checklist, Lesson Plan Template, CAL Lesson Samples"
+  }
+ ],
+ "core": [
+  {
+   "competency": "了解有關教育目的和價值的主要理論或思想，以建構自身的教育理念與信念。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以規劃素養導向課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "依據課程綱要/大綱、課程理論及教學原理，以協同發展跨領域/群科/科目課程、教學及評量。",
+   "type": "系級核心能力"
+  },
+  {
+   "competency": "應用多元教學策略、教學媒材與學習科技，以促進學生有效學習。",
+   "type": "系級核心能力"
+  }
+ ]
+}
