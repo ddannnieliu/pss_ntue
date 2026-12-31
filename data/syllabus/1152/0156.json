@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "0156",
+ "name": "跨領域策展與空間專題",
+ "enName": "Interdisciplinary Curation and Narrative Space",
+ "teacher": "施承毅",
+ "className": "文創系EMBA週末假日班碩一",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程, 個案研討, 自主學習, 專題導向"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG11 永續城市與社區, SDG3 良好健康和福祉, SDG4 優質教育"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 團隊合作, 創新"
+  },
+  {
+   "title": "教學目標",
+   "text": "1. 培養對廣義的博物館與展覽空間的分析與感受能力。\n2. 了解策展實踐與空間營造的關係。\n3. 能掌握博物館學、策展、空間等學科基礎知識,培養跨領域對話的能力。\n4. 具備洞察文化、社會、博物館空間與策展實踐之間的敏感度。"
+  },
+  {
+   "title": "教材大綱",
+   "text": "本課程旨在增強修課同學策劃展覽時的「設計與展示規劃實務」能力，對於在職專班的同學而言，如何將「學術研究內容」轉化成展示規劃與設計，是與觀眾溝通最重要的一步。\n    但國內的實務環境，內容常與展示設計分開，意即由設計師直接設計「形式」，但常常與內容的特質與調性無關，成為偏重視覺的展覽。因此，本課程從「內容調研」出發，透過設定與理解目標觀眾，進行內容轉化、詮釋與溝通。接著，從轉化過後的內容，構思適合觀眾與訊息傳達的展示規劃。以講解、案例參訪與研究理論引介，與實際動手操作，幫助同學親身經歷建構展覽設計的過程與關鍵步驟，橋接內容策展與設計形式。\n\n每週授課進度（開學時將視修課同學與實際時程調整公布）\n第一階段、「觀察」博物館空間與策展\n第 01 講 課程簡介：從「空間」思考、以「策展」行動\n第 02 講 策展、空間與觀眾經驗\n第 03 講 當代多元策展實踐\n\n第二階段、「分析」博物館空間與策展\n第 04 講 認識策展與空間的眾多取徑\n第 05 講 面對多重文化襲產：歷史建築場域中策展\n\n第三階段、「參與」策展實踐與創造空間\n第 06 講 博物館/展覽作為社會空間：策展人、設計師、使用者與空間生產\n第 07 講 參訪-博物館策展實踐\n第 08 講 結語：空間敘事與敘事空間的營造"
+  },
+  {
+   "title": "實施方法",
+   "text": "1. 循序漸進分階段與主題講述、課堂前、課堂中作業與導讀後的互動與討論。\n2. 實際案例與個案討論，連結理論視角與實務挑戰。\n3. 輔以參訪、講座與現場作業。"
+  },
+  {
+   "title": "評量方式",
+   "text": "1. 出席與積極參與(含參訪活動、Workshop、實務外師演講、課堂中作業等)。\n2. 每位同學進行15分鐘的指定文獻閱讀簡報（視實際狀況調整進行）。\n  (內容包含: a. 文章大意簡報、學術脈絡梳理 b. 指出與實務現象的關聯 c. 本課程與個別關心主題的關聯)\n3. 期末報告—策展計劃書。練習策展與構成一展覽空間。"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "參考書目節錄：\n英文部分-\nPallasmaa, Juhani. (2005). The Eyes of the Skin: Architecture and the Senses. West Sussex: John Wiley & Sons.\nMacLeod, Suzanne, and Hourston Hanks, Laura, and Hale, Jonathan, (Eds.). (2012). Museum Making: Narratives, Architectures, Exhibitions. London and New York: Routledge.\nMacLeod, Suzanne, ed. (2005). Reshaping Museum Space: Architecture, Design, Exhibitions. Oxon: Routledge.\nBedford, Leslie. (2014). The Art of Museum Exhibitions: How Story and Imagination Create Aesthetic Experiences. Walntu Creek: Left Coast Press. Lord, Barry & Piacente, Maria (2014). Manual of Museum Exhibitions. Rowman & Littlefield Publishers.\n\n中文部分-\n夏鑄九(2016)。異質地方之營造。臺北:唐山。\n王嵩山(主編)(2009)。製作博物館。臺中:國立自然科學博物館。\n張婉真(2008)。論博物館學 。臺北:典藏。\n伊塔羅.卡爾維諾(1993)。看不見的城市。(王志弘譯)。臺北:時報文 化。\n加斯東·巴舍拉(2003)。空間詩學。(龔卓軍等譯)。臺北:張老師文化。\n妹尾河童 (2008),姜寀蕾譯。窺看舞台。臺北:遠流。\n張譽騰等(譯)(2016)。愛上美術館 32 步(原作者:Johan Idema)。臺北:五觀。\n王聖智譯 (2017)。策展人工作指南(原作者:亞德里安喬治)。臺北:典藏。"
+  }
+ ],
+ "core": [
+  {
+   "competency": "現代傳媒及科技應用創新能力",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
