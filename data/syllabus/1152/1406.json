@@ -1,0 +1,48 @@
+{
+ "semester": "1152",
+ "code": "1406",
+ "name": "性別政策概論",
+ "enName": "Introduction to Gender Policy",
+ "teacher": "陳斐鈴",
+ "className": "全校大二到大四通識課程品德思考與社會領域",
+ "sections": [
+  {
+   "title": "課程性質",
+   "text": "人文關懷課程"
+  },
+  {
+   "title": "SDGs連結",
+   "text": "SDG5 性別平等"
+  },
+  {
+   "title": "UCAN共通職能養成",
+   "text": "溝通表達, 持續學習, 人際互動, 團隊合作, 問題解決, 工作責任及紀律"
+  },
+  {
+   "title": "教學目標",
+   "text": "一、本課程旨在教導學生以公共政策觀點分析性別政策，以瞭解我國性別政策的過程與相關課題的癥結。藉由理論的講解與實際課題的討論，培力學生對性別政策作分析，並瞭解社會規範制定的過程，以具備現代公民性別意識與參與社會的基本能力。\n二、本課程從公共政策的理論講述，再以政策過程論舉案例供同學作政策論證。在課題部分，以私密影像犯罪防治政策、跟蹤騷擾防治政策、跨性別免術換證政策、性產業專區政策、兒童及少年性剝削防制、性犯罪者刑後強制治療政策或新興問題之政策為討論課題， 涵蓋多元的性別議題，讓同學思辨性別議題的正反意見及問題癥結，從中學習分析性別政策的知識。\n三、藉由講述、案例分享、同學報告和欣賞影片，拓展多元的教案，提升學習效果。期待同學上完課程，能對性別時事、問題或法律內容有進一步的認識和分析能力。\n\nTeaching Objectives:\n1.This course teaches students to analyze gender policies from a public policy perspective, understanding their development and key issues in Taiwan. Through theories and real-world discussions, students will gain analytical skills, awareness of social norms, and the ability to engage in civic participation.\n2.The course covers policy theories and case studies on topics such as intimate image crimes, anti-stalking laws, transgender rights, sex industry regulation, and sexual offense prevention. By examining diverse gender issues, students will critically assess different perspectives and policy challenges.\n3.Through lectures, case studies, presentations, and films, the course enhances learning and fosters a deeper understanding of gender issues, laws, and policies."
+  },
+  {
+   "title": "教材大綱",
+   "text": "每週授課進度：\n1. 公共政策理論\n2. 我國性別政策演進\n3. 政策問題的認定\n4. 私密影像犯罪防治政策討溣\n5. 政策規劃\n6. 跟蹤騷擾防治政策討論\n7. 性別意識影片欣賞\n8. 性別意識影片討論\n9. 期中考\n10. 政策合法化\n11. 跨性別免術換證政策討論\n12. 政策執行\n13. 性產業專區政策討論\n13. 政策評估\n14. 家暴案件防治成效評估討論\n15. 兒童及少年性剝削防制或性犯罪者刑後強制治療政策討論\n16. 性別意識影片欣賞\n17. 性別意識影片討論\n18. 期末考\n\nCourse Syllabus:\nWeekly Course Schedule\n1.\tPublic Policy Theories\n2.\tEvolution of Gender Policies in Taiwan\n3.\tIdentifying Policy Issues\n4.\tDiscussion on Intimate Image Crime Prevention Policies\n5.\tPolicy Planning\n6.\tDiscussion on Anti-Stalking and Harassment Policies\n7.\tGender Awareness Film Screening\n8.\tGender Awareness Film Discussion\n9.\tMidterm Exam\n10.\tPolicy Legalization\n11.\tDiscussion on Transgender Legal Gender Change Without Surgery\n12.\tPolicy Implementation\n13.\tDiscussion on Regulated Sex Industry Zones\n14.\tPolicy Evaluation\n15.\tDiscussion on Domestic Violence Prevention Effectiveness\n16.\tDiscussion on Child Sexual Exploitation Prevention or Post-Sentence Treatment for Sex Offenders\n17.\tGender Awareness Film Screening\n18.\tFinal Exam"
+  },
+  {
+   "title": "實施方法",
+   "text": "講授、分組報告、影片欣賞\n\nImplementation Strategy:\nLectures、Group Presentations、Film Screenings"
+  },
+  {
+   "title": "評量方式",
+   "text": "出席與課堂參與40%   期中期末分組報告60%\n\nEvaluation Methods:\nAttendance & Class Participation: 40%\nMidterm & Final Group Presentations: 60%"
+  },
+  {
+   "title": "參考資料 【請遵守智慧財產權，不得非法影印】",
+   "text": "參考書目\n1.羅清俊(2020)。公共政策：現象觀察與實務操作。揚智出版社。\n2.丘昌泰(2022)。公共政策: 基礎篇。巨流圖書公司。\n3.葉肅科(2011)。性別教育：超越兩性關係。洪葉文化。\n4.行政院性別平等會網站\n5.教育部性別平等全球資訊網\n6.臺灣性別平等教育協會網站\n7.臺灣防暴聯盟網站\n8.臺北大學橄欖枝中心網站\n9.內政部警政署警政治安全球資訊網婦幼專區\n10.性別人權協會\n11.全國法規資料庫\n12.立法院法律系統\n13.司法院裁判書查詢"
+  }
+ ],
+ "core": [
+  {
+   "competency": "品德、思考與社會領域具備1.專業精進與終身學習 2.問題解決與資訊素養3.溝通表達與團隊合作4.人文美感與責任承擔5.多元文化與國際視野",
+   "type": "系級學生核心素養"
+  }
+ ]
+}
